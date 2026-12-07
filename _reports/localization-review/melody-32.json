@@ -1,0 +1,955 @@
+{
+  "section": "melody",
+  "unit": 32,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/32-body.md": "2d7f5c741d4ad8cb84767b73311d48a4340fc73c2f4c59207b21dce374ab7e11",
+    "_sources/melody/32-translation-template.md": "07dc53d4b1b9566d5538c336458db1b4dc7827f467a0297e711da213f9c54db3",
+    "_sources/melody/32-zh-draft.md": "ac1b7ee5eafc1c894b78f7b816cb560f7bb8db398efbbc485d987d06e51baf5c",
+    "03-旋律篇/03-音階探索/zh-TW/32-小音階的傾向性.md": "67b13d534b69287bff84a20841d4f47e0be885fa05fa8ac5071e2c628ffd157f"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.756808+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/32-body.md",
+      "sha256": "2d7f5c741d4ad8cb84767b73311d48a4340fc73c2f4c59207b21dce374ab7e11"
+    },
+    "template": {
+      "path": "_sources/melody/32-translation-template.md",
+      "sha256": "07dc53d4b1b9566d5538c336458db1b4dc7827f467a0297e711da213f9c54db3"
+    },
+    "draft": {
+      "path": "_sources/melody/32-zh-draft.md",
+      "sha256": "ac1b7ee5eafc1c894b78f7b816cb560f7bb8db398efbbc485d987d06e51baf5c"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/32-小音階的傾向性.md",
+      "sha256": "67b13d534b69287bff84a20841d4f47e0be885fa05fa8ac5071e2c628ffd157f"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 傾性論をもう一度",
+      "translation": "## 1. 再看一次傾向性",
+      "source_sha256": "fef210d1867d7372f2a5172efe98268074ce4677425be47aea9263d1f9baf18f",
+      "translation_sha256": "bcaedba659b2ccc7afbf6df309bdf0d475653a83eafcabce4b8d04f6b725c906"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さて、III章も終盤ですが、この辺りでひとつ片付けておきたいタスクがあります。それがマイナースケールと傾性の話です。",
+      "translation": "第三章接近尾聲，還有一個課題要補完整：小音階與傾向性。",
+      "source_sha256": "a7cd6d368feb65d1bbe8707f81fe92de9ef9d7387deffc264cdbb135294837bd",
+      "translation_sha256": "fe19fc3167d34dbb9fb5188d4b62c0e29726d13e7a29d0b7cad3a1b18c3853ce"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "「レラティヴ」の関係にあるCメジャーとAマイナーの違いは、“認知”される中心位置のみ。じゃあその認知の差によって各音はどんな影響を受けるのだろうか?これについて[I章の段階](SQPROTECTED016TOKEN)では、「*ラはふだんは中傾性音だけど、自分がリーダーになったら強いぞ。周りを引きつける。*」という”ザックリ解説”のみで終わっていました。",
+      "translation": "關係調 C 大調、A 小調，只差聽眾認知的中心位置。這會如何影響每個音？[第一章](SQPROTECTED016TOKEN)當時只粗略說：La 平常是中傾向音，但成為領導者後，就有力量吸引周圍。",
+      "source_sha256": "14558854a685f6e5ab8bbf935d8f4d0ae28808460cbff6c274ce93cfe0b60c34",
+      "translation_sha256": "22a578db6a2414b091f661439917c77ec661e6028ccf8159c788f4a96ef12c45"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "しかし今なら、コードの知識も増えたし、「シェル」の存在も知っている。半端だった部分をきちんと消化する段階に来たという感じです。",
+      "translation": "現在懂了更多和弦，也認識 Shell，該把先前略過的細節補齊了。",
+      "source_sha256": "c4b033c3e9783fc664b3242f9a3b2cd487178fd59f5305721aff6618158a3444",
+      "translation_sha256": "9b02aa618f52b7a8b0a757623618baa8c6f27cb8f787353547654d79464fd726"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "#### 今日はおまけ回",
+      "translation": "#### 這一回是延伸補充",
+      "source_sha256": "2f76ad534b66332fe3e78fda019240287881ff257cac17204e0808d0ef7c45c2",
+      "translation_sha256": "8bae436a42ff0597f3bde9cf34d41c36c65f9d475e14bd0a7d22fb4989ed3d6a"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "正直言って、傾性論にさほど興味がない(感覚で十分掴めている)のであれば、**この回はあまり重要ではない**です。抽象的な世界に留まる話ですし、仮にここを読み飛ばしても、先の内容理解に支障はありません。あくまでも、傾性論の細かいところまで論じておきたいという人のための説明回となります。",
+      "translation": "如果對傾向性理論沒有特別興趣，或已能靠感覺掌握，**這一回並非必要的先修內容**。討論偏抽象，跳過也不影響後續；主要留給希望深入理解的人。",
+      "source_sha256": "c152386e487ee0a62fd27e00a7d05d2eb2182c4aa85966fad192d7c7e69c7609",
+      "translation_sha256": "59a6db4eab24899be7c4a3166b2963ad0d89779412de7922cd5a597bfc46012b"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "## 2. 短調での傾性変化",
+      "translation": "## 2. 小調中的傾向性變化",
+      "source_sha256": "f4b87590a81c121ca59a71d3b1fb954050bcdc9f91139d093573e1176761535c",
+      "translation_sha256": "d27c5c5cc38481d69134809eb597ba40ee5b336cab2057522c4204b60fa9fd4d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "改めて確認すると、短調ではラの音がリーダーとなって音楽の組織が作られます。",
+      "translation": "小調以 La 為領導者，組織音樂。",
+      "source_sha256": "1071fbb295a149fb73842076560ab986d637d30b32c65070dcbf292b462d1bde",
+      "translation_sha256": "e001740a3fddbb6cb22be91d73d61259c51c9ea6ec7ddee220e27d4c18e02e35"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9,
+        10
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜A 小音階的唱名\n> A Minor Scale＝A 小音階。由左至右「ラ、シ、ド、レ、ミ、ファ、ソ」＝La、Si、Do、Re、Mi、Fa、Sol。\n> <!-- sq-image-note: melody-32-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "703677814ce1f61014055db88e777a3e8d4757d30803140d4c8bddbf9cc2079b"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "まず、**安定/不安定のグルーピングは、メジャースケールの時と変わりません**。すなわち、1,3,5番目となるラ・ド・ミが安定音で、2,4,6,7番目となるシ・レ・ファ・ソが不安定音となります[^sq-1]。",
+      "translation": "**穩定、不穩定的音級分組規則，仍然相同**：第一、三、五音，也就是 La、Do、Mi 穩定；第二、四、六、七音，也就是 Si、Re、Fa、Sol 不穩定[^sq-1]。",
+      "source_sha256": "6c5c1d6640ff0de7494ad5bf47d191085fb7f062c061247f56e115831112a8f4",
+      "translation_sha256": "e7dbc537addff7f75a975d774961570c51a169107a49795fb437777d25dc14a0"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "そうすると、長調のときと安定/不安定が一致しているものが多くあることがわかります。というか、変わるのは2音だけ。*ソとラ*です。",
+      "translation": "與關係大調比較，大部分音的分組不變；真正互換的是 *Sol 與 La*。",
+      "source_sha256": "10850a08c28c72632a75658cb3b93a59426a736b58ec87deb634a2f0dc84b5b1",
+      "translation_sha256": "7e8eb9f408b46a13dfc4a0a29d31feaa4e79ae659eb9d2e59bd0cec6268fa412"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "| 音 | 長調では | 短調では |\n| --- | --- | --- |\n| ド | 安定 | 安定 |\n| レ | 不安定 | 不安定 |\n| ミ | 安定 | 安定 |\n| ファ | 不安定 | 不安定 |\n| ソ | 安定 | **不安定** |\n| ラ | 不安定 | **安定** |\n| シ | 不安定 | 不安定 |",
+      "translation": "| 音 | 大調中 | 小調中 |\n| --- | --- | --- |\n| Do | 穩定 | 穩定 |\n| Re | 不穩定 | 不穩定 |\n| Mi | 穩定 | 穩定 |\n| Fa | 不穩定 | 不穩定 |\n| Sol | 穩定 | **不穩定** |\n| La | 不穩定 | **穩定** |\n| Si | 不穩定 | 不穩定 |",
+      "source_sha256": "eb8c2234014ae2fa43a838cb279de0fa63088fa24ce8799a25ed6a38cfc2f0c0",
+      "translation_sha256": "3e11be2ea90736f48e027e45b8f2919c296f10650bd57ae5524b7f169f41907b"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "まあそれぞれに細かな変化はあるとして、ひとまずこの二極のグループ分けでは変化はソとラだけ。シンプルな話なのです!",
+      "translation": "各音當然還有細微變化，但先只看二分法，改變的就這兩個。",
+      "source_sha256": "1284aa61543b29e24ce29fd31ee1029ee56d5b8c9dd70a036d571df890cd6fc0",
+      "translation_sha256": "a649c698529aaeefff18c83e9e2dce482bdf0b521656acb6bd8e46eecf562084"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "### ソとラの関係逆転",
+      "translation": "### Sol 與 La 的地位反轉",
+      "source_sha256": "2a42a2a589150c23eaac69bbd49d8e2273a5ad2f666474ccce794d944a1089b0",
+      "translation_sha256": "3e86adaf9db4edeaf6269a6a3121116a31aad99916b34396a480e5c5938bb581"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "関係の逆転。すなわち、長調ベースの引力論においてはソのサポート役が基本だったラが、短調では権力を握るということです。",
+      "translation": "大調裡經常支持 Sol 的 La，在小調取得主導權。",
+      "source_sha256": "694a5d967fec03223ae564f14bc7113652321d9bb001d6fd15f9a2158d685737",
+      "translation_sha256": "8881870e997c73ef33a9f183940177654560d1101a935adf76bb94120735b163"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜大小調中的主從關係\n> 左側「長調での主従関係」＝大調中的主從關係；右側「短調での主従関係」＝小調中的主從關係。箭頭方向依原圖保留。\n> <!-- sq-image-note: melody-32-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "eae3bdea78374f8598778f318dca002d63a53651de387acf8ef6cc75b3642185"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "ただ、いくらラが偉くなったと言っても、ソとラの距離は「*全音*」離れていますよね。ファ・シの強傾性のそもそもの理由は「半音のなめらかな段差」でしたから、この差は大きい。それゆえ、**「ソ→ラ」の引力は「シ→ド」と比べると弱い**です。",
+      "translation": "不過，兩者仍相距*全音*。Fa、Si 原本強烈傾向的原因，是平順的半音，因此差別很重要：**Sol→La 的吸引力，比 Si→Do 弱**。",
+      "source_sha256": "b606316360dd04282665b8c344d44f6b2e7f8b0e86efccc1e0fe2b13672bb7e7",
+      "translation_sha256": "5f313214ed4937fcee06b7dc059966d3751be2dd62a8c399a37cfa698db4c3a7"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "喩えて言うなら“側近の忠誠心が足りていない”。これを解決するためにクラシックで行われたのが、ソを半音上げてラに寄せる加工ですよね。この[III章のはじめ](SQPROTECTED017TOKEN)に紹介した、「*ハーモニックマイナー*」です。",
+      "translation": "比喻來說，就是近臣的忠誠還不夠。古典音樂把 Sol 升高、拉近 La，正是[本章開頭](SQPROTECTED017TOKEN)的*和聲小音階*。",
+      "source_sha256": "52ef2852eac8fb68264698b4a98da7d9915124175baf343cdee23352109333a5",
+      "translation_sha256": "7c482b4bd9fa247f7342d081ef15b9ac68225a2b78ef17587900c9d603d52a25"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "これで「短調帝国」を築くというお話でした。こうやって傾性論とセットで考えると、より深く音階の関係性が理解できますね。",
+      "translation": "藉此建立更穩固的小調中心。和傾向性一起想，便更容易理解音階變化。",
+      "source_sha256": "309ec2e4de7f7c003e8bf01fc66f196caad71fc6b4cb549f5af1ffb12a807bb1",
+      "translation_sha256": "9c9359b560f89fc16e3266e32cbff815a72844326a698dcfe32fc6dccb6f88a5"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "### 共通事項",
+      "translation": "### 其他共同變化",
+      "source_sha256": "deb0a5a4c8172a53f0de9a3ed865a1a920f9baec95c0939cf556928d9f08506b",
+      "translation_sha256": "c154b7f3ef641f7917f17cc9c1863e81cf5ea3cd4d66b9c20507f9a67e94e634"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "他の音についても共通して言える変化はあって、それは**ラに進むことで各自それ相応の「終止感」を得られる**ということです。",
+      "translation": "其他音也有一個共同改變：**走到 La，都能取得相應程度的終止感**。",
+      "source_sha256": "7b296b5a6455a00a85404f0a5a85d0779bc9f414f29293050cf3793fb6e0fe2e",
+      "translation_sha256": "48280b225e9dafdcaaa0b8c31097cf59f66696bde99cdf5a0ab7524f5d24e3f9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "長調では「裏切り」の感があった「シ→ラ」も、短調では全くもって普通の動作ということになります。ちょっと観念的になってしまいますが、「半音の引力」と「中心音への引力」が競合するという、複雑な心理がここに働くことになります。",
+      "translation": "大調裡帶點違反期待的 Si→La，在小調就很普通。這牽涉到半音引力與中心引力彼此競爭的心理感受。",
+      "source_sha256": "cc2aed03fc78cc22fc7b3d785000a1ad5152dee63aa1ec72fba27c50a046472a",
+      "translation_sha256": "bb19a62346dfae11682cd8e3909ad600ead0f841e56c9eb7c7e91184e642b014"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "「ド→ラ」も「レ→ラ」も着地感のある「終止」となります。それから強傾性音であるファの動向が気になるところですが・・・",
+      "translation": "Do→La、Re→La 也都能形成落地的終止。那麼強傾向音 Fa 呢？",
+      "source_sha256": "33a7ffd1cc30976112a1f99a0332b379e2addf7c399714f5f0f02d4f36aae8b0",
+      "translation_sha256": "d5c0bdc4743312bb47d5e54be9e33a95b09145609bc52dd910ccd7be335ff55b"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "### 強傾性音ファについて",
+      "translation": "### 強傾向音 Fa",
+      "source_sha256": "30f96d0d1223722d8e103cc5ec5c0caeb46dea6316e8754482fd92b3114c19e6",
+      "translation_sha256": "aa2c05fe500bc8d182baab866db9ad7868b9dc6521b2372914b63ccd8025d5fc"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "ファは短音階においても、**変わらず強い下方傾性を持ちます[^sq-2]。** むしろミへの依存がさらに高まりそうな要因が増えており、それは*上隣にいるソが安定音ではなくなってしまった*ことです。",
+      "translation": "Fa 在小音階裡，**仍有強烈下行傾向**[^sq-2]，而且更依賴 Mi，因為*上方 Sol 已不再是穩定音*。",
+      "source_sha256": "9f6e489118f4f3074f76f9b6b3829fab63ff51895209f1c0a7119ae33abb54eb",
+      "translation_sha256": "6b61cef4af4560cb0845465d2e0c014cf784338b130cc716227f24774d27a9c1"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜大小調中的解決方向\n> 上排「長調の場合」＝在大調中；下排「短調の場合」＝在小調中。\n> <!-- sq-image-note: melody-32-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "5442df167ce96f9e8b1364c8d8035c4c0f5b163796ac83cf8c947e647d93aca2"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "長調の時のファは、半音関係にあるミの方に引きつけられてはいたものの、ソへ上行して解決することもある程度は取りやすい選択肢でした。しかし短調の環境では、もし上行で解決するならファ-ソ-ラと２段進まねばならなくなったため、たったの半音で解決できるミがますます有力な進行先として働くでしょう。",
+      "translation": "大調中，Fa 雖然較受 Mi 吸引，上行到 Sol 也能解決；小調中，若要往上抵達穩定音，就得 Fa→Sol→La 走兩步。相較之下，只差半音的 Mi 就更有優勢。",
+      "source_sha256": "7e140cfc4570fcd01353ac68a800e654abdd1fd7d98ac1e9ad768b3d182b8202",
+      "translation_sha256": "5b45e0f2530771466a3582994a54ebd63dc1adaf82c8074d31524ea0d6fdb35b"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "ただリーダーのラからすれば、3度下であるファには自分の方を向いていてほしいもの。そこで「ミファソラ」の階段を美しくするために開発したのが、あの「*メロディックマイナー*」なのだとも説明できますね。",
+      "translation": "但對中心 La 而言，也希望下方三度的 Fa 朝自己前進。為了讓 Mi、Fa、Sol、La 更平順，便發展出*旋律小音階*。",
+      "source_sha256": "f51a2d43f0b93d018b8907c33887fa16aca93a043b19a67d23f5dc1200f73c0a",
+      "translation_sha256": "eb76d2e6edd38c895dc0923cb14890085489ad634071708bbd13ad3b9298e4d8"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "「ハーモニックマイナー」に同じく、III章はじめの記事で紹介した音階です。",
+      "translation": "這也是本章開頭介紹過的形式。",
+      "source_sha256": "0044d10f6fc532ccc73ee1ff00893f6b02855453cf4f4e46ef32d12160080587",
+      "translation_sha256": "f5dfb45e5db21c7f93f102b5739616a6ccb2f3c365c25b29dafd1cc3b2e8f8ea"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "よく見るとこの「Aメロディックマイナースケール」は、**「Aメジャースケール」と1音しか違いません**。ここには、強固でバランスのよい傾性構造を築いているメジャースケールへの“憧れ”が見え隠れしている…そんな風にも言えます。",
+      "translation": "仔細看，A 旋律小音階**只比 A 大音階差一音**。也可以說，它反映了想建立像大音階那樣平衡、強固引力的嘗試。",
+      "source_sha256": "5d28ed209517bee91c1ac0b6f17c4eeb461c0534156c51c52e7e4a3720fd2f16",
+      "translation_sha256": "212e4b547a2412ab38f315c82001cd51db21dc5c32fadaf4f498a5eb90e11f4d"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "## 3. ラの支配を耳で確かめる",
+      "translation": "## 3. 實際聽見 La 的中心性",
+      "source_sha256": "1ce85beb68d94aa0dcaf5a2edd6e35272a64c8b277b3750c5978af42599f72c4",
+      "translation_sha256": "0189743cee13ba24c4a35c3e485fa3575213304bb0b6892ca4c78686fdb1d296"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "さて、こうやって楽譜ばかりで物事を考えていると、だんだんと不安が募ってきます。ソとラの関係が逆転するなんてこと本当に起こるのか? 実際の音源を聴いてそれを確かめましょう。",
+      "translation": "如果一直只看譜，可能會懷疑：Sol、La 的地位真的會反轉嗎？來聽聽。",
+      "source_sha256": "647014db9b9e8f4fcfd4ee1026043224e4d4543a4c08e2ee130250248aef7056",
+      "translation_sha256": "4c6106af7eff4052002ba2c908b7acfc95440888d5abaafadf1f14e32abbd07b"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "II章で「シェル」を学んだことで、「*たとえ強傾性音でもコードと調和していれば伸ばせる*」ことは確認済み。ですからVI<sub class=\"symbol-quality\">m</sub>やIV上でラを伸ばしてる例を何個見つけたって、それは「カーネル論」の検証には使えません。音そのものの傾性を調べるにあたっては、**コードと調和していない時の動きの事例を観察する**ことが必要になりますよね。基調和音でいえばI,III<sub class=\"symbol-quality\">m</sub>,Vの3つの和音です。",
+      "translation": "第二章已說過，*即使強傾向音，只要與和弦協調，也能延長*。所以，在 VIm、IV 上找到 La 長音，不足以檢驗 Kernel。要看音本身的性質，應觀察**沒有直接融入和弦時的動作**；例如 I、IIIm、V。",
+      "source_sha256": "71b9d8d3f4317db54ee84b3979731449a18e5d14d4fbb35ae2224ea643f540ed",
+      "translation_sha256": "f242a982c59772116490914cb7cd1955c32deedbdeffd96c99beabcfa2462ea9"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "こうしたコード上で、「長調ではソに降りないと落ち着かない、でも短調だとラのままでも何だか落ち着きがある」となれば、短調だとラがリーダーとしての安定性を発揮しているんだということが分かるはず。",
+      "translation": "在這些和弦上，若大調需要 La 降到 Sol 才安定，小調卻留在 La 也能落地，就能聽到 La 作為中心的力量。",
+      "source_sha256": "d6e22a4fbbe29d2cdb49d68b94edd6863336c5f72ef5844d077747c7f20af764",
+      "translation_sha256": "ba8d4e844e2805ac05ef57bb5bf92e11adbb691d7159acf7e2ce33625f260146"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "### 長調でのラの動きを再確認",
+      "translation": "### 先確認大調的 La",
+      "source_sha256": "2b545951d169ce5a7059f9d454c96e5fc46e9fe8a36cfdb5f071b2e72fa926ee",
+      "translation_sha256": "9b19e02801b4fb658f8c27e9f16f69be31c17e9f3e876e98563526d413504739"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "改めて、まず長調でのラのふるまいを確認しておきます。",
+      "translation": "先聽大調裡的行為。",
+      "source_sha256": "e833e43053b7525c83d423b828c41e32893ae6de0bcb0d3dde9bd393ec7f322f",
+      "translation_sha256": "981d48ce91a34093636841db784cfa3bbc9d76b50f53e3cf847786bfb6ac3f59"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "#### みなと – スピッツ",
+      "translation": "#### みなと – スピッツ",
+      "source_sha256": "d01d02b7fefa6a98105a33884a57577d7dab2d769db2b4d32e4f239387a69cc8",
+      "translation_sha256": "d01d02b7fefa6a98105a33884a57577d7dab2d769db2b4d32e4f239387a69cc8"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "スピッツの「みなと」は長調。そしてメロの最初の音がラから始まるという、ラの観察に持ってこいの楽曲です。聴いてみると、メロで繰り返し登場するラの音が全て「ラ→ソ」か「ラ→シ→ド」という模範的な解決をしているのが分かります。",
+      "translation": "Spitz〈みなと〉是大調，主歌第一音就是 La，很適合觀察。反覆出現的 La，都會做出 La→Sol，或 La→Si→Do 這些典型解決。",
+      "source_sha256": "9963f5c4ff253e47cd9158998769a2e2010adfb754fb5974cde8ea4a63825768",
+      "translation_sha256": "e027fe44b0122ac688161dcade10d4a963d88b9fa1bd6c0fef9fc23acf1d5ef6"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜〈みなと〉的歌詞片段\n> 原圖拆散的歌詞片段：「ふねに」＝「在船上／到船上」；「いる」＝「在、停留」；「わけじゃなく」＝「並不是……」；「だけど」＝「不過」。這裡逐一對照圖中片段，不補成圖外的完整歌詞；原音節位置保留。出處：Spitz（スピッツ）〈みなと〉，可譯為〈港口〉；作詞：草野正宗。\n> <!-- sq-image-note: melody-32-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "91c7df0067bf5640ee93467c896858f0d8e397eee2a611c3bb64e7c77c5d8218"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "まさしく傾性音としての仕事を全うしています。解決しないのは、サビでIVの和音と調和している時だけ。これは、ドに絶対王政を敷かれてしまったラの、下僕としての哀れな姿と言えるかもしれません…😭",
+      "translation": "它確實在履行傾向音的角色。只有副歌配合 IV 和弦時，才不必解決。用作者的擬人比喻，就是 Do 掌權下、必須服從的 La。",
+      "source_sha256": "4903b98fde8f9d0881ec8433ff57908f716e1db702a1ec17a9ebb794301488b1",
+      "translation_sha256": "2334ad4b47b256542600e525e7353313349cf8b6b2afa3867046df47146c39d1"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "### 短調でのラの動きを確認",
+      "translation": "### 再確認小調的 La",
+      "source_sha256": "8a061a8c21833e5a5e0029c8db92750f182f98d7da581ddf12ad628ec6128b64",
+      "translation_sha256": "d770dfa2af8acedd376e54a472c2196d8ed432e82d90dd8f99879f0bd8454a04"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "これが、リスナーの認知が短調側に傾いた途端、ラにリーダーとしての安心感が生まれるという話になります。本当にそうなのでしょうか? 今度はマイナー調の曲をチェックしてみましょう。",
+      "translation": "當中心認知轉向小調，La 就能取得領導者的安定感。實際聽聽是否如此。",
+      "source_sha256": "52e505c8dff4c90e4072060f34f40dcef83dc1bf73abe860fca9222c109c16a9",
+      "translation_sha256": "94bbcb05c90a6e3a5fb36e7710b9c05ca8d1328190eae9a1a21dd8acf837102b"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "#### David Guetta – Where Them Girls At",
+      "translation": "#### David Guetta – Where Them Girls At",
+      "source_sha256": "61cfda3f8b8db88052335043e1f8caace0a88540cd3dedf12cbf7e5fba870d32",
+      "translation_sha256": "61cfda3f8b8db88052335043e1f8caace0a88540cd3dedf12cbf7e5fba870d32"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "VI<sub class=\"symbol-quality\">m</sub>IVIVというコードをリピートする比較的マイナー調のダンス曲ですが、サビ後半の”Where them girls at?”というところで「ド→ラ」の動きを繰り返します。",
+      "translation": "這首偏小調的舞曲，反覆 VIm→IV→I→V。副歌後半唱「Where them girls at?」（那些女孩在哪裡？）時，反覆 Do→La。",
+      "source_sha256": "c4ff55d3cddf6ac9923f8faa04c694c14447ffcff1f7cd5f0b2140b6439d063e",
+      "translation_sha256": "b35c27b3aa86526c1fb01b3a9908ac876d848afd43186a58f6cecdee03a41fb2"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56,
+        57
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜短句中的落點\n> Key: Cm＝C 小調。圖中兩次「girls at」是歌曲句尾片段，意為「女孩們在哪裡」這個問句的末尾；保留原片段與音節位置。\n> <!-- sq-image-note: melody-32-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "0ed9cddc4c60f62f4f405537505cb0e73374a5510165be4d0b5da16aea98fa61"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        58
+      ],
+      "source": "Iのコード上で「ド→ラ」と動いてフレーズが完結するという状態はまさに、ラが主、ドが従という構図になっています。この曲はまだメジャーコードが多くて「長調気味の短調」であるため、若干の落ち着かなさは感じるかもしれませんが、ともあれある程度の「着地感」が感じられるかと思います。",
+      "translation": "在 I 和弦上，Do→La 卻能結束樂句，正表現出 La 主導、Do 配合的關係。因為大三和弦仍多，屬於較明亮的小調，可能還有一點不安定，但應能感覺到某種落地。",
+      "source_sha256": "2ad3e709b4c6f380dea27c82f21f380a3f83da73a09972f3e679d0572b4dac09",
+      "translation_sha256": "128d4bf8aac944eb374a242607d2b18d887a2ee5ff8d6bc404419c996a7b0b27"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        59
+      ],
+      "source": "#### Red Hot Chili Peppers – The Getaway",
+      "translation": "#### Red Hot Chili Peppers – The Getaway",
+      "source_sha256": "8157c1bf115a6fdef20b5093a4e7c179aae5f6c7e0555271e597edf8bd3e94f8",
+      "translation_sha256": "8157c1bf115a6fdef20b5093a4e7c179aae5f6c7e0555271e597edf8bd3e94f8"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        60
+      ],
+      "source": "III<sub class=\"symbol-quality\">m</sub>、Vのコード上でラが落ち着いているパターンも聴いてみましょう。",
+      "translation": "再聽 IIIm、V 上 La 仍能安定的例子。",
+      "source_sha256": "42e4bde7dafa2ed25a36286aa0c7516054fc60b362e1bf580acfa7101810e5cc",
+      "translation_sha256": "a43930f3d40e20220b6be2ac30832ac93839f4e68751dc8292c7ce898341e6eb"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        61
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        62
+      ],
+      "source": "まずイントロギターの最初の音がラで、中心を提示しています。メロも冒頭から「ド→ラ」で始まりますが、ここはまあコードがVI<sub class=\"symbol-quality\">m</sub>なので、ラが落ち着くことも不思議ではない。しかしその次コードがIII<sub class=\"symbol-quality\">m</sub>に進むのですが、メロディは依然として「ココがリーダーだ」と言わんばかりに、ラの音に居座り続けます。",
+      "translation": "前奏吉他的第一音就是 La，先提示中心。主歌從 Do→La 開始，當下是 VIm，所以不難理解；但接著轉到 IIIm，旋律仍繼續停在 La，彷彿宣告「中心在這裡」。",
+      "source_sha256": "ce43e652caf060498e23d29dda25658062a134fd54ab9ccf62a503d13276f2a6",
+      "translation_sha256": "554bc2e9526f43567b3ad91a191d95345a533138ac42adb4962fc3a62ffc0885"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        63,
+        64
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜歌詞與落點\n> 圖中英文「we will do our thing tonight」意為「今晚我們要做自己的事」。保留原圖的歌詞配置與落點。\n> <!-- sq-image-note: melody-32-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "caa867ca1bb660106d5bacb79ae1ae0c3e29da577ea1d6f0357051ae03ddb082"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "その次にコードはVへと進みますが、そこでも「ソ→ラ」という解決の動きが見られます。",
+      "translation": "下一個和弦走 V，也出現 Sol→La 的解決。",
+      "source_sha256": "7f4990f186ee922db5f80a1f61bfe896fb29392ca731c951acad0fd1aeeda547",
+      "translation_sha256": "bf65f3c1b16e498bd8aa0449d3653de4ae20c032eaa93357ea8300d1216051e5"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜歌詞與落點\n> 圖中英文「through the future」意為「穿越未來」。原圖把 future 拆成 fu－ture，保留音節位置。\n> <!-- sq-image-note: melody-32-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "f2d919fd8c418fdacfa68048927d9ab27bb69440c18ef7c3574c33e79747be8a"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        68
+      ],
+      "source": "ここはさっきの曲よりも明確に、ラが主となっている状態が感じられると思います!",
+      "translation": "比起上一首，這裡更容易感到 La 主導。",
+      "source_sha256": "d5e73f70ca64982fb6a247c5b47f2e896052505eb81c4f93e0de644b92802ecf",
+      "translation_sha256": "d4304fbe823c5ea1c698890d78a65a72ef16c53fe53523b1ed68b1eca624609f"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        69
+      ],
+      "source": "III<sub class=\"symbol-quality\">m</sub>やVのコードに対する馴染みという点(=シェル目線)で言えばソの方が協和するはずなのですが、この「ソ→ラ」のモーションには紛れもない“終止”の感覚があります。そこまでのフレーズの流れによって、ラが着地位置なのだという刷り込みがなされた結果だと言えます。”The Getaway”は編成がシンプルでコード感が希薄であるので、カーネル論の肝である「スケールそのものが持っている各音の安定/不安定の性質」が見えやすかったと思います。",
+      "translation": "從 Shell 看，Sol 應該更貼合 IIIm、V，但 Sol→La 仍有明確終止感，是先前樂句已經建立 La 為落點的結果。這首編制簡單、和弦感較淡，因此更容易看見 Kernel 所討論的音階內穩定性。",
+      "source_sha256": "2632735b450d4abc587bf789b27d188189a8da64f4a9a61003569b07cb6d8ea6",
+      "translation_sha256": "c2d96cec3e402409fd71d408b5d5f44593ea7d63cd13e1e094fb150fa5d737f6"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        70
+      ],
+      "source": "「教会旋法」の理論を学んだことでより明確になったかと思いますが、調性の確立においてコードが最重要である一方、メロディも単独で中心性を表現する能力があります。同じ「白鍵だけの音階」でも中心性の違いただそれのみで7つの異なる旋法が生まれたことを考えると、メジャー環境では従属的だったラがマイナー環境では安定音としてふるまえるという傾性の流動性には何ら疑問の余地がありません。",
+      "translation": "調式單元也說明，和弦雖然對中心建立很重要，旋律本身也有這種能力。同樣白鍵七音，可以因中心不同而成為七種調式；因此，La 在大調從屬、在小調穩定，並不矛盾。",
+      "source_sha256": "fb6dafe788f5cb1300b888a528491c6d7adbf37bdd5fe5ddf3902fe7c068a3f0",
+      "translation_sha256": "013430dbc528796b5c2f2ad3f855fe0241accb5784675b332f7ce7bc00616349"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        71
+      ],
+      "source": "## 4. モニズムと傾性変化",
+      "translation": "## 4. 一元論與傾向性變化",
+      "source_sha256": "d3913833c63616836fb33bdfb8218562ce0d8f5daf30a6b8116b8dd89ca70478",
+      "translation_sha256": "a122731d72af5ee8e53f335c0d275d312a368db68332b1a873a9ee9736a9c2a7"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        72
+      ],
+      "source": "ここまで長調と短調を対比させて論じてきましたが、そもそも自由派では「*レラティヴなキーはワンセットで、長短のバランスが認知によって流動する*」という“モニズム”、一元論スタイルを[コード編の最序盤](SQPROTECTED021TOKEN)で採用しました。",
+      "translation": "前面把大小調分開比較，但自由派在[和弦篇開頭](SQPROTECTED021TOKEN)採用過*關係大小調為一組、明暗比例隨認知流動*的觀點，稱為一元論（Monism）。",
+      "source_sha256": "dec911db5454cef199d07ee63417e0b83bc74d1e6ad286a86f5427ab0bae0112",
+      "translation_sha256": "13bb90cc3d5549ce1c398e9a9dea14c692da0587ae04b01cb7ff0149723e27d8"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        73,
+        74
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜大小調之間的擺盪\n> 左側「長調」＝大調；右側「短調」＝小調。monism＝一元論，沿用本篇對同一音組在大小調間擺盪的討論。\n> <!-- sq-image-note: melody-32-013 -->",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "eef7bcb8f8ef4c91f72b42dd7ab9a6808518893e2ce13698808d829465f7ee68"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75,
+        76
+      ],
+      "source": "レラティヴ関係にある2キーは、ちょっとしたメロディラインやコード進行の変化によって混ざり合って“中間”ないし“重ね合わせ”の状態になる。中心音認知に中間状態があるという前提に従えば、**傾性の認知にも中間状態がある**と考えるのが妥当な筋です。先程の2例でも、ラの安定感には微妙な差があったと感じる人もいるはずです。  \n“モニズム”の記事では、「曖昧な調性が楽曲を魅力的にする」という話を紹介しました。その大きな理由のひとつは間違いなくコード進行ですけども、こうやって*メロディ各音の性質が長調短調のはざまで変質する*ことも、ひとつの要因になっているかもしれません。",
+      "translation": "關係調可能因細微的旋律、和弦差異，混合成中間或重疊狀態。如果中心認知有中間地帶，**傾向性的認知也可能有中間地帶**。前面兩首 La 的安定感，或許也有細微差別。\n\n一元論單元說過，模糊調性能增加魅力。除了和弦，*各旋律音在大小調之間改變性質*，也可能是原因之一。",
+      "source_sha256": "f1aa44b0c49fa7ae11b273cba88f6f65c2e19ade2f28ef972012b474f8644ce9",
+      "translation_sha256": "74cf43cb79823481f92f19d55a359d322dcaca57ce9d490f2fca5ef221470d21"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        77
+      ],
+      "source": "#### モデルの複雑性と運用性",
+      "translation": "#### 模型的複雜度與實用性",
+      "source_sha256": "cc3e54981e7692868be74ee929880547863de87b989d5f369a481d6b71acce81",
+      "translation_sha256": "a34a53f15d7c38a09beb9bdb8097b2853d5c27be28b87621d4d37587bcc91a12"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "こうして見ると、なぜ一般的なジャズ・ポピュラー理論において“モニズム”のモデルが採られていないかも納得できます。あまり人間の心理を勘定に入れすぎてしまうと、理論がゴチャゴチャしてスマートでなくなってしまいそうなのです。多かれ少なかれ、勇気ある「切り捨て」は理論構築に必要です。自由派とて、この“モニズム”がカギになったのはディグリーネームくらいで、あまりこの領域は深追いしていないのが実情です。  \n今回こうやって図にしたのはあくまでも「揺れ動き」のさまをビジュアライズすることで耳でこれを体感しやすくなってもらおうという意図であって、今後これを引き合いに出して何かを論じることはありませんし、暗記も必要ないです。",
+      "translation": "這也讓人理解，為什麼一般爵士、流行理論不一定採這套模型：把心理因素全算進來，理論容易過度複雜。建立模型，難免需要適度簡化。自由派主要也只在級數命名運用一元論，沒有一直深究。\n\n這裡畫圖，只是想把這種搖擺的樣子視覺化，幫助你用耳朵感受；後面不會援引它來展開討論，也不需要背下來。",
+      "source_sha256": "5dd41314688df15cfddf9d28a57aa3c9b1985e0d26d5838db2d5641f54f37021",
+      "translation_sha256": "1cfc0f4057226c1845c21ae306e9fbd5d89d60d402cb2a6242da9b0f57980615"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        80
+      ],
+      "source": "### 高度印象の変化",
+      "translation": "### 相對高度感的改變",
+      "source_sha256": "c1341f9aa251f3dc8bd23b59268e87cdcfb52d761b47277ee3c3609a2e0fa675",
+      "translation_sha256": "259c84adb0968fe65af189e7b94dc7557dea71f1b8391f8fa6a8cb495d80a8cc"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        81
+      ],
+      "source": "「傾性」以外の部分に関して、I章のカーネル論では、ミやソが中心から離れていることから来る高揚感、レが中心のひとつ上であることによる浮遊感を持つといった話がありました。短調においては中心の位置が3度下に下がることになるため、そういった「高度の印象」にも変化が発生することが考えられます。",
+      "translation": "除了傾向性，第一章也談過：Mi、Sol 距離中心較遠，可能有高昂感；Re 位在中心上一級，可能有漂浮感。小調中心移到原本 Do 下方三度的 La，這些*相對高度印象*也可能改變。",
+      "source_sha256": "fdc707a7e1291e1d4eb14d7284e267277fccea43aa507dbc32939da70942ad69",
+      "translation_sha256": "6f127918d6d2d940008ae6eb70706005f91d1273c3039b5ff4ed05f3bbaf118e"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        82
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        83
+      ],
+      "source": "だから理論上の論理に従えば「レ」の音が長調の時よりも高く浮いて感じられたり、「ド」や「ミ」の音が長調の時よりも高らかに感じられるはずです。しかし先述のモニズムによる調性の揺れ動きも踏まえると非常に検証の難しいところであって、現行の理論ではあまりそこまで言及されていません。これについてはちょっと、私たちの心の反応を捉えようとする理論の限界を感じるところであります。",
+      "translation": "依此推想，Re 可能比大調時更上浮，Do、Mi 也可能更高昂。但加上中心認知本來就流動，這些很難嚴格驗證，現有理論也較少深入。這顯示，要用理論完整描述心理反應，仍有界限。",
+      "source_sha256": "67dbd3dcd0a3d0e2cf2c0b352e308ffc3e742753390b6b80a25eaa97e7ee86c6",
+      "translation_sha256": "6635ab639b5129da83be84db3357ffd024485121681d0bb770aea6a58f525a7a"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        84
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        85,
+        86
+      ],
+      "source": "そんなわけで、改めて詳細に短調の傾性について論じました。今後IIImやVなどのコード上でラが落ち着く現象に遭遇した場合に、今回の話を思い出してもらえれば合点がいくと思います。  \nメロディ編III章はここまでです。IV章はまたメジャースケールに話を戻し、II章でやった「シェル」の理論を突き詰めていくことになります。かなり繊細な内容になるので、先にコード編のIV章をいくらか読み進めてから臨むのがオススメです。",
+      "translation": "這次補足了小調傾向性的細節。以後遇到 La 在 IIIm、V 上仍安定的情況，可以想起這個觀點。\n\n第三章到這裡結束。第四章將回到大音階，深入第二章的 Shell，內容更細膩；建議先讀一些和弦篇第四章，再繼續。",
+      "source_sha256": "134124d20821e30654df925c6fefa9e0bf03b033b88f6672e39f79267680a541",
+      "translation_sha256": "7b3a4a772b21b743b252315b9249f193333bf723af8fef56c48d9af43a80a92a"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        87
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        88
+      ],
+      "source": "- 短音階においても第1・3・5音が「安定音」、第2・4・6・7音が「不安定音」となります。\n- レラティヴなスケールどうしで比較すると、「ソとラの傾性が逆転する」「ラが安定し、ドが微弱な傾性を帯びる」という言葉でおおよその出来事をまとめることができます。\n- 中心音認知に揺れがあることから、傾性の認知にも揺れが生じると考えられます。",
+      "translation": "- 小音階仍以第一、三、五音為穩定音，第二、四、六、七音為不穩定音。\n- 對照關係大小調，主要差異可概括為 Sol、La 的地位互換，以及 La 穩定、Do 帶有微弱傾向。\n- 中心認知會流動，傾向性的感受也可能跟著改變。",
+      "source_sha256": "d342a35fcbe31d8cc725618d9b332539f524d504844a557f2acf4995e399eb1d",
+      "translation_sha256": "65c1c026e1fe13702f769a4d9d97cb209846e9166bfa7f953c0e7163b706ae7b"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        89
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        90
+      ],
+      "source": "メロディ編 Ⅲ章はここで修了です！ おめでとうございます。次にどの編へ進むか、あるいは制作や分析の期間を設けるかを考えながら進んでください。",
+      "translation": "旋律篇第三章完成！接下來可以讀其他篇章，也可以先安排創作與分析，消化這些材料。",
+      "source_sha256": "2e6d97f5a20e13f9e5518e3a3442bdd846f074e79cc0fc3c0104eed08ed74e10",
+      "translation_sha256": "ca65f4cf6a0d016edffa63a975fe16f9b5959b1cb9120258b1de19652531082f"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        91
+      ],
+      "source": "[^sq-1]: Perricone, Jack. Great Songwriting Techniques (p.67). \\*なお同著では、マイナースケールに限らずドリアンやミクソリディアン等においてもやはり1,3,5番目の音が安定音になると述べられています。",
+      "translation": "[^sq-1]: Jack Perricone《Great Songwriting Techniques》，第 67 頁。同書也指出，多利安、混合利底安等調式，同樣以第一、三、五音為穩定音。",
+      "source_sha256": "1b42b87299c1f2cd5423ed973c00172bd7c03dc44c6f5be85d0d648f6c84e7c3",
+      "translation_sha256": "87ae9be41190e454df856b3abde7746c9c8c776f6e4c6ce64b77695c72555649"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        92
+      ],
+      "source": "[^sq-2]: Perricone, Jack. Great Songwriting Techniques (p.67) / Dan Haerle. Scales for Jazz Improvisation: A Practice Method for All Instruments (p.17) / Stephen C. Stone. Music Theory and Composition: A Practical Approach (p.58)",
+      "translation": "[^sq-2]: Jack Perricone《Great Songwriting Techniques》，第 67 頁；Dan Haerle《Scales for Jazz Improvisation: A Practice Method for All Instruments》，第 17 頁；Stephen C. Stone《Music Theory and Composition: A Practical Approach》，第 58 頁。",
+      "source_sha256": "fc81c537c6df4098b90c913f441cbe722fa712e8d90b2a5a6cd4312980448841",
+      "translation_sha256": "5cd3bb65472612cfbaaf994f22f5b84bfa40952eaa8474f339f7f7997eef47f7"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

@@ -1,0 +1,1094 @@
+{
+  "section": "chord",
+  "units": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "updated_utc": "2026-12-03T09:19:04.991595+00:00",
+  "status": "completed",
+  "asset_files_inspected": 100,
+  "annotations_added": 48,
+  "units_detail": [
+    {
+      "unit": 11,
+      "published": "04-和弦篇/01-基本體系/zh-TW/11-和弦的功能（功能和聲）.md",
+      "plan": "_translations/chord/11.json",
+      "previous_published_sha256": "4ac9bd1ddabcb0136dde6eae5e00bbb81e425fb7bd62db35b022d7a90a6fb6f3",
+      "annotations": [
+        {
+          "source_block": 180,
+          "asset": "_assets/chord/11/images/0380c78932-c1-function-kouhai.svg",
+          "asset_sha256": "add3cbdc9049eb16c6f8d61bcc2d136d4352b9b1d1ca24d488070120e9dcdb33",
+          "annotation": "> [!note] 圖內文字譯註｜和弦理論與功能論的時間軸\n> 綠色區段：和弦理論的發展期；橘色標記：功能論的提出。時間軸由左至右標示 1600、1700、1800、1900、2000 年；位置依原圖保留。\n> <!-- sq-image-note: chord-11-180 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/chord/11/images/04c610cc85-function_orbit.svg",
+          "asset_sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+          "annotation": "> [!note] 圖內文字譯註｜三種和弦功能的移動\n> T＝主功能（穩定）；S＝下屬功能（稍微不穩定）；D＝屬功能（不穩定）。\n> 黑色內圈：T→S 為平和的漂浮；S→D 為緊張升高；D→T 為強力的落地。灰色外圈：S→T 為平和的落地；T→D 為急遽的緊張；D→S 為抑制緊張。\n> <!-- sq-image-note: chord-11-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 109,
+          "asset": "_assets/chord/11/images/0b915ca9c4-c1-tds-grouping-intimacy.svg",
+          "asset_sha256": "9f4a136695cb2d3572e9b5875302287d35f4ccd6d08e7ff98d238088ebc4a659",
+          "annotation": "> [!note] 圖內文字譯註｜功能分組的親密程度\n> Tonic Group＝主功能組（I、VIm）；Subdominant Group＝下屬功能組（IV、IIm）；Dominant Group?＝屬功能組？（V、IIIm）。IIIm 旁的台詞：「除了我以外，都不是我。」問號與人物間的距離依原圖保留。\n> <!-- sq-image-note: chord-11-109 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/chord/11/images/367c6203ac-c1-function-of-subdominant.svg",
+          "asset_sha256": "5471916b97a1425abd659e04bdca9fac01872fc4b3664a344c8794557374ad74",
+          "annotation": "> [!note] 圖內文字譯註｜下屬功能的形象\n> 人物周圍的詞語：開始行動、平和、漂浮、搖擺變動。\n> <!-- sq-image-note: chord-11-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 65,
+          "asset": "_assets/chord/11/images/3dfa9f9c58-2-6_tsdt.svg",
+          "asset_sha256": "7621a75b4818504d95f64fd54677705397d4fd514ff83ffeb2dacb9b47f584c1",
+          "annotation": "> [!note] 圖內文字譯註｜緊張隨時間的變化\n> 縱軸「緊張」＝緊張程度；橫軸「時間」＝時間。下方為 T（主）→S（下屬）→D（屬）→T（主）。\n> <!-- sq-image-note: chord-11-65 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord/11/images/4b0da2e1af-riemann-difficult.png",
+          "asset_sha256": "363ce255415928b582b26c877ae1fdeb7c206af9dcbaabb7691c10128dfd17fe",
+          "annotation": "> [!note] 圖內文字譯註｜理論書中的功能分類符號\n> 橘色標籤「機能の分類記号」＝功能的分類符號。框中的功能記號依原譜保留。\n> 下方英文：半音變化（括號列出四組功能記號）只包含一種可能的增音程進行；不過，若採用導音進行，即可避免。冒號表示原書下文另接說明，本圖截取至此。\n> <!-- sq-image-note: chord-11-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 167,
+          "asset": "_assets/chord/11/images/548597d8dd-c1-function-chart-simple.svg",
+          "asset_sha256": "9526964dcaab286e41de42b2c94edb9d1b4c7fb4096ef3442f289fed5d8577c2",
+          "annotation": "> [!note] 圖內文字譯註｜功能移動圖的圖例\n> 「他機能への移動」＝移往其他功能；「同機能での移動」＝同一功能內移動。T＝主、S＝下屬、D＝屬；Prograde＝順行（向右），Retrograde＝逆行（向左）。\n> <!-- sq-image-note: chord-11-167 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/chord/11/images/553e13c4a6-c1-function-of-tonic.svg",
+          "asset_sha256": "2c2d0c6e1b3f934855d35c5822499962eb846fccadce218dc96fbd396a2317c8",
+          "annotation": "> [!note] 圖內文字譯註｜主功能的形象\n> 人物周圍的詞語：領隊、穩定、結束、休息、停止。\n> <!-- sq-image-note: chord-11-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/chord/11/images/609caf7e83-c1-145-compare.svg",
+          "asset_sha256": "7b1c82977971311ca7fc987fb617e9623098adfae566a37a30642d37216885dc",
+          "annotation": "> [!note] 圖內文字譯註｜是否包含中心音\n> I 與 IV 的綠色音標為「包含中心音」；V 的橘色音標為「中心音下方半音」。\n> <!-- sq-image-note: chord-11-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 102,
+          "asset": "_assets/chord/11/images/6873d2c57c-c1-tds-IandIIIm.svg",
+          "asset_sha256": "b1fe1110c708e5d7b0562d1221f36924132f2e0c0707baf7508ef697825ab832",
+          "annotation": "> [!note] 圖內文字譯註｜I 與 IIIm 的對話\n> I：「你不覺得你很像我嗎？你看，從這個角度看根本一模一樣！！欸，你幾歲？住哪裡？對了，你有用 LINE 嗎？」IIIm：「呃……」\n> <!-- sq-image-note: chord-11-102 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 92,
+          "asset": "_assets/chord/11/images/924060b53b-c1-tension-414143251.svg",
+          "asset_sha256": "179d88b01739c639d7a4eb8b416e225756bf8f298fdc2a7850a4e081ebe003fa",
+          "annotation": "> [!note] 圖內文字譯註｜和弦進行的緊張曲線\n> 縱軸為緊張程度，橫軸為時間。下方和弦進行與折線依原圖對位保留。\n> <!-- sq-image-note: chord-11-92 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 69,
+          "asset": "_assets/chord/11/images/a3ca051f6e-2-6_tdst.svg",
+          "asset_sha256": "cc6c2e18a14af7274a8b807463a3115d1c3d4f58b425cf92442ccd0f124d879c",
+          "annotation": "> [!note] 圖內文字譯註｜先緊張再緩和的曲線\n> 縱軸為緊張程度，橫軸為時間。下方為 T（主）→D（屬）→S（下屬）→T（主）。\n> <!-- sq-image-note: chord-11-69 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 174,
+          "asset": "_assets/chord/11/images/a6bf1932a6-nexus-pillars.svg",
+          "asset_sha256": "97676f5cce678b6ca0e6f7b9a97d23bf818be07dec1e12f7829ff289f8b333e6",
+          "annotation": "> [!note] 圖內文字譯註｜古典與現代爵士的追求\n> 左：古典派理論；三個區塊由上至下為縝密作曲、安心的發展、追求清澈。右：現代爵士理論；由上至下為即興演奏、猛烈的發展、追求混濁。圖中箱面以各詞的首字縮寫，完整文字意義如上。\n> <!-- sq-image-note: chord-11-174 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 83,
+          "asset": "_assets/chord/11/images/cd7c1e82db-c1-function-IIIm-avatar.svg",
+          "asset_sha256": "5ab6e12ae266acc056ed450c1e4d45abb061715be99f957322f95cb4432d5d02",
+          "annotation": "> [!note] 圖內文字譯註｜IIIm 的回應\n> 人物旁「なんですか？」＝「有什麼事嗎？」\n> <!-- sq-image-note: chord-11-83 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 31,
+          "asset": "_assets/chord/11/images/e4ca1ed351-c1-function-of-dominant.svg",
+          "asset_sha256": "80f22ac605df789f4ff6d73750b39f4c1837de8bbb1712c55c80b69a396e88c2",
+          "annotation": "> [!note] 圖內文字譯註｜屬功能的形象\n> 人物周圍的詞語：頂點、緊張、推進力、活躍性。\n> <!-- sq-image-note: chord-11-31 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/chord/11/images/3060e9a3a8-c1-relative-mirror.svg",
+          "asset_sha256": "2c80f884abf2c00ed69c6b7cf1e9c9d62c62464500c5d26ee8905a5f20da3dee",
+          "annotation": "> [!note] 圖內文字譯註｜關係大小調的對應\n> Major＝大調；minor＝小調；Relative＝關係調。上列 I 為領隊，IV 為下方的夥伴，V 為上方的夥伴；下列 VIm 為領隊，IIm 為下方的夥伴，IIIm 為上方的夥伴。\n> <!-- sq-image-note: chord-11-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 12,
+      "published": "04-和弦篇/01-基本體系/zh-TW/12-運用七和弦與延伸音.md",
+      "plan": "_translations/chord/12.json",
+      "previous_published_sha256": "ffba4be6aa3f5897d32280b889442236a5ba9da17850a50eed242353786b301b",
+      "annotations": [
+        {
+          "source_block": 34,
+          "asset": "_assets/chord/12/images/0d31aca0df-nexus-3layer.svg",
+          "asset_sha256": "bb67f13d7a1f848dc0c97d3b592993e3b2596e296509efd8aa517000f830d376",
+          "annotation": "> [!note] 圖內文字譯註｜理論的三個層次\n> 由下至上：音的名稱、音的用法、音樂的風格慣例。\n> <!-- sq-image-note: chord-12-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/chord/12/images/1a58e28287-c1-add-I672.svg",
+          "asset_sha256": "7707e56221f376f6d4892466c600e13142a968d946f1a4cd022d8724e16112dc",
+          "annotation": "> [!note] 圖內文字譯註｜I 和弦加入不同音的效果\n> 由左至右：原本的 C——清澈的聲響；C × Am——陰暗感增加；C × Em——惆悵感增加；C × G？——銳利感增加。原圖問號保留。\n> <!-- sq-image-note: chord-12-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/chord/12/images/352c7bcf87-c1-nigori-umami.svg",
+          "asset_sha256": "14ceaee8cdfd1fbfbd2cb7d7dd163ba2c24bcd1ffcb14fa300f84c73f3b3eecf",
+          "annotation": "> [!note] 圖內文字譯註｜加入混濁感\n> 四個和弦下方的「＋濁り」均為「加入混濁感」。\n> <!-- sq-image-note: chord-12-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 57,
+          "asset": "_assets/chord/12/images/4c8aea1ec9-2-10_shitakara.svg",
+          "asset_sha256": "8dac02055c6b2865ac612b754aa72878b68096a34a50d9628c98d4b7347b2db6",
+          "annotation": "> [!note] 圖內文字譯註｜從下方加入半音\n> 左組：「被加到 Mi 下方」的模式；右組：「被加到 Si 下方」的模式。橘色音標出所加入的音。\n> <!-- sq-image-note: chord-12-57 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 26,
+          "asset": "_assets/chord/12/images/73eec864f6-c1-add-VIm672.svg",
+          "asset_sha256": "61ee09462f15512404264fe894fb6068d7e5936b902b61611da44fff7411ac35",
+          "annotation": "> [!note] 圖內文字譯註｜VIm 和弦加入不同音的效果\n> 由左至右：原本的 Am——陰暗的聲響；Am × F——不穩定感增加；Am × G——高昂感增加；Am × Em？——銳利感增加。原圖問號保留。\n> <!-- sq-image-note: chord-12-26 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 48,
+          "asset": "_assets/chord/12/images/a8c850ecc8-c1-nigori-sogai.svg",
+          "asset_sha256": "bada54a8e1cfd0a506d2f2862bf5769e76696816fb16e4fc09478536be42d7e9",
+          "annotation": "> [!note] 圖內文字譯註｜加入 Fa 的例子\n> 兩處「＋ファ」＝「加入 Fa」。\n> <!-- sq-image-note: chord-12-48 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 43,
+          "asset": "_assets/chord/12/images/b11bb9d4b1-2-10_avoid.svg",
+          "asset_sha256": "eae76beb121fe44af5909222225521818437418b9f147abbe2a06986ac3bf2e4",
+          "annotation": "> [!note] 圖內文字譯註｜從上方疊加半音\n> 左組：「被 Fa 疊在上方」的模式；右組：「被 Do 疊在上方」的模式。橘色音為圖中疊加的音。\n> <!-- sq-image-note: chord-12-43 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 63,
+          "asset": "_assets/chord/12/images/bcad7d7af4-c1-add-I72.svg",
+          "asset_sha256": "2b6cc924b7e94e4fbc9616a45ba9acdbd1209d33722cba4fd63284074b8a2b0b",
+          "annotation": "> [!note] 圖內文字譯註｜附加音的聽法\n> C × G＝C 與 G 的組合；括號：「或者，聽成 Re 的漂浮感與 Si 的不穩定感。」\n> <!-- sq-image-note: chord-12-63 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/chord/12/images/f5e48047e8-c1-omit-whom.svg",
+          "asset_sha256": "57fbed6e4e80a0f58803980a3db87d93e8c292a89d84542bebea19658c93b0cc",
+          "annotation": "> [!note] 圖內文字譯註｜省略構成音\n> 藍色括號「どれかを抜く」＝「從中省略某個音」，指括住的原有和弦構成音。\n> <!-- sq-image-note: chord-12-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 13,
+      "published": "04-和弦篇/01-基本體系/zh-TW/13-和弦性質變換.md",
+      "plan": "_translations/chord/13.json",
+      "previous_published_sha256": "22f0a14a18c902a8a2b580ba4186344e3eb6dd6602ca1fc905d718b2de213e43",
+      "annotations": [
+        {
+          "source_block": 93,
+          "asset": "_assets/chord/13/images/245bed90e5-ca-qc-add-bar34.svg",
+          "asset_sha256": "bfdbcadbad7ee8dc2f6aab1433e232dca67a52194fe8a94ea767698339ac894e",
+          "annotation": "> [!note] 圖內文字譯註｜附加音的標記\n> 圖例：星號表示附加音；雙驚嘆號表示特別的附加音。\n> <!-- sq-image-note: chord-13-93 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 14,
+          "asset": "_assets/chord/13/images/55baee1fce-2-7_flip.svg",
+          "asset_sha256": "d93c49f2b58e500825a68e577151aab5dd6f208e065eabab9255364e69438d75",
+          "annotation": "> [!note] 圖內文字譯註｜改變和弦性質\n> 左側「マイナー化」＝小三和弦化；右側「メジャー化」＝大三和弦化。上下方和弦級數與升降記號保留。\n> <!-- sq-image-note: chord-13-14 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 91,
+          "asset": "_assets/chord/13/images/f417199f4a-ca-qc-add-bar12.svg",
+          "asset_sha256": "e93be3311b4a0eb3f1eb1cec6e0c3a55ab1783f72ce5ab6e5c1bfb057034a102",
+          "annotation": "> [!note] 圖內文字譯註｜附加音的標記\n> 圖例：星號表示附加音。\n> <!-- sq-image-note: chord-13-91 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 14,
+      "published": "04-和弦篇/01-基本體系/zh-TW/14-終止式.md",
+      "plan": "_translations/chord/14.json",
+      "previous_published_sha256": "ebea7e229744746836c5c10c04daf1c78977c4d75ec5b982b8799f456bf01ba3",
+      "annotations": [
+        {
+          "source_block": 63,
+          "asset": "_assets/chord/14/images/3cbeecd957-c1-cadence-pianoroll-IIIm-VIm.svg",
+          "asset_sha256": "7a90a84350afa7ea718d47e5315211cd2a7a4f1b738e2266c0546df59cfde6a3",
+          "annotation": "> [!note] 圖內文字譯註｜IIIm 到 VIm 的終止\n> 上方標題：「IIIm→VIm 的終止」。\n> <!-- sq-image-note: chord-14-63 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/chord/14/images/623cdc1166-intro-kadenz-kokyu.svg",
+          "asset_sha256": "d018acf50bf0a438ed97a6f999d12bf070c94d8b416beaee00866a9719d9d9ee",
+          "annotation": "> [!note] 圖內文字譯註｜談終止式的對話\n> 上方：「古典的呼吸」「第一型」；下方：「就是鞠躬的那個！！」保留原圖模仿招式喊話的語氣。\n> <!-- sq-image-note: chord-14-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 71,
+          "asset": "_assets/chord/14/images/72f431cf44-c1-cadence-pianoroll-III-VIm.svg",
+          "asset_sha256": "368baa00a2d3dc6f18a5050f9a538b30016f3c3491679461d0ee83e0a5f66a5a",
+          "annotation": "> [!note] 圖內文字譯註｜小調的正格終止\n> 標題：「小調的正格終止：III→VIm」。橘色對話框：「把它升高半音！」箭頭指向由 G 改為 G♯ 的音。\n> <!-- sq-image-note: chord-14-71 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/chord/14/images/9151feafb5-c1-cadence-nakayoshi-36.svg",
+          "asset_sha256": "c8ae2e5282c9058b6c01716e9f2e378acfc68658f8a2122c51fadc3af859f216",
+          "annotation": "> [!note] 圖內文字譯註｜IIIm 與 VIm 的對話\n> IIIm：「……有什麼事嗎？」VIm：「呃，那個……」\n> <!-- sq-image-note: chord-14-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 67,
+          "asset": "_assets/chord/14/images/9c80fef384-c1-cadence-nakayoshi-15.svg",
+          "asset_sha256": "e27be021ae94978d5695e2c21006483953d01eff05ac2801136cd6a5de31593d",
+          "annotation": "> [!note] 圖內文字譯註｜V 與 I 的對話\n> V：「耶！！差半音！差半音！到中心音只差半音！！」I：「耶——！」\n> <!-- sq-image-note: chord-14-67 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 62,
+          "asset": "_assets/chord/14/images/f81bd87760-c1-cadence-pianoroll-V-I.svg",
+          "asset_sha256": "415a1a0b6449b747921bce394b411e11e9517b9c9e6a04d1f97a3185bc952615",
+          "annotation": "> [!note] 圖內文字譯註｜V 到 I 的終止\n> 上方標題：「V→I 的終止」。\n> <!-- sq-image-note: chord-14-62 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/chord/14/images/04c610cc85-function_orbit.svg",
+          "asset_sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+          "annotation": "> [!note] 圖內文字譯註｜三種和弦功能的移動\n> T＝主功能（穩定）；S＝下屬功能（稍微不穩定）；D＝屬功能（不穩定）。\n> 黑色內圈：T→S 為平和的漂浮；S→D 為緊張升高；D→T 為強力的落地。灰色外圈：S→T 為平和的落地；T→D 為急遽的緊張；D→S 為抑制緊張。\n> <!-- sq-image-note: chord-14-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 15,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/15-控制因子.md",
+      "plan": "_translations/chord/15.json",
+      "previous_published_sha256": "01faaa3d9071b28dcc7ec5db48d97c712c6d483cc0d1bbf637011436ac1fcc20",
+      "annotations": [
+        {
+          "source_block": 23,
+          "asset": "_assets/chord/15/images/00d13a93c3-suki-kirai.svg",
+          "asset_sha256": "e0f8ee7312ecb2ab50ddd165003406e04ee4ff2e6e77532a6e0e6a2588caf561",
+          "annotation": "> [!note] 圖內文字譯註｜對和弦的好惡比喻\n> 藍色對話框：「我喜歡那個人。」灰色對話框：「我討厭那個人。」\n> <!-- sq-image-note: chord-15-23 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 34,
+          "asset": "_assets/chord/15/images/3b516904f6-nx-what-is-nexus.svg",
+          "asset_sha256": "64f38945ce52f97255e4cfc19881632a5ca1f794b35f47963bcf089dd40299b8",
+          "annotation": "> [!note] 圖內文字譯註｜連接與進行\n> 箭頭所指：「和弦的連接」；括號所指兩個和弦的整體：「和弦進行」。\n> <!-- sq-image-note: chord-15-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 40,
+          "asset": "_assets/chord/15/images/47ccf80358-nexus-controlfactor3.svg",
+          "asset_sha256": "37985c08a673a292f15c70a1d47bdb57cca2f64136f20cb31a0e33daf4aee933",
+          "annotation": "> [!note] 圖內文字譯註｜根音的變化\n> 「ルートの変化」＝根音的變化。\n> <!-- sq-image-note: chord-15-40 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/chord/15/images/6b71ac380d-nexus-controlfactor2.svg",
+          "asset_sha256": "526b5ea390dbe04ecb3fae27c3ffb4e88c1b52fef030c035df7465b535958fa6",
+          "annotation": "> [!note] 圖內文字譯註｜和弦的大小性質\n> 「コードの長短」＝和弦的大、小性質。\n> <!-- sq-image-note: chord-15-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/chord/15/images/89d1faa7f6-nex-tradition-plus-actuality.svg",
+          "asset_sha256": "abc0d012c1297d4736e71ff857f0be23292d00d46501b04150d1a5858028eff4",
+          "annotation": "> [!note] 圖內文字譯註｜連接系理論的三個層次\n> 箱子由下至上：基本分類、傳統見解、最新實況。人物由左至右：「這樣的話還算可以。」「好。」「這樣不錯吧。」「可以嗎？」\n> <!-- sq-image-note: chord-15-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 44,
+          "asset": "_assets/chord/15/images/a4e82036cb-nx-nexus-root-motion.svg",
+          "asset_sha256": "fc0daaf0fc3294804d2d81c68c19d8a459fc6e78f46108d7c3ba9dd5c955bbed",
+          "annotation": "> [!note] 圖內文字譯註｜根音移動是兩個和弦的關係\n> 「五度上行」這種變化，只存在於和弦與和弦之間。\n> <!-- sq-image-note: chord-15-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord/15/images/d1037eba5d-I-kenkai-soui.svg",
+          "asset_sha256": "5fa0b9a59f6bf8a99ec73710b5fee21c40514a3558ad35eece20b8383cfb0644",
+          "annotation": "> [!note] 圖內文字譯註｜爵士與古典對同一進行的評價\n> 上方「コード進行」＝和弦進行：A♭→Cm→E♭→B♭→Fm→A♭。\n> 爵士理論的見解，依五次連接順序：弱、弱、不算強但可以、逆行、弱。古典派理論的見解，依序：不可、不可、模範、不可、不可。圖中叉號、圓圈與雙圓圈保留。\n> <!-- sq-image-note: chord-15-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 18,
+          "asset": "_assets/chord/15/images/1120ddeefd-c1-gather-styles.svg",
+          "asset_sha256": "3e3749880d6b53d136ef6f2bd9b3c213b2bc12ea3d0d6999a883aac13e8a6c7f",
+          "annotation": "> [!note] 圖內文字譯註｜各種理論的風格觀\n> 古典理論：「這就是基本。」爵士理論：「這就是基本。」流行音樂界：「現實是這樣。」自由派音樂理論：「有各式各樣的風格，依目的選擇運用吧！」\n> <!-- sq-image-note: chord-15-18 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/chord/15/images/04c610cc85-function_orbit.svg",
+          "asset_sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+          "annotation": "> [!note] 圖內文字譯註｜三種和弦功能的移動\n> T＝主功能（穩定）；S＝下屬功能（稍微不穩定）；D＝屬功能（不穩定）。\n> 黑色內圈：T→S 為平和的漂浮；S→D 為緊張升高；D→T 為強力的落地。灰色外圈：S→T 為平和的落地；T→D 為急遽的緊張；D→S 為抑制緊張。\n> <!-- sq-image-note: chord-15-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 16,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/16-連接類型的分類.md",
+      "plan": "_translations/chord/16.json",
+      "previous_published_sha256": "36385f11909ce64aeee68d95ba0b8561a5562d96d3cf1942faef79edb9ca3b14",
+      "annotations": [
+        {
+          "source_block": 61,
+          "asset": "_assets/chord/16/images/06c0056830-nexus-image-5thup.svg",
+          "asset_sha256": "47d58a781c7acc25b540ca8cc76eac3be080f07bd3b4b5dab6afab89725e91cb",
+          "annotation": "> [!note] 圖內文字譯註｜五度上行的階梯比喻\n> 人物：「這誰受得了啊！」圖中依 IV→I→V→IIm→VIm→IIIm 的順序往上爬。\n> <!-- sq-image-note: chord-16-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 62,
+          "asset": "_assets/chord/16/images/94177aeee1-nexus-image-5thdown.svg",
+          "asset_sha256": "14721fc0170d1ce9fe9975ee5839ccf2bd9a3f7dfbfd11598d96ac30316d6e37",
+          "annotation": "> [!note] 圖內文字譯註｜五度下行的階梯比喻\n> 人物：「輕輕鬆鬆～」圖中依 IIIm→VIm→IIm→V→I→IV 的順序往下走。\n> <!-- sq-image-note: chord-16-62 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 17,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/17-二度上行與下行的用法.md",
+      "plan": "_translations/chord/17.json",
+      "previous_published_sha256": "a94d925c72a7609a22a07235c320ef22a407b4f2521a3fa0b79b58bb254800e3",
+      "annotations": []
+    },
+    {
+      "unit": 18,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/18-五度下行的用法.md",
+      "plan": "_translations/chord/18.json",
+      "previous_published_sha256": "4c200c939be1602ec04e39f85e96df241a46f7cf2af09f211a8430044964c24c",
+      "annotations": []
+    },
+    {
+      "unit": 19,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/19-五度上行的用法.md",
+      "plan": "_translations/chord/19.json",
+      "previous_published_sha256": "b6b9faf3d4c4014d250309b81d8d85d9b4930aedf3b3b6a186498d54345d73fa",
+      "annotations": [
+        {
+          "source_block": 6,
+          "asset": "_assets/chord/19/images/04c610cc85-function_orbit.svg",
+          "asset_sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+          "annotation": "> [!note] 圖內文字譯註｜三種和弦功能的移動\n> T＝主功能（穩定）；S＝下屬功能（稍微不穩定）；D＝屬功能（不穩定）。\n> 黑色內圈：T→S 為平和的漂浮；S→D 為緊張升高；D→T 為強力的落地。灰色外圈：S→T 為平和的落地；T→D 為急遽的緊張；D→S 為抑制緊張。\n> <!-- sq-image-note: chord-19-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 20,
+      "published": "04-和弦篇/02-連接系理論/zh-TW/20-三度下行的用法.md",
+      "plan": "_translations/chord/20.json",
+      "previous_published_sha256": "83325a584f8146ddbfba107994a26e936a0374652277a8ce5b7e07563d535df2",
+      "annotations": [
+        {
+          "source_block": 34,
+          "asset": "_assets/chord/20/images/b04aa6743b-nexus-51-or-31.svg",
+          "asset_sha256": "370d00861b6adf60ce29e627f460d4fd87c4e5f065c296d7dc5293a864ab9b88",
+          "annotation": "> [!note] 圖內文字譯註｜兩種進行的變化幅度\n> 左側 V→I 標為「變化大」；右側 IIIm→I 標為「變化小」。\n> <!-- sq-image-note: chord-20-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/chord/11/images/0380c78932-c1-function-kouhai.svg",
+      "sha256": "add3cbdc9049eb16c6f8d61bcc2d136d4352b9b1d1ca24d488070120e9dcdb33",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/04c610cc85-function_orbit.svg",
+      "sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/0b915ca9c4-c1-tds-grouping-intimacy.svg",
+      "sha256": "9f4a136695cb2d3572e9b5875302287d35f4ccd6d08e7ff98d238088ebc4a659",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/13d597289d-c1-function-minor-chords-avatar.svg",
+      "sha256": "7e766fd47457f6bbd2924d4b08fce7b63f01df4cb46e0baffdcc8325d62ca381",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/3060e9a3a8-c1-relative-mirror.svg",
+      "sha256": "2c80f884abf2c00ed69c6b7cf1e9c9d62c62464500c5d26ee8905a5f20da3dee",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/367c6203ac-c1-function-of-subdominant.svg",
+      "sha256": "5471916b97a1425abd659e04bdca9fac01872fc4b3664a344c8794557374ad74",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/3dfa9f9c58-2-6_tsdt.svg",
+      "sha256": "7621a75b4818504d95f64fd54677705397d4fd514ff83ffeb2dacb9b47f584c1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/4b0da2e1af-riemann-difficult.png",
+      "sha256": "363ce255415928b582b26c877ae1fdeb7c206af9dcbaabb7691c10128dfd17fe",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/548597d8dd-c1-function-chart-simple.svg",
+      "sha256": "9526964dcaab286e41de42b2c94edb9d1b4c7fb4096ef3442f289fed5d8577c2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/553e13c4a6-c1-function-of-tonic.svg",
+      "sha256": "2c2d0c6e1b3f934855d35c5822499962eb846fccadce218dc96fbd396a2317c8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/609caf7e83-c1-145-compare.svg",
+      "sha256": "7b1c82977971311ca7fc987fb617e9623098adfae566a37a30642d37216885dc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/6873d2c57c-c1-tds-IandIIIm.svg",
+      "sha256": "b1fe1110c708e5d7b0562d1221f36924132f2e0c0707baf7508ef697825ab832",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/821eb06f51-c1-IandIII-commontone.svg",
+      "sha256": "57f1c9f7b29e17c18f7dbe33f65800f02bd5bffc78904d3ee502e5f9fd0a3fd4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/924060b53b-c1-tension-414143251.svg",
+      "sha256": "179d88b01739c639d7a4eb8b416e225756bf8f298fdc2a7850a4e081ebe003fa",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/a3ca051f6e-2-6_tdst.svg",
+      "sha256": "cc6c2e18a14af7274a8b807463a3115d1c3d4f58b425cf92442ccd0f124d879c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/a6bf1932a6-nexus-pillars.svg",
+      "sha256": "97676f5cce678b6ca0e6f7b9a97d23bf818be07dec1e12f7829ff289f8b333e6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/cd7c1e82db-c1-function-IIIm-avatar.svg",
+      "sha256": "5ab6e12ae266acc056ed450c1e4d45abb061715be99f957322f95cb4432d5d02",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/11/images/e4ca1ed351-c1-function-of-dominant.svg",
+      "sha256": "80f22ac605df789f4ff6d73750b39f4c1837de8bbb1712c55c80b69a396e88c2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/0955a81ddc-c1-add4-good.svg",
+      "sha256": "05b6fb5b16621dc1ad7c08b7d823cdd2926b9a08da4a6dda63f4ceb1921eb4af",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/0d31aca0df-nexus-3layer.svg",
+      "sha256": "bb67f13d7a1f848dc0c97d3b592993e3b2596e296509efd8aa517000f830d376",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/15be1fc050-kurt.png",
+      "sha256": "3a44eaf61a7bb31e3ab65a7be1ed9212ab5a44b89e3591f3181a90435f445f91",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/1910c4356f-c1-add-2516-kernel.svg",
+      "sha256": "2460c4297e0dfbc7a0f5cf7362bf8d6cf3a87ff7e50714af3ff9372526c317a7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/1a58e28287-c1-add-I672.svg",
+      "sha256": "7707e56221f376f6d4892466c600e13142a968d946f1a4cd022d8724e16112dc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/352c7bcf87-c1-nigori-umami.svg",
+      "sha256": "14ceaee8cdfd1fbfbd2cb7d7dd163ba2c24bcd1ffcb14fa300f84c73f3b3eecf",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/3daad50249-2-10_fuka6.svg",
+      "sha256": "f26107ab28440a11af9bbd820dd60e7d8fa56dc3cd3e5a78fdb4907ed88b930b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/4c8aea1ec9-2-10_shitakara.svg",
+      "sha256": "8dac02055c6b2865ac612b754aa72878b68096a34a50d9628c98d4b7347b2db6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/699ad65d3a-c1-nigori-nashi.svg",
+      "sha256": "b944419642df403db4f379d4939e67e29589dcbfdf0eed39a0c70e0659327df1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/73eec864f6-c1-add-VIm672.svg",
+      "sha256": "61ee09462f15512404264fe894fb6068d7e5936b902b61611da44fff7411ac35",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/96fa3c8479-2-4_base6.svg",
+      "sha256": "94615017c6c6fe7062055d67e32f7ccdfe4545413372ae3720f28d17e0939dcd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/a8c850ecc8-c1-nigori-sogai.svg",
+      "sha256": "bada54a8e1cfd0a506d2f2862bf5769e76696816fb16e4fc09478536be42d7e9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/b11bb9d4b1-2-10_avoid.svg",
+      "sha256": "eae76beb121fe44af5909222225521818437418b9f147abbe2a06986ac3bf2e4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/bcad7d7af4-c1-add-I72.svg",
+      "sha256": "2b6cc924b7e94e4fbc9616a45ba9acdbd1209d33722cba4fd63284074b8a2b0b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/f5e48047e8-c1-omit-whom.svg",
+      "sha256": "57fbed6e4e80a0f58803980a3db87d93e8c292a89d84542bebea19658c93b0cc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/12/images/fa2809c98a-c1-chordnames-confusing.svg",
+      "sha256": "ee6bb14588d7f5bee8059052247e91f5bf3ffd80011893ddf6befadec98db4ea",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/13/images/245bed90e5-ca-qc-add-bar34.svg",
+      "sha256": "bfdbcadbad7ee8dc2f6aab1433e232dca67a52194fe8a94ea767698339ac894e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/13/images/55baee1fce-2-7_flip.svg",
+      "sha256": "d93c49f2b58e500825a68e577151aab5dd6f208e065eabab9255364e69438d75",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/13/images/f417199f4a-ca-qc-add-bar12.svg",
+      "sha256": "e93be3311b4a0eb3f1eb1cec6e0c3a55ab1783f72ce5ab6e5c1bfb057034a102",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/04c610cc85-function_orbit.svg",
+      "sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/2135fb831e-mozart.png",
+      "sha256": "60d0325a9c885b94c4602f567da036b1a6a36a5df3fb29acfbd21d045dc07539",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/3cbeecd957-c1-cadence-pianoroll-IIIm-VIm.svg",
+      "sha256": "7a90a84350afa7ea718d47e5315211cd2a7a4f1b738e2266c0546df59cfde6a3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/623cdc1166-intro-kadenz-kokyu.svg",
+      "sha256": "d018acf50bf0a438ed97a6f999d12bf070c94d8b416beaee00866a9719d9d9ee",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/72f431cf44-c1-cadence-pianoroll-III-VIm.svg",
+      "sha256": "368baa00a2d3dc6f18a5050f9a538b30016f3c3491679461d0ee83e0a5f66a5a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/9151feafb5-c1-cadence-nakayoshi-36.svg",
+      "sha256": "c8ae2e5282c9058b6c01716e9f2e378acfc68658f8a2122c51fadc3af859f216",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/9c80fef384-c1-cadence-nakayoshi-15.svg",
+      "sha256": "e27be021ae94978d5695e2c21006483953d01eff05ac2801136cd6a5de31593d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/14/images/f81bd87760-c1-cadence-pianoroll-V-I.svg",
+      "sha256": "415a1a0b6449b747921bce394b411e11e9517b9c9e6a04d1f97a3185bc952615",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/00d13a93c3-suki-kirai.svg",
+      "sha256": "e0f8ee7312ecb2ab50ddd165003406e04ee4ff2e6e77532a6e0e6a2588caf561",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/04c610cc85-function_orbit.svg",
+      "sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/1120ddeefd-c1-gather-styles.svg",
+      "sha256": "3e3749880d6b53d136ef6f2bd9b3c213b2bc12ea3d0d6999a883aac13e8a6c7f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/3b516904f6-nx-what-is-nexus.svg",
+      "sha256": "64f38945ce52f97255e4cfc19881632a5ca1f794b35f47963bcf089dd40299b8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/47ccf80358-nexus-controlfactor3.svg",
+      "sha256": "37985c08a673a292f15c70a1d47bdb57cca2f64136f20cb31a0e33daf4aee933",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/6b71ac380d-nexus-controlfactor2.svg",
+      "sha256": "526b5ea390dbe04ecb3fae27c3ffb4e88c1b52fef030c035df7465b535958fa6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/72ebae7245-nx-network-30.svg",
+      "sha256": "72b09f5fd5c284e28897c4650b94196be0453010731021de04cb166cbc37fe96",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/89d1faa7f6-nex-tradition-plus-actuality.svg",
+      "sha256": "abc0d012c1297d4736e71ff857f0be23292d00d46501b04150d1a5858028eff4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/a4e82036cb-nx-nexus-root-motion.svg",
+      "sha256": "fc0daaf0fc3294804d2d81c68c19d8a459fc6e78f46108d7c3ba9dd5c955bbed",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/15/images/d1037eba5d-I-kenkai-soui.svg",
+      "sha256": "5fa0b9a59f6bf8a99ec73710b5fee21c40514a3558ad35eece20b8383cfb0644",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/06c0056830-nexus-image-5thup.svg",
+      "sha256": "47d58a781c7acc25b540ca8cc76eac3be080f07bd3b4b5dab6afab89725e91cb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/117899962b-nexus-commontone_5ab.svg",
+      "sha256": "70c53e7cedafff36a3913f1b655397b125f78e3ab0e6bbf251856b883458e077",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/1a606255c4-nexus-commontone_3ab.svg",
+      "sha256": "a0f7a4994273de7c94871d6c084de87bb8c32c4733cff60b156c8e50e9758d6c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/44606bba0c-nex-6452.svg",
+      "sha256": "931b818ad2dfc996c3b1634f153c728a829957e258590f22a17c8581f5ef6c6f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/4bef72afef-nex-rootmotion-2or5.svg",
+      "sha256": "0ac1c84dc699c84210f25b118c82784e44c9bd2ec97e72028d7763963adedc79",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/5b07e35ab2-nex-2a.svg",
+      "sha256": "71b5d2e079a30b100428f8c874117fc5785f461c967922b8d56f88599fd9c5d4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/6029acd87b-nexus-3a.svg",
+      "sha256": "8e616e596d944b544a3f94147de291dee9cfbdaa0940d0bd35e9c600336a7450",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/65787010fd-nex-15241.svg",
+      "sha256": "e4ddea1035b956a72a67ed5fe4da466622005709a49b96fe5ed9cbf552aa6786",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/69bfbfc2aa-nex-6451.svg",
+      "sha256": "e244ae39a32bec51cd08fcc8d0b3491c486d3d98aedaa3107c60d3c4bf71318d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/8f275e2f66-nexus-octave-ignore.svg",
+      "sha256": "b6b373c7e823aa84da7092a31927d5a43973a71a5b872aa11b8a0269e3940bff",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/94177aeee1-nexus-image-5thdown.svg",
+      "sha256": "14721fc0170d1ce9fe9975ee5839ccf2bd9a3f7dfbfd11598d96ac30316d6e37",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/9a3d0c33c7-nexus-commontone_2ab.svg",
+      "sha256": "4f613e7674c15f1e0d73f51d40bf9883b9338f720cb367bd7212bb43a62124cf",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/be8ba8e40b-nex-rootmotion-2ab.svg",
+      "sha256": "775b5d02375e7037c0732ce36ee85354be758299586e33e8cfab6e6aae56a809",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/d152e787f1-nex-2b.svg",
+      "sha256": "1c0f8b54a4b97de01d8f9886e80f34990ff34ee35e57638fb376075f56bdbf5e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/db4bdbdc90-nexus-5a.svg",
+      "sha256": "6b2d751d9df57f21a1e0f3d0f2f909f41d652a7e45ef2f81b407a6a494399cf2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/dc3c0eddc1-nex-rootmotion-all.svg",
+      "sha256": "0bad45a8051021045cb51438fc9c75e188cfb12a45bede17cd2b6565b53776ba",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/e3fdaabfeb-nexus-5b.svg",
+      "sha256": "5529327efdbc1a8e75a0acdeb1f1b206fa5b020d2aa35b142447fb49c74f3ceb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/16/images/ef654b548d-nexus-3b.svg",
+      "sha256": "7a91a2fe7437136887b72846f2ab40280c661315d0eaaac30bd4cbcdbadf6860",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/17/images/5b07e35ab2-nex-2a.svg",
+      "sha256": "71b5d2e079a30b100428f8c874117fc5785f461c967922b8d56f88599fd9c5d4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/17/images/d152e787f1-nex-2b.svg",
+      "sha256": "1c0f8b54a4b97de01d8f9886e80f34990ff34ee35e57638fb376075f56bdbf5e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/0685159f5b-nx-251-chart.svg",
+      "sha256": "8e386e1028728d79eca9efebf39a6d9e4ac98369c742c79ece93df0659d53f8d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/0c01c8ee34-nex-6251.svg",
+      "sha256": "6ec9404355f4ee0eb5cf6a22bb97ab0d34ceab3731ad94f17bbe79857072e08e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/117899962b-nexus-commontone_5ab.svg",
+      "sha256": "70c53e7cedafff36a3913f1b655397b125f78e3ab0e6bbf251856b883458e077",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/3423feb378-nex-251.svg",
+      "sha256": "768034e3762f2461cf83fff666b83f7024dd43da32cd74ee5078be3342b83f88",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/69bfbfc2aa-nex-6451.svg",
+      "sha256": "e244ae39a32bec51cd08fcc8d0b3491c486d3d98aedaa3107c60d3c4bf71318d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/8ffe829420-nex-rootmotion-5th-leader-and-otomo.svg",
+      "sha256": "f3e1201230a16ed8c1f0ab1dc1c354e172289df2b069de1a5b4fcca8ece0d2bc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/9e614b3614-nex-2536.svg",
+      "sha256": "ef6be82e8c9c174782483fe1627724f04a1c097f2b04395b97bb41b2562cf487",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/bae09f64a9-nex-4536.svg",
+      "sha256": "1604d47fd2f57a6654adf424fe8d415513c4bb9e590749384cea610203e08a61",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/18/images/e3fdaabfeb-nexus-5b.svg",
+      "sha256": "5529327efdbc1a8e75a0acdeb1f1b206fa5b020d2aa35b142447fb49c74f3ceb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/04c610cc85-function_orbit.svg",
+      "sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/44606bba0c-nex-6452.svg",
+      "sha256": "931b818ad2dfc996c3b1634f153c728a829957e258590f22a17c8581f5ef6c6f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/66a081cf3d-nex-6415.svg",
+      "sha256": "f4c519afdbe34b83d52fed7cffe29b22842b650a0748d818de72f7331c750540",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/69bfbfc2aa-nex-6451.svg",
+      "sha256": "e244ae39a32bec51cd08fcc8d0b3491c486d3d98aedaa3107c60d3c4bf71318d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/7e1a33180c-nx-6341-chart.svg",
+      "sha256": "899bcb52eb8be6745bb5249a5461b24c50630f02196d19aab7952b9c38b382ec",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/8fc1ab2102-nex-6341.svg",
+      "sha256": "481ea7410597b8a937ebe6af091a29213a15e9a49789bf96a3742ce49b9beae1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/a342b31326-nex-52.svg",
+      "sha256": "c70d402aca680588a2a33f0dce7f0138f1706239f9efe56a8b800f25fba3c1f6",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/19/images/db4bdbdc90-nexus-5a.svg",
+      "sha256": "6b2d751d9df57f21a1e0f3d0f2f909f41d652a7e45ef2f81b407a6a494399cf2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/1a606255c4-nexus-commontone_3ab.svg",
+      "sha256": "a0f7a4994273de7c94871d6c084de87bb8c32c4733cff60b156c8e50e9758d6c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/b04aa6743b-nexus-51-or-31.svg",
+      "sha256": "370d00861b6adf60ce29e627f460d4fd87c4e5f065c296d7dc5293a864ab9b88",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/c2e7ade9a8-nex-31.svg",
+      "sha256": "b3ebc10c188441db9ca144cbee221e9ccde270d8f5af16320254654122eab69a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/e9fb21d7a7-nex-1645.svg",
+      "sha256": "c5a5d0e24b9ab8caa7670786df48812fdaa56cfaacc62c9efbe26a5f0aaf9acf",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/ef654b548d-nexus-3b.svg",
+      "sha256": "7a91a2fe7437136887b72846f2ab40280c661315d0eaaac30bd4cbcdbadf6860",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/20/images/fc6395abd8-nex-1313.svg",
+      "sha256": "02ba510660ec4980e432e3e6877ff459c7a957450af72527951d1356c34c0dc2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "prior_prose_recovered_exactly": true,
+    "unrelated_published_units_unchanged": true,
+    "duplicate_annotations": 0
+  },
+  "limits": [
+    "助理目視核對，非獨立人工審校。",
+    "未在 Obsidian 實際逐頁檢視。"
+  ]
+}

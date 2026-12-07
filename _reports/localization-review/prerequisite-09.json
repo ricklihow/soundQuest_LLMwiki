@@ -1,0 +1,474 @@
+{
+  "section": "prerequisite",
+  "unit": 9,
+  "review_notes": [
+    "三點鐘 A／F♯小調、八點鐘降 A 大調、D／B 判調示範、伴奏與失敗條件、鍵盤版及四種別名均逐段確認。",
+    "把原先合併的用途及判調段落拆回原文順序；圖片與 PNG 下載連結都保留。",
+    "2026-11-29：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/09-body.md": "f8ae4c494c3c89b098cf3a0bf8dc8dc94f65ff85af3a778023cf80bf29491eec",
+    "_sources/prerequisite/09-translation-template.md": "eb6a59bc8d38d16f7040577f7cff29b00e4ead2dd7b10d0c5ea97fb4be3060bf",
+    "_sources/prerequisite/09-zh-draft.md": "7b265973fe6fbf71316899a176f56fc391dc89d76956fd42772e84b7444f7b5c",
+    "02-準備篇/zh-TW/09-五度圈.md": "03183ddf90e6a1dc7794f107295338de1de34a426268bd809670f6904062f38c"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.442225+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/09-body.md",
+      "sha256": "f8ae4c494c3c89b098cf3a0bf8dc8dc94f65ff85af3a778023cf80bf29491eec"
+    },
+    "template": {
+      "path": "_sources/prerequisite/09-translation-template.md",
+      "sha256": "eb6a59bc8d38d16f7040577f7cff29b00e4ead2dd7b10d0c5ea97fb4be3060bf"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/09-zh-draft.md",
+      "sha256": "7b265973fe6fbf71316899a176f56fc391dc89d76956fd42772e84b7444f7b5c"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/09-五度圈.md",
+      "sha256": "03183ddf90e6a1dc7794f107295338de1de34a426268bd809670f6904062f38c"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 五度圏を知る",
+      "translation": "## 1. 認識五度圈",
+      "source_sha256": "8c08f697a7c883cfbb23c8acf66905bc18161ddd552ffc08f36caafb4b1f0c85",
+      "translation_sha256": "40c05164a4c1c5f7b4023dcdb52952b1f7315321b2d4ed65afb2cc6e1cfc69da"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "音階の話をした時に、わざわざ全半を数えなくても、どこに♯・♭をつければいいか瞬時に分かる便利アイテムがある、というような話をしました。  \nそれが**五度圏<sub class=\"eng\">Circle of 5th</sub>**です。「五度圏」は、調やコードの勉強をするにあたって何かと役に立つアイテム。まずはその姿をご覧になっていただきましょう！",
+      "translation": "前面曾說，有一項工具，不必每次數全音、半音，就能快速知道該用哪些升降音。  \n它就是**五度圈（Circle of fifths）**。學習調與和弦時，它能提供許多幫助，先看看它的樣子！",
+      "source_sha256": "f423ad251bbf61dfe20ae76eab80bb2a1aa989b88acacdfb9dbb0a13e1c663ee",
+      "translation_sha256": "315fe69c33607ba9bebc00f114ee9cfd51cd5200fa1d0b45749a20d93c9a9f69"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2,
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN(png版は[こちら](SQPROTECTED008TOKEN \"PNG\"))",
+      "translation": "SQPROTECTED000TOKEN\n\n（PNG 版在[這裡](SQPROTECTED008TOKEN \"PNG\")。）",
+      "source_sha256": "53a7b311d3044d0b75ebf33e763a055ae2aabaa80701c200705429de7cfe5de0",
+      "translation_sha256": "a9c529d5ce5e82d3159d641461502b850f22184a736d945fdca36c4a351a828c"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "1オクターブに、音は１２音あります。７つの白鍵と、５つの黒鍵。「五度圏」は、その１２音を*時計のように円状に並べた図*です。流派によっては、左右が逆さまになっているタイプのものもありますが、まあ本質的には同じです。",
+      "translation": "一個八度有十二個音：七個白鍵、五個黑鍵。五度圈把它們*像時鐘一樣排成圓圈*。不同流派也可能把左右方向反過來，但本質相同。",
+      "source_sha256": "0fba7776afbb688ddb48471f8eeb91afcbdd444269a8b49f5329bcd083903f1c",
+      "translation_sha256": "072cdc0dc467db632ad1a2ded9420f2bec9561392d4a11d7cdb3f32ffc96b714"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "そのアルファベットの並びがなんとも不思議な順番ですが、この「五度圏」は、実は作曲の時に使う様々な情報を与えてくれる、いわば「*円盤形の音楽事典*」とでも言うべきものなのです!  \nどういうことなのか、具体的に見ていきますね。",
+      "translation": "字母的順序看起來很奇妙，這個圓圈卻能提供許多作曲資訊，就像一本*圓盤形音樂百科*！來看怎麼使用。",
+      "source_sha256": "4b4ee2cea1e155d2d23caf8185fe5d8354caaa255f14cbd2cc9ddaf9f384f91e",
+      "translation_sha256": "ad3f0c74021929a1bb2088140b221008b413fd9b20c42fb0283f82e74b995fc7"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 2. 五度圏の使い方",
+      "translation": "## 2. 五度圈的用法",
+      "source_sha256": "ae8f8a60baad0839a168e1a48ef3393e6db92d828a96c1529bb1f756b4c9ae6a",
+      "translation_sha256": "74dbb35c070d4f06f2fc9f4b61df8d652039a0ce7c78afad1147ca3d0f904fc2"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "五度圏のいちばんよくある使い方は、調号を元に中心の音を調べる、つまり*調の名前を調べる*ことです。例えば、時計でいう3時のエリアをご覧ください。",
+      "translation": "最常見的用途，是根據調號找出中心，也就是*判斷調名*。先看三點鐘方向。",
+      "source_sha256": "8373b73619f8b5da74f4a0138ca00fa8ea75039ab9ac354b3c186f84d764a4f3",
+      "translation_sha256": "9536a60a9f02b7563d41e1ee3dd13bb59d1f957a5dd06d91a35b2e7dd1c2d1f2"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "3時のエリアには、「♯が3つ書かれた楽譜」と、「A」「F<sup class=\"symbol-accidental\">♯</sup>m」という記号が描かれています。それぞれの意味は・・・",
+      "translation": "這裡畫著三個升記號的樂譜，以及 A、F♯m：",
+      "source_sha256": "a0820e48715632420127bcc8a7662588e013647cef7a6af1e433f4f05fbd3811",
+      "translation_sha256": "cda7e1d2ad1900dbdfdd52bc97092402607f2d70b92e4a5b4c839a4b4df4394d"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "- A・・・「Aメジャーキー」の意味\n- F<sup class=\"symbol-accidental\">♯</sup>m・・・「F<sup class=\"symbol-accidental\">♯</sup>マイナーキー」の意味",
+      "translation": "- A：表示 A 大調。\n- F♯m：表示 F♯ 小調。",
+      "source_sha256": "c286b582a9d1733796163fff4919e2848514bc134a8d3e1fd387d3f5bc36dcfd",
+      "translation_sha256": "d43782469f1a9670d190c94dbfb498ad3b5e014f8e3e98ae63a10be4549f1692"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "つまりコレが意味するところは、「*楽譜に♯3つの調号が書いてあったら、それは長調ならAメジャーキーで、短調ならF<sup class=\"symbol-accidental\">♯</sup>マイナーキーだよ*」ということなのです。  \nそして五線譜のファ・ド・ソの位置についた3つのシャープは、Aメジャースケール/F<sup class=\"symbol-accidental\">♯</sup>マイナースケールを演奏する時にシャープをつける場所を表しています。",
+      "translation": "也就是說，*如果調號有三個升記號，大調是 A 大調，小調則是 F♯ 小調*。譜上的三個升號位於 Fa、Do、Sol，正是這兩種音階要升半音的位置。",
+      "source_sha256": "e18940b6d263ff53947e2ca94f8ae3c9febc44d88759114285099ef9bdca1093",
+      "translation_sha256": "4c63bb1169947ab32845e6fb527cf1e06f92e917807fbe9cc1602c91b15f7c2d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "調号を元に、調の判定ができる。それから、ある調を演奏するときにどこを黒鍵にすればよいのかが分かる。これが五度圏の活用法のひとつです。",
+      "translation": "因此，既能從調號查調，也能查演奏某調時需要哪些黑鍵。",
+      "source_sha256": "cf0d33a012ec55f25a985c830fca9d129dac737bf10d91ecf0e52aa7405c9db7",
+      "translation_sha256": "cfa19a59fcd7af930bb5083f0eaaa3038861f183ae703fbdd1cb019fde9e24ae"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "逆に、何らかの場面で「*この曲のキーはA♭メジャーキーだから。あとはよろしく*」なんて言われた時に、どんな音を基本に使ったらよいのか? そういう時にも使えます。五度圏でA♭メジャーキーは、8時の方向にあります。それで確認すると、*シ・ミ・ラ・レに♭をつけた音階が基本になる*と言うことが、一目で分かるのです。",
+      "translation": "反過來，有人說「這首是降 A 大調，其他交給你」，該以哪些音為基礎？也能查。降 A 大調在八點鐘方向，看圖就知道，*Si、Mi、La、Re 都要降半音*。",
+      "source_sha256": "1782eb9f1125630f1d8fd85d9c690b8523cb666f4062474e5f6ba82fb69de505",
+      "translation_sha256": "650362081f0ffb1f987ed12b98099554103284034506174bff34fa9905b3e0b7"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "**コレがあれば、いちいち「全・全・半・・・・・」とかいって段差を数える必要は無くなります**!",
+      "translation": "**有了它，就不用每次從「全、全、半……」重算！**",
+      "source_sha256": "3cfc1bdca26fee6543fa73a2db2c9c3fa28cfb7819b34ebcee399d34049891ea",
+      "translation_sha256": "d269221b7c9fe86f87651d08b8223c915d6998918bb062332cc9bb3fe3c79bea"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "そんなわけで、調や音階という「概念世界」と、打ち込みや演奏といった「現実世界」を結びつけてくれるのが、この五度圏。これ以外にも、コード編に進んだ時にこの五度圏は大活躍することになります。",
+      "translation": "五度圈把調、音階這些概念，連結到 MIDI 編寫與實際演奏。進入和弦篇後，它還會更活躍。",
+      "source_sha256": "55cab7e4ccd827929bdc47a25db47ccf43ffff9feda93b80522f1b52f9124bb4",
+      "translation_sha256": "4723d20084b3b8d0b67ce2a00b4319b3fddd0899d9405948b7fde5faff07438b"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "## 3. キーの判定",
+      "translation": "## 3. 判斷調",
+      "source_sha256": "4b58e81dad63052e37cec99855a260767eda6a90021bbaae4aa785e826b134ce",
+      "translation_sha256": "35378283a508d14b907af3b08545bb9c1524428dfe1867ecdf7e9bdb2b25815a"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "ついにこの重要アイテムをゲットしたわけなので、ちょっと「キーの判定」を練習してみましょう。今回は、自分で作った曲のキーを判別して、それを元に伴奏をつけるというシチュエーションを想定します。",
+      "translation": "既然拿到重要工具，就練習一下。假設你想確認自己寫的旋律是什麼調，再配上伴奏。",
+      "source_sha256": "781f8702a81358c692852cc6e4b4cfe38e1749b5d4c6e15a3ba525130efb4d39",
+      "translation_sha256": "1cb2fbd6e002ebd7db23081954f1e98d22af031ad0391fc64d2d722b8b7a0bda"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "こんなメロディが出来たとしたら、分析を試みます。まず頼りになるのが、「**黒鍵を使っている位置**」です。それから、耳で感じる「**トーナル・センターの位置**」。この2つの情報を総合して、キーを調べていきます。",
+      "translation": "面對這樣的旋律，先找兩項線索：**用了哪些黑鍵**，以及**耳朵感受到的中心音在哪裡**，綜合判斷。",
+      "source_sha256": "138a013b21c5983b651bd893a9b0c7d5da17a3b1c3bd668901999dadaf283440",
+      "translation_sha256": "10427e97e8be5a2fe3ef68141e080744a266501ec139fbb97715200b6c1af676"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "メロディラインはこんな風になっていて、**ファとドにだけシャープが付いている**ことが分かります。ファ<sup class=\"symbol-accidental\">♯</sup>とド<sup class=\"symbol-accidental\">♯</sup>。  \nソ<sup class=\"symbol-accidental\">♭</sup>とレ<sup class=\"symbol-accidental\">♭</sup>ではありません。まずナチュラルのソとレが鳴っていますし、それに「ソとレに♭」というパターンが存在しないということが、五度圏を見ると分かります。",
+      "translation": "從旋律可以看出，**只有 Fa、Do 升半音**，也就是 Fa♯、Do♯，不是 Sol♭、Re♭。因為曲中已有原本的 Sol、Re，而且五度圈上也找不到「只有 Sol、Re 降半音」的調號組合。",
+      "source_sha256": "2f35adb400c34e0eb960e0c2411fff1098ceaea25d684d19841afcd3089eee05",
+      "translation_sha256": "549a968a59cccf3edaff8b0b4cd9edef0b39959f26b691e8ac33c041ea2ed8cf"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "逆に、「ファとドにシャープ」ならば、時計で2時の方向、**Dメジャーキー/Bマイナーキー**があるので、このキーが極めて怪しいです。さらに聴覚で、DかBの音がトーナル・センターだと感じられれば、もう間違いなし！ということになります。",
+      "translation": "相反地，兩個升號的組合就在兩點鐘方向，指向 **D 大調／B 小調**，很有可能就是答案。再聽中心是否是 D 或 B，就能進一步確認。",
+      "source_sha256": "afcc948524c67f97a321a8d234c5988586875fed24a9f65c3bd450b097098451",
+      "translation_sha256": "b2a284a42877b33e206dec8b9d79895490d4f283bac464df9e683d08041dae09"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "ここまで来れば、「Dメジャーなのか、Bマイナーなのか」については、どちらかに決める必要はほとんどありません。「レラティヴ」な関係にある2つの境目があいまいであることは、すでに何度も述べていますよね。",
+      "translation": "走到這裡，其實不一定要急著決定是 D 大調還是 B 小調。它們互為關係調，界線有時模糊，前面已說過多次。",
+      "source_sha256": "82f06799414b8f7484f7c1f15dbdc18e90c3ff3af990df9e64fbfd753f78597c",
+      "translation_sha256": "858b92c689dbde001f699760711c253c6cb5936468fc44983dafc48d76f6fbc7"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "キーが分かったらば、全パートでファとドに♯をつけて伴奏を作ればよいわけです。",
+      "translation": "知道這組調後，伴奏各聲部都把 Fa、Do 升半音即可。",
+      "source_sha256": "10c2765c65d51f0672aa92fc25ba56e587c1bcd7acb7da313b45ed83c39dc8ce",
+      "translation_sha256": "9b8508e8eb16210670ac4728d2c51c4569fd486b4466a196fd34ee37081c68ab"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "こんな感じだ！ この伴奏なら、ちょっとメロウな感じはしますが、明るいコードが中心になっているので、「*Dメジャーキー*」と判断するのが一般的でしょう。",
+      "translation": "像這樣！這個伴奏雖然略帶柔和、感傷的味道，但以明亮的和弦為主，所以一般會判為 *D 大調*。",
+      "source_sha256": "a6243440704ac5a7aa7f80b4266ebdf629e4284e1e448a44ed8a5af04c037b59",
+      "translation_sha256": "c9f7aca5d63373ef02c9b051edbadf8679594c86f921c656be2a6934cb406031"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "#### 成功率100%ではない",
+      "translation": "#### 成功率不是百分之百",
+      "source_sha256": "670b3e80fd2a2311815f9634e5ade58757912d421b25f1e14462d4586d9b1065",
+      "translation_sha256": "ca2017aa7b297b3d2e1410f7b75b631e75214d9e6f77816f98ce9a90fb14c081"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "ただし、曲によっては、ほんの一時的に使う音階が変わったりする場合もあるし、西洋理論の範疇だけでは解釈しきれない音楽だってある。このやり方で100%キーを当てられるわけではないということは理解しておいてください。やはり、キッチリ曲を分析するには、コードの知識が必要になってきます。",
+      "translation": "有些曲子會暫時換音階，也有西方樂理不能完全解釋的作品。這個方法不能百分之百判對。若要精確分析，仍需要和弦知識。",
+      "source_sha256": "33f2da3e5223012287c59957c9d7658e78b63d89b77b31f25ceb38ca48f95e33",
+      "translation_sha256": "bab548f8471b7831a020090ac41584117dde408ba77d649eb14b779e258e966c"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "### NO五線譜バージョン",
+      "translation": "### 不用五線譜的版本",
+      "source_sha256": "55b4689a7491a8c13ed999a65049d094cfef20478228891bc0e1c40904e65deb",
+      "translation_sha256": "de448ed2519481f57e4eabe3f34debdc3518e56b547c80aa71d871e412229a1e"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "五線譜が苦手な人のために、念のためピアノの鍵盤でキーを表現したバージョンも用意しました。",
+      "translation": "為了不熟五線譜的人，也準備了用鋼琴鍵盤表示的版本。",
+      "source_sha256": "a8c970f4107997ffba786d60c79236458792b9e9cd2eb7c20ab19c50c09dda2f",
+      "translation_sha256": "dcb3138011fb8110639847360c85018eae3f9d6d24d845dd593a99522749b413"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33,
+        34,
+        35
+      ],
+      "source": "SQPROTECTED007TOKEN(png版は[こちら](SQPROTECTED009TOKEN \"PNG\"))",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜五度圈周圍的大調標籤\n> 「major」表示「大調」。從頂端順時針依序為 C、G、D、A、E、B、F♯、D♭、A♭、E♭、B♭、F 大調。\n\n（PNG 版在[這裡](SQPROTECTED009TOKEN \"PNG\")。）",
+      "source_sha256": "02f64884ea9c5a3f102619e05b84943a92d0bfeeed9fed8aac9493b43dd190cb",
+      "translation_sha256": "f4c0fe2a0a5d37277301b60df2a17bace96cdf98668db5ace958c490d8b63fee"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "五度圏は、他にもコード理論を覚えていく中で様々な手助けをしてくれるアイテムになります。今後もちょこちょこと登場することになります。",
+      "translation": "學和弦時，五度圈還會以各種方式提供幫助，之後也會反覆出現。",
+      "source_sha256": "fa3975084830f0b4141c8126fd22c2d97d1fe6569b4a9b75fb1628f3644641ec",
+      "translation_sha256": "4359998980eab999a0e8b6d8b9fba3b96b751d1715cff04d7c440590ea332613"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "たまに配置が左右逆になったバージョンも見かけますが、左右がどちらでも、意味上の違いはありません。また、名前についても「五度圏」ではなく「4度圏」と呼ばれたり、英語でも「Cycle of 5th」「Circle of 4th」「Cycle of 4th」など色々な呼び名がありますが、いずれにせよ意味するところは同じです。",
+      "translation": "有些版本左右相反，但意思並沒有不同。名稱也不只「五度圈」，還可能叫四度圈，英文有 Cycle of fifths、Circle of fourths、Cycle of fourths 等，指的仍是同類工具。",
+      "source_sha256": "24c4f5871f1c93e79536dad912aadc36a1058679b55387559b6c7d58a22c94b8",
+      "translation_sha256": "5b13233df264a0431d6862203b23d7fb5aa0b4afc61b12223cb031fb77a1a458"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "五度圏で“カンニング”をすることで暗記の負担を減らすことが、学習初期において挫折を防ぐカギのひとつとなります。ぜひ活用してください。",
+      "translation": "初學時靠五度圈「查小抄」，可以減少記憶負擔，也是避免受挫的方法之一，請多利用。",
+      "source_sha256": "223e798cbc3cfc820be146f67e1c72369651ecf4c9e302949bcb16a840f99a97",
+      "translation_sha256": "21b208ea3a1e98e45147764ac2a091aab0323ae403da39f950e5e2f82065402b"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "- 調号の一覧をまとめた「五度圏」という図があります。\n- 「五度圏」を見れば、調号から調や主音を割り出したり、逆に調を言われたときどんな音階を使えばいいかがわかります。\n- 「五度圏」には、音楽の世界を見渡すヒントがいくつか隠されています。",
+      "translation": "- 五度圈整理了各種調號。\n- 它能從調號找調與主音，也能從調名查出基本音階。\n- 圖中還藏著許多理解音樂的線索。",
+      "source_sha256": "5bc9f7ba56a13aeebb747ffecc7456948f32f31756370fd8144a2e52a975c23b",
+      "translation_sha256": "ff7dfc89235a8467eab9f72e10252c092333992a4ff6a59f68f925bf854f43a1"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

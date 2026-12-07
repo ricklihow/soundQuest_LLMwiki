@@ -1,0 +1,1031 @@
+{
+  "section": "melody",
+  "unit": 5,
+  "review_notes": [
+    "確認全音／半音、兩種解決、全部八首歌曲分析、傾向性定義、逆向進行與九則註腳。",
+    "補回〈くるみ〉整段歌詞位置和解決路線、ABBA／Spitz 的完整唱名節奏與三十七年間隔、〈Idioteque〉與〈ラビリンス〉短句、You Raise Me Up 三次迴轉與第四次解決。",
+    "完整重譯導音的兩段參考引文，保留各曲的例外與作者對文化普遍性的限制；恢復全部／最平順等原文語意。",
+    "2026-11-29：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/05-body.md": "b20e8d65b75967669bf2ed391b6d2110e3ccb09a0b908ecad2813540710d7b66",
+    "_sources/melody/05-translation-template.md": "d9e5fab731bebfe335410b61f6e749acf5e012cac98386af240b4b75234bff63",
+    "_sources/melody/05-zh-draft.md": "6c49914b25796bde06c94f36aa410ecc926946a6a1001a55dcd9bde184ca7bbf",
+    "03-旋律篇/01-結構拆解/zh-TW/05-半音進行與傾向性.md": "cebeb7b51104ea8ca630b78dbfa964f5a1850474db8f666a8cad21e80cd06dda"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.494668+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/05-body.md",
+      "sha256": "b20e8d65b75967669bf2ed391b6d2110e3ccb09a0b908ecad2813540710d7b66"
+    },
+    "template": {
+      "path": "_sources/melody/05-translation-template.md",
+      "sha256": "d9e5fab731bebfe335410b61f6e749acf5e012cac98386af240b4b75234bff63"
+    },
+    "draft": {
+      "path": "_sources/melody/05-zh-draft.md",
+      "sha256": "6c49914b25796bde06c94f36aa410ecc926946a6a1001a55dcd9bde184ca7bbf"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/05-半音進行與傾向性.md",
+      "sha256": "cebeb7b51104ea8ca630b78dbfa964f5a1850474db8f666a8cad21e80cd06dda"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "この記事で「ドレミファソラシ」は、[前回](SQPROTECTED009TOKEN)述べた「階名」として使われています。例えばGメジャーキーでは、中心であるGの音が「ド」となります。この方針は、この記事以降についても同様です。",
+      "translation": "本文的 Do、Re、Mi、Fa、Sol、La、Si，沿用[上一單元](SQPROTECTED009TOKEN)的首調唱名。例如 G 大調中，中心 G 唱作 Do，之後各文也採這個原則。",
+      "source_sha256": "f4c0cba91b2c8a96c4eaa192df2e3e6696bf0ff98390f11cc61f273293a162b3",
+      "translation_sha256": "288dcd94d1407c47f85eaaa5ea3f6498c23b68802c0cf992b0b789c54732b6c4"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 全音進行と半音進行",
+      "translation": "## 1. 全音進行與半音進行",
+      "source_sha256": "f2a1ca555cbffc8de4afc6cbd7f426b2b02a3d0282b531154916b2fe48c224aa",
+      "translation_sha256": "d876a0cad9b3158f87f0a9bea37c167587b999821f38e264bc1dc0679c8434f1"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "さて、「順次進行」をさらにもう一段階深くみてみると、**全音差**の進行と**半音差**の進行に分けられます。",
+      "translation": "再細看級進，可以分為**全音**與**半音**。",
+      "source_sha256": "ad2c0a85635995224093d96283d1a698a7e0b97611bc7e71437b4013f85c888c",
+      "translation_sha256": "30671abc2e8e8c5903864173d8f172f50fbf90d2550a997e2f21988aba74dac3"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3,
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜全音與半音\n> 「全」＝全音；「半」＝半音。由左至右依序為：全、全、半、全、全、全、半。\n> <!-- sq-image-note: melody-05-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "cd1079e883479fbf990d3cc385c1b5a969fd784ea87adfa8423fcec2ee376c58"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "メジャースケール/マイナースケールの場合ド⇔シとミ⇔ファの間だけが半音差になっていますよね。だからひとくちに順次進行といってもそれは「全音進行」と「半音進行」へとさらに分類できるのです。そして順次/跳躍の回で確認した「移動量が大きいほど、メロディラインが与える曲想の印象としても穏やかなものから激しいものになる」という論理から考えれば、全音進行の方がより力強く明快で、対する半音進行の方がなめらかで穏やかであると言えます。",
+      "translation": "大音階與自然小音階中，唱名 Si–Do、Mi–Fa 的間距是半音。因此，級進還可分全音進行、半音進行。依前面「移動越大，感覺越激烈」的方向，全音較有力、明確，半音則較平滑、柔和。",
+      "source_sha256": "3151a3baf684a7f31e6d2ffed6cc5e63760b8bd84e9e0cc27140919d76fc3e8e",
+      "translation_sha256": "db5d68cf03fffe2735e6317e30bd6a51be1b7e63821eac27d042c96a72f1af53"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "つまりド⇔シとミ⇔ファはスケールの中でも特別な関係にあって、全音進行とは違った特有の情緒を持っているのです。",
+      "translation": "所以，Si–Do、Mi–Fa 是音階裡的特殊配對，有不同於全音的情緒。",
+      "source_sha256": "239f1ab0d2e2a0766a97afc4ff71eb4d0a2d0e2d6e1ca6488ee8d9d8597d2d5b",
+      "translation_sha256": "d57ce6b3d1c806ccfb2e7182b3855846f11bd7b89d7c91183af90b58056cfd26"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "この半音進行が持つ特有のサウンドを活かすことは、メロディメイクにおいて重要な要素となります。",
+      "translation": "活用半音的特有聲響，是寫旋律的重要部分。",
+      "source_sha256": "293ef7cff965b4364ae6b2df9c98d0ac3457c0dfed92db6d427627e32e913349",
+      "translation_sha256": "d7a9b097100be6bb0001e9768f94f9a01003d02b75fc85a8710b3b33f34dca3e"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 2. シ→ドの解決",
+      "translation": "## 2. Si→Do 的解決",
+      "source_sha256": "6eafb7d7298b6907083914d0638cbd370f30a076ec78bf8a76acf518eaa37388",
+      "translation_sha256": "69b9addddfb976b29d76c78cc1008a30fafa9c21fb943977944b1ab58a7011ba"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "まずドとシの関係性に注目すると、この２人は対等な関係ではありません。[中心音](SQPROTECTED010TOKEN)の回で見たように、ドには楽曲の中心地、着地点となる役割があって、ある種メロディラインのゴール地点としての機能を持っています。対するシの方は、音階の中でそのドに最も近い距離で隣り合っていて、言わば“ゴール目前”の位置にいるのです。",
+      "translation": "Do 與 Si 並不對等。如[中心音單元](SQPROTECTED010TOKEN)所述，大調 Do 是中心與落點，像旋律的終點；Si 緊鄰它，彷彿就在終點前一步。",
+      "source_sha256": "fd71ddea792326ef471ff783d7a3253220a1aae4f5d018ce6920af2454408b5f",
+      "translation_sha256": "9f3f3850f226ae990019c5e1de5252a9b323c419e50285d0f8237227bf084139"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "そのため**「シ→ド」という動きは、最もなめらかにメロディを終わらせる形**であり、メロディ表現において極めて重要な意味を持ちます。特に古典クラシックの世界ではそうやってメロディを完結させるのが定番中の定番ですし、コード進行などの状況によっては「シ→ド」で動くことが“ルール”にまでなっています。",
+      "translation": "因此，**Si→Do 是讓旋律最平順地結束的形式**，對旋律表現有極重要的意義。尤其在古典音樂裡，這樣結束旋律是非常典型的做法；視和弦進行等條件而定，甚至會把 Si→Do 訂為必須遵守的規則。",
+      "source_sha256": "734b86eb0523f3d6fc0d97ec843192b2541216535f0a9667099040e84dc4428a",
+      "translation_sha256": "d1247a2927b8a89fe3fb4f18843ccd4d827f50aa4770924cd3950881cb07d8a6"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "ドは音楽における“安定”を司る。そこから派生して、逆にシの音は“*不安定*”であるというふうに音楽理論では説明します[^sq-1]。",
+      "translation": "Do 關係到安定，Si 相對就被形容為*不安定*[^sq-1]。",
+      "source_sha256": "96fb16f62b9f21685e4b5dccfc87b3760133d9dc4a916f4ed4bb965fe04453da",
+      "translation_sha256": "d58e8bbdd73ea829b2a731af4aa582965e80aaa199dfb9cd3f5b3c6f5ffb392e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜Si 到 Do 的解決\n> 「シ」＝Si，標為「不穩定」；「ド」＝Do，標為「穩定」。箭頭由 Si 指向 Do。\n> <!-- sq-image-note: melody-05-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "0b3ad937e6befe354ca1f5834af53fb8ac65dffd53b08ddb5dca2d19cfd5f458"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "[前回](SQPROTECTED011TOKEN)の音名談義でドの音を「主音」、シの音を「導音」と呼ぶことをサラッと紹介しましたが、この導音という名前も、メロディをドへと“導く”ことに由来して名付けられたものです[^sq-2]。",
+      "translation": "[上一單元](SQPROTECTED011TOKEN)介紹 Do 叫主音、Si 叫導音；「導音」就是因它會引導旋律到主音而得名[^sq-2]。",
+      "source_sha256": "49b783ee96f1d6bf3c25ee757fc0e119c5bd55c6be1ed75504253b5af709df4f",
+      "translation_sha256": "3847d21de548eb821bd56f7c531c04b5997de5c1d807d21aae196f60a51f09ee"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "この「不安定→安定」という動きは、いわゆる*緊張と弛緩*というやつで、お笑いでいう「ボケ→ツッコミ」のようなもの。いったん揺さぶりをかけ、そこから安定的な状態に戻ることで、聴き手は満足感を得る。時間芸術である音楽においては盛り上がりと落ち着きをコントロールする極めて根幹的な所作で、これを**解決<sub class=\"eng\">Resolution</sub>**と表現します。",
+      "translation": "這種由不安定到安定，也就是*緊張與放鬆*，有點像漫才先出怪招、再吐槽收回來。先擾動，再回到安定，聽眾得到滿足。音樂靠時間展開，這是控制張力與收束的根本動作，稱為**解決（Resolution）**。",
+      "source_sha256": "5bf510839dce77f19ea77fc813b1f6c36c3b260c51912d37010e87b8fc4f03d6",
+      "translation_sha256": "2a377ec9ddf7e580984c8fa8a560ac31a21883165f2b408ec479a588d75a5cae"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "解決 <sub>(Resolution)</sub>",
+      "translation": "解決（Resolution）",
+      "source_sha256": "3121a16cd35e4d509bc923801371a2c0faa15742022af6e2a65baf4d5984c6f7",
+      "translation_sha256": "f9abc31b7d39d480c3a09a16205ecf0159ce1830bbbc6ef09239767271472554"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "不安定な状態の音が生み出した緊張感が、より安定した音に進むことによって解消されること。",
+      "translation": "不安定的音帶來張力，藉由進到較安定的音而消除。",
+      "source_sha256": "eec81a8a83f66c97afc6450a52821ba935a8c835bea352ea1b9023fc0744a359",
+      "translation_sha256": "597bf90ae872bec430c990467904c43f0698c97bad39622aa84fc4cdb3ee122b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "コードの理論でも、同様の意味でこの語が使われる。動詞形は「Resolve」。",
+      "translation": "和弦理論也用同一概念，動詞是 resolve。",
+      "source_sha256": "e08333b868da4eee6e4cfa5d63722a7b8a0feef6eaeacbc80ead928dd4880f0d",
+      "translation_sha256": "cd7dfaa2c3e711b01d64ca67bb13d23f6ddd04d28f59596455b7ed38affa79c4"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "日本語だと「事件解決」「問題解決」くらいでしか使わない言葉なのでちょっと違和感がありますが、音楽理論の世界ではこの解決という言葉が日常的に飛び交います。この記事では、ド→シよりもシ→ドという「解決」の動きに着目していきます。",
+      "translation": "日文平常多半在「案件解決」「問題解決」時使用這個詞，所以一開始可能不太習慣，但在樂理裡，「解決」會不斷出現。本文要關注的是 Si→Do 的解決，而非反方向的 Do→Si。",
+      "source_sha256": "70e4e7791a4c47340a4008a341372fbe033e8db17b750355ab8dd16684abae8e",
+      "translation_sha256": "8de6151d8ba970ce3d93673b1729205bdd041c1b3ce43f73847f79012db30d0f"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "### シ→ドの解決例",
+      "translation": "### Si→Do 的例子",
+      "source_sha256": "8af68b86f86018d0dce40048a8352ed24afb3f4922eda813558be79879556fc2",
+      "translation_sha256": "77308f360fdb0389ea3ffcab8122430c6e2b1f9f05656f127d1cda3a08158cf8"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "シ→ドと解決するメロディの動きは、決してクラシックに限ったものではなく、現代のポピュラー音楽でも古い新しいを問わず活用されています。顕著な例をいくつか見てみましょう。",
+      "translation": "這不只用於古典，也廣泛見於不同年代的流行音樂。",
+      "source_sha256": "346e6866a94ab5aff524e91af55cca66539a0f12a0555499ba3a46e97d8ec480",
+      "translation_sha256": "1c26bc16adda9f1bed5df9a7b7a3ed38aee6ccf9e7bfbbc0df42da294463b0f0"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### ABBA – Dancing Queen",
+      "translation": "#### ABBA – Dancing Queen",
+      "source_sha256": "5e65eb334711277609fb8702f5c8a7184e9c3fe46c5cabfea267d8435d0d69fa",
+      "translation_sha256": "5e65eb334711277609fb8702f5c8a7184e9c3fe46c5cabfea267d8435d0d69fa"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "1970年代に活躍したスウェーデンのポップ・グループ、ABBAの『Dancing Queen』。まだ「階名」を導入したばかりなので確認をすると、この曲はAメジャーキーで、Aの音から順番にドレミが振られて…",
+      "translation": "這是 1970 年代瑞典流行團體 ABBA 的名曲。先確認唱名：A 大調從 A 起唱 Do。",
+      "source_sha256": "10994631679212240481175e653ee2590a593ffe27f2a4dcd16bc6fa0be948fe",
+      "translation_sha256": "e85c086a1525c98e219fab06a0067b0fc8d198ce38f59e092719b8f430b8614b"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜大調音名與唱名\n> Key: A＝A 大調。「音名」由左至右為 A、B、C♯、D、E、F♯、G♯；「階名」＝唱名，依序為 Do、Re、Mi、Fa、Sol、La、Si。圖中若有「音度」，表示音級 1～7。圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。\n> <!-- sq-image-note: melody-05-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "cd05c776eba20e9ee1ba7b591b0d93f67698eabf3e993aa2463324ec297a7956"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "こうなります。したがってこの曲での「シ→ド」の解決というのは、音名でいうと「g<sup class=\"symbol-accidental\">♯</sup>→a」という動きになります。",
+      "translation": "因此，這首的 Si→Do，實際音名是 G♯→A。",
+      "source_sha256": "84fb6ac2b74221bf7c386f3af6e385a0fa1ad3874982405b1244fea90fc7d4c7",
+      "translation_sha256": "cadb18fbd99b147b6377a3918f4ed94d36aa9cb82e192e423196765a44ad1a77"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "さてこの曲は、サビ初めの「You are the dancing queen〜」のところが、「ソ- ラ- シ シ- ドッ ド–」という動きになっています。これは本当にメロディとして分かりやすく、「ソ→ラ→シ」と順当に音階を駆け上がっていくことで、その勢いのまま次はドへ着地するだろうという期待が否が応でも高まります。そしてその期待どおりドに進んで“dancing queen”というタイトルが歌われる。まさに定石どおり、セオリーどおりの動きによって、キャッチーで覚えやすいメロディに仕上がっています。",
+      "translation": "副歌開頭的「You are the dancing queen」（你是舞后），唱的是「Sol—La—Si、Si—Do、Do—」。旋律從 Sol、La、Si 依序爬升，自然讓人強烈期待下一步落在 Do；它也如預期走到 Do，唱出標題「dancing queen」。這正是運用典型手法，寫成好記、容易親近的旋律。",
+      "source_sha256": "62762dd84d33eecdbc3bc4b999f177db0462db7a01433cfac6bcf75bb8617cee",
+      "translation_sha256": "c47e6a512f0b0b8c0c094054b733073b8130c36413156a41775cbd0d2a47362e"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "この末尾の「シ- ドッ ド–」はそのままサビのメインモチーフとなり、最後まで繰り返し活用され続けます。この曲でシ→ドの解決は穏やかなテンポや明るいコードと合わさることで、ハッピーな曲想を演出するのに一役買っていますね。",
+      "translation": "結尾的 Si–Do–Do 成為副歌主要動機，反覆使用。配合平穩速度、明亮和弦，半音解決有助形成快樂氣氛。",
+      "source_sha256": "5358523a46a8d18d0a32fabbf0ce8f3c2d702f1aafb74926157330ba793d855d",
+      "translation_sha256": "e3d3e47e665eddc47d2841abc8df87deafd82e0cac851b8a125fc0ff10afc389"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### スピッツ – スワン",
+      "translation": "#### Spitz – スワン",
+      "source_sha256": "d7233a4004302df28b38d9772466599893ead20f7fa2c376136c23ab5cfb00c0",
+      "translation_sha256": "7f284bca1b6532f7cffa4ca1d0352491ff9e6c9beb80e490868c16ff963d827d"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "スピッツの『スワン』は2013年にリリースされたEメジャーキーの曲[^sq-3]。サビ冒頭「君は光」というフレーズは、「ソ- ラ- シ シ— ド ド–」というラインになっています。くしくもDancing Queenと少しリズムが異なるだけで音選びは全く同一ですね。2曲のリリースは37年も隔たっていて、その間にサウンドやジャンルのトレンドはどんどん移り変わっています。にもかかわらず、我々の根本的なメロディの楽しみ方はそんなに変化していないわけです。",
+      "translation": "Spitz〈スワン〉是 2013 年發行的 E 大調歌曲[^sq-3]。副歌開頭「君は光」（你是光），唱的是「Sol—La—Si、Si——Do、Do—」；巧的是，除了節奏略有不同，選音與〈Dancing Queen〉完全一致。兩首相隔三十七年，期間音色與音樂類型的潮流不斷改變，人們從旋律獲得樂趣的根本方式，卻沒有那麼大的改變。",
+      "source_sha256": "5ba047847bd6fc8a0c97f85130bf2de496353b6c69b2c9a5961146e0dc1db6fb",
+      "translation_sha256": "dfcc9d08a6e74dc30c913ad904cd9fdf30ed9884b7fd1304586887c24e99e285"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "そして驚くべきことにこのパートは、フレーズの一つ一つが*全て*シ→ドの解決によって終わります。別に難しいことなどしなくても、「シ→ド」というメロディラインの基本中の基本、そのパワーの活かし方を理解していれば、それだけで魅力的なパートを作ることができるのです。  \nDancing Queenと比べるとコード進行が暗めなため、全体の雰囲気としてはやや切なげで寂しさも漂います。しかしメロディは不安定さを常に解消する構図になっていて、これらの合算によって“消えない光”という繊細ながら力強いテーマを絶妙に表現している感じがしますね。",
+      "translation": "更驚人的是，這個段落的每個樂句，*全都*以 Si→Do 解決收尾。不必採用多困難的技巧，只要理解旋律最基本的 Si→Do 所具有的力量，就能創造有魅力的段落。  \n與〈Dancing Queen〉相比，這首的和弦進行較暗，整體帶著感傷與寂寞；但旋律始終在消除不安定。兩者相加，細膩地表現出「不會熄滅的光」這個纖細又有力量的主題。",
+      "source_sha256": "0f5d9c2ec555ef7695b1f6fb9bbd966836704093648bc2404f35ede4d4649843",
+      "translation_sha256": "37ca994e59c66254462aaec3cfbe819666e66a624e529c8b0f0346db0e437a90"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "## 3. ファ→ミの解決",
+      "translation": "## 3. Fa→Mi 的解決",
+      "source_sha256": "7807d18856a9bd33c6f925a1a1cac9d27c226d08d87f597f387039154210be86",
+      "translation_sha256": "c2cea06d5188e40bad05b0d38f6cc662f532b3a2ef05fbe15faa69324fb226d9"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "ではもうひとつの半音関係であるミ⇔ファの方はどうなのかというと、原則的にはミの方が“安定”、ファの方が“不安定”の役割を担い、ファ→ミの動きがメロディにおける「解決」のひとつとなります[^sq-4]。",
+      "translation": "另一組半音 Mi–Fa，原則上 Mi 較安定、Fa 較不安定，所以 Fa→Mi 也是一種解決[^sq-4]。",
+      "source_sha256": "cd63a5bc89947fc21f806c5df373aee51af22720e7ff2d195108c45087d89be8",
+      "translation_sha256": "460c3930cf724c9acdeb774a118fa4168dd37605a7c33d7ffb5b44ece77730af"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜Fa 到 Mi 的解決\n> 「ファ」＝Fa，標為「不穩定」；「ミ」＝Mi，標為「穩定」。箭頭由 Fa 指向 Mi。\n> <!-- sq-image-note: melody-05-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "74fca5a18cdf57d8f5f6493f3fa4e176d37faa6978b17a111be92a91bf2c1fa9"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "ミ自体は、ドほど絶対的な安定感を司る存在ではないですが、それでもファ→ミという進行によって不安定→安定の流れを作ることはできます。",
+      "translation": "Mi 沒有中心 Do 那麼安穩，但仍能形成不安定到安定的流向。",
+      "source_sha256": "fc53acb0b72971f277c8f58595ec1e95f5a867badf19f5f5a8a7a74efec3c3e0",
+      "translation_sha256": "d53d61825fecdfc9cb93148717ba523cb7c07d2ff8f6b12810c400f42fa7ead4"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "### ファ→ミの活用例",
+      "translation": "### Fa→Mi 的例子",
+      "source_sha256": "c2e57e9c75d44b592f032fc86998e51ff1b49214a052350553fd4b4c41f2eb1e",
+      "translation_sha256": "812d637e13a6882bf920dbe50859dfe6dca93c95579498ba58064360266ed5d4"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "ファ→ミをシ→ドと比較して考えたとき、以下のような違いがあります。",
+      "translation": "與 Si→Do 相比，有幾項差異：",
+      "source_sha256": "d9bfede6d78a093aea893f1dcb61a601f0187c063deca622ea8c24787b788dd3",
+      "translation_sha256": "41659459141dec0de982d9a4cd07cfb453c6faa8ea0c62b7b48d2e68c63cb61b"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "- 解決先であるミは、ドほどの安定感は演出しない。\n- 解決先であるミは、ドよりも概念上高い場所に位置する(ドの3度上)。\n- ファ→ミの解決は、上行ではなく下行によってなされる。",
+      "translation": "- 終點 Mi 不如 Do 安定。\n- Mi 的相對位置在 Do 上方三度。\n- 它透過下行，而非上行完成。",
+      "source_sha256": "6237e849e49ae43e019f238a51db4c013bb316e09abe6291e9d1e61f0551eea5",
+      "translation_sha256": "c4e2df298e4153fa0c95ec2e9837c0d45260c1c7487ad59a14fd34387780014c"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "安定感は少なめだが、代わりに高さがあるという違い。そして上行か下行かという違い。それがメロディの表現の中でどう活かされているか、特徴的な曲を実際に聴いてみましょう。",
+      "translation": "穩定感較少，但位置較高，而且方向相反。看看歌曲怎麼運用。",
+      "source_sha256": "53012a3d821050a42a25b559493507bcd8566ac2039c069c151c158dd9bb12f4",
+      "translation_sha256": "3463cf108ce978bfe1d58e9027ddb7466026d4c5369dc2c0c5dc1167d9c53fac"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "#### Mr.Children – くるみ",
+      "translation": "#### Mr.Children – くるみ",
+      "source_sha256": "bfda1a1f4713f472292b8dd7f1aef213863b811658f55ef627ebd525c652c0a1",
+      "translation_sha256": "bfda1a1f4713f472292b8dd7f1aef213863b811658f55ef627ebd525c652c0a1"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46
+      ],
+      "source": "『くるみ』はCメジャーキーで始まる曲で、ファ→ミの解決が全編を通じて活用されています。メロでは、「(君の目にどう)映るの?」「(皮肉に聞こえて)しまうんだ」の箇所が該当します。メロはこの箇所が一番リスナーの感情を揺さぶってくるような場面だと思うのですが、その理由の一つとしてこのファ→ミの半音解決のモーションがあります。  \nそしてメロの最後「(どうしたら)いい」のところもファの音で、不安定な状態のままサビに突入し、そのあとの「良かったこと」でファ→ミの解決をします。そのあと「思い出して」「やけに」「気持ちになる」も同様にファ→ミの動きを連発していて、これは小さなモチーフの反復と言えますね。さらに最後にサビの終わり「(想像して)みるんだよ」がこれまたファ→ミです。最初から最後まで、ファ→ミの解決の気持ちよさによって成り立っているメロディだと言えます。",
+      "translation": "〈くるみ〉由 C 大調開始，整首都活用 Fa→Mi。主歌的「（君の目にどう）映るの?」（在你眼裡看起來如何）與「（皮肉に聞こえて）しまうんだ」（聽起來卻像諷刺），就用了這個動作。這些地方特別牽動情緒，其中一個原因，就是 Fa→Mi 的半音解決。  \n主歌最後「（どうしたら）いい」（該怎麼辦才好）停在 Fa，帶著不安定進入副歌，然後在「良かったこと」（美好的事）完成 Fa→Mi。後面的「思い出して」（回想起來）、「やけに」（格外）、「気持ちになる」（產生這樣的心情），也接連反覆 Fa→Mi，可視為小動機的重複。連副歌最後「（想像して）みるんだよ」（試著想像看看）也同樣如此。可以說，它從頭到尾都利用了 Fa→Mi 解決的舒適感。",
+      "source_sha256": "0d2369dfe20c29d34f6e71af9f478b58ea6e8d75d579e34b1230b91bda4129e7",
+      "translation_sha256": "d4a0804ff7c1d7f0c7f12661f063821311c2a617bf0516d7a83291ec118dd4b1"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        47
+      ],
+      "source": "#### Radiohead – Idioteque",
+      "translation": "#### Radiohead – Idioteque",
+      "source_sha256": "0421441ed40ede3c44af81f51b08325431d22ace0317179bc0b3069fed5faecd",
+      "translation_sha256": "0421441ed40ede3c44af81f51b08325431d22ace0317179bc0b3069fed5faecd"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        49
+      ],
+      "source": "こちらは一転して暗い曲調、Gマイナーキーの一曲[^sq-5]。歌い出しの「Who’s in a bunker?」からさっそくファ→ミの動きになっていて、その後も繰り返し同じ動きが現れます。不安定と安定の状態をクルクルと目まぐるしく移り変わるメロディは、この曲の情緒不安定な曲想に貢献しているでしょう。",
+      "translation": "這次換成陰暗的 G 小調歌曲[^sq-5]。從開唱的「Who’s in a bunker?」（誰在地堡裡？）就出現 Fa→Mi，後面也反覆出現同樣動作。旋律在不安定與安定間快速轉換，應該也有助於形成這首歌情緒不穩的氣氛。",
+      "source_sha256": "47a053e5f6dd859dd75b29d661014eac6f9a8261a3a1062e2242ea3091179fb9",
+      "translation_sha256": "3a83dca66a64afd79f04c3091c562e763fbf24176c7e54caf4312103ace39bbf"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "同じ不安定→安定の半音解決でも、シ→ドはメロディラインを完結させる“結び”の役目、対してファ→ミはむしろ不安定な感情を表出させる“揺さぶり”の役目に適していると言えるのではないかなと思います。",
+      "translation": "同樣是半音解決，Si→Do 比較適合結束、收束，Fa→Mi 則很適合表達搖動的感情。",
+      "source_sha256": "a87b589ab7c2cf039a48347e032793ee2874f61f8ace60d15dc9873f22cf03b2",
+      "translation_sha256": "275159dfc7cbb865278855f3e9afd0df276c072bf29f52ecf8af3f071267148e"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "こんな風に「ファミ」と「シド」の進行は、メロディ表現における最も基本的なパーツとして機能します。特にメロディラインに情緒の豊かさが求められるJ-Popや、その中でもバラードなどでは、これらのモーションをいかに活用できるかがカギになります。",
+      "translation": "它們是旋律最基本的零件，尤其重視情感的 J-Pop、抒情歌，如何運用這些動作很關鍵。",
+      "source_sha256": "b662919331992698d574c8e9789b00ff036ebdbb9f129db065f553ac45738708",
+      "translation_sha256": "37353a3bf35a10a921a390ed49b059af54c20e4d3d65ce8d33f3b968386fec18"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "## 4. 傾性<sub>(Tendency)</sub>",
+      "translation": "## 4. 傾向性（Tendency）",
+      "source_sha256": "bbb57c8c4d43c71091d6dcbcbb562480b38429f23576a1c310bfdeffb76ea093",
+      "translation_sha256": "31fc1190f5518d727c9d6237c86696c81626de110eea41f9acc0ac4603f409e3"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "安定的であるド・ミは行き先が極めて自由に選択できるのに対し、シ・ファはその不安定さを解消するため半音隣へ向かうという選択肢が“有力候補”として上がってくる。また歌唱でもギターでもピアノでも、半音で隣接する音は移動距離が小さいですから、繋げて演奏しやすいですよね。そういった技術面からの影響もあってか、理論や禁則など関係ない現代の商業音楽であっても、曲の大部分や曲全てを通して、登場するシ・ファがひとつ残らずド・ミに解決するようなケースも発見できます[^sq-6]。",
+      "translation": "安定的 Do、Mi，可以自由選擇前往何處；相對地，Si、Fa 為了消除不安定，往半音鄰居走就成了有力選項。無論歌唱、吉他還是鋼琴，半音距離小，也比較容易連接演奏。或許也受到這種技術條件影響，即使是不受理論禁則拘束的現代商業音樂，也能發現大部分乃至全曲裡，每一個 Si、Fa 都解決到 Do、Mi 的例子[^sq-6]。",
+      "source_sha256": "3b7221be620542ad7669c05764e65fc60022267db6469aa23bbf8bf058601094",
+      "translation_sha256": "e304b87a7c3568cf2a3ab91fe5b48662dca4494d5268af3f59586097deda7d3e"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "この状況を比喩的に表現すれば、あたかも音がある音へと“引きつけられている”、“向かっている”、“導かれている”かのようです。実際に音楽理論においては音の関係性を重力・引力・磁力のような力学になぞらえて論じる観念が根強くあって、先述の「導音」などという命名からもそのような思想の断片はうかがえます。",
+      "translation": "比喻來說，好像某個音被另一個音吸引、引導。樂理長期會用重力、磁力等描述，導音這個名稱也反映了這種想法。",
+      "source_sha256": "aed1d17fc6fed33bcad6b2ae426c7c254385f0102f56d4dd1543e541e82a6720",
+      "translation_sha256": "85f0c85d82257e41452d3209028f189d6f569990095dec8b156c9eaa3acfc2a2"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "シ・ファのような音は、その進み方に特定の傾向がある。そのような音の進行先に関する特定の傾向のことを**テンデンシー<sub class=\"eng\">Tendency</sub>**といい[^sq-7]、特に傾向の顕著な音のことを**テンデンシー・トーン<sub class=\"eng\">Tendency Tone</sub>**などと呼びます。",
+      "translation": "這種對進行方向的偏好，叫作 **Tendency**[^sq-7]；傾向明顯的音叫 **Tendency tone**。",
+      "source_sha256": "58e7237b4463f2d49b3fb9bf320ad644ac9ef49b1b775cdef74ce0a07646e6dc",
+      "translation_sha256": "127e9e497d8892e1bcb6b46c0cd9d209c7ebea8fea6e0c75e8057bc599f37994"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56
+      ],
+      "source": "#### Tendencyを和訳する",
+      "translation": "#### Tendency 的譯名",
+      "source_sha256": "e14196b0925954f74d404d325d4303514dbd583c01d83e5393b7642da0ab749e",
+      "translation_sha256": "5f21abb67a57365698954f1a8aaa583c4181ba62c139e4642627374caf013323"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "このテンデンシーという単語はメロディ理論を構築するにあたって重要な概念ですが、日本では明確な対訳がまだありません。そこでこのサイトでは、訳語をひとつ決めて一貫してそれを使うことにします。",
+      "translation": "這是重要概念，但原作者指出，日文沒有統一對譯，所以本站採固定名稱。",
+      "source_sha256": "f79fb7653faf8d2973189decb550295695d4c49d83337cd1bdff15a30d430878",
+      "translation_sha256": "4e37d689503ae0117d6b309a09994de70b094b8ad0b0b4dec38984d3690e7758"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "“Tendency”を直訳すれば、間違いなく「傾向」です。しかしそれではあまりにも一般的な言葉すぎますし、意味も伝わりづらくてイマイチです。そこで、自由派では「**傾性**」という訳語をあてることにします。",
+      "translation": "直接譯為一般的「傾向」太寬泛，因此自由派使用「**傾性**」。本譯文以「傾向性」表達，同時保留原文的專門用法。",
+      "source_sha256": "aebbb5f8d5056a6de05b44a69fd223559d59364e8293a7f2ac8e91f1a2e94922",
+      "translation_sha256": "d2abc55a9404b34870fa69f0cd5efe0440868702f7b5db1520c3660b27dfcc6a"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "- Tendency = 傾性\n- Tendency Tone = 傾性音",
+      "translation": "- Tendency＝傾向性，原文作「傾性」。\n- Tendency tone＝傾向音，原文作「傾性音」。",
+      "source_sha256": "9a42d955ac25bd6da8369c420477809b56cc257f1cea9849bf6a1f2ddb0f40d8",
+      "translation_sha256": "7aaf3184aa18e8156ed93604fb6068ea16d222092dec7e8fc2873ee5505468df"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "そして、この音は傾性が“強い”とか“弱い”だとか、「シはドへの上行傾性を持つ傾性音だ」とかいう風に表現していきます。",
+      "translation": "可以說某音傾向強、弱，或「Si 是有上行到 Do 傾向的音」。",
+      "source_sha256": "b68520f491810f6f96f623679f5b21246cee3d04a3f59d802c1982f2b341e5c4",
+      "translation_sha256": "5dc773f36e64f2c708eefb5f5947569bc1a4f91ba6c467802fc7d424cc6cef47"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "傾性 <sub>(Tendency)</sub>",
+      "translation": "傾向性（Tendency）",
+      "source_sha256": "d208dbd9aa865bfd52a0a8fe0aa9fa981416f2e0d9dd2d624fd96e2fce488b2d",
+      "translation_sha256": "08d904fbf44afad586257ed1d5b3c7f1d5c96aa869d9266adf74f7201210de2a"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "ある音が、不安定な状況にあるがゆえにその音高に留まらずに特定の音へ進んで解決しやすいという傾向を持つ性質、その偏りの強度、あるいはその傾向そのもの [^sq-8] 。",
+      "translation": "某音因處於不安定情境，較容易不留在原處，而進向特定音解決的性質、偏向程度，或這項傾向本身[^sq-8]。",
+      "source_sha256": "39bd3b34e34fe07249136b74f5dd3064a3642b67d92780c114ff539fcb38c17e",
+      "translation_sha256": "d38bab68f0592096dc7db82c3ef2b1b4b0ef3156d8e9e1720ed336f2accd938f"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63
+      ],
+      "source": "傾性音 <sub>(Tendency Tone)</sub>",
+      "translation": "傾向音（Tendency tone）",
+      "source_sha256": "8f3372f3d642184a9f3f818282e452463eae94460ff0cb204ac8027578544ac7",
+      "translation_sha256": "e1c42d04bbac6dd11d1d8995b5857322e20bdbf423fbce80c468adc9dd0784e0"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        64
+      ],
+      "source": "弱くない傾性を持つ音。",
+      "translation": "具有一定強度傾向性的音。",
+      "source_sha256": "93f890e9c7ba2ab6b9644151c5234ff68f640065099e2875b8d07f189bb4f3ca",
+      "translation_sha256": "0469a0abae369886dc41ecabe81f1d7468c78d2d4b0942dc2f144ae5a06e1e01"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        65
+      ],
+      "source": "ちょっと定義文が長くなりましたが、音が「不安定な状況にある」ということと、「進み先に傾向がある」ということ、この両方ともがメロディ表現にとって重要になります。シ・ファ以外にもある程度の傾性を持った音はありますが、この2つほど高くはありません。まずは、ドレミファソラシドのうちこの2音が、特別な傾向を持った*傾性音*であり、特別な存在であるということを意識するといいでしょう。",
+      "translation": "定義稍長，但不安定與方向偏好，兩點都重要。其他音也有某種傾向，只是這兩個尤其強。先記住 Si、Fa 在這裡具有特別地位。",
+      "source_sha256": "a02e9bebeb61eb7d40290db93e76cf37f4d74985de283fc5a8783bb1165c7726",
+      "translation_sha256": "5d91dfdfa224ea55c107e1896f1ee8fc73f80d5a2e0556b1943e26fe4bc26c4c"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜傾向音\n> 兩個「傾性音」都譯為「傾向音」，標在 Fa 與 Si 上。\n> <!-- sq-image-note: melody-05-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "2e8291d834b4a6d918fc1ab6d9171f0c9442f150ab85bcf0f232afd18c024203"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68
+      ],
+      "source": "この二音がメロディに差し込まれるだけで、曲の情感に「*揺れ*」が生まれます。その「揺れ」の大きさは、傾性音の長さ、高さ、強さ、タイミング、前後の音といったコンテクストによって変わります。傾性音の特性をいかに効果的に利用するかは、メロディメイクの重要なポイントとなります。",
+      "translation": "它們一出現，就會讓情緒產生*搖動*。幅度受時長、高度、強度、時機、前後音影響。如何利用，是寫旋律的重要技巧。",
+      "source_sha256": "1b01c827de29d0542787dc78e621f0e0c2b6e1cc58c129ff71366f822bdfd749",
+      "translation_sha256": "9171b46c1fd2af0537bec79e0b8009c03bcb59a38e15abcb4ed83da2a0ba1243"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        69
+      ],
+      "source": "## 5. 傾性に逆らう",
+      "translation": "## 5. 逆著傾向走",
+      "source_sha256": "e1ef1ace52db3e74d98a11728b9c4e413310b048406db4e0640ca1d3e2c473df",
+      "translation_sha256": "4976f916a76a6851c04e5992d2141e6fd799eaa4397d0054c8b0762eef27b3f8"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        70
+      ],
+      "source": "ただし、傾性はあくまでも文字どおり“傾向”であって、その方向に進まねばならないなどという決まりごとでは決してありません。想定される傾性方向とは逆向きへ動くメロディは決して悪いものではなく、むしろわざわざ定石の逆を行くということで、どこか特別な意味を感じさせることもできます。その活かし方は状況によっても曲想はさまざまですが、特徴的なケースを見てみましょう。",
+      "translation": "但傾向只是傾向，不是必須遵守的規定。反向進行不代表不好，反而因為違背期待，帶出特殊意義。效果依情境而變，看看典型例子。",
+      "source_sha256": "e7cb75176bfb79306410cc313c5fb4b45dc5965bbd67b8ca58559a6cc3097efb",
+      "translation_sha256": "94bf4c8d47ee25ab9af40f33ff7d4bfc2d88710f373be1bc29e95f347623a5d2"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        71
+      ],
+      "source": "### ファ→ソの活用例",
+      "translation": "### Fa→Sol 的例子",
+      "source_sha256": "ac03aeba82e1e1f128f73f07b9f48d2e76e892c74740b042404bdb8750c7c951",
+      "translation_sha256": "46b88f4e60f42cede1325834a130e433f2d959827ce6b0016c1d57365287d29f"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        72
+      ],
+      "source": "ファ→ソは下行傾性に逆らって上へ進むということで、流れに負けない意志の強さ、力強さのようなものを表現するのにはぴったりです。",
+      "translation": "Fa 放棄向下解決、反而往上，很適合表現不隨波逐流的意志與力量。",
+      "source_sha256": "46c32667d783af3e780927c20a52357277627adc6032f8ab5db3f5b3694d1ce1",
+      "translation_sha256": "9f353f194c243ec8a30476a211b87a429a656edb01f14e00e81069fbb85e524d"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        73
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        74
+      ],
+      "source": "『You Raise Me Up』は傾性の逆らい方が絶妙な例。サビ(1:30-)の冒頭は“You raise me up”という大事なタイトルが「ソ-ラ-シ-ド–」というシンプルな順次上行で歌われ、ここは傾性に従ったごく自然なラインを構築します。その直後は一転して「シ-ラ-ソ-ファ」と音階を下っていき、順当にいけばそのままさらにもう一段降りてミへ進みそうなところですが、なんとここできびすを返してソへと逆戻りします。サビではこのソ→ファ→ソという“Uターン”を3回行ったのち、ラストの4回目だけはファ→ミという半音の解決をして、音楽を落ち着けながら幕を閉じます。",
+      "translation": "〈You Raise Me Up〉精巧示範了如何逆著傾向走。副歌（1:30 起）用重要的標題「You raise me up」（你將我托起）唱出「Sol–La–Si–Do—」，是順應傾向的自然級進上行。緊接著，旋律反向沿「Si–La–Sol–Fa」下行，本來像要再下一階到 Mi，卻突然折回 Sol。副歌先做三次 Sol→Fa→Sol 的迴轉，直到最後第四次，才以 Fa→Mi 的半音解決，讓音樂安定落幕。",
+      "source_sha256": "339b8249e1b917e166e842cc2952f1d73b18c2a6ac5b42501f4a762b9cd8705c",
+      "translation_sha256": "129bbb76102c4287903bee7035b2fd1236bc3e6ef633a528e10e7ece3dc479ca"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        75,
+        76,
+        77
+      ],
+      "source": "SQPROTECTED006TOKENメロディの動きを視覚化したもの",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜歌曲與唱名標籤\n> Key: C＝C 大調；左側 fa＝Fa、so＝Sol。出處標示為 Celtic Woman〈You Raise Me Up〉（原圖標示 2002），可譯為〈你鼓舞了我〉；演唱者與年份按圖保留。\n> <!-- sq-image-note: melody-05-006 -->\n\n旋律動作的視覺化",
+      "source_sha256": "3ea87b62962e351e4b68adcd8a3ce35516fdba902dac36ec24b4844105360f44",
+      "translation_sha256": "d09807a843114a16432f98daca90c0b0785e7b4089e05671a304c778f7f50149"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        78
+      ],
+      "source": "シ→ドという上行の傾性には従うが、ファ→ミという下行の傾性には逆らう。上からどんどん階段を降りてきたのに、半音差で一番降りやすいミの手前でわざわざ上へ引き返す。この文字どおり”raise up(持ち上げる)”の動作によって、楽曲の伝えたいポジティブなテーマが如実に表現されていると思います。",
+      "translation": "它順應 Si→Do 的上行，卻反抗 Fa→Mi 的下行。一路下樓，偏在最容易再下一階的地方回頭，像把人往上托起，呼應正向主題。",
+      "source_sha256": "057c4a07a9be76224c2ebdbae94b98244f98c3a7cbd4651b3dcc53c1b1ec0ab6",
+      "translation_sha256": "dae911f5c5456722a395ed2c8aa529c03c75f16f33dd0771eafa7430f501367e"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        79
+      ],
+      "source": "### シ→ラの活用例",
+      "translation": "### Si→La 的例子",
+      "source_sha256": "5906c9ff7fb14c3c5f21329fe55041b977081d160a7bf7a491a4ea69c9b8a39a",
+      "translation_sha256": "ac6629e006d57a4fb20cc1cdc15a0a71bae40be2289995c31509e39fb3702946"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        80
+      ],
+      "source": "シ→ラのモーションは、下行によって傾性に逆らうという点がファ→ミとは正反対。あと一歩でゴールに到達できるのに、そこに行かず(行けず)に落ちていくという様から、強い悲しみの情感を生むと説明されたりもします[^sq-9]。",
+      "translation": "Si→La 則放棄眼前的 Do，反向下行；像離終點一步，卻無法抵達而落下，因此有人形容它能帶出強烈感傷[^sq-9]。",
+      "source_sha256": "7d1cffa557b3f98f6d55a332c895d45b44595ee3646acb802c6252d14bbb906b",
+      "translation_sha256": "ab7bb018530867dbe9fdfa6e1ca66bb405a8c556fa4a44bb19d0c1a272a7bfa5"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        81
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a",
+      "translation_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        82
+      ],
+      "source": "『ラビリンス』は、シ→ラの動きが特徴的な典型例。序盤の「悲しい*方を*」「迷宮の*パラダイス*」のところがシ→ラになっていて、深く沈んでいくような雰囲気がしっかりと打ち出されています。これがもし先ほどのDancing Queenのように上行解決してしまったら、このメランコリックな雰囲気は全く無くなってしまうはずです。",
+      "translation": "〈ラビリンス〉是 Si→La 特別鮮明的例子。開頭「悲しい方を」（悲傷的那一邊）的「方を」，以及「迷宮のパラダイス」（迷宮裡的天堂）的「パラダイス」，都走 Si→La，清楚營造出深深下沉的感覺。如果像〈Dancing Queen〉那樣上行解決，這種憂鬱氣氛應該就會完全消失。",
+      "source_sha256": "ff38005cce2f9e7bdbbf9365ecb2f91cc4df08b143042baac188df41d26bbf5d",
+      "translation_sha256": "f543bad30fa3416b0bf22d54d20c52f3de0c33a3c2651fb30ec8df6a49bda84a"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        83
+      ],
+      "source": "実際には古典派理論では、特定の条件下ではこうした傾性音を必ず半音進行で解決させるというルールが書かれていたりもするのですが、それはやっぱり“型”にすぎなくて、現代においては**型に従ったときと逆らったときでそれぞれどのような曲想が生まれるのかをよく理解して使い分けられる技能**こそが重要となります。",
+      "translation": "古典理論在特定條件下，確實規定傾向音必須半音解決，但那仍只是特定模式。今天更重要的是，**理解順應與違背各自帶來什麼情緒，能自主選擇**。",
+      "source_sha256": "2ecc24dffa3f43e602130f56cf2edb68f88297cb3965fb910673bb1a4f38bb18",
+      "translation_sha256": "edd693784618f038bc340438cd210c9c5df325866398e67e63e44f2f634a90d7"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        84
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        85
+      ],
+      "source": "- 半音で動くメロディは柔らかく穏やかで、全音で動くメロディはそれと比べると力強さがあります。\n- ファはミへ、シはドに進むと心地よい落ち着きがあり、そのような一方通行性を「傾性」と呼び、傾性の高い音を「傾性音」と呼びます。\n- 傾性とは逆方向に進む「ファ→ソ」や「シ→ラ」も、心得て使えば効果的です。",
+      "translation": "- 半音進行平順、柔和，全音相對較有力。\n- Fa→Mi、Si→Do 容易形成安定感，這種方向偏好稱為傾向性，明顯的音稱傾向音。\n- Fa→Sol、Si→La 這種反向動作，理解後也能有效使用。",
+      "source_sha256": "46a12352fcad657a5836c3391b4ae969221bed448de00df69ac5ed98e6e902e4",
+      "translation_sha256": "d907731d830b03906af419f73dc46dc7de93d54816f5087a3b3d5779281e1f19"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        86
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        87
+      ],
+      "source": "[^sq-1]: 英語では”stable/unstable”。この語を用いるのは Perricone, Jack. Great Songwriting Techniques / Mulholland, Joe; Hojnacki, Tom. The Berklee Book of Jazz Harmony / Aldwell, Edward. Schachter, Carl. Harmony and Voice Leading など。  \n    ほか、不安定なのは音楽的な動きが“活発”であるという考えから、”inactive/active”という語で対比するものもある。 Jones, Robert. Harmony and its contrapuntal treatment / Leavitt, Helen. Practical Lesson Plans in Harmony など。\n    \n    日本では、「安定/不安定」の語を用いるもの →清水響『コード理論大全』 「不動・動」を用いるもの→門馬直美『音楽の理論』などがある。",
+      "translation": "[^sq-1]: 英文常用 stable／unstable，例如 Jack Perricone《Great Songwriting Techniques》、Joe Mulholland 與 Tom Hojnacki《The Berklee Book of Jazz Harmony》、Edward Aldwell 與 Carl Schachter《Harmony and Voice Leading》。也有用 inactive／active，強調音樂活動程度，如 Robert Jones《Harmony and Its Contrapuntal Treatment》、Helen Leavitt《Practical Lesson Plans in Harmony》。日文教材中，清水響《コード理論大全》用安定／不安定，門馬直美《音楽の理論》則用不動／動。",
+      "source_sha256": "3aada0d4cdef866c10d1aa9206006b0fd1548594b829712afd4be043bd78743e",
+      "translation_sha256": "2c9f11740b6fdf72f37457b1a262663c8f2d030abce1292c453b8e6e66df27b8"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        88
+      ],
+      "source": "[^sq-2]: Foote, Arthur. Modern harmony in Its Theory and Practice (p.17). “The seventh tone, on account of its tendency to rise or lead up to the tonic, is called the Leading-tone.”  \n    Solomon, Jason W.. Music Theory Essentials (p.25). Taylor and Francis. Kindle 版.”We might imagine that 1ˆ exerts a strong gravitational pull or magnetic attraction on the other scale degrees. In particular, 7ˆ has a strong tendency to lead to 1ˆ—hence its name, the leading tone.”",
+      "translation": "[^sq-2]: Arthur Foote，《Modern Harmony in Its Theory and Practice》，第 17 頁：「第七音由於有上行、引導到主音的傾向，所以稱為導音。」Jason W. Solomon，《Music Theory Essentials》，第 25 頁，Taylor and Francis，Kindle 版：「我們可以想像第一級對其他音級施加強大的重力或磁力吸引。尤其第七級，有強烈引導到第一級的傾向，因此得名導音。」",
+      "source_sha256": "25c8438125e18ebad9a0307a83afd015c3c8eab978244f35b00a07fb58c7dea3",
+      "translation_sha256": "4e52d8bcc8dc37263f3d2eb07a55801ed3360c65829996f5f66f571e6e9d8102"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        89,
+        90
+      ],
+      "source": "[^sq-3]: Eメジャーキーでの階名の振り方は下図のようになります：SQPROTECTED007TOKEN",
+      "translation": "[^sq-3]: E 大調的唱名對應如下：SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜大調音名與唱名\n> Key: E＝E 大調。「音名」由左至右為 E、F♯、G♯、A、B、C♯、D♯；「階名」＝唱名，依序為 Do、Re、Mi、Fa、Sol、La、Si。圖中若有「音度」，表示音級 1～7。圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。\n> <!-- sq-image-note: melody-05-007 -->",
+      "source_sha256": "a887f8c3d3ef9672a25e0d69b94667fe6a90c83abab29b015fd116351f7d8be9",
+      "translation_sha256": "3345dde10ee9823a4d969f75859d9c444974f5d2c046bbf6ad1e1cd59d5efc25"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        91
+      ],
+      "source": "[^sq-4]: こうした各音の安定・不安定の分類については、もう少し後の「[傾性とその解決](SQPROTECTED018TOKEN)」という記事でより詳しく解説します。",
+      "translation": "[^sq-4]: 各音安定與不安定的分類，會在後面的[〈傾向性與解決〉](SQPROTECTED018TOKEN)更詳細介紹。",
+      "source_sha256": "5f7256a251f4e217126a69f8064d8dff3d70f3f90b6bb9200a81e7b0295dcac2",
+      "translation_sha256": "fc83a3290b1fa7d5710057cc79e6d2b2f33af42936c3c9a3b583128f5229f4d6"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        92,
+        93
+      ],
+      "source": "[^sq-5]: Gマイナーキーでの階名の振り方は下図のようになります：SQPROTECTED008TOKEN",
+      "translation": "[^sq-5]: G 小調的唱名對應如下：SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜G 小調音名與唱名\n> Key: Gm＝G 小調。「音名」由左至右為 G、A、B♭、C、D、E♭、F；「階名」＝唱名，對應 La、Si、Do、Re、Mi、Fa、Sol。\n> <!-- sq-image-note: melody-05-008 -->",
+      "source_sha256": "42432e544bc1ec2bd7cf94faf295c9ac3068a014479d2b5ba7fb5b3dd8d61495",
+      "translation_sha256": "5c6e480d676ba8ea97317b95c00f4180602f528e1cacf3d011e53b95efcf9969"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        94
+      ],
+      "source": "[^sq-6]: シがドにしか進まない例:\n    \n    * MONKEY MAJIK – アイシテル\n    * Weezer – Island In The Sun\n    * 乃木坂46 – 帰り道は遠回りしたくなる (Cメロで1回ラに進む以外)\n    * ヨルシカ – だから僕は音楽をやめた(最終パートで1回レに進む以外)\n    * Vanessa Carlton – A Thousand Miles(最終パートで1回ソに進む以外)\n    \n    ファがミにしか進まない例:\n    \n    * YOASOBI – ハルジオン\n    * Bruno Mars – Talking to the Moon\n    * Coldplay – In My Place / Fix You / A Sky Full of Stars\n    * Justin Bieber – Beauty And A Beat\n    * Nirvana – Smells Like Teen Spirit\n    * U2 – Beautiful Day\n    * サカナクション – 新宝島\n    \n    \\*分析はメインメロディ(歌)に対するもの。傾向が顕著に分かるようになるべくシ・ファが多く登場するケースを集めましたが、シ・ファの登場回数自体が少ないものも含めれば、さらに多くの曲例があります。上記の中で知っている曲があったら、ぜひメロディを階名に直す分析をして、メロディ進行の偏りを見てみてください。",
+      "translation": "[^sq-6]: **原作者列舉 Si 幾乎只進 Do 的歌曲：**\n\n    - MONKEY MAJIK – アイシテル\n    - Weezer – Island in the Sun\n    - 乃木坂 46 – 帰り道は遠回りしたくなる，只有 C 段一次到 La。\n    - ヨルシカ – だから僕は音楽をやめた，末段一次到 Re。\n    - Vanessa Carlton – A Thousand Miles，末段一次到 Sol。\n\n    **Fa 幾乎只進 Mi 的歌曲：**\n\n    - YOASOBI – ハルジオン\n    - Bruno Mars – Talking to the Moon\n    - Coldplay – In My Place／Fix You／A Sky Full of Stars\n    - Justin Bieber – Beauty and a Beat\n    - Nirvana – Smells Like Teen Spirit\n    - U2 – Beautiful Day\n    - サカナクション – 新宝島\n\n    分析對象是人聲主旋律。為使趨勢明顯，原作者盡量選 Si、Fa 較常出現的作品；若也計入出現次數很少的歌，例子更多。有熟悉的歌曲，可試著轉成首調唱名，觀察偏向。",
+      "source_sha256": "8b71310f6a82e6ae4342b204a267a072655c707f9795be7713aa69687bb8077d",
+      "translation_sha256": "24a46b195aee7381d935ff356db63baa2f9327b8dcf39f442237ccfaba240aa1"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        95
+      ],
+      "source": "[^sq-7]: Jack Perricone “Great Songwriting Techniques” / Edward Aldwell, Carl Schachter “Harmony and Voice Leading” / Percy Goetschius “Material Used in Musical Compositions” / Franklin W. Robinson “Aural Harmony”など。英語のクラシック系理論書においては普通に登場する用語です。書籍によっては単なる一般名詞としての”tendency(傾向)”の域を出てなさそうな場合もあれば、”tone tendency”や”tendency tones”といった連語で使われ、あまつさえ索引での見出しになっていたりするなどかなり用語として擁立されている場合もあり、差があります。自由派音楽理論では、これを一般名詞ではなくひとつの用語とみなして使います。",
+      "translation": "[^sq-7]: 例如 Jack Perricone《Great Songwriting Techniques》、Aldwell 與 Schachter《Harmony and Voice Leading》、Percy Goetschius《Material Used in Musical Compositions》、Franklin W. Robinson《Aural Harmony》。這是英文古典教材常見的詞，但有些書只當一般的「傾向」，有些以 tone tendency、tendency tones 等搭配，甚至列入索引。自由派明確把它當成專門概念。",
+      "source_sha256": "c4b6531662e8fe0b55679f50784a4cec41c7eb64bf587747867bed586b0b0cfe",
+      "translation_sha256": "8409f6754d11504de79cefce9fcfef909e4bdc7dd4709a5d585923ce5eab325d"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        96
+      ],
+      "source": "[^sq-8]: ###### 傾性は物理的現象? 心理的現象?\n    \n    こうした音の安定・不安定という性質や音が特定の方向に“引きつけられる”という理論については、西洋音楽の枠組みの中ではかなり古くから唱えられている伝統的な考えです。一方で、特に20世紀後半以降は学術界の脱西洋中心主義が進む中で、こうした感覚は決して普遍的なものではないのでは?という疑問も湧き起こっています。これは、長調・短調の明暗の感覚が西洋文化圏内でしか通用しないのでは？という議論と全く同じような話で、現在も研究が進んでいる途中にあります。\n    \n    そのため現段階では、音そのものが安定・不安定といった性質や特定の音へ進もうとする特質を帯びると考えるのは全く早計であり、むしろ我々人間サイドがそれまでの音楽体験で培った記憶と経験から引き起こされる諸々の心理的反応のことを便宜上安定・不安定といった言葉にして説明している、くらいに捉えるのがちょうどよいでしょう。\n    \n    ですから、西洋音楽のフォーマットを一切知らない人間は、ファ→ミという動きに何ら“解決”を感じないという可能性は、あります。とはいえ西洋音楽の文化圏内ではある程度の共通認識が形成されている実情があるので、このサイトにおいてはこうした傾向が“少なくとも実践において有用”であると考え、これを紹介しています。",
+      "translation": "[^sq-8]: **這是物理，還是心理？**\n\n    音的安定、吸引方向，是西方樂理很古老的想法；但隨 20 世紀後半學術界反思西方中心觀，也有人質疑它是否普世，如同大小調的明暗感是否只適用某些文化，仍在研究。\n\n    因此，不宜急著認為音本身天生具有這些特性。較妥當的理解，是人們依既有音樂經驗形成心理反應，再用安定、不安定等詞描述。\n\n    完全不熟西方音樂的人，可能不會把 Fa→Mi 聽成解決。但在熟悉這套文化的環境裡，已有相當共識，所以本站把它當成至少在實務上有用的傾向來介紹。",
+      "source_sha256": "c5d7c32c06743c7c15bdd77954b9cb4956f78b48378e31b31d38339f61bfec3f",
+      "translation_sha256": "515d4c9ca8dfbf5dad490e0626601fa474132abc65a1e5698913ae2f180fdf91"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        97
+      ],
+      "source": "[^sq-9]: Perricone, Jack. Great Songwriting Techniques (p.156).”Ti, the seventh step, (……) when it moves instead to another unstable tone, in this case the sixth degree, la, it produces a feeling of great poignancy.”",
+      "translation": "[^sq-9]: Jack Perricone，《Great Songwriting Techniques》，第 156 頁指出，第七級 Ti 若不進第一級，而改到另一個不安定的第六級 La，能產生深刻的感傷。",
+      "source_sha256": "d3167b9a03f24de02a7d4621a8a9be887bee3bd51feb13ba860aa9c5f4867e61",
+      "translation_sha256": "a970f6cf7a62456e5920d173aa491c6d400dee527bad005be9ccada1e8253ead"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

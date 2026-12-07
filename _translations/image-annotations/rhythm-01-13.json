@@ -1,0 +1,1278 @@
+{
+  "section": "rhythm",
+  "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "updated_utc": "2026-12-05T07:47:17.964718+00:00",
+  "status": "completed",
+  "asset_files_inspected": 94,
+  "annotations_added": 72,
+  "units_detail": [
+    {
+      "unit": 1,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/01-開始學習節奏理論.md",
+      "plan": "_translations/rhythm/01.json",
+      "previous_published_sha256": "e9db926bdafd0d82e20295e1b40784962828f0e83c037ce68b181a4a5e4739e9",
+      "annotations": [
+        {
+          "source_block": 4,
+          "asset": "_assets/rhythm/01/images/1403d22eab-r1-axis_pitch_rhythm.svg",
+          "asset_sha256": "71bd21c0ed66a3e88ba0b6f16e4c836e15dfc6c5ba2190a9e8a0f8e889b2ee6d",
+          "annotation": "> [!note] 圖內文字譯註｜音高與時間\n> 縱軸：音高；橫軸：時間。\n> <!-- sq-image-note: rhythm-01-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/rhythm/01/images/5e8cfbacb2-r1-drum-essentials.svg",
+          "asset_sha256": "d18ae37614b64af96f9725e8f525c8ebb18d4ed3538e83939fad0ade3c48c5bc",
+          "annotation": "> [!note] 圖內文字譯註｜鼓組的三個主要部分\n> Kick：大鼓；Snare：小鼓；Hi-hat：踩鈸。\n> <!-- sq-image-note: rhythm-01-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/02-拍與拍子.md",
+      "plan": "_translations/rhythm/02.json",
+      "previous_published_sha256": "5883de99a9740d1b7b0f117b7db0bb28b230b605dca3131030897bb8d46618e3",
+      "annotations": [
+        {
+          "source_block": 44,
+          "asset": "_assets/rhythm/02/images/dbab1ea4d2-R1-bars_jp.svg",
+          "asset_sha256": "a7787c885e9a464ddf117a33f7f7e4bca40db5093877de171660ca2c3f1e9465",
+          "annotation": "> [!note] 圖內文字譯註｜小節的範圍\n> 括線「1 小節」：一個小節。每組依序包含第 1、2、3、4 拍。\n> <!-- sq-image-note: rhythm-02-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 72,
+          "asset": "_assets/rhythm/02/images/1c6944fb80-R1-beat-grid-omoteura.svg",
+          "asset_sha256": "36e3b0a6668338c40b7619c3ecd1f9e51718dca2912d1fc3dcbc928ec7c5b069",
+          "annotation": "> [!note] 圖內文字譯註｜拍點格線的層次\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。16 分割：十六等分。1/4 格線：四分音符格線；1/8 格線：八分音符格線；1/16 格線：十六分音符格線。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-02-72 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 60,
+          "asset": "_assets/rhythm/02/images/710ee9386f-r1-beat-notes.svg",
+          "asset_sha256": "057276822ca8a581963c75dda6abec95bdc1f17d3a80aaf774e1e23999758a3e",
+          "annotation": "> [!note] 圖內文字譯註｜音符長度的比例\n> 假設四拍子的一個小節長度為［1］……全音符＝［1］；二分音符＝［1/2］；四分音符＝［1/4］；八分音符＝［1/8］。\n> <!-- sq-image-note: rhythm-02-60 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/rhythm/02/images/463181d9c1-r1-beat-omoteura-count.svg",
+          "asset_sha256": "3a529e3edba175b27cfeb460aef06d1cc8070174cd4613910e6e7f9cc26b86f3",
+          "annotation": "> [!note] 圖內文字譯註｜正拍反拍與數拍\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。Count／カウント：數拍。依序數「1、&、2、&、3、&、4、&」，& 是兩個數字之間的反拍。\n> <!-- sq-image-note: rhythm-02-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 58,
+          "asset": "_assets/rhythm/02/images/73082cc44b-r1-beats-grid-4th.png",
+          "asset_sha256": "fe5e578963815cc2b2ec2937c898e3547cbf031579c74c95bf4e17781f1cbc5b",
+          "annotation": "> [!note] 圖內文字譯註｜音樂軟體的格線選擇\n> 畫面左下：力度（Velocity）、機率（Chance）、音色（Timbre）、壓力（Pressure）、增益（Gain）、聲像（Pan）。橘色箭頭指向右下方的 1/4 格線設定。琴鍵的 C1～C4 與小節拍點數字保留。\n> <!-- sq-image-note: rhythm-02-58 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 56,
+          "asset": "_assets/rhythm/02/images/8d757592d8-r1-beats-ruler.png",
+          "asset_sha256": "3ad5ec17bb35b5b9a9ee488c1d158f7611bfcae94379a0ba7b111485870c7e67",
+          "annotation": "> [!note] 圖內文字譯註｜音樂軟體的拍點標尺\n> 畫面左下：力度（Velocity）、機率（Chance）、音色（Timbre）、壓力（Pressure）、增益（Gain）、聲像（Pan）。上方框線標示小節與拍的位置，例如 1.1、1.2、1.3、1.4，再接 2.1。數字本身保留原樣。\n> <!-- sq-image-note: rhythm-02-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/03-節拍型與節拍細分.md",
+      "plan": "_translations/rhythm/03.json",
+      "previous_published_sha256": "ff6223b6978bf70a21c4674b96a6d2f0cd5d92d4af32d11c862c77caf662ec90",
+      "annotations": [
+        {
+          "source_block": 10,
+          "asset": "_assets/rhythm/03/images/0d3841f317-R1-16beat.svg",
+          "asset_sha256": "b4a88e1af6645695b87554b3a3fc68bf7db47e3cc35e9d590a460d90320b7960",
+          "annotation": "> [!note] 圖內文字譯註｜十六分音符節拍型\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-03-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 99,
+          "asset": "_assets/rhythm/03/images/06674aef33-R1-3ren-atonuki-rap.svg",
+          "asset_sha256": "8bbe1c2d857712815ddc3ba8752085caeb62b378085b4a5bd2f38906a6a4053d",
+          "annotation": "> [!note] 圖內文字譯註｜三連音末格留空的口訣\n> Bar／小節：小節；Beat／拍：拍。曲名〈100〉與〈做自己〉（ありのまま）。上列口訣「One、Ha-ne、Ha-ne、Ha-ne」；下列「あ・り・の・ま・ま」意為「原本的樣子／做自己」。日文發音與空格是節奏示範的一部分，保留逐格位置；每拍三等分，末格留空。\n> <!-- sq-image-note: rhythm-03-99 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 109,
+          "asset": "_assets/rhythm/03/images/73635f96ab-R1-3ren-nakanuki.svg",
+          "asset_sha256": "31369d9f8c91138398ad03d94bbf943b7654029b22a9fb07d148d7a3f1a039be",
+          "annotation": "> [!note] 圖內文字譯註｜三連音中間格留空\n> Bar／小節：小節；Beat／拍：拍。三連：三連音；三連中抜き：三連音中間格留空。上列「タ・カ・タ」可念作「噠・咔・噠」；下列「タ・ッ・カ」可念作「噠・（空）・咔」。促音「ッ」所在的中間格不發聲，原圖口訣與格線對位保留。\n> <!-- sq-image-note: rhythm-03-109 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/rhythm/03/images/14883598a6-R1-bar_and_beat.svg",
+          "asset_sha256": "d5d89008033a7b5fc08d741469c0be648ef010339807a1978ebc7359c8d4e1d5",
+          "annotation": "> [!note] 圖內文字譯註｜八分音符節拍型\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-03-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/rhythm/03/images/b0ef883dcf-R1-beat-grid-4th.svg",
+          "asset_sha256": "3c27feca119dc61e24fe68c6293458662abc74eaca151bac63142826012f53e2",
+          "annotation": "> [!note] 圖內文字譯註｜四分音符格線\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。1/4 グリッド：四分音符格線。\n> <!-- sq-image-note: rhythm-03-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 81,
+          "asset": "_assets/rhythm/03/images/a32c4b48e6-R1-subdivision-triplet-fill.svg",
+          "asset_sha256": "28878c280165cd30cafb70418009d65ad8266da9909fa65c7f29bf3c8d98dbc1",
+          "annotation": "> [!note] 圖內文字譯註｜三連音過門\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。括線的 3 表示三連音分組。\n> <!-- sq-image-note: rhythm-03-81 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/04-強拍、弱拍與 Backbeat.md",
+      "plan": "_translations/rhythm/04.json",
+      "previous_published_sha256": "bb124aded45faf5b27f45e133b1d076c48eea113305ca12f1db086dd29aed71a",
+      "annotations": [
+        {
+          "source_block": 10,
+          "asset": "_assets/rhythm/04/images/cf30bfb250-R1-Stress-Medium-Weak.svg",
+          "asset_sha256": "275772895d61ffbe914a54b8bc3e6bd0636eb174883ce10de7f0a83f56dc9e84",
+          "annotation": "> [!note] 圖內文字譯註｜四拍子的強弱\n> 每小節依序：強、弱、中強、弱。中強：次強拍。\n> <!-- sq-image-note: rhythm-04-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 7,
+          "asset": "_assets/rhythm/04/images/1b4aa6957a-R1-Stress-Strong.svg",
+          "asset_sha256": "9131eeb03fd053d184142b9c6df290f1473f3de1768cb6c02e203e40ceef4176",
+          "annotation": "> [!note] 圖內文字譯註｜小節的強拍\n> 綠旗「強」：強拍，標在每個小節的第一拍。\n> <!-- sq-image-note: rhythm-04-7 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/rhythm/04/images/4daed759e7-R1-stresses-triple-meter.svg",
+          "asset_sha256": "416eea5350a1e229ad5a2b1b6205f48a2426dca93308ce7df207ef75ea2c924d",
+          "annotation": "> [!note] 圖內文字譯註｜三拍子的強弱\n> 每小節依序：強、弱、弱。\n> <!-- sq-image-note: rhythm-04-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/rhythm/04/images/dec5f25a03-R1-strong-beat-pops.svg",
+          "asset_sha256": "ad4d6769f502c5fb9cf952069cd5f87bd0f87651ed444f73d968b946d2148fa3",
+          "annotation": "> [!note] 圖內文字譯註｜流行歌曲的重音與歌詞\n> Bar／小節：小節；Beat／拍：拍。三列依序為 Christell〈Dubidubidu〉的擬聲口訣、Ado〈吵死了〉（うっせぇわ）、ano〈才不給你笑容〉（スマイルあげない）。\n> 第二列歌詞：吵死了、吵死了、吵死了啦。第三列：才不給你笑容呢。第一列是無實義的擬聲唱詞，保留發音與格線對位。\n> 作詞標示：〈吵死了〉syudou；〈才不給你笑容〉ケンモチヒデフミ（Kenmochi Hidefumi）、あの（ano）。\n> <!-- sq-image-note: rhythm-04-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/05-Downbeat 與 Upbeat：正拍與反拍的重音.md",
+      "plan": "_translations/rhythm/05.json",
+      "previous_published_sha256": "298bef97641228c6f4b389d3ce137de82b7112a3e754ad9ca601b0f20555290f",
+      "annotations": [
+        {
+          "source_block": 7,
+          "asset": "_assets/rhythm/05/images/561d9afd5f-R1-backbeat-grid-4th.svg",
+          "asset_sha256": "138e8ae150126eb77484e064a79b0c17f19061f0f07d3faecc5fceae0dcbb818",
+          "annotation": "> [!note] 圖內文字譯註｜反拍重音的四分音符格線\n> Bar／小節：小節；Beat／拍：拍。Snare：小鼓；Kick：大鼓。1/4 グリッド：四分音符格線。\n> <!-- sq-image-note: rhythm-05-7 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 16,
+          "asset": "_assets/rhythm/05/images/9e864c9adb-R1-omoteac.svg",
+          "asset_sha256": "29c41a27922e557913aa1705e76a86c11c310ecb2ed7c8fda60fa36c2941a450",
+          "annotation": "> [!note] 圖內文字譯註｜正拍上的重音\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-05-16 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 63,
+          "asset": "_assets/rhythm/05/images/743af0454b-R1-onbeat-offbeat-1_ja.svg",
+          "asset_sha256": "5e683eaf28d39d6b695267fe816f33bb208711a03d661c843c5d5be4ac66e15d",
+          "annotation": "> [!note] 圖內文字譯註｜四拍層次的 On 與 Off\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。On／Off：在主要拍點上／主要拍點之間。本圖以第 1、3 拍為 On，第 2、4 拍為 Off。\n> <!-- sq-image-note: rhythm-05-63 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 67,
+          "asset": "_assets/rhythm/05/images/3197461808-R1-onbeat-offbeat-2_ja.svg",
+          "asset_sha256": "7b8c4b34d9e76e021caccde76ca1e7d14ca6f5ce7bd2f72889ac1cb99f2b5ade",
+          "annotation": "> [!note] 圖內文字譯註｜一拍內的 On 與 Off\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。On／Off：在拍點上／拍點之間。每個四分音符拍再分成 On、Off 兩格。\n> <!-- sq-image-note: rhythm-05-67 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/rhythm/05/images/a29f55102a-R1-uraac.svg",
+          "asset_sha256": "c43130fc01d55bf4204bdf961aadd1155923cc2c69275b29606372d45791f1b6",
+          "annotation": "> [!note] 圖內文字譯註｜反拍上的重音\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-05-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 12,
+          "asset": "_assets/rhythm/05/images/463181d9c1-r1-beat-omoteura-count.svg",
+          "asset_sha256": "3a529e3edba175b27cfeb460aef06d1cc8070174cd4613910e6e7f9cc26b86f3",
+          "annotation": "> [!note] 圖內文字譯註｜正拍反拍與數拍\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。Count／カウント：數拍。依序數「1、&、2、&、3、&、4、&」，& 是兩個數字之間的反拍。\n> <!-- sq-image-note: rhythm-05-12 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/06-切分音.md",
+      "plan": "_translations/rhythm/06.json",
+      "previous_published_sha256": "298044946fadf285c0bb024e6d85df1127e03c45d9bca12e7941c12fc8b6c098",
+      "annotations": [
+        {
+          "source_block": 43,
+          "asset": "_assets/rhythm/06/images/6f91e3515d-R1-synco-42.svg",
+          "asset_sha256": "5e50d04808216954bbc3efa66c85610595f1dd76805dc547d885a7a778952302",
+          "annotation": "> [!note] 圖內文字譯註｜〈42〉的切分圖\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。演出標示：Coldplay〈42〉。\n> <!-- sq-image-note: rhythm-06-43 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 87,
+          "asset": "_assets/rhythm/06/images/1016208a3e-R1-synco-gunjo.svg",
+          "asset_sha256": "12944cc858d97df94313a1cd7b19df43727a617efb7a6fcc14cbcf34bb9b3e00",
+          "annotation": "> [!note] 圖內文字譯註｜〈群青〉的歌詞與切分\n> Bar／小節：小節；Beat／拍：拍。YOASOBI〈群青〉，作詞：Ayase。兩列接續的歌詞：依照自己的感受描繪，用自己選擇的顏色。接著只顯示「想睡的……」這個起句片段，後句未完整；原圖各字發音與節奏位置保留。\n> <!-- sq-image-note: rhythm-06-87 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 24,
+          "asset": "_assets/rhythm/06/images/d06f2a27ee-R1-synco-immigrant.svg",
+          "asset_sha256": "1f2f4805d41342e1528faa10a5129758161243b52d3334b4cfb45550e490e0a8",
+          "annotation": "> [!note] 圖內文字譯註｜〈Immigrant Song〉的切分圖\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。Led Zeppelin〈Immigrant Song〉：齊柏林飛船〈移民之歌〉。歌名為中文意譯。\n> <!-- sq-image-note: rhythm-06-24 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 59,
+          "asset": "_assets/rhythm/06/images/c9c0b8156f-R1-synco-memory.svg",
+          "asset_sha256": "bd28195d92b4cf9fa6ab7df93344748968cbb440e9b86e5273680ef7765cc553",
+          "annotation": "> [!note] 圖內文字譯註｜依記憶解讀節奏\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。人物：「循著累積的記憶，在腦中解讀節奏的結構！」\n> <!-- sq-image-note: rhythm-06-59 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/rhythm/06/images/70f361b4b4-r1-synco-16th-pacific.svg",
+          "asset_sha256": "346a15b8db0c85c93eb8491f29fedf120bfc9cdf0baea4183a78671efa8cdab0",
+          "annotation": "> [!note] 圖內文字譯註｜〈Pacific State〉的切分圖\n> Bar／小節：小節；Beat／拍：拍。Hat：踩鈸；Clap：拍手；Kick：大鼓。圖例中雙菱形：開放踩鈸。演出標示：808 State〈Pacific State〉。\n> <!-- sq-image-note: rhythm-06-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 113,
+          "asset": "_assets/rhythm/06/images/c3409b61c4-r1-synco-16th-supernova.svg",
+          "asset_sha256": "c40a66bf173b509db821d12d35c92d780c8dfcd05e11b19d9512c5f045471067",
+          "annotation": "> [!note] 圖內文字譯註｜〈Supernova〉的人聲切分\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。Vocal：人聲。可見歌詞是 Supernova 與 hyperstellar 的拆音片段，以及「停不下來」；未把裁切的片段補成完整歌詞。演出：aespa〈Supernova〉；作詞：Kenzie。保留英語拆音與逐格位置。\n> <!-- sq-image-note: rhythm-06-113 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 105,
+          "asset": "_assets/rhythm/06/images/487426b65f-r1-synco-16th-uptownfunk-build.svg",
+          "asset_sha256": "4669c2e654efa3d61083358209ee4d0e67cef7f725181f6319e1cde42921c34d",
+          "annotation": "> [!note] 圖內文字譯註｜〈Uptown Funk〉人聲的切分\n> Bar／小節：小節；Beat／拍：拍。Vocal：人聲。歌詞片段：都會放克就要獻給你；週六晚上，我們就在現場。演出標示：Mark Ronson〈Uptown Funk〉，Bruno Mars 客串演唱。保留英語歌詞拆音與逐格位置。\n> <!-- sq-image-note: rhythm-06-105 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 103,
+          "asset": "_assets/rhythm/06/images/5a45f5dc68-r1-synco-16th-uptownfunk.svg",
+          "asset_sha256": "c7f15ad07ec10ef30022a0605df7615de1efd83721421a0df6ce438e5acf1f6c",
+          "annotation": "> [!note] 圖內文字譯註｜〈Uptown Funk〉的聲部\n> Bar／小節：小節；Beat／拍：拍。Guitar：吉他；Clap：拍手；Voice：人聲。演出標示：Mark Ronson〈Uptown Funk〉，Bruno Mars 客串演唱。\n> <!-- sq-image-note: rhythm-06-103 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 94,
+          "asset": "_assets/rhythm/06/images/d5ba2105ae-r1-synco-music.svg",
+          "asset_sha256": "ad167b95d3f5d4a3bec67e244c9c7002668fe79fcae5dd24f5aefd4f2ef9f051",
+          "annotation": "> [!note] 圖內文字譯註｜〈Music〉的切分圖\n> Bar／小節：小節；Beat／拍：拍。Hat：踩鈸；Kick：大鼓；Synth：合成器。演出標示：魚韻（サカナクション）〈Music〉（ミュージック，音樂）。\n> <!-- sq-image-note: rhythm-06-94 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 146,
+          "asset": "_assets/rhythm/06/images/9f0afcb37e-r1-syncopation-robinson.svg",
+          "asset_sha256": "575c8f45e42fe15c56e0fbc0cd86e056313bd05f4c759afdd3c0b58e514c0f6b",
+          "annotation": "> [!note] 圖內文字譯註｜〈Robinson〉的吉他切分\n> 下方標示：Spitz〈Robinson〉（1995）；作曲：草野正宗；吉他：三輪徹也。箭頭所指的音符與鋼琴捲軸格線保留。\n> <!-- sq-image-note: rhythm-06-146 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/07-Clave 與 Tresillo：拉丁節奏與延伸.md",
+      "plan": "_translations/rhythm/07.json",
+      "previous_published_sha256": "9b4f20d5786066c075c7b47230e54fbb3c1167722fd91bb0476ba455370ff2fb",
+      "annotations": [
+        {
+          "source_block": 102,
+          "asset": "_assets/rhythm/07/images/65593060f4-R1-333322-structure.svg",
+          "asset_sha256": "c16c31e2e306c49a3baaec0f2408f39d3547a8536c7761c67ffdff9784e1de6e",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-102 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 100,
+          "asset": "_assets/rhythm/07/images/034b4bb135-R1-333322.svg",
+          "asset_sha256": "9dd846b86a6ee369842c20b9f56db1675d5f358047d15cc41b3c4238ff635fad",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-100 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 31,
+          "asset": "_assets/rhythm/07/images/b268c2441c-R1-clave-23-doubled.svg",
+          "asset_sha256": "69a9effd16b524a2be5f6c68b36579206a65f23d39ec2c3910bc01017c933dc8",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-31 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/rhythm/07/images/5687e31c37-R1-clave-23.svg",
+          "asset_sha256": "fa2cbfef73ba5d4f4abda1b2af0f182e415494e1ce45de8f8b84e906de8789fd",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/rhythm/07/images/7228b8553d-R1-clave-32-doubled.svg",
+          "asset_sha256": "479de73768c55610611d4738d23cb5588310db748de3b7ebdb96e12837bad0d6",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/rhythm/07/images/f0d260d91c-R1-clave-32.svg",
+          "asset_sha256": "f31d8d47c9a9c18675ea665514ccef0ef9836f7085fc042feea0bb197af839f6",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 65,
+          "asset": "_assets/rhythm/07/images/0ca48031f5-R1-clave-bossa23-doubled-snare.svg",
+          "asset_sha256": "e4394883ecbd3f5fd05c44cf6c0d3e0169aa59e16e879006169ef9c994afeeef",
+          "annotation": "> [!note] 圖內文字譯註｜倍速 Clave 與鼓組\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-07-65 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/rhythm/07/images/6caf6e393e-R1-clave-bossa23.svg",
+          "asset_sha256": "a2f3679733746f1e45053dadd92b6b492960498f36609f6274c92038e00fc57d",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 53,
+          "asset": "_assets/rhythm/07/images/1d4c6943bf-R1-clave-bossa32.svg",
+          "asset_sha256": "1344260e522147350b7ccccac374eae6101886a9cef63432a974dff207131c06",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-53 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/rhythm/07/images/d6735a192e-R1-clave-jersey.svg",
+          "asset_sha256": "c3bd0b67033470aa7b2e6716e7ce22f82c7e6a0359cb6a19b7b212a366a0e5d4",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 128,
+          "asset": "_assets/rhythm/07/images/7a3342586e-R1-clave-matome.svg",
+          "asset_sha256": "22e22268e9eb9bb9ced7f0de044e815b710ce4278018cd5d53a9e54108e40345",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 類型總表\n> Bar／小節：小節；Beat／拍：拍。上組：3–2；下組：2–3。Son Clave：頌樂 Clave；Bossa Clave：巴薩諾瓦 Clave；Tresillo：Tresillo 三擊節奏型；Jersey Club：澤西俱樂部節奏型。名稱保留原文方便與正文對照，發聲位置不變。\n> <!-- sq-image-note: rhythm-07-128 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 96,
+          "asset": "_assets/rhythm/07/images/fa92c317e9-R1-tresillo-332.svg",
+          "asset_sha256": "f47494085958b01e72e998e77da7aef90a1ebcbeacc244f70af51e861cf5fe08",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-96 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 81,
+          "asset": "_assets/rhythm/07/images/ef1e8f92a6-R1-tresillo-doubled.svg",
+          "asset_sha256": "824398ace5d3ee40f7ac1abafda8ee23e1fc73c3f55c4245a113b9f15e2232b2",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-81 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 72,
+          "asset": "_assets/rhythm/07/images/57fcca1259-R1-tresillo.svg",
+          "asset_sha256": "441f208b4cd91b92aa0c7aaf54dd1ab6f5e2efad237b477c9ff56a123bbe0733",
+          "annotation": "> [!note] 圖內文字譯註｜Clave 節奏圖的欄位\n> Bar／小節：小節；Beat／拍：拍。Claves：響棒。括線、數字及發聲位置保留原圖。\n> <!-- sq-image-note: rhythm-07-72 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "published": "05-節奏篇/01-節奏基礎/zh-TW/08-時間感：Half-time 與 Double-time.md",
+      "plan": "_translations/rhythm/08.json",
+      "previous_published_sha256": "40b06b97e4b29efb14ef9000a4056929ff34e8f02ce192d037174b5d52b02f78",
+      "annotations": []
+    },
+    {
+      "unit": 9,
+      "published": "05-節奏篇/02-節奏進階/zh-TW/09-Shuffle：彈跳節奏與 Swing.md",
+      "plan": "_translations/rhythm/09.json",
+      "previous_published_sha256": "e586d8e738ad463f491665b0a2bedd1781fa5225e5af55f7d945ecb2707099c2",
+      "annotations": [
+        {
+          "source_block": 40,
+          "asset": "_assets/rhythm/09/images/9c96aef113-R1-halfshuffle1.svg",
+          "asset_sha256": "f04a93b20d3c5dfab5bd223f17b5941535d06600280242aaef166a858d1c9c39",
+          "annotation": "> [!note] 圖內文字譯註｜Half-time Shuffle\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-09-40 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 42,
+          "asset": "_assets/rhythm/09/images/fa0996c342-R1-halfshuffle2.svg",
+          "asset_sha256": "78b5cf97e0c3aae3b2f97b78081f55147d0fc917d2d47143ff7a2fa5242a092e",
+          "annotation": "> [!note] 圖內文字譯註｜Half-time Shuffle 的小節\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-09-42 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 9,
+          "asset": "_assets/rhythm/09/images/2471986efc-R1-shuffle0.svg",
+          "asset_sha256": "c34c217d30d3ebbf1c9c7fbdfb7cde8be2fd7e1f072f6be1595c6cbd3d5a942c",
+          "annotation": "> [!note] 圖內文字譯註｜等分的節奏\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-09-9 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 11,
+          "asset": "_assets/rhythm/09/images/b269a9b0c0-R1-shuffle1.svg",
+          "asset_sha256": "904caf9d4d87985276adab9f5c3f8f2088856d14a177c02762d1e71097ce4bce",
+          "annotation": "> [!note] 圖內文字譯註｜Shuffle 節奏\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-09-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 71,
+          "asset": "_assets/rhythm/09/images/83a0b398dc-R1-swing-kitsui.svg",
+          "asset_sha256": "315f46c726c773c3126c40702c5180a99499ea85ba6d42eeaa920884e942ee36",
+          "annotation": "> [!note] 圖內文字譯註｜Ride 鈸的 Swing\n> Bar／小節：小節；Beat／拍：拍。Ride：疊音鈸（Ride 鈸）。\n> <!-- sq-image-note: rhythm-09-71 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 10,
+      "published": "05-節奏篇/02-節奏進階/zh-TW/10-二拍子與六八拍.md",
+      "plan": "_translations/rhythm/10.json",
+      "previous_published_sha256": "5f42a8d2fc0ea4bea05c864a404ae6d056041ca74c07db43590eeaecb1c81bce",
+      "annotations": [
+        {
+          "source_block": 24,
+          "asset": "_assets/rhythm/10/images/4b7be422a9-R1-8bunno6.svg",
+          "asset_sha256": "a135a89af62892ee676e0184f463a8c7e2a47541ded3bff4925d58282ac2a4aa",
+          "annotation": "> [!note] 圖內文字譯註｜六八拍的兩層框架\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。拍の枠 1：第一層拍框架（每小節兩拍）；拍の枠 2：第二層框架（每拍三等分）。強弱依序：強、弱、弱、中強、弱、弱；原圖「中」表示中強。\n> <!-- sq-image-note: rhythm-10-24 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/rhythm/10/images/6725cb4c6f-R1-8bunno6_1.svg",
+          "asset_sha256": "0f7d09c17d04503681bf3d1e2c3c5901eced05f231c32ebb825437e616d62c83",
+          "annotation": "> [!note] 圖內文字譯註｜六八拍的強弱\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。強弱：強、弱，對應每小節的兩個大拍。\n> <!-- sq-image-note: rhythm-10-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/rhythm/10/images/7da4938c2a-R1-8bunno6_2.svg",
+          "asset_sha256": "0932f90636b04c211079cbbc4bacbdc6dbf4b31ba2efa4a34346f628e894c6a3",
+          "annotation": "> [!note] 圖內文字譯註｜改以三拍分組\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。各小節強弱依序：強、弱、弱。\n> <!-- sq-image-note: rhythm-10-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/rhythm/10/images/a1a0ad067e-R1-kyoujaku.svg",
+          "asset_sha256": "321bd5c957294c7638271195693885303c254d6cd361ed9a3c902a1620d9e630",
+          "annotation": "> [!note] 圖內文字譯註｜強弱與正反拍的不同層次\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。表拍／表：正拍；裏拍／裏：反拍。強弱依序：強、弱、中強、弱；原圖「中」表示中強。\n> <!-- sq-image-note: rhythm-10-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 11,
+      "published": "05-節奏篇/02-節奏進階/zh-TW/11-拍號與記譜方式.md",
+      "plan": "_translations/rhythm/11.json",
+      "previous_published_sha256": "0b8ad7ec6308ddf8c18172dd0046817e4321be1c8a30becbb7024b13879aa1ea",
+      "annotations": [
+        {
+          "source_block": 11,
+          "asset": "_assets/rhythm/11/images/4b7be422a9-R1-8bunno6.svg",
+          "asset_sha256": "a135a89af62892ee676e0184f463a8c7e2a47541ded3bff4925d58282ac2a4aa",
+          "annotation": "> [!note] 圖內文字譯註｜六八拍的兩層框架\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。拍の枠 1：第一層拍框架（每小節兩拍）；拍の枠 2：第二層框架（每拍三等分）。強弱依序：強、弱、弱、中強、弱、弱；原圖「中」表示中強。\n> <!-- sq-image-note: rhythm-11-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 18,
+          "asset": "_assets/rhythm/11/images/a8118151c7-R2-2_22.svg",
+          "asset_sha256": "a6dca22cf694531228cd482a8300e5f32d00d34effa53cf6cb1a83cdf34554dd",
+          "annotation": "> [!note] 圖內文字譯註｜二二拍拍號的意義\n> 分子 2：兩個為一組。分母 2：以二分音符為基準。\n> <!-- sq-image-note: rhythm-11-18 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/rhythm/11/images/6a088582fa-R2-2_4tasu2.svg",
+          "asset_sha256": "c018cde312e4f9f5cb60335001d2f3899b70ac72c9a3a482304de272d27b9bba",
+          "annotation": "> [!note] 圖內文字譯註｜加法拍號\n> 以四拍子為基礎，再增加兩拍。\n> <!-- sq-image-note: rhythm-11-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 6,
+          "asset": "_assets/rhythm/11/images/df75001778-R2-2_bunsu_meanings.svg",
+          "asset_sha256": "cf878bcab90e234574bd50d19ad40c53898955795e3e30cf53e4d0f9abaa9bda",
+          "annotation": "> [!note] 圖內文字譯註｜四四拍與六八拍拍號的意義\n> 上：四個為一組，以四分音符為基準。下：六個為一組，以八分音符為基準。\n> <!-- sq-image-note: rhythm-11-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/rhythm/11/images/85f5c298e9-R2-2_compari2.svg",
+          "asset_sha256": "65d8bb809c7107979f8a13ede9baa652beca19e4e283522e6286f4e5a2b2f0b2",
+          "annotation": "> [!note] 圖內文字譯註｜四四拍與二二拍的數法\n> 上列四四拍：「一、二、三、四」。下列二二拍：把「一——、二——」拉長來數。保留原圖長音與音符的對應位置。\n> <!-- sq-image-note: rhythm-11-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 12,
+      "published": "05-節奏篇/02-節奏進階/zh-TW/12-複節奏：不同週期與細分的交織.md",
+      "plan": "_translations/rhythm/12.json",
+      "previous_published_sha256": "7638d63bf3db748b7f47f1ea60cfe38c29cd9cba4ba48659612fba6b8a95cfb1",
+      "annotations": [
+        {
+          "source_block": 59,
+          "asset": "_assets/rhythm/12/images/2471986efc-R1-shuffle0.svg",
+          "asset_sha256": "c34c217d30d3ebbf1c9c7fbdfb7cde8be2fd7e1f072f6be1595c6cbd3d5a942c",
+          "annotation": "> [!note] 圖內文字譯註｜等分的節奏\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-12-59 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/rhythm/12/images/b269a9b0c0-R1-shuffle1.svg",
+          "asset_sha256": "904caf9d4d87985276adab9f5c3f8f2088856d14a177c02762d1e71097ce4bce",
+          "annotation": "> [!note] 圖內文字譯註｜Shuffle 節奏\n> Bar／小節：小節；Beat／拍：拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。圖下比例 1:1 表示等長；2:1 表示長短為二比一；以原圖各自標示為準。\n> <!-- sq-image-note: rhythm-12-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 92,
+          "asset": "_assets/rhythm/12/images/eab1555dbc-R2-polyrhythm-43-86.svg",
+          "asset_sha256": "3e0b945fb5d1741593302b04719432887bb3a0343acdb5032175bde538e49262",
+          "annotation": "> [!note] 圖內文字譯註｜三四拍與六八拍的對照\n> 小節：小節；カウント：數拍。上列：三四拍；下列：六八拍。兩列使用不同的擬聲口訣，上列以兩格為一組，下列以三格為一組；擬聲詞沒有獨立詞義，原圖逐格發音與空格保留。ズ可念「茲」、ン／ッ為收音或空格、チャ為「恰」、タ為「噠」、カ為「咔」。\n> <!-- sq-image-note: rhythm-12-92 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/rhythm/12/images/15e7f5b0f5-R2-polyrhythm-43.svg",
+          "asset_sha256": "af1e7c7a7d4d586f8eb1883a4da00e4ce5cd1c4ab21b0a2cc1e889af4508aacd",
+          "annotation": "> [!note] 圖內文字譯註｜鼓與吉他的複節奏\n> Bar／小節：小節；Beat／拍：拍。ドラム：鼓；ギター：吉他。\n> <!-- sq-image-note: rhythm-12-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 74,
+          "asset": "_assets/rhythm/12/images/b338faf687-R2-polyrhythm-bolero.svg",
+          "asset_sha256": "e0bdee153ff9bc8307007a20fae8ed9564f337981487208eb77cd049236df6ea",
+          "annotation": "> [!note] 圖內文字譯註｜〈波麗露〉的兩個聲部\n> Bar／小節：小節；Beat／拍：拍。フルート：長笛；スネア：小鼓。長笛「タ——／タ・ラ」可念作「噠——／噠・啦」；小鼓「タッッ／タカタ」可念作「噠（空）（空）／噠・咔・噠」。這些是擬聲節奏口訣，沒有詞義；保留原圖逐格長度與發音位置。\n> <!-- sq-image-note: rhythm-12-74 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 42,
+          "asset": "_assets/rhythm/12/images/ad6d032dfc-R2-polyrhythm-thelahun.svg",
+          "asset_sha256": "824e3fa76efe2e217642f51b62bedd5bad893921af90293d6d898c70bfc77d3a",
+          "annotation": "> [!note] 圖內文字譯註｜兩把吉他的節奏分組\n> 小節：小節；ギター 1：吉他 1；ギター 2：吉他 2。每列的分割與末端箭頭保留原樣。\n> <!-- sq-image-note: rhythm-12-42 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 13,
+      "published": "05-節奏篇/02-節奏進階/zh-TW/13-不規則拍子的寫法.md",
+      "plan": "_translations/rhythm/13.json",
+      "previous_published_sha256": "d915f0717158be47b84267c38cbc3ff8f360f1669741e23490446bb9b68c94d0",
+      "annotations": [
+        {
+          "source_block": 56,
+          "asset": "_assets/rhythm/13/images/7f380e6684-R2-10cells.svg",
+          "asset_sha256": "1a1d73161dfaa97f1cc834c3598d7fb664f6811286caa17fb1b2c454d6ac695d",
+          "annotation": "> [!note] 圖內文字譯註｜五拍子的節奏格線\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-13-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 60,
+          "asset": "_assets/rhythm/13/images/3c204216b5-R2-10cells_3322.svg",
+          "asset_sha256": "653f893e377a14ab9de3641225deb5b6ba8c9c7b4ce3f8c51d76af044bfbaa2f",
+          "annotation": "> [!note] 圖內文字譯註｜五拍子的十格重音\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。アクセント：重音。下方分組為 3＋3＋2＋2。\n> <!-- sq-image-note: rhythm-13-60 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 58,
+          "asset": "_assets/rhythm/13/images/8dbaf963fa-R2-10cells_bad.svg",
+          "asset_sha256": "8f0d3c1cb1b66bcd8fb07e2036d33f2426dcbd7e0916cb4a092026793caf7cc8",
+          "annotation": "> [!note] 圖內文字譯註｜五拍子的節奏格線\n> Bar／小節：小節；Beat／拍：拍。表拍／表：正拍；裏拍／裏：反拍。Hihat／Hat：踩鈸；Snare：小鼓；Kick：大鼓。\n> <!-- sq-image-note: rhythm-13-58 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 89,
+          "asset": "_assets/rhythm/13/images/492205121b-R2_auftakt_sample.svg",
+          "asset_sha256": "840b0a12b3e3700986c0f69a462024f8cc65989e57d079148ae8561b3cb21777",
+          "annotation": "> [!note] 圖內文字譯註｜弱起的範例\n> auftakt：弱起。各組英文依序為「讓我看看……」「它是免費的嗎……」「我喜愛……」。原圖最後一組尾字只顯示 gree…，句意未完整，未補成完整歌詞。框出的弱起音、字音位置與原圖符號保留。\n> <!-- sq-image-note: rhythm-13-89 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/rhythm/01/images/032f9cce09-r1-drumkit.png",
+      "sha256": "c6ce9688cf6042f8282b9b5fc8ec7002a176eecd2dc36aa0c6685b41586a7b2a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/01/images/1403d22eab-r1-axis_pitch_rhythm.svg",
+      "sha256": "71bd21c0ed66a3e88ba0b6f16e4c836e15dfc6c5ba2190a9e8a0f8e889b2ee6d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/01/images/5e8cfbacb2-r1-drum-essentials.svg",
+      "sha256": "d18ae37614b64af96f9725e8f525c8ebb18d4ed3538e83939fad0ade3c48c5bc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/1c6944fb80-R1-beat-grid-omoteura.svg",
+      "sha256": "36e3b0a6668338c40b7619c3ecd1f9e51718dca2912d1fc3dcbc928ec7c5b069",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/463181d9c1-r1-beat-omoteura-count.svg",
+      "sha256": "3a529e3edba175b27cfeb460aef06d1cc8070174cd4613910e6e7f9cc26b86f3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/529d776cea-4byoshi.gif",
+      "sha256": "89c9f43cf3c9ba4d31785dbb55a905915ad56d45a570acd1291a640e29877994",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/710ee9386f-r1-beat-notes.svg",
+      "sha256": "057276822ca8a581963c75dda6abec95bdc1f17d3a80aaf774e1e23999758a3e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/73082cc44b-r1-beats-grid-4th.png",
+      "sha256": "fe5e578963815cc2b2ec2937c898e3547cbf031579c74c95bf4e17781f1cbc5b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/83e2ff9dc1-3byoshi.gif",
+      "sha256": "9b7577050f704d3be5a438610d2e410caed156652deccd709b29d811576024c2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/8d757592d8-r1-beats-ruler.png",
+      "sha256": "3ad5ec17bb35b5b9a9ee488c1d158f7611bfcae94379a0ba7b111485870c7e67",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/a32ebde2e2-R1-metre-cycle.svg",
+      "sha256": "3636ae8ea5a7241c134c776d3284abb265f2f926c1bf9dbfd85d4bcbf0285300",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/02/images/dbab1ea4d2-R1-bars_jp.svg",
+      "sha256": "a7787c885e9a464ddf117a33f7f7e4bca40db5093877de171660ca2c3f1e9465",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/06674aef33-R1-3ren-atonuki-rap.svg",
+      "sha256": "8bbe1c2d857712815ddc3ba8752085caeb62b378085b4a5bd2f38906a6a4053d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/0d3841f317-R1-16beat.svg",
+      "sha256": "b4a88e1af6645695b87554b3a3fc68bf7db47e3cc35e9d590a460d90320b7960",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/14883598a6-R1-bar_and_beat.svg",
+      "sha256": "d5d89008033a7b5fc08d741469c0be648ef010339807a1978ebc7359c8d4e1d5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/73635f96ab-R1-3ren-nakanuki.svg",
+      "sha256": "31369d9f8c91138398ad03d94bbf943b7654029b22a9fb07d148d7a3f1a039be",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/a32c4b48e6-R1-subdivision-triplet-fill.svg",
+      "sha256": "28878c280165cd30cafb70418009d65ad8266da9909fa65c7f29bf3c8d98dbc1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/03/images/b0ef883dcf-R1-beat-grid-4th.svg",
+      "sha256": "3c27feca119dc61e24fe68c6293458662abc74eaca151bac63142826012f53e2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/1b4aa6957a-R1-Stress-Strong.svg",
+      "sha256": "9131eeb03fd053d184142b9c6df290f1473f3de1768cb6c02e203e40ceef4176",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/4daed759e7-R1-stresses-triple-meter.svg",
+      "sha256": "416eea5350a1e229ad5a2b1b6205f48a2426dca93308ce7df207ef75ea2c924d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/529d776cea-4byoshi.gif",
+      "sha256": "89c9f43cf3c9ba4d31785dbb55a905915ad56d45a570acd1291a640e29877994",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/a32ebde2e2-R1-metre-cycle.svg",
+      "sha256": "3636ae8ea5a7241c134c776d3284abb265f2f926c1bf9dbfd85d4bcbf0285300",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/cf30bfb250-R1-Stress-Medium-Weak.svg",
+      "sha256": "275772895d61ffbe914a54b8bc3e6bd0636eb174883ce10de7f0a83f56dc9e84",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/04/images/dec5f25a03-R1-strong-beat-pops.svg",
+      "sha256": "ad4d6769f502c5fb9cf952069cd5f87bd0f87651ed444f73d968b946d2148fa3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/055b13ba2a-jazzmanL.png",
+      "sha256": "3879bae73a4744189b26db1b0ae950f8aec337ccfc68b125d7ccb5b72fd046d2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/2eec1cb60d-claman.png",
+      "sha256": "bfbcd8459a23386678eedb1f1145af9048308f5f96509ff6562dd468866ac073",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/3197461808-R1-onbeat-offbeat-2_ja.svg",
+      "sha256": "7b8c4b34d9e76e021caccde76ca1e7d14ca6f5ce7bd2f72889ac1cb99f2b5ade",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/463181d9c1-r1-beat-omoteura-count.svg",
+      "sha256": "3a529e3edba175b27cfeb460aef06d1cc8070174cd4613910e6e7f9cc26b86f3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/561d9afd5f-R1-backbeat-grid-4th.svg",
+      "sha256": "138e8ae150126eb77484e064a79b0c17f19061f0f07d3faecc5fceae0dcbb818",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/743af0454b-R1-onbeat-offbeat-1_ja.svg",
+      "sha256": "5e683eaf28d39d6b695267fe816f33bb208711a03d661c843c5d5be4ac66e15d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/7eebfa717c-r1-beat-off-beat-MIDI.png",
+      "sha256": "9648a3556a264e3e21fda2d51ed02a15d3f1f1616c742b90eb0def78f17db1ba",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/9e864c9adb-R1-omoteac.svg",
+      "sha256": "29c41a27922e557913aa1705e76a86c11c310ecb2ed7c8fda60fa36c2941a450",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/05/images/a29f55102a-R1-uraac.svg",
+      "sha256": "c43130fc01d55bf4204bdf961aadd1155923cc2c69275b29606372d45791f1b6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/1016208a3e-R1-synco-gunjo.svg",
+      "sha256": "12944cc858d97df94313a1cd7b19df43727a617efb7a6fcc14cbcf34bb9b3e00",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/487426b65f-r1-synco-16th-uptownfunk-build.svg",
+      "sha256": "4669c2e654efa3d61083358209ee4d0e67cef7f725181f6319e1cde42921c34d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/5a45f5dc68-r1-synco-16th-uptownfunk.svg",
+      "sha256": "c7f15ad07ec10ef30022a0605df7615de1efd83721421a0df6ce438e5acf1f6c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/6f91e3515d-R1-synco-42.svg",
+      "sha256": "5e50d04808216954bbc3efa66c85610595f1dd76805dc547d885a7a778952302",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/70f361b4b4-r1-synco-16th-pacific.svg",
+      "sha256": "346a15b8db0c85c93eb8491f29fedf120bfc9cdf0baea4183a78671efa8cdab0",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/9f0afcb37e-r1-syncopation-robinson.svg",
+      "sha256": "575c8f45e42fe15c56e0fbc0cd86e056313bd05f4c759afdd3c0b58e514c0f6b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/c3409b61c4-r1-synco-16th-supernova.svg",
+      "sha256": "c40a66bf173b509db821d12d35c92d780c8dfcd05e11b19d9512c5f045471067",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/c9c0b8156f-R1-synco-memory.svg",
+      "sha256": "bd28195d92b4cf9fa6ab7df93344748968cbb440e9b86e5273680ef7765cc553",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/d06f2a27ee-R1-synco-immigrant.svg",
+      "sha256": "1f2f4805d41342e1528faa10a5129758161243b52d3334b4cfb45550e490e0a8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/06/images/d5ba2105ae-r1-synco-music.svg",
+      "sha256": "ad167b95d3f5d4a3bec67e244c9c7002668fe79fcae5dd24f5aefd4f2ef9f051",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/034b4bb135-R1-333322.svg",
+      "sha256": "9dd846b86a6ee369842c20b9f56db1675d5f358047d15cc41b3c4238ff635fad",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/0ca48031f5-R1-clave-bossa23-doubled-snare.svg",
+      "sha256": "e4394883ecbd3f5fd05c44cf6c0d3e0169aa59e16e879006169ef9c994afeeef",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/1d4c6943bf-R1-clave-bossa32.svg",
+      "sha256": "1344260e522147350b7ccccac374eae6101886a9cef63432a974dff207131c06",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/5687e31c37-R1-clave-23.svg",
+      "sha256": "fa2cbfef73ba5d4f4abda1b2af0f182e415494e1ce45de8f8b84e906de8789fd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/57fcca1259-R1-tresillo.svg",
+      "sha256": "441f208b4cd91b92aa0c7aaf54dd1ab6f5e2efad237b477c9ff56a123bbe0733",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/65593060f4-R1-333322-structure.svg",
+      "sha256": "c16c31e2e306c49a3baaec0f2408f39d3547a8536c7761c67ffdff9784e1de6e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/6caf6e393e-R1-clave-bossa23.svg",
+      "sha256": "a2f3679733746f1e45053dadd92b6b492960498f36609f6274c92038e00fc57d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/7228b8553d-R1-clave-32-doubled.svg",
+      "sha256": "479de73768c55610611d4738d23cb5588310db748de3b7ebdb96e12837bad0d6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/7a3342586e-R1-clave-matome.svg",
+      "sha256": "22e22268e9eb9bb9ced7f0de044e815b710ce4278018cd5d53a9e54108e40345",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/b268c2441c-R1-clave-23-doubled.svg",
+      "sha256": "69a9effd16b524a2be5f6c68b36579206a65f23d39ec2c3910bc01017c933dc8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/d6735a192e-R1-clave-jersey.svg",
+      "sha256": "c3bd0b67033470aa7b2e6716e7ce22f82c7e6a0359cb6a19b7b212a366a0e5d4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/ef1e8f92a6-R1-tresillo-doubled.svg",
+      "sha256": "824398ace5d3ee40f7ac1abafda8ee23e1fc73c3f55c4245a113b9f15e2232b2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/f0d260d91c-R1-clave-32.svg",
+      "sha256": "f31d8d47c9a9c18675ea665514ccef0ef9836f7085fc042feea0bb197af839f6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/07/images/fa92c317e9-R1-tresillo-332.svg",
+      "sha256": "f47494085958b01e72e998e77da7aef90a1ebcbeacc244f70af51e861cf5fe08",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/08/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/08/images/055b13ba2a-jazzmanL.png",
+      "sha256": "3879bae73a4744189b26db1b0ae950f8aec337ccfc68b125d7ccb5b72fd046d2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/08/images/16cf86da71-sonny.png",
+      "sha256": "30a9f5c6a98265a14c8115ab7919683cb85042b0c49ea7a73596151bdc324e57",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/08/images/1f24f946a8-tekuno.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/08/images/649a0c171a-sonnyL.png",
+      "sha256": "55e1c0ad1c632a2b2a55e01245af6fc2bcb3d454bc024af129f16e53d17105de",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/09/images/2471986efc-R1-shuffle0.svg",
+      "sha256": "c34c217d30d3ebbf1c9c7fbdfb7cde8be2fd7e1f072f6be1595c6cbd3d5a942c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/09/images/83a0b398dc-R1-swing-kitsui.svg",
+      "sha256": "315f46c726c773c3126c40702c5180a99499ea85ba6d42eeaa920884e942ee36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/09/images/9c96aef113-R1-halfshuffle1.svg",
+      "sha256": "f04a93b20d3c5dfab5bd223f17b5941535d06600280242aaef166a858d1c9c39",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/09/images/b269a9b0c0-R1-shuffle1.svg",
+      "sha256": "904caf9d4d87985276adab9f5c3f8f2088856d14a177c02762d1e71097ce4bce",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/09/images/fa0996c342-R1-halfshuffle2.svg",
+      "sha256": "78b5cf97e0c3aae3b2f97b78081f55147d0fc917d2d47143ff7a2fa5242a092e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/10/images/4b7be422a9-R1-8bunno6.svg",
+      "sha256": "a135a89af62892ee676e0184f463a8c7e2a47541ded3bff4925d58282ac2a4aa",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/10/images/6725cb4c6f-R1-8bunno6_1.svg",
+      "sha256": "0f7d09c17d04503681bf3d1e2c3c5901eced05f231c32ebb825437e616d62c83",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/10/images/7da4938c2a-R1-8bunno6_2.svg",
+      "sha256": "0932f90636b04c211079cbbc4bacbdc6dbf4b31ba2efa4a34346f628e894c6a3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/10/images/a1a0ad067e-R1-kyoujaku.svg",
+      "sha256": "321bd5c957294c7638271195693885303c254d6cd361ed9a3c902a1620d9e630",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/07f819b570-4-4_kigou2.svg",
+      "sha256": "2627a34a675f01febed2105dd27b8c982a0134181bdbda18e2b17ed7f9546e0b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/0ac35a3242-4-4_kigou.svg",
+      "sha256": "7bb5ca2d558e5d3899cdd2efab7db448cc2e67c39f86e07c1a18027964c85647",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/4b7be422a9-R1-8bunno6.svg",
+      "sha256": "a135a89af62892ee676e0184f463a8c7e2a47541ded3bff4925d58282ac2a4aa",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/6a088582fa-R2-2_4tasu2.svg",
+      "sha256": "c018cde312e4f9f5cb60335001d2f3899b70ac72c9a3a482304de272d27b9bba",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/8147e2109b-R2-2_bunsu.svg",
+      "sha256": "156e139167f019e155a67a721877d27a5b9b0330e9c836f85f12fde019644e73",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/85f5c298e9-R2-2_compari2.svg",
+      "sha256": "65d8bb809c7107979f8a13ede9baa652beca19e4e283522e6286f4e5a2b2f0b2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/a8118151c7-R2-2_22.svg",
+      "sha256": "a6dca22cf694531228cd482a8300e5f32d00d34effa53cf6cb1a83cdf34554dd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/db4a5342a4-R2-2_compari.svg",
+      "sha256": "6dae635dd04e7646c26ab12f2865a79a465040352aaca34a0be0d686eb4208d0",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/11/images/df75001778-R2-2_bunsu_meanings.svg",
+      "sha256": "cf878bcab90e234574bd50d19ad40c53898955795e3e30cf53e4d0f9abaa9bda",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/15e7f5b0f5-R2-polyrhythm-43.svg",
+      "sha256": "af1e7c7a7d4d586f8eb1883a4da00e4ce5cd1c4ab21b0a2cc1e889af4508aacd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/2471986efc-R1-shuffle0.svg",
+      "sha256": "c34c217d30d3ebbf1c9c7fbdfb7cde8be2fd7e1f072f6be1595c6cbd3d5a942c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/2fc83ca4c6-R2_poly_gt.svg",
+      "sha256": "3856b6912d9af871ed7de2933b4dddc3b3f17fef9aec4e530e1ccc84640cece8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/3d4e470544-R2_poly_gt0.svg",
+      "sha256": "6639c70a517779ddff4eaa266073568ffea8a64e384368928155e5a6399c6683",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/529d776cea-4byoshi.gif",
+      "sha256": "89c9f43cf3c9ba4d31785dbb55a905915ad56d45a570acd1291a640e29877994",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/ad6d032dfc-R2-polyrhythm-thelahun.svg",
+      "sha256": "824e3fa76efe2e217642f51b62bedd5bad893921af90293d6d898c70bfc77d3a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/b269a9b0c0-R1-shuffle1.svg",
+      "sha256": "904caf9d4d87985276adab9f5c3f8f2088856d14a177c02762d1e71097ce4bce",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/b338faf687-R2-polyrhythm-bolero.svg",
+      "sha256": "e0bdee153ff9bc8307007a20fae8ed9564f337981487208eb77cd049236df6ea",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/12/images/eab1555dbc-R2-polyrhythm-43-86.svg",
+      "sha256": "3e0b945fb5d1741593302b04719432887bb3a0343acdb5032175bde538e49262",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/13/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/13/images/3c204216b5-R2-10cells_3322.svg",
+      "sha256": "653f893e377a14ab9de3641225deb5b6ba8c9c7b4ce3f8c51d76af044bfbaa2f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/13/images/492205121b-R2_auftakt_sample.svg",
+      "sha256": "840b0a12b3e3700986c0f69a462024f8cc65989e57d079148ae8561b3cb21777",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/13/images/7f380e6684-R2-10cells.svg",
+      "sha256": "1a1d73161dfaa97f1cc834c3598d7fb664f6811286caa17fb1b2c454d6ac695d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/rhythm/13/images/8dbaf963fa-R2-10cells_bad.svg",
+      "sha256": "8f0d3c1cb1b66bcd8fb07e2036d33f2426dcbd7e0916cb4a092026793caf7cc8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "prior_prose_recovered_exactly": true,
+    "unrelated_published_units_unchanged": true,
+    "duplicate_annotations": 0
+  },
+  "limits": [
+    "助理目視核對，非獨立人工審校。",
+    "未在 Obsidian 實際逐頁檢視。"
+  ]
+}

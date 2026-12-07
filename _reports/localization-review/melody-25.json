@@ -1,0 +1,991 @@
+{
+  "section": "melody",
+  "unit": 25,
+  "review_notes": [
+    "完整比對半音趨近定義、各移動形式、雙重趨近、偶成和弦與等音異名及註腳；補回怪物等歌詞位置與摘要的和弦音條件。",
+    "2026-12-01：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/25-body.md": "428b2731826db6b97589830b66ce3831557e116ddc93dbf7c8a8aa35c8f4803f",
+    "_sources/melody/25-translation-template.md": "fc456f263509e060843ad1f839e0d6ef67eebce925abc9f6e9de34231b67d307",
+    "_sources/melody/25-zh-draft.md": "f90827a41c938c39861c82e20bad1207c6b25e1df774561465c44249448a973a",
+    "03-旋律篇/03-音階探索/zh-TW/25-半音化手法.md": "cedf5343a06211417c079928613123f101d81a5b311480f394210ac569538914"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.699970+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/25-body.md",
+      "sha256": "428b2731826db6b97589830b66ce3831557e116ddc93dbf7c8a8aa35c8f4803f"
+    },
+    "template": {
+      "path": "_sources/melody/25-translation-template.md",
+      "sha256": "fc456f263509e060843ad1f839e0d6ef67eebce925abc9f6e9de34231b67d307"
+    },
+    "draft": {
+      "path": "_sources/melody/25-zh-draft.md",
+      "sha256": "f90827a41c938c39861c82e20bad1207c6b25e1df774561465c44249448a973a"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/25-半音化手法.md",
+      "sha256": "cedf5343a06211417c079928613123f101d81a5b311480f394210ac569538914"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*メロディメイクの技法を知る*」回です。メジャースケールから外れた音をメロディに導入する技法のひとつです。ロックやダンス音楽のようなストレートなジャンルでは、この技法はあまり用いられませんが、クラシックやジャズ風の高級感を演出したい際にはぴったりです。",
+      "translation": "這一回要*認識旋律創作的技法*。我們將學習如何把大音階以外的音引入旋律。直接俐落的搖滾、舞曲較少大量使用這種寫法；想營造古典或爵士般的精緻感時，卻很合適。",
+      "source_sha256": "e7ecfdc6902943b68c90f28f58b2bb1e31a482ae5ede948b6781f21ee911d3de",
+      "translation_sha256": "f89f4fbcd50fe3bf5dbb63e6ef12f0ae4b1f6aa20a1f70d89c8b10a1ba74572e"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”70,100,100,50,20,40,40″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 70、爵士 100、古典 100、影視配樂 50、電子 20、流行 40、搖滾 40。",
+      "source_sha256": "29351ed5b7ae7679cbf4be4d0e27d0e52b43e2bd46147ae4ce31947941916166",
+      "translation_sha256": "e2d3946625483fef9e2312ef4505715317f7810fdfdea0d2bab76be89c58c2b4"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "II章で「アプローチ・ノート」という言葉を紹介しました。さほど長く伸ばさずに、隣接するコードトーンへと解決させる音のことです。",
+      "translation": "第二章介紹過「趨近音」：不延長太久，隨即解決到相鄰和弦音的音。",
+      "source_sha256": "ab2f244aa1efb44927cf7aea2065b7ca62a37e56a3aca8cc5373e2c1887278f5",
+      "translation_sha256": "c58f2fef0f90e17284bd0f45909cc7441e897da5fc862955e16db1d0d2a3b3c2"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "「すぐ隣へ、すぐ解決」ということで、濁りを抑えめにしたい時によいラインの構築手法でした。",
+      "translation": "緊接著移到隔壁、迅速解決，是希望降低摩擦時很實用的線條寫法。",
+      "source_sha256": "75718dab829c09878a4d73eb66a5a2fb614c3982734f46c31740286eb053ea39",
+      "translation_sha256": "4ae0e65eacb2db19d2feef90542862a3154c0e8e3917324edf9bf72c50a13a86"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "ところで、「半音進行による解決」がポピュラー音楽のメロディ作りにおいて要になってくることは、I章から繰り返し述べてきたことです。",
+      "translation": "另一方面，從第一章開始，我們就反覆提到，半音解決是流行旋律創作的重要關鍵。",
+      "source_sha256": "04a9f0637eca4ba0b84ce387604a6a183cbad8398aeb58a5bd344b4aba019724",
+      "translation_sha256": "c1c83ebc372afed047f00714139258a0698ecfea1389bd0ec1d3727755065820"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7,
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜半音移動的解決\n> 「半音移動による解決」＝透過半音移動解決。圖中橘色箭頭為 Fa→Mi、Si→Do。\n> <!-- sq-image-note: melody-25-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "d8971772748753f057adfe6c56999b7889e32ed452c8d837f196c94b0d5d4e5a"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "他の音からすると、*ドとミが羨ましい*ですよね。自分に向かって半音で解決してくれる“忠実な手下”がいるということですので。他の音においては、半音隣にいるのは、臨時記号を伴うスケール外の音です。",
+      "translation": "其他音應該很羨慕 Do 與 Mi，因為它們各有一個會以半音解決過來的忠實夥伴。至於其他音，半音旁邊往往已經是需要臨時記號的音階外音。",
+      "source_sha256": "2e004750daf7ed1fde3df2a179321ae65f3eb9fe29326cbe3522bcbcbfaba672",
+      "translation_sha256": "b188462c70b7400e00be8d2a2384555a9699e3332b6e563352a862365c7ed6a2"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "そこで、*臨時記号がついてもいいから半音の関係を作ろう*というのが今回やってみることです。",
+      "translation": "這次就來試試：*即使得用臨時記號，也要建立半音關係*。",
+      "source_sha256": "8b9503bb339c7b25099811f78368e38c1068ac6ec0597dc1f6e00f1c92b0521e",
+      "translation_sha256": "0af32a064ac5db4af7898bbe62912809ab2aec1b413be3252210e65da6ba8512"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "## 1. クロマティック・アプローチ",
+      "translation": "## 1. 半音趨近",
+      "source_sha256": "43e6ee576bb22b56662db60325b1413214fbcb4fc238873e1260c57db1bb6a4b",
+      "translation_sha256": "b6fae0eea27b6ec7fabee23492f80cdfe4d58d7bcd9709ead5eaacd3bcfd585f"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "まずはアプローチ・ノートを多用したフレーズをちょっと作ってみますね。",
+      "translation": "先寫一段大量使用趨近音的樂句。",
+      "source_sha256": "818d13cdfe1b13edb53128d2ea1b67680ab3837df05c0d8323b887dd4cf6ab8f",
+      "translation_sha256": "32b1811be392fcdffe0d494efe388aa44fa28bed6ff2253c9f4d26e59884cbb2"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "source_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f",
+      "translation_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "こちらはまだメジャースケールに沿ったままのメロディ。ドシド → レドレ → ミレミ …と進んでいくのですが、半音差になっているのは「ドシド」と「ファミファ」だけ。そこで臨時記号を使って、半音差を人工的に作り出します。",
+      "translation": "目前仍完全在大音階裡，沿著 Do、Si、Do → Re、Do、Re → Mi、Re、Mi 等組合前進。只有 Do、Si、Do 與 Fa、Mi、Fa 含有半音。因此，接著用臨時記號，人為製造更多半音。",
+      "source_sha256": "cd956ff61db851c23f95b5e0c939d730cd9ce35ba52bda92e0f5e6a766abe29e",
+      "translation_sha256": "52247812f181a905a7c31950c821d8cea9282eff518c691c78ecd49b75ee2960"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "SQPROTECTED004TOKEN\nSQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED004TOKEN\nSQPROTECTED005TOKEN",
+      "source_sha256": "f70472f728f7be6ddf4dfe28e68bd127eeaa7541ba941a6bf23b211aa3101f4f",
+      "translation_sha256": "f70472f728f7be6ddf4dfe28e68bd127eeaa7541ba941a6bf23b211aa3101f4f"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "こうです! 段差が半音になったことでラインが滑らかになりました。臨時記号のついた音は、その時のコードからは外れた音になっているわけですが、流れの中ではごく自然に聞こえます。",
+      "translation": "間距變成半音，線條就更平順。帶臨時記號的音雖然不屬於當下和弦，在整體流動中卻聽來自然。",
+      "source_sha256": "5a78699dd1f4f38662e39998f0c462b89fbb3a44a5aa2ecae1cfad5a0231639e",
+      "translation_sha256": "4a3e0831057736fd87cf30207f61e5b1cf51d9670936391de691966ed93191b4"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "#### 傾性論で考える",
+      "translation": "#### 從傾向性理解",
+      "source_sha256": "aac05c01d94afa1a3a793fb55ad7bc046e22c8e3134f0ec02baa766ce1fe8225",
+      "translation_sha256": "f588044027e363d3396684678653009861a42feecd6fe61215920d19a1e3eb34"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "「傾性」の話と結びつけると、この場面で起こっている出来事はさらによく理解できます。",
+      "translation": "結合傾向性，就更容易理解發生了什麼。",
+      "source_sha256": "117727c66b0a77b4f76b56d18d0d584832d8685679b441fa74ecb55d0c76f6c0",
+      "translation_sha256": "f2dc65764ccf621d427a2913ee9d72913d7bc40066db65f95f088cc2469e2749"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "例えば「ミレミ」の例でいうと、普段のレは上下ともに全音差であって、どちらにも等しく解決できます。これをレ<sup class=\"symbol-accidental\">♯</sup>に変えることで下方とは距離が空き、上方とは距離が縮まることになるため、ミの方へと引きつけやすくなる。そんな形で理解ができますね。レ♯→ミは、レとミのふたりがシ→ド“ごっこ”をしているような動きといえます[^sq-1]。",
+      "translation": "以 Mi、Re、Mi 為例，平常的 Re 上下都是全音，都能解決。改成 Re♯ 後，和下方的距離拉大、和上方縮小，因此更容易被 Mi 吸引。可以說，Re♯→Mi 就像 Re 與 Mi 暫時扮演 Si→Do 的角色[^sq-1]。",
+      "source_sha256": "0917c0583259b161f097650047372e571dd2e08d6e19f3519966159d3bf16532",
+      "translation_sha256": "c91faf12eb6b4de00b1018dd7d26489a3b565cfbd70fb86ddd2ddc14406df81f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "逆に言うと、そうまでして流れを作ってあげているのだから、それを裏切って別のところに進む行為は、成立しないリスクが大いにあります。半音できれいに解決してあげるのが基本です。",
+      "translation": "反過來，既然已特意建立這麼明確的方向，卻不解決、轉往別處，就比較可能難以成立。基本上，應順著半音解決。",
+      "source_sha256": "108e8ea3576aba75ce8e9fb816fef9aa3bb0f9cdd85b77c396471a5e9dcff3a1",
+      "translation_sha256": "31cb436871b16c659499da0d8c0f33ec4dabe7169cb03577920a304848892066"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "このように「半音隣のコードトーンへと解決させる」前提で「その時の音階からは一時的に外れている(≒臨時記号を伴う)」音を持ち込む行為を、ジャズ系理論では**クロマティック・アプローチ<sub class=\"eng\">Chromatic Approach</sub>**といい、その当該の音をクロマティック・アプローチ・ノートといいます。",
+      "translation": "在預定「解決到半音相鄰的和弦音」的前提下，暫時引入音階外音的做法，在爵士理論中稱為**半音趨近（Chromatic Approach）**；那個外來音則稱為半音趨近音。",
+      "source_sha256": "7c1141563c12946a55250fc8702372ccf0d17589c61e1bde06662060d16a50be",
+      "translation_sha256": "d264ae3df976b70930f4a7aa5ac26ef4d7eae1708c70e8951d66cdadc3329102"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "### クロマティック・アプローチのパターン",
+      "translation": "### 半音趨近的幾種形式",
+      "source_sha256": "359ac7fa81324271567e797ad78a308ca73115a503ed9f8abd3b79c3a5b0bcd7",
+      "translation_sha256": "303ded0cd32fd62bf0924e56943250d3bf9f8cd89b1570e52fb506746233ca8a"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "上例は「ミ-レ<sup class=\"symbol-accidental\">♯</sup>-ミ」のように2度の半音進行で挟み込むパターンでしたが、他の形も当然考えられます。",
+      "translation": "上例是 Mi、Re♯、Mi 這種以半音往返的形式，當然還有其他組合。",
+      "source_sha256": "422dfa74930f5b500355adae3041a7faef983f5ef687c09bcb7cf81e9960a395",
+      "translation_sha256": "e8aefbcb63ee678bcb8ee9d241a6a688f33e3d9f51ec76de5365fd516e097dd0"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "主なところではこれくらいでしょうか。④⑤のように、ジャンプしてクロマティック・アプローチ・ノートに至ることも可能です。",
+      "translation": "主要形式如圖。也可以像④、⑤，先跳進到半音趨近音，再解決。",
+      "source_sha256": "3dae4cfb516282f64d50e9acb710806f3b0cd045236ac5d2ed0b8ea793159f14",
+      "translation_sha256": "1ea2f9a430dbb4a549a4350df10fc80c5a481374e39afea925b1e4610276c0fe"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "#### 下方へ向かうアプローチ",
+      "translation": "#### 向下的趨近",
+      "source_sha256": "1d0e0a0047074d6149f92840b4414e559bde749cfeeb494f04f92039aeffeaf9",
+      "translation_sha256": "238e2acda1912979c1a9624f79b182ba9ed1378090adc10f9edc59ecaa2d3fa0"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "上ではみな上行するタイプのクロマティック・アプローチを紹介しましたが、逆に*半音下*へと進むタイプもこの語の指すところに含まれます。",
+      "translation": "除了前面介紹的上行，也包括*往下半音*的形式。",
+      "source_sha256": "8bdb7f0463636929e91945b8c62293fc5aff8ec386732d9d42de4e509a979723",
+      "translation_sha256": "d19f5886b2154c91ce4de44cb8b24ebae2760445dd69a0caa797b7905a695d10"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "ただ音のクセが強く、ポピュラー音楽では上行と比べるとあまり用いられない印象があります。",
+      "translation": "不過，聲響個性較強；作者的印象是，流行音樂中比上行形式少見。",
+      "source_sha256": "500eddbbcb006b840d819bbff7c0d2cd8f43ec4de80d5fbaeeea1d71d27581fa",
+      "translation_sha256": "5781e1ab4d4daef073a67a9768552e58a1b171bc4d1eadb056aacb7f33b8f619"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### ダブルで挟み込むアプローチ",
+      "translation": "#### 從兩側包圍目標",
+      "source_sha256": "1102fe7521b0b928c9f8e2fc86c66bb7ee27165619799aaff79894fd0c3fca3a",
+      "translation_sha256": "adb94541f2972bc9845c4bce4beafbd5fe6d4dc8bfe3fe250f455df7743dad0e"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "ほか、上下両側からターゲットとなる音を挟み込むようにしてアプローチする形もあります。",
+      "translation": "也可以從目標音的上下兩側，先後包圍再抵達。",
+      "source_sha256": "07882fa19704b56c0ba0bc690d24fcc4c5f1a4b9b4667a942edfaadd835b2a0d",
+      "translation_sha256": "e2a16df29e3dc35700220e6807d94e137741043986d4f7b8eadc85160e55d5bc"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "理論書によってはこうした各モーションに名前をつけて分類をしたりしますが、ここでは割愛します。",
+      "translation": "有些理論書會替各種動作分別命名、分類，這裡先不細分。",
+      "source_sha256": "992a91481fd1fdaa210ba2e39c90972cdc07d2ef82d485ad379d6b855ef4176b",
+      "translation_sha256": "e0375d4c54803f1052258f328de25bb9361c3432f8f02a410f3e87487b92355c"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "## 2. 曲想表現",
+      "translation": "## 2. 音樂表情",
+      "source_sha256": "9346be41c40f1f61c6660c4a2f991129067fe4cf8b502410f0c820b49760e5a7",
+      "translation_sha256": "2d117683764390ab1d8c8391b44a50bb54a0e1b90129523273a93baf25b6d599"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "クロマティック・アプローチの本質は「ラインが滑らかになること」なのですが、それがどのような曲想をもたらすかというのはまた多彩なものがあって、実にたくさんの活用法があります。",
+      "translation": "半音趨近的本質是讓線條更平順，但平順感能導向很多不同的表情，因此用途很廣。",
+      "source_sha256": "5ebff795a8d3893edce8a741ef28c57a0101bc9686834ec5c516a1d4a325dbee",
+      "translation_sha256": "cc4ff8a2e43b97efd6f4163c69e190d2a81e1b918a41661d4b2b55b3c8e0c759"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "### クラシック風の用法",
+      "translation": "### 古典風格的用法",
+      "source_sha256": "b96249b4456b08fee5cc4e27daf3d691e6f2c86af9eb26ce1e255ec9ba406624",
+      "translation_sha256": "32c8defd5c475475ff8530eb36d7f17cfd8a9a2abcbdece7a2f1f56bb7fcca7d"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "例えば暗くてスローテンポなピアノ曲で用いると、より繊細で鬱々とした雰囲気を増長させられます。",
+      "translation": "放進偏暗、慢速的鋼琴曲，可以增加纖細與低迴的氣氛。",
+      "source_sha256": "1ca652e42d73146cd43b1a466107048ca6c65212e8a859e525d11ff05665f902",
+      "translation_sha256": "a2dcc108346dbeb978e63f4271bb4051138efb4525ed4f096786b116871d5249"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "source_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177",
+      "translation_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "半音のなめらかな動きが増えたことで、メロディから力強さが消えて柔らかい印象になっています。",
+      "translation": "平順的半音動作增加後，旋律的力量感減弱，變得更柔和。",
+      "source_sha256": "efc93326ff37c01fc109fbb948d75b6b8642c6ecc904a5e0cb03c45cba7b04a7",
+      "translation_sha256": "e7ac0647886fa0f8f0470a34fc5eca7fab8844989f0c389a830334c226090e1d"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "### ジャズやロックでの即興",
+      "translation": "### 爵士與搖滾的即興",
+      "source_sha256": "27108ad17fe07a6e800ac793d23f280e3aee0ea187e578de8bc00a177b2ed02e",
+      "translation_sha256": "87d7a2306629cc0d787525a24aeaf7800982c3fbf9017e9f7a37dfbf61a8cc5d"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42
+      ],
+      "source": "ジャズやロックのような即興演奏系ジャンルにおいても、アドリブをよりカラフルに彩るためにクロマティック・アプローチが常用されます。",
+      "translation": "爵士、搖滾等即興演奏中，也常用半音趨近替樂句增加色彩。",
+      "source_sha256": "622def0303a0685cb6d5e5ca1108a45239f3e0bfa5116a67c337044d19a98a9f",
+      "translation_sha256": "9dc8495e2d72072d1ffc05410213547ce05ac4bb5381c25dff9b850ce2f08712"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        44
+      ],
+      "source": "こんな風にクロマティックな装飾音が加わることで、メロディに「一筋縄でいかないひねくれ感」が生まれました。",
+      "translation": "加入這些半音裝飾，旋律便多了不那麼直來直往的轉折。",
+      "source_sha256": "3dacc21ed4e2297d93164cba5ab42d2d012f56da99336671786b2f1fb075b9d4",
+      "translation_sha256": "2947b4db028dfe81f80341d2ac1af639f83dbf31b9655da6d009f30df82e1947"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        45
+      ],
+      "source": "特に「ミ<sup class=\"symbol-accidental\">♭</sup>→レ」「ソ<sup class=\"symbol-accidental\">♭</sup>→ファ」のようなモーションは、前回やった[ブルーノート](SQPROTECTED023TOKEN)と通じるものもあります。",
+      "translation": "尤其 Mi♭→Re、Sol♭→Fa，和上一回的[藍調音](SQPROTECTED023TOKEN)也有相通之處。",
+      "source_sha256": "209ad20d51d4ea9c1fab12d04680f7ebb6511336bccf49b1455ee504fa5e0126",
+      "translation_sha256": "331e27aed520d942d910aaad76bba8df7c0ffd0b2f2844b9bbe77640125e4bd5"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        46
+      ],
+      "source": "演奏としては単に半音隣の音を使うだけなのに、響きとしてはかなり複雑なものになるということで、複雑性を好むジャンルにとってこの技法はもってこいであると言えます。",
+      "translation": "演奏上只多用一個半音相鄰音，聲響卻能變得相當複雜，因此很適合喜歡豐富變化的曲風。",
+      "source_sha256": "a9c915ca0e1a7259e8127603cd3062456c2535fd9ae6086ad5af0081d96d62fa",
+      "translation_sha256": "8993dcea4f3c0bdee5a491334b325c9898c5908ef4f1b4794efa61698131d96e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        47
+      ],
+      "source": "## 3. 実際の例",
+      "translation": "## 3. 實際歌曲的例子",
+      "source_sha256": "37712d9ea212acaafec57889030b4cd6dd2dab4d3bf6deda6be08b78f01c1542",
+      "translation_sha256": "445e5e391898886dfa2c34e1bc1674d78aaa3087f813fdead9b35eccb0d5f008"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        48
+      ],
+      "source": "ここからは、ポピュラー音楽での典型的な使用例を見てみましょう。",
+      "translation": "接著看流行音樂中的典型用法。",
+      "source_sha256": "8ea56d3b7c7be483e107033a51b9490d98e64a9549d9ca4e3482bced902b8c7b",
+      "translation_sha256": "843a913b780ffb7cadb3d219547a6a50baf4d8ded3ffe325d988a546d3d60f68"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        49
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        50
+      ],
+      "source": "『マヌルネコのうた』と、ヒルナンデスの曲としておなじみ『LUNCH TIME WARS』は、節回しに似たところがありますね。どちらも「レ<sup class=\"symbol-accidental\">♯</sup>→ミ」というクロマティック・アプローチがメロディのフックになっています。  \n半音の動きは“なめらか”ですから、そこに「ヌルヌル」という歌詞を当てているのはすごく面白いし、マッチングとしてもすばらしいですね。",
+      "translation": "〈マヌルネコのうた〉（兔猻之歌）與節目《ヒルナンデス！》使用的〈LUNCH TIME WARS〉，旋律轉法有相似之處，都用 Re♯→Mi 作為記憶點。半音本來就平順，把它配上「ヌルヌル」（滑溜溜）的歌詞，既有趣又貼切。",
+      "source_sha256": "91fb537efbc588c77c70856a1d5f79fe5c34cfe5594711fa3e5df41643aa4959",
+      "translation_sha256": "12204efcc10b452f8def65e5bd85a412ba9413c64d42f8369a0038bc350801b6"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        51
+      ],
+      "source": "『怪物』の方は、「真面目に」「鳴らす足音」といった箇所で「ソ<sup class=\"symbol-accidental\">♯</sup>→ラ」の動きが何度も見られます。やはりこのヌルヌルした動きが“怪物”というテイストの演出に一役買っています。",
+      "translation": "〈怪物〉在「真面目に」（認真地）、「鳴らす足音」（響起的腳步聲）等處，多次出現 Sol♯→La，滑溜溜的移動有助於營造怪物的氣息。",
+      "source_sha256": "9f9a363bbbfa136510c6f0fd38c815655089d288e81c04addf063cc019ed7ddf",
+      "translation_sha256": "7dbf8196b2f8c63de70378ce554f2aa429a4c747c12e108c6ffd9a062d1a4e0d"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        52
+      ],
+      "source": "『君の瞳に恋してる』は、印象的なメインフレーズでこれまた「ソ<sup class=\"symbol-accidental\">♯</sup>→ラ」の動きを活用しています。これに関しては、社交ダンスのようなエレガントさというか、やはりヌルっとした動きによってワイルドさを減じて、上品な風合いに仕上げているようなところがあるかと思います。",
+      "translation": "〈Can't Take My Eyes Off You〉的主要樂句同樣活用 Sol♯→La。不過，這裡更像社交舞的優雅：藉由平滑移動減弱粗獷感，呈現精緻風味。",
+      "source_sha256": "1f290de78de57f0800c46ede9e79e34f6617c71709177b5e3a22b2013182a3bd",
+      "translation_sha256": "522db2b98f03d030b596225f0f753cf5d025fda1452641eee5f84199649d6a0e"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        53
+      ],
+      "source": "つまり、「なめらかさ」という半音進行の持ち味を、多種多様な表現演出として利用できるということですね。",
+      "translation": "所以，半音的平順性，可以用來實現很多不同的表達。",
+      "source_sha256": "447b64474eaa704984fb4aeb786b44b31c99bbe963d9a92aad256704dec9a655",
+      "translation_sha256": "95b558c11a405daf84f3ef48b1a19ca998af9779a3c9cd80b5e9e014c072e1d4"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        54
+      ],
+      "source": "## 4. クロマティシズム",
+      "translation": "## 4. 半音化手法",
+      "source_sha256": "3f47a7615bf966807a73999855ade4b58244436242a94cb98473e210156165e2",
+      "translation_sha256": "434c901c01476cf43271b11b682e16c08fedd2fa898a37645bcb999712453443"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        55
+      ],
+      "source": "クロマティック・アプローチは、あくまでも短い音で装飾的に用いるのが「基本」ですけども、これをどんどん長くしてサウンドを過激にする試みが、ショパンなどに代表される「ロマン派」の時代では熾烈化しました。",
+      "translation": "半音趨近的基本用法，是短暫的裝飾音；不過，到了蕭邦等作曲家所代表的浪漫時期，也大量延長這些音，讓聲響更大膽。",
+      "source_sha256": "460924fc4d0ccb4d7e8bd3d275350eb07b6649f99ae9a341138b9d64f9829ce3",
+      "translation_sha256": "a4398bbd5050c09cb77ec7a640a93e04b7cdedb3fee6d70ef452d56a59ea4a02"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        56
+      ],
+      "source": "ノクターン第2番 op.9-2",
+      "translation": "《第二號夜曲》Op.9 No.2：",
+      "source_sha256": "c8868938b44be63d53eb26f794c0066ee398b855a9ed9a97905cbbf1805ae688",
+      "translation_sha256": "c8ab5b50976f251a5fbce627928f4b832393947d35cd26e85aff00904d431206"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        58
+      ],
+      "source": "ショパンの代表曲「ノクターン第2番」は随所にクロマティックな装飾が加えられています。特に上の抜粋部分のラストが顕著で…",
+      "translation": "蕭邦這首代表作，到處可見半音裝飾，尤其上面節錄的結尾很明顯。",
+      "source_sha256": "bce9fe9514fa76b83ce6415e0200664d7f4f3961f82deb16ca0da547febca519",
+      "translation_sha256": "4dda0e129c7e33413ad83f80796cf2682d513b05ffd6a558c92a114def34dbcf"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        59
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        60
+      ],
+      "source": "左手はB♭の音、それに対して右手のメロディはC♭の音。メロがベースの半音上にかぶさるという強烈な濁りになっていますが、最終的にメロディが半音降りて、「テッテレー クロマティック・アプローチでした〜」という形で“緊張の緩和”が果たされるわけです。",
+      "translation": "左手是 B♭，右手旋律卻是 C♭，也就是在低音上方半音疊上強烈摩擦。最後旋律下降半音，才揭示它原來是趨近音，讓緊張得到釋放。",
+      "source_sha256": "0ca31803b16083cb5660648c961f50d958eb2cb0819c02b1c62bf9abb50c57d3",
+      "translation_sha256": "b12a01ce466fead0930a1e3d5c0060d0207fc6b638dc5a2090f42cab6199d33c"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        61
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        62
+      ],
+      "source": "「緊張」の時間を拡大させて音楽を複雑化させていったという歴史があります。",
+      "translation": "延長緊張的時間，正是音樂逐漸複雜化的一種方式。",
+      "source_sha256": "5b1b3b095f0ab878e71a2310120342de941671d7d5be6f9148210809362314f3",
+      "translation_sha256": "3d7c893b7ba99abe6f311ee10caee282a9f1ccab2efcd466b28dbad03b643d53"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        63
+      ],
+      "source": "### 複数音のクロマティック装飾",
+      "translation": "### 多個音同時作半音裝飾",
+      "source_sha256": "d2df310a8f75c2202ce622a0657281264c2f6e3b66f636bd6b54e726eeb40df4",
+      "translation_sha256": "3c0ebd19555d2b1a2103d802514435078934db3cf90a5eaeb0bdbf131a7d366e"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        64
+      ],
+      "source": "過激化の一環として、クロマティック・アプローチを**複数の音で同時に行う**パターンも当然考えられます。",
+      "translation": "再往前一步，也可以**讓多個音同時作半音趨近**。",
+      "source_sha256": "aa86e42e45abcb62fa1b85eb98c92bff64769a11337c13a2aa6530b96cacf5b5",
+      "translation_sha256": "ea2885ea3b464d1962f7b83317ac28af8d879abdf3e5462b144704ce03253742"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        65
+      ],
+      "source": "トロイメライ Op.15-7",
+      "translation": "〈夢幻曲〉Op.15 No.7：",
+      "source_sha256": "4e8af38965e0bc573184736e4da6e281d46df0fe355247e1156cd9f6016f6103",
+      "translation_sha256": "4cc332116dc82e27874036b5615d71bf188f089a95c034f79ff6314999581577"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        67
+      ],
+      "source": "こちらはショパンと同時期の作曲家、シューマンの作品。途中で「2音同時クロマティック・アプローチ」を発見できます。",
+      "translation": "這是與蕭邦同時期的舒曼作品，其中可以找到兩個音同時趨近的例子。",
+      "source_sha256": "ceab80ec3a77135988fbc2cf2ff3b0e89142bdd59512cdd6b8247a785a19db1c",
+      "translation_sha256": "48eeca5decbc66163e4a5b2359a84d77289b47697cdbd934c36ce538ae512b71"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        68
+      ],
+      "source": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "source_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605",
+      "translation_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        69
+      ],
+      "source": "ミ<sup class=\"symbol-accidental\">♭</sup>がレへ、ファ<sup class=\"symbol-accidental\">♯</sup>がファへと流れていきます。ご覧のとおり、もし単独のコードとして解釈すると「VIm6<sup>(-5)</sup>」なんていう複雑な和音がスッと繰り出せるところがクロマティック・アプローチの魅力です。",
+      "translation": "Mi♭ 走向 Re，Fa♯ 走向 Fa。若單獨把中間聲響當成和弦，會得到 VIm6(♭5) 這種複雜名稱；半音趨近卻能讓它自然出現。",
+      "source_sha256": "0b57d5398670e1996dbace9e0ebce17ffb002f8adb2020a26722409423eb55d3",
+      "translation_sha256": "99ada0afa5ee29814a16408a13124568655f4a7a217058c61221891a43fdcef4"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        70
+      ],
+      "source": "このように、もともとの音階にない半音を用いて音楽を複雑化させていったクラシック時代のムーブメントは、「クロマティシズム」と呼ばれます。",
+      "translation": "古典音樂中，運用原音階以外的半音來增加複雜度的做法，稱為**半音化（Chromaticism）**。",
+      "source_sha256": "54d9268b32f71275b7038b5815bd527ddc43522dda30cc86b57587c1077a92a8",
+      "translation_sha256": "34ce0ed19a293b3de750705628f5640455047441a106ffb1e6ea715f90474058"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        71
+      ],
+      "source": "### ベース音でクロマティック装飾",
+      "translation": "### 在低音上作半音裝飾",
+      "source_sha256": "2e744350997a346527559c49b187307fec7830905b24a5747987dedb4b2e6195",
+      "translation_sha256": "e45c26d80dc603aa4e602b3900e212e1aaa8c49ba47ba68cc442fb6b1d810cd2"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        72
+      ],
+      "source": "特に、肝心のベース音でこのクロマティック・アプローチを行ったり、さらにウワモノでももう一音アプローチしたりと過激化させていくと、**結果的に新しいコードが生まれます**。",
+      "translation": "尤其當低音也作半音趨近，甚至上方聲部再加一個趨近音時，**結果就會產生新的和弦**。",
+      "source_sha256": "57c9c3f5ae174a40680474a4563083ca109e510859d12a308ff4547ed25aed16",
+      "translation_sha256": "e83ccc5c88f19932e8c529c2f13a0e0a8988ca65a0884f8b1bb55c0965b17694"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        73
+      ],
+      "source": "SQPROTECTED019TOKEN\nSQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED019TOKEN\nSQPROTECTED020TOKEN",
+      "source_sha256": "b9a0c7b6e6fdf65b87b997afca6e9153bc1a5d9c8f29c47fbd67c8d7b7280aa4",
+      "translation_sha256": "b9a0c7b6e6fdf65b87b997afca6e9153bc1a5d9c8f29c47fbd67c8d7b7280aa4"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        74,
+        75
+      ],
+      "source": "こんな風にして、旋律が流れていく過程の中で偶発的に生じた和音を総称して**偶成和音**といいます。段々と「メロディ理論」からは逸脱してきましたが…ただまあこうやって、和音を「旋律の重なりあい」として捉えるアイデアも大切です。  \n2つ目、4つ目の和音はどちらも単独の和音として見ると、コード編VII章・VIII章で扱うような難しい和音です。それが、「半音傾性による緊張と緩和」というメロディ理論の基本アイデアによって容易に引っ張り出してこれるわけで、クリエイティビティの発揮しがいがあるところですね。",
+      "translation": "這種在旋律流動、聲部交會過程中形成的和弦，統稱為**偶成和弦**。雖然話題已延伸到和聲，但把和弦理解為多條旋律的重疊，同樣很重要。\n\n第二與第四個和弦，如果單獨分析，會是和弦篇第七、八章才處理的進階材料；利用「半音傾向造成緊張與放鬆」這個基本觀念，卻能輕鬆引出，很有創作空間。",
+      "source_sha256": "6b705a00bd68584f3f7677a1b8b322dc4040b4064a4e1d89fb2cd760ab5f25a8",
+      "translation_sha256": "434c019ea6a0c5e575f9c5132f59bfc92ca8c9c7cd09d754bf355b3c35da8966"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        76
+      ],
+      "source": "“Chromatic”は、音楽理論以外の世界では「色彩のある」という意味で用いられる単語です。クロマティック・アプローチは、まさに音楽に様々な“色彩”を与えてくれる存在であるわけです。これをメロディで使うのもよし、ベースで使うのもよし、伴奏でちょこっと使うのもよしということです。",
+      "translation": "Chromatic 在音樂以外，也有色彩的意思。半音趨近正好替音樂增添各種顏色：主旋律、低音，甚至伴奏裡的一點裝飾，都能運用。",
+      "source_sha256": "fe0fa009653cedb4d24d99e9385e5fe35c6e3622f8a633df8e84261e324d1283",
+      "translation_sha256": "39ee762d56fd2ae3ab81bf35f24064dc61a2801553d0a60406154e83687eb579"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        77
+      ],
+      "source": "## 5. 異名同音について",
+      "translation": "## 5. 關於等音異名",
+      "source_sha256": "8f3cf2e5e6680a493798426b3b867a0ea93c25c7dd136fe154c71f4aef547137",
+      "translation_sha256": "bf8a644f62f7034780ec9fc3d317c5446619537c35955620a2a9fde8766e50e7"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "ここで少し、楽譜がらみの補足をいたします。準備編で、レ♯とミ♭のような同じ位置を指す音を、「*異名同音(enharmonic)*」と呼ぶという話をしました。その時はまだ「細かいことは気にしなくていい」で終わりでしたが、このレベルになって来てようやく、どちらで書くべきかが分かってきます。  \n例えばコードがCで「ド-レ<sup class=\"symbol-accidental\">♯</sup>-ミ」というメロディの流れがあった時、これは「*ミに向かって上昇していく*」というニュアンスがあります。原型として「レ→ミ」があって、それが変化してこの旋律が出来上がりました。",
+      "translation": "再補充記譜的問題。準備篇說過，Re♯、Mi♭ 這種相同鍵位、不同名稱的音，稱為*等音異名（Enharmonic）*。當時還不用太在意差別；現在，就能理解該怎麼選。\n\n例如 C 和弦上出現 Do、Re♯、Mi，帶有*向 Mi 上行*的意味，原型是 Re→Mi，再把 Re 升高。",
+      "source_sha256": "f17b192f533a7f88791459b194899c67f0796bce03c05e8273abc6353724a216",
+      "translation_sha256": "84dfb1bca70dc26310ab64bbf0055e4b84f65760d96ebe08e2154e19daf0e0ac"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        80,
+        81
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜上行的傾向\n> 「上昇指向」＝向上移動的傾向；圖中箭頭由 G♯ 指向 A。\n> <!-- sq-image-note: melody-25-021 -->",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "39bf84de83b7eeaf2d7b53335b66b02c821e1efa8e079a7be73628833f5e0c44"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        82
+      ],
+      "source": "だからこの時の「レ♯」は絶対にレ♯であって、ミ♭と書くことは原則的にありません。",
+      "translation": "因此，這裡原則上應寫 Re♯，而不是 Mi♭。",
+      "source_sha256": "84bae6d8c7416cd9d75c0b01195ced6a66eaf236d140baf9e461e567b380d625",
+      "translation_sha256": "c7b5fcb0c6cfbfabc906a17c68bf8a8dde0368a2b86447da71232869920a68f1"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        83
+      ],
+      "source": "一方で、前回の「ブルーノート」の文脈で現れたミ<sup class=\"symbol-accidental\">♭</sup>の場合、本来「ミ-レ-ド」であるフレーズが「ミ<sup class=\"symbol-accidental\">♭</sup>-レ-ド」に落ち込んでいるという意味を踏まえると、これはミ<sup class=\"symbol-accidental\">♭</sup>がふさわしいと言えます。",
+      "translation": "相對地，上一回藍調音中的 Mi♭，是把原本 Mi、Re、Do 的 Mi 壓低，變成 Mi♭、Re、Do；寫 Mi♭ 才符合來源。",
+      "source_sha256": "1bd8b67a0d65d88c347c961b60ae32e35a2ae13ee3e90ab3f8d7f3a435e2d51d",
+      "translation_sha256": "ae7cf86c6dbfeb2f7a4cdeaf53d432abd3ce0c3c09c9eeadd3ee228722617fbf"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        84
+      ],
+      "source": "SQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED022TOKEN",
+      "source_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294",
+      "translation_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        85
+      ],
+      "source": "今なら「レ♯とミ♭は別物」ということが、実感をもって理解できるのではないでしょうか。レ<sup class=\"symbol-accidental\">♯</sup>かミ<sup class=\"symbol-accidental\">♭</sup>か、どちらで表すのか迷ったときには、レとミ、どちらから派生して生まれた音なのかを考えるとよいです。",
+      "translation": "現在應該更能體會，Re♯ 與 Mi♭ 的音樂意義不同。猶豫時，就想想它是從 Re 變化而來，還是從 Mi 變化而來。",
+      "source_sha256": "57364146a47445b25077bdfd0b8e0fe64cc697f45faeaea06f23d25ca3cc8a12",
+      "translation_sha256": "40ac8abe5a4d8ec827f20f11223228eb608e7745aaf8c438f2510e4974e372e0"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        86
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        87
+      ],
+      "source": "- 「半音隣へと解決させる」前提で「その時の音階からは一時的に外れている(≒臨時記号を伴う)」音を持ち込む行為を「クロマティック・アプローチ」といいます。\n- クロマティック・アプローチ・ノートの手前は順次でも跳躍でも構いませんが、そのあとは半音進行で解決するのが基本です。ただしある音に対して半音上・半音下の2つのアプローチノートを連続させる場合はこれに限りません。\n- 複数のクロマティック・アプローチを同時に行うとさらに特殊な響きが得られ、コード理論的には高度な部類のものを簡単に引き出すことができます。",
+      "translation": "- 預定解決到半音相鄰的和弦音，而暫時引入當下音階以外的音，稱為半音趨近。\n- 進入趨近音前，可以級進也可以跳進；之後基本上以半音解決。但從上下兩側連續包圍目標音時，不必每一步都立即解決。\n- 多個音同時作半音趨近，能產生特殊聲響，輕鬆引出和弦理論中的進階材料。",
+      "source_sha256": "404cb82064910ecc61a15648d33ddd8e162c4ccfe30079e85fd0df9676b6e7af",
+      "translation_sha256": "8d75e871c7cc6d95d8ccc191ba6699c46af51b380cdc334f6837ee734abf1e8c"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        88
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        89
+      ],
+      "source": "[^sq-1]: 参考引用: Piston, Walter. Harmony (p.125). “The alteration increases the tendency toward its destination, like a leading tone moving to a tonic”.",
+      "translation": "[^sq-1]: 參考 Walter Piston《Harmony》第 125 頁：變音會增加朝向目標的傾向，就像導音走向主音。（意譯）",
+      "source_sha256": "1ae75b0762addb206bc577ee03c353e1831b0ab4e7b8c2288f9a93e87a112dfa",
+      "translation_sha256": "8d4e534fa7def73713d49ff2eabb7341c6b94741830f264d8481a045ed7e1e3c"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

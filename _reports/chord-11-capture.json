@@ -1,0 +1,372 @@
+{
+  "schema_version": 3,
+  "unit": 11,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv1/chord-functions/",
+    "https://soundquest.jp/quest/chord/chord-mv1/chord-functions/2/",
+    "https://soundquest.jp/quest/chord/chord-mv1/chord-functions/3/",
+    "https://soundquest.jp/quest/chord/chord-mv1/chord-functions/4/"
+  ],
+  "counts": {
+    "img": 18,
+    "audio": 39,
+    "iframe": 4,
+    "video": 0
+  },
+  "footnotes": 11,
+  "headings": 28,
+  "text_fragments_checked": 230,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://open.spotify.com/embed/track/3rV13eMQR0G93DEYhpB09B?utm_source=generator",
+    "https://open.spotify.com/embed/track/1GlJFT0adhfgzWYeTPeizb?utm_source=generator",
+    "https://open.spotify.com/embed/playlist/5jnm5spYP0WKHNKESc5yTZ?utm_source=generator",
+    "https://open.spotify.com/embed/playlist/7Fu9fSYq2NnnrW0nUu4Uo8?utm_source=generator"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/c1-relative-mirror.svg": {
+      "path": "_assets/chord/11/images/3060e9a3a8-c1-relative-mirror.svg",
+      "relative": "../../../_assets/chord/11/images/3060e9a3a8-c1-relative-mirror.svg",
+      "bytes": 33150,
+      "sha256": "2c80f884abf2c00ed69c6b7cf1e9c9d62c62464500c5d26ee8905a5f20da3dee"
+    },
+    "https://soundquest.jp/files/uploads-snap/riemann-difficult.png": {
+      "path": "_assets/chord/11/images/4b0da2e1af-riemann-difficult.png",
+      "relative": "../../../_assets/chord/11/images/4b0da2e1af-riemann-difficult.png",
+      "bytes": 350889,
+      "sha256": "363ce255415928b582b26c877ae1fdeb7c206af9dcbaabb7691c10128dfd17fe"
+    },
+    "https://soundquest.jp/files/svg/c1-function-of-tonic.svg": {
+      "path": "_assets/chord/11/images/553e13c4a6-c1-function-of-tonic.svg",
+      "relative": "../../../_assets/chord/11/images/553e13c4a6-c1-function-of-tonic.svg",
+      "bytes": 21924,
+      "sha256": "2c2d0c6e1b3f934855d35c5822499962eb846fccadce218dc96fbd396a2317c8"
+    },
+    "https://soundquest.jp/files/svg/c1-function-of-subdominant.svg": {
+      "path": "_assets/chord/11/images/367c6203ac-c1-function-of-subdominant.svg",
+      "relative": "../../../_assets/chord/11/images/367c6203ac-c1-function-of-subdominant.svg",
+      "bytes": 25030,
+      "sha256": "5471916b97a1425abd659e04bdca9fac01872fc4b3664a344c8794557374ad74"
+    },
+    "https://soundquest.jp/files/svg/c1-function-of-dominant.svg": {
+      "path": "_assets/chord/11/images/e4ca1ed351-c1-function-of-dominant.svg",
+      "relative": "../../../_assets/chord/11/images/e4ca1ed351-c1-function-of-dominant.svg",
+      "bytes": 23402,
+      "sha256": "80f22ac605df789f4ff6d73750b39f4c1837de8bbb1712c55c80b69a396e88c2"
+    },
+    "https://soundquest.jp/files/svg/c1-145-compare.svg": {
+      "path": "_assets/chord/11/images/609caf7e83-c1-145-compare.svg",
+      "relative": "../../../_assets/chord/11/images/609caf7e83-c1-145-compare.svg",
+      "bytes": 22274,
+      "sha256": "7b1c82977971311ca7fc987fb617e9623098adfae566a37a30642d37216885dc"
+    },
+    "https://soundquest.jp/files/svg/c1-function-minor-chords-avatar.svg": {
+      "path": "_assets/chord/11/images/13d597289d-c1-function-minor-chords-avatar.svg",
+      "relative": "../../../_assets/chord/11/images/13d597289d-c1-function-minor-chords-avatar.svg",
+      "bytes": 41272,
+      "sha256": "7e766fd47457f6bbd2924d4b08fce7b63f01df4cb46e0baffdcc8325d62ca381"
+    },
+    "https://soundquest.jp/files/audio2/0-0_kadentz_ok.mp3": {
+      "path": "_assets/chord/11/audio/b0a75f0394-0-0_kadentz_ok.mp3",
+      "relative": "../../../_assets/chord/11/audio/b0a75f0394-0-0_kadentz_ok.mp3",
+      "bytes": 242157,
+      "sha256": "2c341a295ccad2841fe00270af02cb9de8b2ceb89475b69d72ecb35f23f736fe"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-sing-1414.mp3": {
+      "path": "_assets/chord/11/audio/97469cf8ca-c1-TDS-sing-1414.mp3",
+      "relative": "../../../_assets/chord/11/audio/97469cf8ca-c1-TDS-sing-1414.mp3",
+      "bytes": 337087,
+      "sha256": "4bdfbf99f9e2ed3aa4c0c331b12616de5bd38e850025c36f770e818f62447d43"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-sing-1515.mp3": {
+      "path": "_assets/chord/11/audio/55eaa8e0d8-c1-TDS-sing-1515.mp3",
+      "relative": "../../../_assets/chord/11/audio/55eaa8e0d8-c1-TDS-sing-1515.mp3",
+      "bytes": 340735,
+      "sha256": "70ea1f52c6a1ca13933482ce37c974c89154234922980bbb3221e5d8d76bb951"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-sing-6262.mp3": {
+      "path": "_assets/chord/11/audio/df3ebe321c-c1-TDS-sing-6262.mp3",
+      "relative": "../../../_assets/chord/11/audio/df3ebe321c-c1-TDS-sing-6262.mp3",
+      "bytes": 340639,
+      "sha256": "1dc733a7a4cf2996c65e963966328e7b15bab8bdaf1c9aaa8d6db89f9cd10180"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-sing-6363.mp3": {
+      "path": "_assets/chord/11/audio/01372869ff-c1-TDS-sing-6363.mp3",
+      "relative": "../../../_assets/chord/11/audio/01372869ff-c1-TDS-sing-6363.mp3",
+      "bytes": 341695,
+      "sha256": "9cf4c6c0697b5366d38c734567f7f69ed2dfcecc5f0ab01bce32394522b6c463"
+    },
+    "https://soundquest.jp/files/svg/function_orbit.svg": {
+      "path": "_assets/chord/11/images/04c610cc85-function_orbit.svg",
+      "relative": "../../../_assets/chord/11/images/04c610cc85-function_orbit.svg",
+      "bytes": 7718,
+      "sha256": "e7b54fd8c5623ffdcaa25866b57bd6c0acde35d9ed530a32cb29fda9cf96aa36"
+    },
+    "https://soundquest.jp/files/svg/2-6_tsdt.svg": {
+      "path": "_assets/chord/11/images/3dfa9f9c58-2-6_tsdt.svg",
+      "relative": "../../../_assets/chord/11/images/3dfa9f9c58-2-6_tsdt.svg",
+      "bytes": 6038,
+      "sha256": "7621a75b4818504d95f64fd54677705397d4fd514ff83ffeb2dacb9b47f584c1"
+    },
+    "https://soundquest.jp/files/svg/2-6_tdst.svg": {
+      "path": "_assets/chord/11/images/a3ca051f6e-2-6_tdst.svg",
+      "relative": "../../../_assets/chord/11/images/a3ca051f6e-2-6_tdst.svg",
+      "bytes": 6025,
+      "sha256": "cc6c2e18a14af7274a8b807463a3115d1c3d4f58b425cf92442ccd0f124d879c"
+    },
+    "https://soundquest.jp/files/svg/c1-function-IIIm-avatar.svg": {
+      "path": "_assets/chord/11/images/cd7c1e82db-c1-function-IIIm-avatar.svg",
+      "relative": "../../../_assets/chord/11/images/cd7c1e82db-c1-function-IIIm-avatar.svg",
+      "bytes": 21489,
+      "sha256": "5ab6e12ae266acc056ed450c1e4d45abb061715be99f957322f95cb4432d5d02"
+    },
+    "https://soundquest.jp/files/svg/c1-IandIII-commontone.svg": {
+      "path": "_assets/chord/11/images/821eb06f51-c1-IandIII-commontone.svg",
+      "relative": "../../../_assets/chord/11/images/821eb06f51-c1-IandIII-commontone.svg",
+      "bytes": 19237,
+      "sha256": "57f1c9f7b29e17c18f7dbe33f65800f02bd5bffc78904d3ee502e5f9fd0a3fd4"
+    },
+    "https://soundquest.jp/files/svg/c1-tension-414143251.svg": {
+      "path": "_assets/chord/11/images/924060b53b-c1-tension-414143251.svg",
+      "relative": "../../../_assets/chord/11/images/924060b53b-c1-tension-414143251.svg",
+      "bytes": 11934,
+      "sha256": "179d88b01739c639d7a4eb8b416e225756bf8f298fdc2a7850a4e081ebe003fa"
+    },
+    "https://soundquest.jp/files/svg/c1-tds-IandIIIm.svg": {
+      "path": "_assets/chord/11/images/6873d2c57c-c1-tds-IandIIIm.svg",
+      "relative": "../../../_assets/chord/11/images/6873d2c57c-c1-tds-IandIIIm.svg",
+      "bytes": 64227,
+      "sha256": "b1fe1110c708e5d7b0562d1221f36924132f2e0c0707baf7508ef697825ab832"
+    },
+    "https://soundquest.jp/files/svg/c1-tds-grouping-intimacy.svg": {
+      "path": "_assets/chord/11/images/0b915ca9c4-c1-tds-grouping-intimacy.svg",
+      "relative": "../../../_assets/chord/11/images/0b915ca9c4-c1-tds-grouping-intimacy.svg",
+      "bytes": 117332,
+      "sha256": "9f4a136695cb2d3572e9b5875302287d35f4ccd6d08e7ff98d238088ebc4a659"
+    },
+    "https://soundquest.jp/files/audio2/kadenz-1451.mp3": {
+      "path": "_assets/chord/11/audio/b2682cbe4c-kadenz-1451.mp3",
+      "relative": "../../../_assets/chord/11/audio/b2682cbe4c-kadenz-1451.mp3",
+      "bytes": 265087,
+      "sha256": "783525d3066d5e8536ff352dc55db20446715faadca53eaf16f23188c07c6299"
+    },
+    "https://soundquest.jp/files/audio2/kadenz-6236.mp3": {
+      "path": "_assets/chord/11/audio/2dd992bff3-kadenz-6236.mp3",
+      "relative": "../../../_assets/chord/11/audio/2dd992bff3-kadenz-6236.mp3",
+      "bytes": 302527,
+      "sha256": "6da788a67c9a79baba938bc1d61cf742372610cb988ced344cce6cebd393be45"
+    },
+    "https://soundquest.jp/files/audio2/kadenz-1541.mp3": {
+      "path": "_assets/chord/11/audio/104189f90e-kadenz-1541.mp3",
+      "relative": "../../../_assets/chord/11/audio/104189f90e-kadenz-1541.mp3",
+      "bytes": 287167,
+      "sha256": "8cab0ee162fee8efef6b14597a90b44c6021f7d7c01696cde9ef5a657b28f34a"
+    },
+    "https://soundquest.jp/files/audio2/kadenz-6326.mp3": {
+      "path": "_assets/chord/11/audio/8e12c78bcb-kadenz-6326.mp3",
+      "relative": "../../../_assets/chord/11/audio/8e12c78bcb-kadenz-6326.mp3",
+      "bytes": 291007,
+      "sha256": "954371f76c6b86491b0ce721c93daddd044de9f4b8c554c9e03f9fcc324b8ee6"
+    },
+    "https://soundquest.jp/files/audio2/c1-function-4321.mp3": {
+      "path": "_assets/chord/11/audio/fc6ae97750-c1-function-4321.mp3",
+      "relative": "../../../_assets/chord/11/audio/fc6ae97750-c1-function-4321.mp3",
+      "bytes": 639487,
+      "sha256": "9ce1ee97afff462e154f84fc12481a112af6cdcda1ed421dd2d8f72d09c1a9ef"
+    },
+    "https://soundquest.jp/files/audio2/c1-function-4121.mp3": {
+      "path": "_assets/chord/11/audio/bda020981b-c1-function-4121.mp3",
+      "relative": "../../../_assets/chord/11/audio/bda020981b-c1-function-4121.mp3",
+      "bytes": 639487,
+      "sha256": "d3fbb14ec6a95eae0379f75c3b490c8fca545e1f7ac902e8e9196c2a1d85e071"
+    },
+    "https://soundquest.jp/files/audio2/c1-function-4521.mp3": {
+      "path": "_assets/chord/11/audio/41d82da947-c1-function-4521.mp3",
+      "relative": "../../../_assets/chord/11/audio/41d82da947-c1-function-4521.mp3",
+      "bytes": 639487,
+      "sha256": "7f21ca62c6797578bc7d0a53b6bd3d41bd6dca3ce62eb7ef1df04bda923cdd24"
+    },
+    "https://soundquest.jp/files/svg/c1-function-chart-simple.svg": {
+      "path": "_assets/chord/11/images/548597d8dd-c1-function-chart-simple.svg",
+      "relative": "../../../_assets/chord/11/images/548597d8dd-c1-function-chart-simple.svg",
+      "bytes": 39063,
+      "sha256": "9526964dcaab286e41de42b2c94edb9d1b4c7fb4096ef3442f289fed5d8577c2"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-solo.mp3": {
+      "path": "_assets/chord/11/audio/98b5eecd7a-c1-TDS-cycle-solo.mp3",
+      "relative": "../../../_assets/chord/11/audio/98b5eecd7a-c1-TDS-cycle-solo.mp3",
+      "bytes": 482047,
+      "sha256": "567694dea47d3a7a44a25b53cf0123113f9e343c5c3a3e42352c0df1200e5684"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1451.mp3": {
+      "path": "_assets/chord/11/audio/8cabab3f8f-c1-TDS-cycle-1451.mp3",
+      "relative": "../../../_assets/chord/11/audio/8cabab3f8f-c1-TDS-cycle-1451.mp3",
+      "bytes": 482047,
+      "sha256": "ccdf4732789e73ffa81739220cbfff954c430bcaccc42acd8246c64be27e18f9"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6451.mp3": {
+      "path": "_assets/chord/11/audio/30290e1747-c1-TDS-cycle-6451.mp3",
+      "relative": "../../../_assets/chord/11/audio/30290e1747-c1-TDS-cycle-6451.mp3",
+      "bytes": 482047,
+      "sha256": "9a189e223df181185fcc9c5c506509ed7bd27edcb9e1ccac0a3412fda0b14939"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6251.mp3": {
+      "path": "_assets/chord/11/audio/b8333b3ac1-c1-TDS-cycle-6251.mp3",
+      "relative": "../../../_assets/chord/11/audio/b8333b3ac1-c1-TDS-cycle-6251.mp3",
+      "bytes": 482047,
+      "sha256": "fcada3f40df597b70da7faf78cdbcbd223e8f0be0fb1e8242a9d900bf6e661dc"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6236.mp3": {
+      "path": "_assets/chord/11/audio/9f8a9fdba0-c1-TDS-cycle-6236.mp3",
+      "relative": "../../../_assets/chord/11/audio/9f8a9fdba0-c1-TDS-cycle-6236.mp3",
+      "bytes": 482047,
+      "sha256": "fa16218d69fa511f94469e074fef59f8cf14ed03835e4519b86bd24b6b886cdc"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1625.mp3": {
+      "path": "_assets/chord/11/audio/e04389f034-c1-TDS-cycle-1625.mp3",
+      "relative": "../../../_assets/chord/11/audio/e04389f034-c1-TDS-cycle-1625.mp3",
+      "bytes": 482047,
+      "sha256": "c6d9434616bdc30b50bcff1b75d60428ef90c4c8575754d63cf9db817d890e2f"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1345.mp3": {
+      "path": "_assets/chord/11/audio/b8f652c897-c1-TDS-cycle-1345.mp3",
+      "relative": "../../../_assets/chord/11/audio/b8f652c897-c1-TDS-cycle-1345.mp3",
+      "bytes": 482047,
+      "sha256": "080fc33c1eb3d370e8bea6b2cdc72379bc5e3cb10eba4bb27641858cb33a5083"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1541.mp3": {
+      "path": "_assets/chord/11/audio/3dd0cc31e8-c1-TDS-cycle-1541.mp3",
+      "relative": "../../../_assets/chord/11/audio/3dd0cc31e8-c1-TDS-cycle-1541.mp3",
+      "bytes": 482047,
+      "sha256": "df5e6be8e3ced6f618b44f5fbc0e8278efb3d5eaa5f0aa615a1709e4fdfb1f7b"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6541.mp3": {
+      "path": "_assets/chord/11/audio/176b771439-c1-TDS-cycle-6541.mp3",
+      "relative": "../../../_assets/chord/11/audio/176b771439-c1-TDS-cycle-6541.mp3",
+      "bytes": 482047,
+      "sha256": "67423f20157feb7b16e22074208558d03e49f09eb20ef1ffcf6db5021a446330"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6341.mp3": {
+      "path": "_assets/chord/11/audio/f843f62263-c1-TDS-cycle-6341.mp3",
+      "relative": "../../../_assets/chord/11/audio/f843f62263-c1-TDS-cycle-6341.mp3",
+      "bytes": 482047,
+      "sha256": "f61711f31c9c104019e268a4a2a7fa998e016a7014fb7eaa79999f38011d6d7f"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6526.mp3": {
+      "path": "_assets/chord/11/audio/2d1f8894b9-c1-TDS-cycle-6526.mp3",
+      "relative": "../../../_assets/chord/11/audio/2d1f8894b9-c1-TDS-cycle-6526.mp3",
+      "bytes": 482047,
+      "sha256": "7af61f97287eb0c8da863e15de08755c75f6b9b6faa8d2a26bc1fb1df185edae"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1564.mp3": {
+      "path": "_assets/chord/11/audio/7ce25246c1-c1-TDS-cycle-1564.mp3",
+      "relative": "../../../_assets/chord/11/audio/7ce25246c1-c1-TDS-cycle-1564.mp3",
+      "bytes": 482047,
+      "sha256": "213d3e65aaa4fad53563e29637cc4d1d0b845d379777aa8b7caa1b6b44df1d91"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-1364.mp3": {
+      "path": "_assets/chord/11/audio/6ed961c569-c1-TDS-cycle-1364.mp3",
+      "relative": "../../../_assets/chord/11/audio/6ed961c569-c1-TDS-cycle-1364.mp3",
+      "bytes": 482047,
+      "sha256": "766810c6398f314f6978966fbeb384101f7afb59704a8c27bccba08a83624fa2"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-6415.mp3": {
+      "path": "_assets/chord/11/audio/5b446134ac-c1-TDS-cycle-6415.mp3",
+      "relative": "../../../_assets/chord/11/audio/5b446134ac-c1-TDS-cycle-6415.mp3",
+      "bytes": 482047,
+      "sha256": "73a59d6dd30bfc7dac0638a9961e0abcc9e03792aa056646a82467fc470231d9"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4516.mp3": {
+      "path": "_assets/chord/11/audio/15360bc372-c1-TDS-cycle-4516.mp3",
+      "relative": "../../../_assets/chord/11/audio/15360bc372-c1-TDS-cycle-4516.mp3",
+      "bytes": 482047,
+      "sha256": "26c1395a637918c40bf1bc1066ad6d1512fe16afdbb64f6e2e1979701ec0cc5e"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4536.mp3": {
+      "path": "_assets/chord/11/audio/0bffe260b2-c1-TDS-cycle-4536.mp3",
+      "relative": "../../../_assets/chord/11/audio/0bffe260b2-c1-TDS-cycle-4536.mp3",
+      "bytes": 482047,
+      "sha256": "29d475776800123b01e4caade535b0971f318ee5877630b1cea58981b9cf6733"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4563.mp3": {
+      "path": "_assets/chord/11/audio/8441297a01-c1-TDS-cycle-4563.mp3",
+      "relative": "../../../_assets/chord/11/audio/8441297a01-c1-TDS-cycle-4563.mp3",
+      "bytes": 482047,
+      "sha256": "173dd8b20990e689a8eafbed5876f2dddcbaa616b22fd1fa3ac1e03b4ddbe3b8"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4365.mp3": {
+      "path": "_assets/chord/11/audio/b98c09fa15-c1-TDS-cycle-4365.mp3",
+      "relative": "../../../_assets/chord/11/audio/b98c09fa15-c1-TDS-cycle-4365.mp3",
+      "bytes": 482047,
+      "sha256": "a7bc8ad6ae3f1b12cb5e7e4a9f49c95558e0a54f9419e25753c076be9162b53d"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-2514.mp3": {
+      "path": "_assets/chord/11/audio/ed8d5d3df5-c1-TDS-cycle-2514.mp3",
+      "relative": "../../../_assets/chord/11/audio/ed8d5d3df5-c1-TDS-cycle-2514.mp3",
+      "bytes": 482047,
+      "sha256": "ac3e8ea468707cb5495b4a7bf8bf4ce19b704d343a5325b45d0fd51edf6f569b"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4156.mp3": {
+      "path": "_assets/chord/11/audio/51d12f1433-c1-TDS-cycle-4156.mp3",
+      "relative": "../../../_assets/chord/11/audio/51d12f1433-c1-TDS-cycle-4156.mp3",
+      "bytes": 482047,
+      "sha256": "2c19539eac8ee42b52c10e2bbd9eca1539eecaec671172e860f0324458dc8c31"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4653.mp3": {
+      "path": "_assets/chord/11/audio/3fda87a023-c1-TDS-cycle-4653.mp3",
+      "relative": "../../../_assets/chord/11/audio/3fda87a023-c1-TDS-cycle-4653.mp3",
+      "bytes": 482047,
+      "sha256": "d04ade0731557ce3730b400bbe953db1f1ed12bd594d9d8da705d5a3b273d836"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-2415.mp3": {
+      "path": "_assets/chord/11/audio/16f6d91f58-c1-TDS-cycle-2415.mp3",
+      "relative": "../../../_assets/chord/11/audio/16f6d91f58-c1-TDS-cycle-2415.mp3",
+      "bytes": 482047,
+      "sha256": "a346562850dafc6c980bc2323029c2ad4baadff089830c8f74346e28c745569d"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-5641.mp3": {
+      "path": "_assets/chord/11/audio/44df838bd2-c1-TDS-cycle-5641.mp3",
+      "relative": "../../../_assets/chord/11/audio/44df838bd2-c1-TDS-cycle-5641.mp3",
+      "bytes": 482047,
+      "sha256": "e58c680caf211d69934f8b1811887a321a10e35ac9fce1921be272505964919b"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-3625.mp3": {
+      "path": "_assets/chord/11/audio/9580dc08ab-c1-TDS-cycle-3625.mp3",
+      "relative": "../../../_assets/chord/11/audio/9580dc08ab-c1-TDS-cycle-3625.mp3",
+      "bytes": 482047,
+      "sha256": "c392ae9f42eebc346eb89ce77d64c3d6acc8478ab4848383b064f9212eee3bd7"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4534.mp3": {
+      "path": "_assets/chord/11/audio/ac1dfdd12d-c1-TDS-cycle-4534.mp3",
+      "relative": "../../../_assets/chord/11/audio/ac1dfdd12d-c1-TDS-cycle-4534.mp3",
+      "bytes": 482047,
+      "sha256": "935f58e0bed8dccf6563cc840bbf4d0eaeb0543566d32e1d5753da9fbaac6208"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-4423.mp3": {
+      "path": "_assets/chord/11/audio/cc05215c86-c1-TDS-cycle-4423.mp3",
+      "relative": "../../../_assets/chord/11/audio/cc05215c86-c1-TDS-cycle-4423.mp3",
+      "bytes": 482047,
+      "sha256": "35735b233dd59a8f03d10c9050d4893c3e1a4d4838107875ea94526feb798a95"
+    },
+    "https://soundquest.jp/files/audio2/c1-TDS-cycle-45.mp3": {
+      "path": "_assets/chord/11/audio/5b41654eb0-c1-TDS-cycle-45.mp3",
+      "relative": "../../../_assets/chord/11/audio/5b41654eb0-c1-TDS-cycle-45.mp3",
+      "bytes": 482047,
+      "sha256": "0ca7e5d5ed2160162b56df57264863f1b2eb1f4f390ee01a0d331b23a84c1715"
+    },
+    "https://soundquest.jp/files/svg/nexus-pillars.svg": {
+      "path": "_assets/chord/11/images/a6bf1932a6-nexus-pillars.svg",
+      "relative": "../../../_assets/chord/11/images/a6bf1932a6-nexus-pillars.svg",
+      "bytes": 53284,
+      "sha256": "97676f5cce678b6ca0e6f7b9a97d23bf818be07dec1e12f7829ff289f8b333e6"
+    },
+    "https://soundquest.jp/files/svg/c1-function-kouhai.svg": {
+      "path": "_assets/chord/11/images/0380c78932-c1-function-kouhai.svg",
+      "relative": "../../../_assets/chord/11/images/0380c78932-c1-function-kouhai.svg",
+      "bytes": 3212,
+      "sha256": "add3cbdc9049eb16c6f8d61bcc2d136d4352b9b1d1ca24d488070120e9dcdb33"
+    }
+  },
+  "failures": [],
+  "chord_pipeline_version": 1
+}

@@ -1,0 +1,886 @@
+{
+  "section": "melody",
+  "unit": 34,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 15 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/34-body.md": "ab4be4d6ff9eb2882e929598d2080a5c39940a1c12d91fa9e634866671d32bdf",
+    "_sources/melody/34-translation-template.md": "23498dcc67c7fc8da53c34291e0e15343114d55702cd4ec686bb8d5b548309cc",
+    "_sources/melody/34-zh-draft.md": "f2e7b401e21a805380ce46b583850eebd8d48760b868ab347c28659fb1a92039",
+    "03-旋律篇/04-Shell研究/zh-TW/34-偶數Shell的解決方式.md": "0b568371ed55d171c14de33ae55b4852c473bdf53072c02f5244ee8c845c972f"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.782614+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/34-body.md",
+      "sha256": "ab4be4d6ff9eb2882e929598d2080a5c39940a1c12d91fa9e634866671d32bdf"
+    },
+    "template": {
+      "path": "_sources/melody/34-translation-template.md",
+      "sha256": "23498dcc67c7fc8da53c34291e0e15343114d55702cd4ec686bb8d5b548309cc"
+    },
+    "draft": {
+      "path": "_sources/melody/34-zh-draft.md",
+      "sha256": "f2e7b401e21a805380ce46b583850eebd8d48760b868ab347c28659fb1a92039"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/34-偶數Shell的解決方式.md",
+      "sha256": "0b568371ed55d171c14de33ae55b4852c473bdf53072c02f5244ee8c845c972f"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. メロディ主体の理論モデル",
+      "translation": "## 1. 以旋律為主的理論模型",
+      "source_sha256": "4f81041acf920bf61b6cadbdeff879a1dedaf0e573d23cd89e2ef309731b60ff",
+      "translation_sha256": "e6536e5d869147cb804cf3af42baed087f9fafb8fe1dfeb10b4c3483d2327301"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さて、メロディ編のIV章では、シェルについての理論をより分厚くしていくのですが、まずはそのための前提を確認していきます。",
+      "translation": "第四章會進一步擴充 Shell 理論。先確認討論的前提。",
+      "source_sha256": "023319241a53f2192d67d0dbfb7071a220464e5a9b5b11e524bbc03477d264b5",
+      "translation_sha256": "73f671d3a00aa2450096493059cf34b14164e8ac5d016ff2bdba435f9021e7fe"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "IV章の内容はII章よりも込み入っていて、**濁りをもたらす偶数のシェル**の扱いを学んでいきます。そこで重要なのが、「*許容できない濁りが生じたとき、修正すべきなのはコードなのかメロディなのか*」という、理論じゃなく“実践”上の問題です。",
+      "translation": "內容比第二章深入，重點是**帶有摩擦的偶數度 Shell**。實作上的核心問題是：*出現不合適的摩擦時，該改和弦，還是改旋律？*",
+      "source_sha256": "c1de2942e779cbe7a0bd9016783575b464620df329a7192cb01ea19a2a99db92",
+      "translation_sha256": "58512e478fb99eb68acc4385c2a9b5cfc85791a160c22128e4f7ef40e98aaa7b"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "例えばIのコード上では、「ファ」の音がコードトーンの「ミ」とぶつかり強い濁りを発生させます。このような出来事に対し一般的なポピュラー理論では、「Iのコード上ではファは濁ってしまうので長く伸ばせません」という説明をします。この時のファは、回避すべき厄介な音、**回避音<sub class=\"eng\">Avoid Note/アヴォイド・ノート</sub>**と呼ばれます。",
+      "translation": "例如 I 上的 Fa，會和和弦音 Mi 碰撞。一般流行理論常解釋為：Fa 在 I 上不宜延長，並把它稱為**避免音（Avoid Note）**。",
+      "source_sha256": "41c1560ad4127749494fe8702b8ba7a994b5265d1dd099fe02a53f785b0eaf49",
+      "translation_sha256": "7ad41b9b7c3093e51a332ae0527caaf72ca9c82e078be3b57c7741ab062d47e5"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜避免音\n> Avoid＝避免音；圖中以橘色標出相對 I 和弦的 Fa。\n> <!-- sq-image-note: melody-34-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "5f4dc6af0b158f4bae35d04f8f4286ad1c0ca8dc524e1d5efc6695a86d6c729d"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "この理論モデルの場合に優先されているのは、*コードの響きを守ること*です。ドミソの美しい響きを守るために、ファに控えてもらう。そしてこのモデルの根底にあるのは、*アドリブ演奏*です。アドリブ・セッションの場合、コードが既に決まっていて、もし誰かが勝手にそれを乱してしまったら良いアンサンブルは作れません。だから皆でコードの響きを尊重するようなフレーズを演奏しよう。「アヴォイド・ノート」は、そういった観点から作られたシステムです。",
+      "translation": "這個模型優先保護和弦聲響，為了保留 Do、Mi、Sol 的清晰，請 Fa 讓步。其背景主要是即興合奏：和弦已決定，如果有人任意破壞，就不容易合作，因此各人應尊重既定和弦。",
+      "source_sha256": "c6d95f77307f592c9937a4af522c84dc996f4d6e633f466661ff91f1a7dcb5c9",
+      "translation_sha256": "27c1ddf9858b653ba5a7a11d1318576766d5a9cadfe8f503d20b60cfb0a028e4"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "しかしポピュラー音楽の「作曲」を主眼においた場合、必ずしもこのプライオリティの置き方が正しいとも言えません。**そのメロディラインが魅力的であるならば、むしろコードがメロディに道を譲るべき**です。やっぱりいいメロディラインを作ることこそがポピュラー音楽における正義ですし、何より即興と違って自分の意思ないし周囲との話し合いでじっくり音を決めていけますから、例えばミの音を抜いてしまうとかして、ファに活路を与えるといった考え方が現実にはありうるわけです。",
+      "translation": "但以流行歌曲創作為目標，優先順序未必相同。**如果旋律夠有魅力，和弦也可以讓路。**作曲不必像即興那樣立即反應，可以自己決定、與夥伴討論，慢慢選音。例如把和弦中的 Mi 拿掉，就能替 Fa 留空間。",
+      "source_sha256": "4316721a44f0c6ab3606afb1f9d8c1334f072252d8c107031b3ab4209b03e231",
+      "translation_sha256": "b851cd9d9c1d15ff4a6504433952259b8c10fb3b98faa3e599434cf8f431e988"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9,
+        10
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜聲響條件不同的例子\n> OK!＝可以。圖中 Fa 改以綠色標出；和弦配置依原圖保留。\n> <!-- sq-image-note: melody-34-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "6ca92861dc98c61f0a3d4469327936ac5480bc067bde2c0c7776db3ea75d3aba"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "想定する状況によって、どちらの立場が適切かは変わります。幸い自由派音楽理論はメロディ編とコード編を分離しているので、**メロディ編ではメロディの方にプライオリティを置いて理論を展開します**。「即興演奏」より「作曲」のモデルを重視するということです。",
+      "translation": "適合哪個模型，取決於情境。自由派將旋律篇、和弦篇分開，於是**旋律篇採旋律優先**，以作曲而非即興為主要模型。",
+      "source_sha256": "efead7c7bb0c99b21a2ccb0eeb9753be1913b97f55bbf28f98902715339bebbf",
+      "translation_sha256": "f4f28c29209b59afbb89a9ebffbf38081087870de68f26ea8da626af49b04cad"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "すなわち、メロディとコードがぶつかる場合に、それを回避する方法として「メロディを解決させる」以外に「似ているコードで違うものに置き換える」という方法も紹介します。そうすることで、「このメロディとこのコードの感じで行きたいのに、なんかうまく行かない」という時に、メロディを変えることなく対処するやり方が身につきます。",
+      "translation": "當旋律與和弦衝突，除了讓旋律解決，也會介紹換成相近和弦的方法。如此，遇到「旋律與和弦的大方向都喜歡，卻總有不合適之處」時，就有機會保留旋律。",
+      "source_sha256": "05daa60cad297b512f4da1e7f51bce0c4c5a76f8f68bf0fced6015ca9d21bfb8",
+      "translation_sha256": "e2e321f3e8b284694bfac58decc99d6b572d4119a5a4fb283833f93157ddd471"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "コードを優先するか、メロディを優先するか。それをこの章では「*コード優先型*」「*メロディ優先型*」などと呼び分けて区別したいと思います。",
+      "translation": "本章把兩種立場分別稱為*和弦優先型*、*旋律優先型*。",
+      "source_sha256": "dc6573bf12b339d539d56d235b376143c9978ff0d5c86f0964e1c85718f4952c",
+      "translation_sha256": "b74030e047a7f75607e1f898f6c5cc157b57229e387b0740755550342a663242"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "## 2. シェルの復習",
+      "translation": "## 2. 複習 Shell",
+      "source_sha256": "01fb71932de5b99393a6109c40d5e9e6e3b871fba83f079965fea6bd68570a6b",
+      "translation_sha256": "ab991b13a08d65e7bc59457b45ff59d38d900360cf64b432fde13ff96b4f90a1"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "さて、III章の旋法の話を挟んでずいぶんと時間がかかったはずなので、Ⅱ章でやった「シェル」の話を少し思い出しましょう。",
+      "translation": "第三章調式內容較多，先回想第二章的 Shell。",
+      "source_sha256": "d0f8231d2222fc3e1a341f25607f69841f5dac22a5fd2fb1ca5ac0eb00c8ade8",
+      "translation_sha256": "03f3e2c0382ea925c69df70982ae230a92b282785444a42432ab58ba638b540e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "コードに対してメロディが何度の位置をとっているかは、すごく重要です。それによって例えば、メロディの傾性が変化します。基本的には、1・3・5・7の「奇数度」は安定していて、対する2・4・6の「偶数度」は濁りが強く、不安定さや緊張をもたらします[^sq-1]。",
+      "translation": "旋律相對於和弦的度數很重要，會影響傾向性。基本上，一、三、五、七這些奇數度較穩定；二、四、六這些偶數度摩擦較強，帶來不安定與張力[^sq-1]。",
+      "source_sha256": "4ed04ecbc1c8c652c9bbb878b34aff9f52c0c68ed0fed1e56db6d883bfb04274",
+      "translation_sha256": "28e98b09bf559a8f1bf34c2dbc8b9d6627613889651d0117425d366f8faa5d62"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17,
+        18
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜和弦位置與傾向性\n> Root＝根音；3rd／5th／7th＝三／五／七度；2nd／4th／6th＝二／四／六度。左側「減弱傾向性」，右側「增強傾向性」；七度另以中間色標示。\n> <!-- sq-image-note: melody-34-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "33cdc13338ac93e1e4aedf619052a76553bfa5cc6a08370aad2af4e493b2281a"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "傾性だけでなく、3<sup>rd</sup>をメロディにとれば長短の質感が増幅され、Rtをメロディにとればストレートな響きになるなど、曲想にも多大な影響を与えました。  \n一方で、それはⅠ章で述べた「カーネル」、つまり調の中心からの位置によって生まれる性質を否定するものではありません。その両者が複合されて、最終的な曲想が決定します。そのことをⅡ章では、「二重の位置情報」と述べました。",
+      "translation": "不只傾向性，三音能放大和弦的大、小色彩，根音帶來直接聲響，也會影響表情。但這不否定 Kernel，也就是相對於調性中心的原有性質。兩者結合，才形成最終效果，第二章稱為雙重位置資訊。",
+      "source_sha256": "b1eaa4581919d1b388aa5751512170be0c2c2fce3b3b6974662417df35c9b8a6",
+      "translation_sha256": "5381354b319f9ce06a721f50349f4892982e65a624231e854f0baa0441ad3e3d"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜水平與垂直分析\n> Horizontal Analysis＝水平分析：第四音（強傾向性）→第三音（低傾向性）。Vertical Analysis＝垂直分析：四度（強烈混濁）→三度（清澈）。Chord Function＝和弦功能；Tonic＝主功能。\n> <!-- sq-image-note: melody-34-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "4afb2eb66dd8a787f605bba99760d0d04338470b6f4073d93b1862bea01fb011"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "調の中心から数えた位置を「*スケール・ディグリー*」と呼び、さらにコードのルートから数えた位置を「*コード内ディグリー(ICD)*」と名付けました。そして後者によってメロディに与えられた付加的な性質を、「**シェル**」と呼ぶんでしたね。  \nちなみに「カーネル」「シェル」「コード内ディグリー」は、既存の用語が無かったために自由派が新しく名付けたものでした。",
+      "translation": "相對於調中心的位置，是*音階音級*；相對於和弦根音的位置，是*和弦內音級 ICD*。後者帶來的附加性質，就是 **Shell**。Kernel、Shell、ICD 都是作者為便於說明而自訂的名稱。",
+      "source_sha256": "0568b8527ba48ce381fd5187b248af4539c47f7b24a1e527fac2ef3237b999a5",
+      "translation_sha256": "384909b9ad35318a5e60c85550a05657f317e1328ff9a9c2a1a64593f0e45d7c"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "Ⅱ章ではまず基本である「奇数度」が持つそれぞれの質感を理解するところに留まっていましたが、そろそろ*残りの2・4・6度にも着手しよう*というのが、このⅣ章です。想定としては、Ⅱ章でシェルを学んでから曲を15曲くらいは作り、「シェル」という存在の手ざわりを体感してきているくらいの前提で話を進めていきます。",
+      "translation": "第二章先掌握奇數度的基本質地，第四章則開始處理*剩下的二、四、六度*。作者預期讀者已實際寫過約十五首練習曲，對 Shell 有些親身經驗，再進入這裡。",
+      "source_sha256": "7d850ea6d607ebdbe7508d0e3219668643c22d918a38b5083b0b7b5a0912120e",
+      "translation_sha256": "804b5c662e150aa0188b9ac01454c9cb6d837f133b210208953af2e2dd528def"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "## 3. 偶数シェルの解決",
+      "translation": "## 3. 偶數度 Shell 的解決",
+      "source_sha256": "59801ec8740afb623f4d873c79e1c6e8de5f6af585129baf435fbda2ea33aec6",
+      "translation_sha256": "f66f7edd831b4c822aaa8d58c8d011c3ad33fecbe4963ea0932ad11d08466893"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "改めて、2・4・6度の音は**偶数シェル<sub class=\"eng\">Even Shell</sub>**と呼びます。偶数シェルは音に濁りを生み、聴き手はその後澄んだサウンドに戻ることを自然と期待します。ドミナントのコードがトニックへ解決を望むように、**偶数シェルも基本的には解決されることが望まれる**わけです[^sq-2]。  \nただ解決の仕方はたくさんあるし、あえて緊張を解決しないという手法だってもちろんあります。だから*そこで生じた濁りをいかに扱うか*が、曲想を論じるうえでカギになってきます。まずはミニマムな単位で、じっくり観察してみましょう。",
+      "translation": "二、四、六度統稱**偶數度 Shell（Even Shell）**。它們增加摩擦，讓人期待回到較清楚的聲響；就像屬和弦期待主和弦，**偶數度 Shell 基本上也有解決需求**[^sq-2]。\n\n不過，解決有很多方式，也可以刻意不解決。重點是如何處理張力。先從最小的片段觀察。",
+      "source_sha256": "f04a9f8a8a8b70c25dd8257c2c708b5f3bc0d4bdacec371ad32981bef421a124",
+      "translation_sha256": "b9561aeb051f49e78e7d4d4c72a966e4ccef9319020726fcda20fdcb1038b8cd"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "こちらはAメロのはじめのような、ちょっとしたメロディですが、途中でメロディが切れてしまっています。",
+      "translation": "這是一段像主歌開頭的旋律，卻在中途停住。",
+      "source_sha256": "e491c4c22da859c9078749a967e918c52ed371cd8dd9710b026eb41404824c26",
+      "translation_sha256": "4ba883c6d363a2c2ed62fce29eeedebb61e6b924da4d32b7fac34fe22af84c50"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED006TOKEN※楽曲はAキーですが、楽譜はCキーに移してあります。",
+      "translation": "SQPROTECTED006TOKEN音檔為 A 調，譜例移至 C 調。",
+      "source_sha256": "aaeb10617f838c95f3e82eae3df6dad9d708908cc6267a0f62b9ad49a33d1cb6",
+      "translation_sha256": "7b285b1ce65296352735eb415704ae5a76dd0e6be380a79630fa0236ee05e97c"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "コードに対するメロディの位置(ICD)は、ご覧のとおり、*2ndの位置を取ったところで止まっています*。2ndは濁りを生みますから、今まさに傾性が増していて、どこに解決しようかというところなわけです。これを実際にいくつかのパターンで解決させて、違いを観察します。",
+      "translation": "如圖，旋律停在 *ICD 2*。二度帶來摩擦，現在正等待後續方向。試著用不同方式處理。",
+      "source_sha256": "78c2b7e37ea1c16d83984b254a55aa2b954d934a5e9af34776acb93b1a4bc415",
+      "translation_sha256": "6a4327c931770d39d1dc4f1b5f0e76e086ca1f5b0d0f620d43a376e1a8e9fa47"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "### 順次下行による解決",
+      "translation": "### 逐級下行解決",
+      "source_sha256": "f5125896e4e76b4344e7ed9776b13a17003dd944bda37b485b291e27abbc8a63",
+      "translation_sha256": "35ee124ed623d4557244f470d962feec2e01f0c070c801bad7e3d048eeb779c5"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "今回のパターンでは、最もベーシックな形と言えるのは**順次下行**です。",
+      "translation": "這個例子最基本的做法，是**逐級下行**。",
+      "source_sha256": "b9be203f55dc6a5e30c9c7cc06f252660bda53c75d710a0dc057dcdc0c1ec75f",
+      "translation_sha256": "e4227c8cfe6377330e2d258851330515918b85f50f18e865d0e4f4b65cb590c8"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "SQPROTECTED007TOKEN  \nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-007 -->\nSQPROTECTED008TOKEN",
+      "source_sha256": "fb929e6a14f0072ea7ff397dcfacaf67721ec9fb6e25da385835aa7e2e3ecc95",
+      "translation_sha256": "2e7ed8a3f3051c2927cd50520d34fb7f64b823b36c504789976d9de8a6f712fa"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35
+      ],
+      "source": "I章のカーネル論で「音重力」という通説を述べました。メロディは上行か下行かだったら、原則としては下行の方が自然なモーションであるという説です。これはシェル論でも通じるところで、*2・4・6度シェルはいずれも下行が最も基本的な解決法*とされます。",
+      "translation": "第一章介紹過音重力的觀點：通常下行比上行更自然。Shell 也有類似傾向，*二、四、六度的基本解決，都是往下級進*。",
+      "source_sha256": "f2125b76567dee14257b1743e477bc144ea0113b4f5906d0dbbc3f4a28f90e04",
+      "translation_sha256": "dc792b56ec4f6eb107c8fa87bd0d8bfda87b2fd7d8ad2f75d21217f44750aa38"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        36
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "source_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf",
+      "translation_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "アニメ「けいおん！」の劇中歌、「天使にふれたよ」は、偶数シェルの順次下行解決を連発する非常に分かりやすい例です。サビのメロディを見てみましょう。",
+      "translation": "《K-ON！輕音部》的〈天使にふれたよ！〉，副歌連續使用這種解決，是很容易理解的例子。",
+      "source_sha256": "a759e8d345c1f80bad352db00458427cff27d70d182241aaf6f9665cd53c5516",
+      "translation_sha256": "d34ebfab31e29374e7ed81e45dacbfd466cc0ba76f68c27b0da40c6cd78744ee"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜〈天使にふれたよ〉的引用\n> 出處：〈天使にふれたよ〉，可譯為〈觸碰到天使了〉；作曲：川口進。ICD＝和弦內音級；上方數字表示旋律相對當下和弦根音的音程度數。\n> <!-- sq-image-note: melody-34-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "604f52a04f68e0910791b84d7e38d1bae4d0d084b23c81593fbdcba3aff86cfe"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        40
+      ],
+      "source": "緊張とその解決を絵文字で表現してみました。こうして眺めると、*毎回毎回ていねいに順次下行で解決を繰り返している*ことが分かります。こんな風に構造が美しいと、聴き手にとってもメロディの流れが自然に感じられ、とても心地よいメロディになります。",
+      "translation": "圖中用表情符號表示張力與釋放，可以看出每一次都細緻地逐級下行。結構如此清楚，也讓聽眾感到旋律自然、舒服。",
+      "source_sha256": "c6fcf7fc1c278918d62de4dee1d6e00038fbb724ceb4cfd541617d83e98d1c59",
+      "translation_sha256": "d3c8c4e14a20b78b795bb1076529771a9787d0900a0ec03f9f07e1b381db42f0"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        41
+      ],
+      "source": "### 順次上行による解決",
+      "translation": "### 逐級上行解決",
+      "source_sha256": "6e5e80cbd57349c006550cfd5324e1568b87d837056c265f3fb6a57f20f173fa",
+      "translation_sha256": "557e2725e86fa55be60e8153eb938dc0e9294d0cecbf0aa91ace893718a1dc1a"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        42
+      ],
+      "source": "今回の場合は、順次上行すれば安定感のある3<sup>rd</sup>に行き着くことが出来るので、上昇しても十分な解決感が得られます。",
+      "translation": "這個例子往上級進，能到穩定的三音，因此也有充分解決感。",
+      "source_sha256": "502dc7422e5600e4de64aa7f5dfe2f2ea03bf0a399738a346fe2209babec527a",
+      "translation_sha256": "f43f1b4171d67390bf7fec9eb34898f398e2edb537957e85bc167202e0366b06"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        43,
+        44
+      ],
+      "source": "SQPROTECTED010TOKEN  \nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-010 -->\nSQPROTECTED011TOKEN",
+      "source_sha256": "676eca82ba4c6f7ca012163d6b465bd3396f88414bd88ce73c1dbcf6ffba1719",
+      "translation_sha256": "53558ed1cc7c155991bc1a28d8c0bc89c3725c5e67a354cbdeb147d1ffb01ced"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        45
+      ],
+      "source": "2・4・6度シェルの濁りは、こうやって順次進行で解決してあげると、聴き手にとって効果が最も分かりやすいものになります。ちょっと、実際の例も見てみましょうか。",
+      "translation": "偶數度的摩擦，透過級進解決，最容易讓聽眾掌握其效果。",
+      "source_sha256": "a96b817d5cae9214c9e066a2df39a08fda4596cba6251648223743332d1e2de8",
+      "translation_sha256": "9e17dd18fe1c675a32ed790e30f6f548d377fed88e584bbff663c31b9344df3a"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        46
+      ],
+      "source": "### 跳躍上行による解決",
+      "translation": "### 向上跳進解決",
+      "source_sha256": "6e117f53b31c6086f3a5f7092fa7093b01f6072580687e803fe3b6650e552fc7",
+      "translation_sha256": "55633b2aeb8db32c7bcdbeaaa8ee38e0b39e699186df4eb40ccc24bf35c3f3ab"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        47
+      ],
+      "source": "そうはいっても、順次進行せずにあえて跳躍するのだって面白い。試しに、3rdを跳び越して5thまで跳んでみましょう。",
+      "translation": "不一定非級進不可，刻意跳進也很有趣。跳過三音，直接到五音試試。",
+      "source_sha256": "270c9097d67d94198d2d55b9e867f68e54d6c94cd7ae04320dcca448ec0ed23d",
+      "translation_sha256": "f9110b978c5adfc4a6c7f1221fa201a895f19b69b499acf6201dcd49f3b205b5"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED012TOKEN  \nSQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-012 -->\nSQPROTECTED013TOKEN",
+      "source_sha256": "78738833ee46abd073ea0c1b011cde44d1d6dcedd898cd964f6a71d49a74eee2",
+      "translation_sha256": "6b2731b84228eadd5f2965eb8be12ca196a91d075df575eba02dcfc031956ec2"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        50
+      ],
+      "source": "当然ながら、かなり高らかでパワフルな感じがします。これだとAメロはじめというより、サビ終わりという感じ。結果として濁りは解消されているので、一応「解決」の一種と言えるでしょうね。",
+      "translation": "聲響更高昂、有力，比起主歌開頭，更像副歌結尾。摩擦確實消除了，因此也能看成一種解決。",
+      "source_sha256": "5cc3a878a0cc60c3f5b01ec9b66c90532e0d0f99f9a0d757adb5c02724f1f779",
+      "translation_sha256": "6f681b4d1f780586b4365c424a9ce068d9ca154865f284b31abe925cf27415c3"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        51
+      ],
+      "source": "### 跳躍下行による解決",
+      "translation": "### 向下跳進解決",
+      "source_sha256": "42b93f81011224a07f7dacb6b7687af9cae31984fb55fa9e477aa12062de3548",
+      "translation_sha256": "00fdddd66deb641c926ac51c17336d03bde57b4894791876d394811f8b80228f"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        52
+      ],
+      "source": "それでは逆に、下方にある7thの音へと跳んだらどうなるでしょうか？",
+      "translation": "反過來，跳到下方的七音呢？",
+      "source_sha256": "68720bc5c171cb02fdd7097d69d81106344cac52c0d115df211d0f6e1c0a6f1b",
+      "translation_sha256": "e74d2c58272d9479b8482c9615392b5685a1c547f73bff338058af52608875fc"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "SQPROTECTED014TOKEN  \nSQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-014 -->\nSQPROTECTED015TOKEN",
+      "source_sha256": "d81e68c51e17ed8c88c5eec38337211336367f12bc933e8cfe96966f59268bd5",
+      "translation_sha256": "7745275038f7a71d0fff033e48a913812f5fb9427e1336e98dd235898089043b"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "これはずいぶん物憂げな表情が生まれました。それもそのはず、着地先の7<sup>th</sup>は今「導音」であり、奇数のシェルとはいえ強傾性音ですから、これを「解決」と呼べるかは微妙なところです。でもやっぱり、この割り切れない感じは魅力的ですよね。  \nだから、ドッシリと解決するのが基本だけども、それを応用してこんなことをしても全然アリなわけです。これもまたカーネル論と同じで、表現したいもの次第ということです。",
+      "translation": "這就多了憂鬱。落點七音在此也是導音，雖屬奇數 Shell，Kernel 卻是強傾向音，因此算不算完全解決，有些微妙。但這種沒有完全說盡的感覺，本身也可能很迷人。\n\n穩穩解決是基本，卻能依表達需要進一步變化，和 Kernel 理論相同。",
+      "source_sha256": "aacc0a2b01ca8138d68fb32df0db7584cc2a832091165b9d3bbb6af74314dfa5",
+      "translation_sha256": "654c7bc9dad31faef39bd7b70c58ea67db7dc9963ed59aca4f3183dbfdb47be1"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        57
+      ],
+      "source": "### 他の偶数度数へ跳躍",
+      "translation": "### 跳到其他偶數度",
+      "source_sha256": "b44750f197908a3f6e07b0e4f0b8b407775456f9d1a88519fdb8a57650138cfb",
+      "translation_sha256": "e2ac8ab9a50204760900a2128897c1f884836b3dde427a12de858916acc409a1"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        58
+      ],
+      "source": "さらに一歩進めて、今度は6<sup>th</sup>へ進んでみましょう。",
+      "translation": "再往前一步，改到六音。",
+      "source_sha256": "680b93a6197f4a8548fa820c780690b7fada4d7255a2b2f668c46315fd6be966",
+      "translation_sha256": "21c95dfe876a85d44de4c00d9e1530428f8d40a51036ffcaf97a7fab3372343c"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        59,
+        60
+      ],
+      "source": "SQPROTECTED016TOKEN  \nSQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-016 -->\nSQPROTECTED017TOKEN",
+      "source_sha256": "ff46625a50544eb050c191373d5e08782a01a9ffb2fb5610a67a3448608405df",
+      "translation_sha256": "f0a5495486685c9719f8426dfc3301b0cab4cf8af49bed2118a03208a46d4489"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        61
+      ],
+      "source": "これは聴く人によっては、2<sup>nd</sup>の濁りをうまく処理できていなくて気持ち悪いととられるかもしれません。全く繋がりのないところへジャンプして来てしまった感じがあります。ただ、この何とも言えない不思議な雰囲気が欲しい！という場面であれば、あえてこのような変わった展開を作るのもアリです。理論は何が“正しい”かを規定するものではなく、何がベタで何が奇抜かを判断する物差しのようなものですからね。",
+      "translation": "有人可能覺得，二音的摩擦沒處理好，又跳到缺乏連結的位置，因此不舒服。但如果正想要這種難以言喻的奇異感，也可以刻意如此。理論是判斷典型與特殊的工具，不是規定唯一正確答案。",
+      "source_sha256": "d459e27364d23606eb6eb309efb11ab2e4802f5c003ae8c83c62cfdbc1b96384",
+      "translation_sha256": "d0cf820c19977ebf13972947ee825c653f6d03dfd76891fc511583e32e160b39"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        62
+      ],
+      "source": "### 保留する",
+      "translation": "### 暫時保留",
+      "source_sha256": "f675437b0ee6b4953b7e1ad8670d94ff8839d1fe2b29f97daa6317ddd43a4285",
+      "translation_sha256": "89cf0731eb5a7d2914b4bbdf531b8bc3c9519a2f7a9fa98177565893c22bb720"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        63
+      ],
+      "source": "そして忘れてはいけないのが、*音を変えずに保留して連打する*という選択肢です。",
+      "translation": "別忘了，也能*不換音，維持或反覆原音*。",
+      "source_sha256": "9e0e485b5fefa843c850e5ad014e8a0b8af791b03023674efff0e2cbed3aa712",
+      "translation_sha256": "2fe99add6fb262e95317d5c389dccc0d906a636bb8abea17096d6caa4e14ae61"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        64,
+        65
+      ],
+      "source": "SQPROTECTED018TOKEN  \nSQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED018TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-018 -->\nSQPROTECTED019TOKEN",
+      "source_sha256": "ffd24e8ddc5e4f7db2717a89a36f6e0082f443e848aba6934f979845bfa1c773",
+      "translation_sha256": "20bc9e60e82a695ce5fe5a7473984d056c2f02076d74348b00dfd07dba576c7b"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        66
+      ],
+      "source": "今回のパターンだと、レの音の傾性がそこまで高くないので、問題なく良い浮遊感を生み出していますね。これよりも強い傾性音だと、保留して伸ばしにくい場合もあります。",
+      "translation": "這裡的 Re 傾向性不算高，因此能形成舒服的漂浮感。如果是更強的傾向音，就未必這麼容易延長。",
+      "source_sha256": "ff034e23b93e124d413f66ac3237f00fadefa4477b8b653e50f04e6188161924",
+      "translation_sha256": "8150430a23bde6bf518f346f845d873a645cda5135c7598c633194801f25e0d6"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        67
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        68
+      ],
+      "source": "ですから、最後の保留を除くと、以下のような選択肢が用意されているわけです。",
+      "translation": "扣掉保留，基本方向如下。",
+      "source_sha256": "d179f3eb28daa59ae3e78bac5511e78a7113e033b1a0145d6670e6d8324cb5bf",
+      "translation_sha256": "fef786f2b65acfd0140a5e5a8f3139698aafcf6fe1c6eca014832e4a25541a53"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        69,
+        70
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN\n\n> [!note] 圖內文字譯註｜旋律動作的三種選擇軸\n> 方向：上行／下行。距離：跳進／級進（原文「順次」）。混濁感：解決／未解決。\n> <!-- sq-image-note: melody-34-020 -->",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "31f47b64aab4352e304c77aac977187cbdc21c4e1d053b8adfccf375de8e8c1a"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        71
+      ],
+      "source": "だから、すごくザックリ言っても8とおり。もちろん実際には無限の可能性が広がっています。順次進行で解決するのが模範的だけども、演出したい曲想次第では、どんな方法もあり得ます。",
+      "translation": "粗略就有八種，實際可能性更不限於此。級進解決最典型，但其他方式都可能因表達目標而成立。",
+      "source_sha256": "75c65e25095892c33f11b3695f33832ec9bbd97c894a95ba4f9cf2ea6966d166",
+      "translation_sha256": "02bc20b7e54356d0436529d2993566e4d1b5621a282af76382b070e6ea0cd5ee"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        72
+      ],
+      "source": "## 4. 内部解決と後続解決",
+      "translation": "## 4. 內部解決與後續解決",
+      "source_sha256": "38b54352671524e10f898a24b363b65bebc0dcfca6b91a92f1700f084ff4c281",
+      "translation_sha256": "142d0328df7a1b175a4311e748b24fa133d9471ba448109c8338c073de2431d0"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        73
+      ],
+      "source": "しかし、ここまで扱ってきたのは全て、そのコードの中で和声音を解決するという、*非常に狭い目線での観察*でした。実際には、**メロディを伸ばしっぱなしにして、次のコードに進んでから解決する**ということもあり得ます。",
+      "translation": "前面的觀察都只限於同一和弦，其實很局部。也可以**延長旋律，等換到下一個和弦後才解決**。",
+      "source_sha256": "9e40e2b54756359318964f4ad29971f2faf60eec2bf4e18e12fdc1ce5f873aa8",
+      "translation_sha256": "c608262855e67b900e1cedadc992dcc462443b39fc2fcd6bfefea442125269dd"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        74,
+        75
+      ],
+      "source": "SQPROTECTED021TOKEN  \nSQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-021 -->\nSQPROTECTED022TOKEN",
+      "source_sha256": "20f5313c5a261bdf49e6638f3358498c9b591b25629c2fa5721c0c611b0a89d3",
+      "translation_sha256": "3dc54dbec5308c1560d414859abcd5b174aa2d2c704b703da0ae88cdfc7d589c"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        76
+      ],
+      "source": "コレはとても良い例です。4<sup>th</sup>の濁りが強烈だという話は、II章でしましたよね。だから音を伸ばしている間に2<sup>nd</sup>だったものが4<sup>th</sup>に変わるこのパターンは、*緊張を上乗せする構造*になっています。十分に蓄積された緊張感が、小節を超えて解消されるという、とても緻密な展開が構成されているわけです。",
+      "translation": "這是很好的例子。延長音原本是二音，換和弦後卻成為摩擦更強的四音，因此張力又增加；累積後，才跨小節解決，發展十分細膩。",
+      "source_sha256": "63432ff7bed76a1d6100336a2c342c7cf3d30a62793a99ca2789e84c1b15572f",
+      "translation_sha256": "95c5bf1c78b65339dfe8d31f43c1f2ef3e620db7791082e6ec2a66b9907243b0"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        77
+      ],
+      "source": "このように、偶数シェルの緊張感を抱えたまま次の小節に突入してそこで解決するというのは、技法のひとつとして重要ですが、取り立てて名前がつけられていません。自由派音楽理論では、小節内で解決する方法を**内部解決<sub class=\"eng\">Local Resolution</sub>**、後続の小節で解決する方法を**後続解決<sub class=\"eng\">Inherited Resolution</sub>**と呼び分けることにします。まあ、そう何度も登場する言葉では無いでしょうが、こうやって名付けておくことで記憶の隅っこに今日の話が残ればと思います。",
+      "translation": "這種把張力帶進下一小節的做法很重要，卻沒有特別的名稱。自由派把同小節內的解決稱為**內部解決（Local Resolution）**，後續小節才完成的稱為**後續解決（Inherited Resolution）**。這些詞未必會經常出現，命名主要是希望今天的觀念能留在你的記憶裡。",
+      "source_sha256": "56057e27161204d48a566a4701775190c01e5db668a578417d2cdfab4487b361",
+      "translation_sha256": "ee9bfa3b66ebc12c436fac143b948c24c38f5394f8b3886011a7fa07676ad003"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        78
+      ],
+      "source": "## 5. 解決の競合",
+      "translation": "## 5. 解決的衝突",
+      "source_sha256": "796d9db2755eef14ac0f8e1735207a20108e6d402dddc20cd69b078fcd0fb7bc",
+      "translation_sha256": "65d867b87510806a8cf2630301dc0c9fe5fe7ea9b2ca34d0eef1fa1f044df4dd"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        79
+      ],
+      "source": "先ほどはI→VI<sub class=\"symbol-quality\">m</sub>という分かりやすいパターンでしたが、コード次第では非常にややこしい構造にもなりえます。",
+      "translation": "剛才是清楚的 I→VIm；換別的和弦，情況可能更複雜。",
+      "source_sha256": "48322a9e1b72ce263afeae043ef7797920b18dc92a243d4192bb3a98b53d3511",
+      "translation_sha256": "97a5904a4659fac5962a656fa5ddab454cf15ef5ab9276ac7fd22543376917db"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        80,
+        81
+      ],
+      "source": "SQPROTECTED023TOKEN  \nSQPROTECTED024TOKEN",
+      "translation": "SQPROTECTED023TOKEN\n\n> [!note] 圖內文字譯註｜譜例的和弦內音級\n> ICD＝和弦內音級；Root＝根音，2nd／3rd／4th／5th／6th／7th 依序為二／三／四／五／六／七度。圖中箭頭表示旋律動作，連結線表示延音。\n> <!-- sq-image-note: melody-34-023 -->\nSQPROTECTED024TOKEN",
+      "source_sha256": "9677ddea2a6d3b4b3ed6322e0855b290c195d2347bb56c6a11cf56c56ae759dd",
+      "translation_sha256": "e7cf0b56a827f37c1d704d37956158af51e58f5372215db19e7a700a48200d9e"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        82
+      ],
+      "source": "I→Vと進んだ場合、保留している間に濁りが解消され、着地したつもりが今度は4<sup>th</sup>が形成されるというシチュエーションになります。絵文字くんももう、どんな表情をしていいのか判りません。こんな風に、*水平的目線の解決と垂直的目線の解決が衝突してしまうことがある*というのは、Ⅱ章でも紹介しましたね。",
+      "translation": "若走 I→V，延長期間摩擦先消失，等旋律以為落地，卻又變成四音。水平與垂直的解決可能互相衝突，第二章已談過。",
+      "source_sha256": "c799ba36c3b01c75487292d83b9843f91b641c8d238c9f877c5516846fe7d468",
+      "translation_sha256": "073927e7dda2c15b4d836784d6a80614fe46836b7d05b22263ad3314a41a85f3"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        83,
+        84
+      ],
+      "source": "SQPROTECTED025TOKEN",
+      "translation": "SQPROTECTED025TOKEN\n\n> [!note] 圖內文字譯註｜原質、表質與和弦功能\n> Kernel＝原質：Supertonic（上主音）→Tonic（主音）。Shell＝表質：五度→四度。TDS＝主／屬／下屬的功能分類；本例維持 Dominant（屬功能）。\n> <!-- sq-image-note: melody-34-025 -->",
+      "source_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc",
+      "translation_sha256": "2bee773df8d5b1c8424ee1c9adcb23d49e0d640caf72e5415908504ba078da35"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        85,
+        86
+      ],
+      "source": "その時にも説明したように、**これは決して悪いことではありません。**ジャズやクラシックの理論では基本的にハーモニーとメロディは協力するのが前提ですから、こういうパターンはあまり存在を認められていませんが、現代の音楽においては全てが重要です。「メロディは堂々と落ち着き、それでいてコードは高揚している」というこの状態でなきゃ出せない曲想というものがあります。  \n後々に備えて、この現象にも一応名前をつけておきましょう。水平的目線では解決しているのに垂直的目線では緊張が増している状態、あるいはその逆の状態のことを、解決の**競合<sub class=\"eng\">Conflict/コンフリクト</sub>**と呼ぶことにします。",
+      "translation": "**這絕不是壞事。**爵士與古典理論基本上預設旋律與和聲合作，因此不太承認這類模式；現代音樂卻需要把它們都納入考量。「旋律從容安定，和弦卻情緒高昂」，有些表情正是這個狀態才能呈現。\n\n自由派把水平已解決、垂直卻增加張力，或反過來的情況，稱為**解決衝突（Conflict）**。",
+      "source_sha256": "0130ee51f747560bf7dec18ee77883681a2b297dd3fd2fa9ce80c95538976021",
+      "translation_sha256": "0aab38d92fde098852fa8899065d549082ea5b2161c53db57aed36a73caa35ae"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        87
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        88,
+        89
+      ],
+      "source": "さて、Ⅱ章の時から薄々気づいていたかもしれませんが、*シェルの世界はメチャクチャ奥が深い*です。Iのコードでの2nd Shellの扱いだけでコレですからね。しかもコレはたった2音の動きのみ。実際には、「レシド」のように3音で解決に至るものだってあるわけですから、その可能性は無限大です。  \nなので、やはりこうなってくると大事なのは、頭より身体。聴覚や指さばきをドンドン鍛えて、カーネルやシェルの質感を、**数字や楽譜を飛び越えて耳で直接把握できるようになるのが肝心**ですよ。",
+      "translation": "Shell 的世界真的很深。單單 I 上的 2nd Shell、只有兩個音，就有這麼多選擇；實際還可能經過 Re、Si、Do 三音才解決，變化無限。\n\n所以，最後重要的不只是頭腦，還有身體。透過聽覺、演奏練習，讓自己**不靠數字或樂譜，也能直接聽懂 Kernel 與 Shell 的質地**。",
+      "source_sha256": "a164629f7124e150cb8ab70f257f15619462e26c2bd60aac32eb996dafd88672",
+      "translation_sha256": "20833f6f5986e768cdbac61c06f473c0571c88e272e299fa85d31d8cb3eeab8f"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        90
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        91
+      ],
+      "source": "- コードに対して2・4・6度の位置をとる場合はサウンドに濁りが生じ、解決への欲求を生みます。\n- そうした濁りは、順次進行で解決するのが基本としつつも、実際には様々な処理法が存在します。\n- 小節をまたいで、後続の小節で解決する方法もあり、これを「**後続解決**」と呼びます。\n- 水平的な解決と垂直的な解決がぶつかってしまう状態を、「**競合**」と呼びます。「競合」は、ジャズやクラシックでは基本的に望ましく無い事態とみなされます。",
+      "translation": "- 二、四、六度會增加摩擦與解決需求。\n- 級進解決是基本，但實際上有多種處理。\n- 把張力帶到後續小節才解決，稱為後續解決。\n- 水平與垂直的解決互相牴觸，稱為解決衝突；爵士與古典理論基本上將它視為不理想的情況。",
+      "source_sha256": "56d2f3ede1f303404dc4980731d0752b98c2b7683532f86797be75f28a51c80d",
+      "translation_sha256": "f892b1e64169f3b7f820f3a5e0f3138d28c132e2d5de0fa086607d9743687bf6"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        92
+      ],
+      "source": "[^sq-1]: 古典派クラシック理論では7度も「不安定」のグループに含めますが、ここではより現代のポピュラー音楽の考え方に近いジャズ流派の見解を採用します。",
+      "translation": "[^sq-1]: 古典理論也會把七度列入不穩定；本教材此處採較接近現代流行音樂的爵士分類。",
+      "source_sha256": "f637f75b2714002b37ffbadabb1a18138a2a4833f15dca0a06a9bbdaab90dc4a",
+      "translation_sha256": "6305321a276f674988a41fee8009873b45bfa1e194f50c08f72c4a918a2e6e6e"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        93
+      ],
+      "source": "[^sq-2]: Perricone, Jack. Melody in Songwriting (Berklee Guide) (p.113)",
+      "translation": "[^sq-2]: Jack Perricone《Melody in Songwriting（Berklee Guide）》，第 113 頁。",
+      "source_sha256": "6ab945559dd9711215838296b0781f252dff8789334c1b654fff5c356ba33fd2",
+      "translation_sha256": "f6d94e305645f521b89076a10f2f15c44da837595f68f6b76b890bc16c713e5b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

@@ -1,0 +1,675 @@
+{
+  "section": "prerequisite",
+  "unit": 6,
+  "review_notes": [
+    "D 大調、降 E 大調示例及所有升降音、伴奏配合與移調、關係音階認知、B 小調、七點整理、十二種中心與三則註腳完整保留。",
+    "恢復原文「同樣基本聲音印象」及關係音階邊界論述的強度，未以一般化摘要取代。",
+    "2026-11-29：目視核對原圖，新增 6 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/06-body.md": "d1314c1ac88ccd94dee855548e1e864a5762b6bc59e57b28f475f3651b42df17",
+    "_sources/prerequisite/06-translation-template.md": "8b87abd72cb846a7a15ab085d3cd65195e48e9ae6e0a02b0f9cb48e13b2cfb02",
+    "_sources/prerequisite/06-zh-draft.md": "944e9a7d417bcf6dc74371ce48c99adb64af5e3e7febf0314b096562d0949aad",
+    "02-準備篇/zh-TW/06-音階的構造②從音程排列出發.md": "f356f5b42f5ee2a70003b757bae4ce4d09ddc8caf15bc78d2f9987a46b1d8ac2"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.423662+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/06-body.md",
+      "sha256": "d1314c1ac88ccd94dee855548e1e864a5762b6bc59e57b28f475f3651b42df17"
+    },
+    "template": {
+      "path": "_sources/prerequisite/06-translation-template.md",
+      "sha256": "8b87abd72cb846a7a15ab085d3cd65195e48e9ae6e0a02b0f9cb48e13b2cfb02"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/06-zh-draft.md",
+      "sha256": "944e9a7d417bcf6dc74371ce48c99adb64af5e3e7febf0314b096562d0949aad"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/06-音階的構造②從音程排列出發.md",
+      "sha256": "f356f5b42f5ee2a70003b757bae4ce4d09ddc8caf15bc78d2f9987a46b1d8ac2"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "前回音階について詳しく調べて分かったことは、「全音」と「半音」という２種類の段差が入り混じっているということ。そして、その「全・半」の配列によって、スケールの基本的なサウンドイメージが決まるということでした。",
+      "translation": "上一單元仔細分析音階後，我們知道它混合全音與半音兩種間隔，而排列順序決定音階的基本聲音印象。",
+      "source_sha256": "e89302bdbe71ead2351b54893d6c32b0b0211eecd906b6dee462be243f2fe507",
+      "translation_sha256": "4cbacbc7df45049287245143163279db29c1890997f844302516bcae94fce676"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1,
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜大調音階的全半音排列\n> 「全」＝全音；「半」＝半音。由左至右：全音、全音、半音、全音、全音、全音、半音。",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "28cde6d3395d16a1ddca8b9415de6bbb0d63951fb996e4a21d6358f3bc01017f"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 3. 段差に全てを",
+      "translation": "## 3. 關鍵就在音程排列",
+      "source_sha256": "ba454394daff5ca57d5043a5c0bfa9dbbdaa8429e72262e2e12a2817b1eb9fd3",
+      "translation_sha256": "d02335b1279d661c74661b3e502aba27c3f1e59ee0c66bbfcab90fc797404445"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "段差が響きを決める。それはつまり、たとえド以外の音を中心にしたとしても、**段差の配列が同一であれば、同じサウンドイメージのスケールが得られるということ**です。",
+      "translation": "既然間隔決定聲音，就表示即使以 Do 以外的音為中心，**只要間隔排列相同，就能得到具有同樣基本聲音印象的音階**。",
+      "source_sha256": "53f4323688165d985f749bd53f7780f1c31f6599922fbd685a73ff63f61580bb",
+      "translation_sha256": "1c82e9e05a398419d479f503a0ad995c7a8b571e1da80eb6a31f3d4a39a2cc6f"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "音楽の時間の発声練習の時に、こんなのありましたよね。これがまさに、違う高さに変えて「メジャースケール」を弾き続けている例です。中心音はズレていきますが、音階の明るいイメージはずっと変わらないまま。",
+      "translation": "音樂課發聲練習時，應該聽過這種伴奏吧？這就是在不同高度連續彈大音階。中心音不斷移動，但明亮的感覺不變。",
+      "source_sha256": "047ea20f1c297aa5b271ad8da355bd669a4c191caea93ee5a15a72f0da031b02",
+      "translation_sha256": "24c2334f1914d6dc62f87d9d0efa852c9ca78cb49fef9570281b86a4f0c136ac"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "これって実は白鍵と黒鍵を交ぜて弾いていて、きちんと「全全半全全全半の段差」を守りながら弾いているんですよ。ピアニストは、どこからでもメジャースケールが弾けるように練習をしているのです。",
+      "translation": "其實，演奏時混用了白鍵與黑鍵，始終維持「全、全、半、全、全、全、半」。鋼琴演奏者也會練習從任何音開始彈大音階。",
+      "source_sha256": "8ce5a5f0dd7c676f8331ab0da67c0f26f35a55908b10c09456d519e1db2d4d7f",
+      "translation_sha256": "c75415a3a071caa882c4e8d087ac7e4438568f86e36934af1b28e05c59b0f166"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "### メジャースケールを作る",
+      "translation": "### 建立大音階",
+      "source_sha256": "2c2b96be1f981ef9c628edbf32fabc2e6267877267454ada4d7cfb8130d572f8",
+      "translation_sha256": "a599dcd9697413b5443b6053a0e1b1aeed9acd3d40105a04e505245b891c2a19"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "例えば「D(レ)」の音をスタート地点にしてメジャースケールを作りたい場合は、こうなります。",
+      "translation": "例如，從 D，也就是 Re 開始，會這樣排列。",
+      "source_sha256": "8ee2b90f372592f2dd60beae190f39963aeaedd1134e03b9c5bdf5ba0b5e1654",
+      "translation_sha256": "5d8eefb8757feff5c6d8ff5da507da642b99f28138801a1b7f64abdd903d0fc7"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "source_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f",
+      "translation_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "これは、「D音」を中心にしたメジャースケールですから、「*Dメジャースケール*」と呼ばれることになります。",
+      "translation": "因為是以 D 為中心的大音階，所以叫作 *D 大音階*。",
+      "source_sha256": "24962850fffbb0056c3ee235d0ffb9e5c41d498bccf24e3531eb5d61fed65dd8",
+      "translation_sha256": "50cb4b0086073e9bd18d5bbd8f650dc8d035ced24bb06888888c9d798daba5a9"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "「全全半全全全半」をきちんと守っていることを確認してください。音階の響きも、まるで白鍵だけの「ドレミファソラシド」を弾いているみたいですよね。でも違います。「レ・ミ・ファ<sup class=\"symbol-accidental\">♯</sup>・ソ・ラ・シ・ド<sup class=\"symbol-accidental\">♯</sup>・レ」なのです。**高さが違っても、段差が同じならソックリに聴こえる。**これは音楽を理論的に捉えるにあたって、すごく大切な考え方です。",
+      "translation": "確認它確實遵守「全、全、半、全、全、全、半」。聽起來很像只用白鍵的 Do、Re、Mi、Fa、Sol、La、Si、Do，但實際上是 Re、Mi、Fa♯、Sol、La、Si、Do♯、Re。**高度不同，只要間隔相同，聽起來就很相似**，這是理解樂理很重要的觀念。",
+      "source_sha256": "4316e3c7f421d2cf379036f6792af28d1015a4df6fef46548e429e9c341a9753",
+      "translation_sha256": "53599ffe816a525951b5f021f9f00eacffb58adf1fd5ead819aead72e9b40d16"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "だから、レを中心にして明るい曲を作る場合、*ファとドには常にシャープがつくのが基本*ってことになりますね。",
+      "translation": "因此，要以 Re 為中心寫明亮的曲子，基本上*所有 Fa 與 Do 都要升半音*。",
+      "source_sha256": "11937efff09cdf80d6810a9f5e265ac3783ee4727f34263446d2be7b3b4539d4",
+      "translation_sha256": "bdafb3cda274c138a453f9166f9d6ab1cd64a4e60dcd2ffec80219f62c61d333"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜固定升高的音\n> 「常に♯」＝「每次都要升半音」。",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "2ebc538d64b04ee2fc2d1632758832e374a4a162811a0c2c8ddd9e93680e9ecc"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "もしかしたら、♯や♭は音を変化させる時にだけ使うもの、と思っている人がいるかもしれません。でも、違うのです。こうやって音階を作る時に、自然と登場するものです。",
+      "translation": "有人可能以為 ♯、♭ 只在臨時改變音時使用，但不是。建立音階時，它們就會自然出現。",
+      "source_sha256": "9fed3c1ca45901e98f1c88a873262eac531c1e3fd4ab448a68b0d80e5384d17e",
+      "translation_sha256": "d0700d5882542ffe4c9b18be207e73ed3739a8bdf8417321b6f1a304e9203d49"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "ですからたとえばメロディ先行で伴奏をつけるなんていう時には、まずメロディラインがどんなスケールを使っているのかを、頑張って調べる必要があります。そこで♯や♭がついていたら、伴奏もそれに合わせて♯や♭をつけてあげないと、メチャクチャな音楽が出来上がってしまう可能性が高いわけです。",
+      "translation": "所以，先有旋律、再配伴奏時，要先努力確認旋律用了什麼音階。如果旋律裡有升降音，伴奏也得配合，否則很可能變成混亂的聲音。",
+      "source_sha256": "b745f347dc742f861f1c4475dd5ad6aa67584804e9b5da3916c244e54aca4a30",
+      "translation_sha256": "b3dc7e763c7dacfea2b0a55432c7f8a94df3111632429faa285a5153870645bb"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "このあたりの仕組みをマスターすると、たとえば「曲を作ったけど音程が低すぎて歌いにくい」という時に、伴奏も含めて全体の音程を上げて調整するなんてこともできるようになります。音楽理論の基礎を学ぶ重要な意義のひとつですね。",
+      "translation": "理解這些後，如果寫出的歌太低、不好唱，就能連同伴奏，把整體升高來調整。這也是學基礎樂理的重要意義之一。",
+      "source_sha256": "f9f9f0c0b2529a04e1312d2ee0fbe284489e9ef82f62b9afe136d1d0e9261843",
+      "translation_sha256": "38e024512369d046791cfedefaeada7e4c3a540186c70cc70399e2980f980218"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "### 黒鍵から作る",
+      "translation": "### 從黑鍵開始",
+      "source_sha256": "9fbee09d00ec313a00317616d8259b2acec62d55b6fadb6223f0cfce76944a43",
+      "translation_sha256": "8e96197012872c3358328f0067644cc2a759634115b39b40119af4367cf34381"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "ではさらに難しくしてみますね。スタート地点を、「E<sup class=\"symbol-accidental\">♭</sup>(ミ<sup class=\"symbol-accidental\">♭</sup>)」にしてみます。そうすると・・・",
+      "translation": "再難一點，這次從 E♭，也就是 Mi♭ 開始。",
+      "source_sha256": "eca9f42d78d8701ca57bb24c6bf0054e83ca1b7e15c5d0b07dfef1fe6574cd9a",
+      "translation_sha256": "17c3c0dedce19733f829cee2deb83375561e49fe69ef63403c6eaa5b72df5ced"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "こうです。今度は、ミ・ラ・シを通るときにフラットが付くことになります。",
+      "translation": "結果如此。這次 Mi、La、Si 都要降半音。",
+      "source_sha256": "cdb279e3c08c1387d9e98ef45123193dc0ed44d89800e8253772dd9aae34563a",
+      "translation_sha256": "0e73788db21a8df1b4f2979d97fb7bc0a37bf1692c54dbde228a90479e04b45e"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "こんな風に、中心音しだいで、メジャースケールのとき♯や♭がつく音は自動的に決まることになります。それに基づいて作曲をしていくというわけですね。",
+      "translation": "就這樣，中心音一旦決定，大音階裡哪些音需要升降，也會跟著確定，作曲時就以這個音階為基礎。",
+      "source_sha256": "ce55d3d763d097b9de668c795b5732ec3cccff0c35b69932dd0ce5d1f9bb7ae0",
+      "translation_sha256": "76b22d8895997681b52a16d2bbe43b4c60192dc934879bd2593750f5566b2b1b"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "ただ、イチイチこんな「全全半・・・」というのをやっていたら大変です。*これをやらなくても♯や♭を判別できるアイテムがあるので、ご安心ください*。そのアイテムについては、もう少し後で紹介しますね。",
+      "translation": "不過，每次都從「全、全、半……」算起，確實很累。*有工具可以省去逐一計算，直接判斷升降音，請放心*，稍後就會介紹。",
+      "source_sha256": "6faea37e022d3ff968b8e55013c059c44df92dd144b9b49270fd4b0ea2e573b9",
+      "translation_sha256": "8536e384e5e021d656c7b79e72de23f50081d6f0c515d49641a9c85d17279bef"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "## 4. レラティヴなスケール",
+      "translation": "## 4. 關係音階",
+      "source_sha256": "04dcd5b7ea21587996ebe45a5cb7d35466d3c2c0a908dc9cae21b83a4b97ca3c",
+      "translation_sha256": "f854980f69a5d3228e65817fbfad1f3e6e3240997644664a0a3d196a1fbf9d8b"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "ところで「Cメジャースケール」と「Aマイナースケール」は、**中心音の位置が違うだけで、音階の構成音は全く同じ**です。そういう意味でこの2つは、*血の繋がった親戚のような存在*といえますね。",
+      "translation": "C 大音階與 A 小音階，**只有中心位置不同，構成音完全一樣**，就像有血緣的親戚。",
+      "source_sha256": "bf1d4a2f61fd0bdcac73a6b50a4954dd612f3967ddc2fb6c84d5dba40db194f7",
+      "translation_sha256": "beeceb881e1ef77f71cc6859509a643caed2f4da5863196c55f15c388774bec3"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "音楽理論界では、この対になっている音階の関係性のことを、**レラティヴ<sub class=\"eng\">Relative</sub>**という単語で表現します。",
+      "translation": "樂理用 **Relative** 描述這種配對關係；中文在大、小調的脈絡，常稱為「關係大調／關係小調」。",
+      "source_sha256": "7b85ab63de579df5ee755f1b5d4596d7992ea1a5be0f1cdef60421f0f1ddfdac",
+      "translation_sha256": "6196572c026c8c81b2bf44334d4f966c128e520f9c62e158879948274395fb90"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "レラティヴ <sub>(Relative)</sub>",
+      "translation": "關係音階（Relative scales）",
+      "source_sha256": "3504cf8212b4f20b82c03446f5501534e89deb85b785d65e8806d3945ca30b09",
+      "translation_sha256": "4e5f9fd38154318332ff8f650ff3c0f73295d33db5855ac43339e1e14fdb1de1"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "ある2つの音階の、構成音が同じ(だが中心音が異なる)という関係性を指す言葉。",
+      "translation": "兩個音階的構成音相同，但中心音不同的關係。",
+      "source_sha256": "b63c9ea352c1688cc0446861c2dcc8a083b96612c912c82a8aa3d3d84b952c79",
+      "translation_sha256": "c3aaae4a003e685ad46d7a85424d7d10b42d4af11ae1f17170ef68b74ddbb2c2"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "“Relative”という単語には形容詞で「関係・関連がある」という意味と、名詞で「親戚・血縁者」という意味がある。",
+      "translation": "英文 relative 作形容詞可指「相關的」，作名詞則可指「親戚」。",
+      "source_sha256": "29f698b6171539d4806a05f0e122f8b42cad65d73470024b5d832e5defb6b189",
+      "translation_sha256": "d4db5cee47cc684d3b38b882a736743a902b6434b08a6bc071a6aab03f8c8289"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "### レラティヴ・スケールと認知",
+      "translation": "### 關係音階與認知",
+      "source_sha256": "15f16540149da385044136f120a0adc950b563a73a0ebc358b2c7c170b57f670",
+      "translation_sha256": "e836f7e0a0f10498515683d00c58651d1b45d9d1bff6f60bc44862b2e6d285ae"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "そして、この2つのレラティヴ・スケールの*境目は極めて曖昧*です。ポピュラー音楽では、場所によってドが中心に感じられたり、ラが中心に感じられたりの、センター争いが発生することもしばしば。  \nセンターがどのように定まっていくかは、コードなどの編曲も大いに関わってきます。メロディなんかで言えば、フレーズの終わりの音や長く伸ばす音に使われるほど、そちらがセンターとしてのパワーを帯びていきます。",
+      "translation": "這兩個關係音階之間，*界線其實很模糊*。流行歌曲裡，有時這段感覺 Do 是中心，下段又感覺是 La，彷彿在爭中心位置。  \n和弦與編曲會影響中心的確立。就旋律而言，越常被放在句尾、拉長的音，越容易取得中心地位。",
+      "source_sha256": "f9114f79e46688c0178f3fa45155c4e5ae1bc2ad9abfdae970ce3fa92d3e9d1c",
+      "translation_sha256": "6d7107e5074dd35ed7195561be9f797a9b6f2d794e18307c6547c328204c600d"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "こちらは、歌詞がドレミそのまんまという、今回の話にぴったりの歌です。フレーズの始まり・終わり・伸ばす音にラがたくさん使われていますね。そのためラが中心として感じられ、全体のトーンもやや暗く感じられます[^sq-1]。",
+      "translation": "這首歌的歌詞直接唱唱名，很適合說明。La 常出現在樂句開頭、結尾與長音，因此容易被感覺為中心，整體也稍微陰暗[^sq-1]。",
+      "source_sha256": "82923b8c22c198186ee90d73d1d60d5e6aa2e0eb32a75347aaea2c07ca3b9eaf",
+      "translation_sha256": "45931e0c478c36a4ff1107d3e7214e8b7fea188a1d7926dfd3c2f92e303be364"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37
+      ],
+      "source": "そうなると必然的に、中心がどちらなのか曖昧になるということもありえます。意図的にそういう曲を作ることも、もちろんできる。だからドとラが常にリーダーを取り合っているようなイメージで、我々の認識・感覚が揺れ動いているのだと理解してください[^sq-2]。",
+      "translation": "如此一來，中心是哪個音，也可能不明確，當然也能刻意寫出這種效果。可以想成 Do 與 La 不斷競爭領導位置，我們的認知、感受也隨之擺動[^sq-2]。",
+      "source_sha256": "23cd08b9c3fce5eeb7c34585c5d97a755ee10762449c06ddbd8ee7191e1eb866",
+      "translation_sha256": "4880f5252d5fbea2e047fa3f3672effdb683f24f779ab835c813122b35eedd98"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        38
+      ],
+      "source": "### レラティヴスケールを調べる",
+      "translation": "### 找出關係音階",
+      "source_sha256": "4ac4fb0586e2a3eaa8d743a7b96226a51ab6909fd20f2e213ae9264a24413edd",
+      "translation_sha256": "dd54a121502e3f389a1cb1c3aa02f2570113fa7fb98f1c5d8382a9a93ec0e23f"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        39
+      ],
+      "source": "ちょうどさっきやった「Dメジャースケール」にもやっぱり、「親戚」は存在します。中心の位置を2つ下[^sq-3]にずらせば、それが親戚のレラティヴ・マイナースケールです。",
+      "translation": "剛才的 D 大音階，也有它的「親戚」。把中心往下移兩個音階步距[^sq-3]，就得到關係小音階。",
+      "source_sha256": "ce4577e62e4874841b77cb8b61018eb11d21bc58138edb739d1c86950f7cf53d",
+      "translation_sha256": "47642aba7787ee0def191faee60b2b4a433706cc450a5aa955987e1cfc6e9d2c"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        40,
+        41
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜改變中心音\n> 「元々の中心」＝「原本的中心音」；「新しい中心」＝「新的中心音」。本圖由原本的 D 改以 B 為中心。",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "107025fe17cb566238d9fa2fa3f626a309d1c5d9140e88ea55aaa35f94cee9e2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "中心は「B」の音になりますから、出来上がるのは「Bマイナースケール」となります。段差を調べると、今度はやっぱり「マイナースケール」を象徴する「全半全全半全全」になっていることが分かります。",
+      "translation": "中心變成 B，所以是 B 小音階。檢查間隔，就會發現它正是小音階的「全、半、全、全、半、全、全」。",
+      "source_sha256": "f4d336a082eaaeff33aeba0bef09ca5d0151d1ab2aee945b15d06daed61c10db",
+      "translation_sha256": "8161a69dea802a1a90d4d5d7b59006676540529ca003b6f25703263980fc3b6e"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 重點確認",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "c5535292d2ac723332695e19abc7a2516c9c9988252f04e882e490fe6fe4dc34"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "どんな場所を中心にしても、段差を守ればメジャースケールやマイナースケールが作れる。たとえばDメジャースケールに基づいて作曲をするときは、全パートが全てのファ・ドに♯をつけて演奏するのが基本状態となる。全パートの音階を統一することで、楽曲はきちんと秩序あるものになる。",
+      "translation": "任何音都能當起點，只要維持間隔，就能建立大音階或小音階。例如用 D 大音階作曲，各聲部基本上都要把 Fa、Do 升半音。統一音階，讓樂曲形成有秩序的關係。",
+      "source_sha256": "65a4012437ddf729b0df36b0147d27927805102350cd863a1e7651f2487ab1fc",
+      "translation_sha256": "0bfe13bc58c28a7cec028a0d0591acdf83650131a47a3fa37b3482e59feb09ef"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "まだ「準備編」の前半戦ですが、なかなか内容の濃い回でしたね。要点をもう一度おさらいしましょう。",
+      "translation": "準備篇才到前半，內容就很充實了。再整理一次：",
+      "source_sha256": "cd10a4e575f5b5796a1f47a74c1a06e681594a94e88a4e80cfa960d2d33098c2",
+      "translation_sha256": "bb7d5ea1f52e642cc6baa85095bb1056fdcde4f148d9f8e5ba295aed460aca48"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "- 音階のサウンドイメージは、全音/半音の段差の配列によって決定される。\n- 例えば「メジャースケール」を決定づける配列は「全全半全全全半」である。\n- 基本的には、全てのパートで統一した音階を使う必要がある。\n- たとえ中心の位置が違っても、段差の配列が同じであれば、総体的な印象は同じになる。\n- 同じ段差を作るためには、ピアノであれば黒鍵を使う必要があり、楽譜では♯や♭がつく。\n- 「メジャースケール」の中心を2つずらすと、レラティヴな「マイナースケール」になる。\n- 中心をどちらに感じるかは認知の問題なので、この2つのスケールは、事実上は境目のない同一の存在と考えても差し支えない。",
+      "translation": "- 音階的聲音印象，由全音、半音的排列決定。\n- 大音階的排列是「全、全、半、全、全、全、半」。\n- 各聲部基本上要使用相同音階。\n- 中心位置不同，只要間隔排列相同，整體特性仍相似。\n- 要維持相同間隔，鋼琴上就需要黑鍵，譜上則會出現 ♯、♭。\n- 從大音階中心往下移兩個音階步距，就得到關係小音階。\n- 中心感涉及認知，因此也可以把這兩個音階視為實際上沒有明確界線的同一個存在。",
+      "source_sha256": "ae7b80f7792a2c77c2aff2b74392452fd1f5a7716af2968f4bc9472ba52dc49d",
+      "translation_sha256": "bc0c18c1fb5487b357606531f740d067dcf792ae42a7ddd04d4d6a17ccd6c181"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "中心の音は、ド〜シまで、黒鍵を入れると12種類ありますから、段差の配列が同じ「メジャースケール」が12種類存在するということです。",
+      "translation": "包含黑鍵在內，共有十二種中心音，所以同樣排列的大音階也有十二種。",
+      "source_sha256": "ec7746e70233becac0fc43c8e1632eaa96c0b8ad66db3adfd6b6ce8c64a80287",
+      "translation_sha256": "96dee58abc3b34fbabcf3567d1cc7735a60b534441e52f85831d2ca535631d14"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49,
+        50
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜七個大調音階\n> 「major scale」＝「大調音階」。由上至下依序為 C、D、E、F、G、A、B 大調音階。",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "3ccf8315f622c8c516daf7628357ea76da87d8a8c95517f21554bf52a3e46f6d"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51,
+        52
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜以降記號表示的大調音階\n> 「major scale」＝「大調音階」。由上至下依序為 D♭、E♭、G♭、A♭、B♭ 大調音階。",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "ce62e4a9901ebd0f97b0c95bcee44f87e4438f54ad1ee71ae78dc1491c6fe9af"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "こんな風にね。これらはみな、中心の位置は違えど段差は同じ音階であり、根本のサウンドに同一性があります。*だからこそ全員に「メジャースケール」という共通の名前が当てられています*。ですから音階の名前というのは、「中心の位置」と「音の配列」の2つでワンセットということですね。",
+      "translation": "像這樣，中心不同，間隔卻一樣，聲音有共同的基本性格，*所以才都叫大音階*。音階名稱其實由「中心位置」與「音的排列」兩部分組成。",
+      "source_sha256": "ad206dc190c15222969a0bb5a088a7d2e3c6cc0724ea9e53c0a591a39f016858",
+      "translation_sha256": "7b49644e6eff07d3645879dd2b02f09092ea4dd0c4a14b73f36b6e12797ed680"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜C 大調音階的名稱\n> 「C major scale」＝「C 大調音階」。C 表示「中心音是 Do」；major scale 表示「音程排列為全、全、半、全、全、全、半」。",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "1616835662c8bd7ef907506507bcf7e1dc5dc79930c790acc82a84ed347015a3"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        57
+      ],
+      "source": "中心音とそこからの配列で、そのスケールの大まかなサウンドイメージが決まるということ。同じ配列を持った音階が必ず12個存在すること。メジャースケールには、ペアとなるマイナースケールが必ず存在すること。これを理解できれば、まず音楽理論のスタートダッシュは万全です。",
+      "translation": "中心與排列決定大致聲音印象；相同排列有十二個不同中心版本；每個大音階都有配對的小音階。理解這些，就已經有很好的起步。",
+      "source_sha256": "78b69ae02a53c52f4597f45e74c3279849119c6cbcaa00aa9c8525af3f87d7da",
+      "translation_sha256": "de78ddf48133455f26a314a763d073885ef7292bb4306fd70a523144bb52f039"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "- 全・半をマネすることで、どの音を中心音にしても「メジャースケール」「マイナースケール」を作ることができます。\n- そうして出来た音階を楽譜に表す際には、シャープ(♯)やフラット(♭)を使います。\n- メジャースケールには、構成音が全く同じで中心が違うだけのマイナースケールが必ず存在し、この関係を「Relative」であると言います。",
+      "translation": "- 模仿相同全、半音順序，就能從任何音建立大、小音階。\n- 寫到譜上時，就會使用升記號 ♯、降記號 ♭。\n- 每個大音階都有一個構成音完全相同、只有中心不同的小音階，這種關係稱為 relative。",
+      "source_sha256": "1d971bdbf2979c05812f9b9b049619f1edc2d8801d47b116a212d0ef1547a2b1",
+      "translation_sha256": "4018427e5537da61009507339a49fbf49ac7d7ca88ca664e7457b45a9ff41fd5"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "[^sq-1]: ちなみにこの歌ではシのことを「ti」と発音していますが、コレにも理論の「流派」が関わっていて、これはイギリスの「トニック・ソルファ」という流派が独自にドレミを改造したものです。19世紀イギリスにて、「do re mi fa so la si」でソとシのイニシャルがカブっているのが何かと不都合と考えて、siをtiに変えて使用したのが広まったのです。",
+      "translation": "[^sq-1]: 這首歌把 Si 唱成 Ti，也牽涉流派。19 世紀英國的「Tonic Sol-fa」體系，認為 Sol 與 Si 的字首都是 S，不方便使用，因此把 Si 改成 Ti，後來逐漸流行。",
+      "source_sha256": "f2d14429f28573fb32ddec5b3d5e06e807c66a93111654d873ba2913467fb891",
+      "translation_sha256": "48421604f8f5c7731cf052b886445ba1a20fa44423786d633b1e2acd418bf592"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "[^sq-2]: \\*この件については、コード編の序盤にてまた詳しく説明します。\n    \n    \\*もし「じゃあド・ラだけじゃなく、レミファソシのどれかが中心になることもあるのか?」 と疑問に持たれたなら、それはかなり鋭いです。そのようなパターンも実際にあり、これは高度な内容であるので、メロディ編III章にて解説します。",
+      "translation": "[^sq-2]: 這個問題會在和弦篇前段再詳細說明。如果你想到「那 Re、Mi、Fa、Sol、Si 也能當中心嗎？」，觀察很敏銳，確實有這類音樂。因為較進階，會留到旋律篇第三章介紹。",
+      "source_sha256": "2df83f27c49c743d47f27f5ece6cc8a7657a7eb407c7f511e64fa2c908897285",
+      "translation_sha256": "ffa80a03078e8809578073b2dc0372a5273dc85318f58920e6ef34035685edfa"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "[^sq-3]: 厳密には、「半音3つぶん下」です。",
+      "translation": "[^sq-3]: 精確而言，是往下三個半音。",
+      "source_sha256": "ecd251f4059b22aea19a6bfed33ff18b424d108daeb6fb7683b85647e68b3df1",
+      "translation_sha256": "74ea1efe500733c2e0f61138da078c988de709948bb187360d4d4383b284e081"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

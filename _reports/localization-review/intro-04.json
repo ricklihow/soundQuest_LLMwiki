@@ -1,0 +1,794 @@
+{
+  "section": "intro",
+  "unit": 4,
+  "review_notes": [
+    "分析／記憶／省時的論證、壁畫與鋼琴比較、所有優缺點、三段 Check Point 均已比對。",
+    "刪除原文沒有的歌曲中文片名補充，避免把電影片名當作曲名。",
+    "2026-11-29：目視核對原圖，新增 4 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/04-body.md": "90086018b45a3a09250d10f5c6163c4117f2a119064db378f8f13ae86a530b3a",
+    "_sources/intro/04-translation-template.md": "62c73c8bab570664ac3eaff6323434bd3f78301bf2e086d4f84029edccff33b2",
+    "_sources/intro/04-zh-draft.md": "2258700dbffa7205a595ebd2816740614835442935b651922018589f5fa5d88c",
+    "01-序論/zh-TW/04-學習音樂理論的意義.md": "5a585b8f02b6121efef4583a59c1d4cb04d26836e56cba6fdc4b1320f97400a9"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.362219+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/04-body.md",
+      "sha256": "90086018b45a3a09250d10f5c6163c4117f2a119064db378f8f13ae86a530b3a"
+    },
+    "template": {
+      "path": "_sources/intro/04-translation-template.md",
+      "sha256": "62c73c8bab570664ac3eaff6323434bd3f78301bf2e086d4f84029edccff33b2"
+    },
+    "draft": {
+      "path": "_sources/intro/04-zh-draft.md",
+      "sha256": "2258700dbffa7205a595ebd2816740614835442935b651922018589f5fa5d88c"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/04-學習音樂理論的意義.md",
+      "sha256": "5a585b8f02b6121efef4583a59c1d4cb04d26836e56cba6fdc4b1320f97400a9"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 7. 音楽理論の価値",
+      "translation": "## 7. 樂理的價值",
+      "source_sha256": "78b86204f3dea01c96ca6c8d204fed6f9743f81dd25ab8ab26fc6b294c52d2d9",
+      "translation_sha256": "1c171776c554491958947cc3b37de949d8663f0c38b64a4de2fb428565c5ef56"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さて、[前回](SQPROTECTED010TOKEN)は現行の“ポピュラー音楽理論”の悪い部分を明らかにしました。でもそれというのは工夫次第でいくらでも改善できるものです。だからそこの話は一旦置いておいて、今回は逆に音楽理論の良い側面に注目して、音楽理論賛成派の方にも耳を傾けてあげたいと思います。最初に話した「3つのレイヤー」に分けて、それぞれのメリットを見ていきましょう。",
+      "translation": "[上一單元](SQPROTECTED010TOKEN)指出了現行「流行樂理」的一些問題，但這些都能透過調整而改善。先暫時放下那些問題，這次把注意力轉向好的一面，也聽聽支持學樂理的人怎麼說。我們沿用一開始的「三個層次」，分別看看各自的好處。",
+      "source_sha256": "d2f852627e33725bb223f51c64c5f41c4fbafdefcc7af158ab75b538ca2f44be",
+      "translation_sha256": "27c00ea7a6fb3ed1a20412780c4c785f9b71c8c2b414058edab829d48ba21028"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2,
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜音樂理論的三個層次\n> 由下往上：①名稱（名前）→②效果（効果）→③風格／樣式（様式）。",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "0e1f00497d949089ce7dd765590559d7e3f6f4bc76dfea26de9582b8311fb6f7"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "### 名前レイヤーのメリット",
+      "translation": "### 名稱層的好處",
+      "source_sha256": "78d3058af1ad97008f833cf26d7a5b3c84a6ebf65d34fc778d7ad592ae149aa9",
+      "translation_sha256": "2c1c96087946b790ed257454bcf7b22988ac09678d5fd22d941638571761cbe1"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "まず「名前」の知識を得ることのメリットはすごく簡単で、**目に見えない音という存在をデータ化(言語化)できる**ということに尽きます。  \n目に見えない芸術というのは、考えてみるとすごく特殊な分野ですよね。ですから*音楽理論の重要性というのは、絵の理論や英文法とは同列には語れません*。20世紀の有名な音楽学者ハインリヒ・シェンカーは、音楽の特質をこう述べています。",
+      "translation": "認識名稱的好處很簡單：**讓看不見的聲音，能被轉成資料，也就是用語言描述**。  \n仔細想想，看不見的藝術其實是很特殊的領域。因此，*樂理的重要性，不能直接與繪畫理論、英文文法相提並論*。20 世紀著名音樂學家海因里希・申克，曾這樣形容音樂的特性：",
+      "source_sha256": "93559544fcc429b9405940d16a4d366cc8dd461c80508491aba7ba1821f5c24a",
+      "translation_sha256": "9eec078bed3e346649ad6712ef74decce468e421dd1a5bd3287be0aea76a4343"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "> 全てのアートは、音楽を除いて、自然や現実から反映したアイデアを基にしている。自然が様式を与えてくれる。アートとは言葉や色や形の模倣なのだ。音楽だけが異なっている。本質的に、自然と音楽の間には明確なアイデアの関連性は存在しないのである。(中略) 我々人類は、音楽を発展させたことを、他のアートと比べてもっと誇りに思うべきだ。  \n> “HARMONY”より, 著:Heinrich Schenker",
+      "translation": "> 除了音樂，所有藝術都以自然或現實所反映的概念為基礎。自然提供形式，藝術模仿語言、顏色、形狀。唯有音樂不同：本質上，自然與音樂之間沒有明確的概念對應……人類對音樂的發展，應比其他藝術更加自豪。  \n> 海因里希・申克，《Harmony》。〔依原文引用翻譯〕",
+      "source_sha256": "07f3417d73007f97b83fbeb547c4f16912795c41352ce36e9622ab679ee7c41b",
+      "translation_sha256": "8caac24e1cf7f334abfc4495d63abffa79153feccd739ab0269ab78d0be41c4b"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "言われてみれば確かに。目の前の景色をそのまま紙に写せばそれが「絵画作品」になりますが、作曲は無からフレーズを生み出さねばなりません。その“ゼロからイチへ”のハードルの高さ、壁が音楽にはあります。",
+      "translation": "這麼說確實有道理。把眼前的風景畫到紙上，就能成為繪畫作品；但作曲必須憑空創造樂句。音樂有這道「從零到一」的高門檻。",
+      "source_sha256": "4626ffaf6efbced39ea5e950aadfe31a8d4cced5d36fa7c420e7d30fe9dedc15",
+      "translation_sha256": "a8e767d567c7159a202e02759a90669f3806cc1d28e83b4c94a754fb905b36fa"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "#### 目に視えない芸術",
+      "translation": "#### 看不見的藝術",
+      "source_sha256": "603d4c7067aaeee37d4389adf121961e85090edcc6dad9c8100ac736218ad9bb",
+      "translation_sha256": "ff2eada4d13e2224247ac78d67fc0102feb52bdb0f0bf50eb9cd9f96fe59b7dc"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "人間の最も発達した感覚といえば、視覚ですよね。その分析力、記憶力、語彙力・・・どれをとっても圧倒的です。",
+      "translation": "人類最發達的感官，大概就是視覺。無論分析、記憶，還是描述的詞彙，都非常強。",
+      "source_sha256": "6cfc03ba9077ba3ea73f6c0391e70d0b4b366718d1cc8af758611c9824c4e544",
+      "translation_sha256": "e0e0cf69a7604742892ba8a2486a3e22023eecfc289c0f86e9875fe24dd9eb7c"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "例えば上の絵をごらんください。2012年に話題になった、「*スペインのおばあちゃんが修復に失敗したキリストの壁画*」です。左側の絵画を修復しようとがんばった結果、右側のような出来栄えになってしまったという、そういう事件です。これは・・・・・・まず*似てない*ですね。そして*へたっぴ*ということが一瞬で分かりますし、なぜ似てないのかを説明しろと言われたら、様々な言葉を使って問題点を指摘できます。",
+      "translation": "看看上圖：這就是 2012 年引起話題的「*西班牙老奶奶修復失敗的耶穌壁畫*」。她努力修復左邊的畫，結果變成右邊那樣。這……首先，*不像*。而且一眼就知道*畫得不好*。如果要解釋為什麼不像，我們能用各種詞語指出問題。",
+      "source_sha256": "7ebdf62150fef05c93fb051dab2c22ffcc9edb10eb8d1cc2030430f1300d0796",
+      "translation_sha256": "4e2d7ffc195a8dfa348c0ca6911c8e5026c9dcadc5526ea13bbf5676aae7a6c4"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "「肌の色が黄土色っぽくなってる」「鼻がつぶれてる」「口の形どうなってんねん」「こっち見んな」「アゴひげと髪の境目なくなってカオナシみたいになっとるやん」・・・",
+      "translation": "「膚色變得像黃土色」「鼻子塌了」「嘴巴到底怎麼了」「不要看我」「鬍子跟頭髮沒分界，變成無臉男啦」……",
+      "source_sha256": "34bae41460453f01a01b3c4bbe29014a06e770a45f6158869cf0c1ac41900035",
+      "translation_sha256": "f377bc7d44e9316eee61cb4e2141176eee6fff9fe42d8a71891aa2f3b1938b3b"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "などなど、かなり具体的なツッコミが次々に思い浮かぶでしょう。じゃあ、これが音楽だったら？",
+      "translation": "各種具體的吐槽，應該一下就想得出來。那麼，換成音樂呢？",
+      "source_sha256": "dc8b6464cd8b8ffe7bc2826a85708a842094ce2e0c79653d502a291b263f9f73",
+      "translation_sha256": "56dae9098724897ce056c2aae04ec0a9ec99773591f7ee1cf2146d4d1edc0de5"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "こちらはお馴染み、坂本龍一の『戦場のメリークリスマス』です。暗くて静かで冷たさがあって、すごく魅力的な曲ですね。このメインパートに憧れて、フレーズを作ってみたとします。",
+      "translation": "這是大家熟悉的坂本龍一〈戰場上的快樂聖誕〉（Merry Christmas Mr. Lawrence）。陰暗、安靜、帶著冷冽感，非常迷人。假設你很喜歡主題段落，試著寫了一段樂句。",
+      "source_sha256": "452fae5c8fbf322d577d39b161ad81271733c0c3ded878aef8452286341cf79a",
+      "translation_sha256": "9d9825664312f517f7e8967e5e15129d56f68ac27857ff99e06b862145d522ec"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "いかがでしょう。この曲は果たして、暗くて静かで冷たい雰囲気を出せているのでしょうか? 冬の情景が描けているのでしょうか? …絶対に絵画の時ほどスラスラとは分析の言葉が出てこないはずです。目と耳の圧倒的な差が、ここにあります。色の明暗や色彩なら、私たちはすごく繊細に分かります。100色の色鉛筆セットがあっても、一番ぴったりの色をパッと選べます。でも音楽では、どう鳴らせば“ぴったりの音”になるのかがそもそも分かりません。",
+      "translation": "如何？這段曲子真的表現出陰暗、安靜、冷冽的氣氛了嗎？有描繪出冬日景象嗎？……分析的詞語，應該不會像剛才看畫那樣自然湧出。這就是眼睛與耳朵的巨大差距。我們很能分辨色彩、明暗的細微差異；即使面前有一百色的色鉛筆，也能很快挑出適合的顏色。但在音樂裡，往往連怎麼發出「恰好的聲音」都不知道。",
+      "source_sha256": "c4c44abc50b2f055b9920fee76bab638a7a0153125d65b65acf0086c2063b731",
+      "translation_sha256": "348ffcff4b9c217f1ec2752f41b50ce2176594ca620e1a186776463c038f44f9"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### データ化されないと、分析ができない",
+      "translation": "#### 沒有轉成資料，就難以分析",
+      "source_sha256": "433988730a02961d25f1494a742b8a0e974be3c824ecdde2ea9c5c29f7daea6b",
+      "translation_sha256": "6b9fe857078188fe2067a8af70e7ed2099e979828bd4ed3e91bb122b881d7199"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "実は先ほど聴いてもらったピアノ曲は、圧倒的にヘタクソです。理論的に見ると実は“冷たさ”とは正反対で暑苦しい表現がたくさん詰め込まれています。このままでは、自分が本来表現したかったイメージが相手にしっかり届くことはなかなかないでしょう。",
+      "translation": "其實，剛才那段鋼琴曲寫得相當不好。從理論看，裡面塞了很多與「冷冽」相反、讓人覺得燥熱的表現。這樣很難把原本想傳達的畫面，清楚交給聽眾。",
+      "source_sha256": "519a0f6990329488ed9c8518301bfdaeb36189a11655c3ae8061c75163bb4034",
+      "translation_sha256": "e854343794f2eddebb1510b7dbd86eacc940ab911353048b4e3d54e9a8127371"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "創造は模倣から始まると言いますが、音楽においては*そもそも正しく模倣できているかどうかさえも定かでない*わけです。さらに、仮にうまくマネできなかったと感じたとして、何がダメなのかを分析することがまた困難です。「アゴひげと髪の境目なくなってカオナシみたいになっちゃったなァ。次は境界線を描くか、色を分けるかしよう」という*反省自体ができない*という状況なのです。",
+      "translation": "都說創造始於模仿，但音樂裡，*連自己是不是模仿得準確，都不一定知道*。即使覺得模仿不好，也很難分析問題在哪裡。不像看畫，可以反省「鬍子和頭髮沒分界，變成無臉男；下次畫出界線，或用不同顏色區分」。甚至連這種*反省都做不到*。",
+      "source_sha256": "dcd120da9363f71654ad68ea053fdaea533ce860bcd2f78287245c623954173c",
+      "translation_sha256": "fd3ef8fc5f0ac53c6f3b0cbd6afdb2a60e3ee94355880067b9bdbb6d351dc654"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "#### データ化されないと、記憶ができない",
+      "translation": "#### 沒有轉成資料，就難以記憶",
+      "source_sha256": "8cbd8b6dfee136f757908918b56ff73fe0f9583a237cce2441e40848591f21da",
+      "translation_sha256": "59803f45193ca2dd41a24ea6e1e8ddf898e538f100b904dc60c6b643f1c76adb"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "言語化されていない音情報は、脳のメモリにしまったり引き出したりするのが容易でありません。それは単純に、もったいない。音を言語化すれば「最近この手法流行ってるなあ」「この展開は面白いなあ」と記憶できる情報を、みすみす捨てているということですから。",
+      "translation": "未經語言整理的聲音資訊，不容易存進腦中，也不容易取用。這實在可惜。只要能用語言描述，就可以記住「最近很流行這種手法」「這段發展很有意思」等資訊，否則就白白流失。",
+      "source_sha256": "45b31e8f2f3fb375cc41066e2f817b6c431ec17fa6c51205a8d69363598b77d4",
+      "translation_sha256": "13d54bc179145b27540720fbb3b21c7ace241bed098687ed5b379b74b49f8a0d"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "たとえば洋画を100本観て英語力の上達を図るとして、文法がゼロの状態でやるのと、いくらか分かってる状態でやるのとでは、成果はかなり変わるはずですよね。",
+      "translation": "例如，想靠看一百部外國電影提升英文，完全不懂文法，和已懂一些文法，成果應該差很多吧。",
+      "source_sha256": "f926629bec97d594b1cca22855654c01e13deec8d07d29451fa84e0ca9d7bcce",
+      "translation_sha256": "8a64c8a4b0baa78c1cf154bb33b3e691920696879cc3b1f7a971f225b8e823c9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜第一次看見不了解的內容\n> 左邊：「雖然不太懂，但總覺得很厲害。」螢幕上的英文「Beef or chicken. That is the question.」意為：「牛肉還是雞肉？這就是問題。」",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "961238e986324bb7d751bad9da6d7ffcc8b343c02021e34af4a31a64023c1bfa"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "音楽も全く同じこと。音を言語化できない状態で何千曲聴き、何十曲コピーしたところで、*記憶できずに流れていってしまう情報*がかなりたくさんあって、それだけ損をしていることになります。ある曲とある曲で同じパターンが使われていたとしても、それに気づくきっかけが聴覚記憶しかないので、スルーしてしまう可能性が高いわけです。",
+      "translation": "音樂也一樣。無法把聲音轉成語言時，即使聽幾千首、仿彈幾十首，仍有大量資訊*無法記住，直接流走*。就算兩首歌用了相同模式，也只能靠聽覺記憶察覺，很容易錯過。",
+      "source_sha256": "eaebc4348f187bf2980faccf01e0b751758bbdff6dbe78d08760cc25c57fd2f2",
+      "translation_sha256": "ca911a7b847cf6aa91b520438fd12f28256fa87f5b8812db8ff193add593f3f0"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "これがもしデザインの勉強だったら、ちょっと意識するだけで価値ある情報が次々と目に飛び込んできます。",
+      "translation": "如果是學設計，只要稍微留意，有價值的資訊就不斷映入眼中。",
+      "source_sha256": "1a64a8fbb4ed9ca00dea3965f88c5f38727ffe57cb15f52553997752084226e3",
+      "translation_sha256": "b6786b06aee6148fc8564adb1e12675f4395bab7474debd8b36d2ca376d8154c"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "これらのロゴに共通するものが、パッと見た瞬間に分かる。そして「ブルーにイエローを合わせると見映えがいいなあ」とすぐさまに言語化して記憶ができる。それは我々の視覚が優れていて、かつ色の名前を語彙として持っているからです。言葉があって初めて、知識は体系化されていきます。",
+      "translation": "一眼就能看出這些標誌的共通點，立刻說出「藍色配黃色很醒目」，並記住它。這是因為我們的視覺發達，也有顏色名稱這些詞彙。有了語言，知識才容易形成系統。",
+      "source_sha256": "0e3c196b061354f062ed0417cd2fc271f63561a89ffd1c9261419a2a333f5839",
+      "translation_sha256": "6dddc3d9c5572f050408d62b572215583d18a42c314803b9471022ea3fd15f91"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "音楽理論を知らないというのは、言語という人類のとてつもない発明を、音楽に対して使わずにいるということなのです。",
+      "translation": "不懂樂理，等於沒有把「語言」這項人類偉大的發明，用在音樂上。",
+      "source_sha256": "cbfe9ae32d9d8e1193fde9fd9b4397b939df53b3171368f66358619989daa3c2",
+      "translation_sha256": "ef4a63713a6bdcd8ad3ca75149dd5e2170304db00fe0868a9381d0543da2a707"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "### 効果レイヤーのメリット",
+      "translation": "### 效果層的好處",
+      "source_sha256": "68a5aea4e2b977bb224a9eaf4bbcfef6652a2e484343ce262ba96b98759e600a",
+      "translation_sha256": "0fb07cebc25f7063cda3dee13f5e9b73156ad3dab8b212bad78662a98725db3f"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "「効果レイヤー」のメリットもすごく単純明快で、**時間の節約になる**ことです。効果レイヤーは要するに、効果的な音の使い方が大量に保存されたデータベースです。理論を意味する英単語“Theory”はときに「定石」の意味で使われますが、この効果レイヤーはまさに定石集のようなもの。",
+      "translation": "效果層的好處也很清楚：**節省時間**。它就像儲存大量有效用音方法的資料庫。Theory 有時也指「定式、常用策略」；效果層就很像這樣的招式集。",
+      "source_sha256": "bc14359a2c627bd9a7aa41641174809f1a0133c55d96eff7f641ccc977b96f94",
+      "translation_sha256": "f12ebd5af67fd00f64cffc08cec8674762f27a9085701409ad04798bc63d67af"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "要はスピードの問題で、限られた人生の時間をもうとっくに世間に見つかっている定番ワザを自力で見つけ直すのに使うなんてもったいないな、サッサと教わっちゃって、そのうえで自分のオリジナリティやアイデンティティを追求しよう…というのが効果レイヤーを学ぶ人のマインドなわけです。",
+      "translation": "重點是效率：人生有限，何必花時間重新發現早已存在的常用技巧？先把它們學起來，再追求自己的原創性與特色——這就是學效果層的心態。",
+      "source_sha256": "fa4e271caf1e2c3e2ccdfe9bf737d0baea9ec29a3b3a27560276d7eea79f30f3",
+      "translation_sha256": "bd1e1af821c6acbc7747bd659ab5fbf5467a28a06479cfee539f93ed775a9bd3"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "このあたりは、数学の「公式」と似ています。頑張れば、公式を使わなくても同じ答えに辿り着けるかもしれない。でも、そんなことするより公式を教えてもらった方が圧倒的に速い。だからみんな公式を勉強するんですよね。",
+      "translation": "這很像數學公式。努力推算，也許不用公式仍能得到答案；但直接學會公式，快得多，所以大家才學公式。",
+      "source_sha256": "14b22db04e7bbf47a3ad4897e99f96ffc948180998af81990eafecf8b949cdc3",
+      "translation_sha256": "140b96d3eb9e6f7526065b12921508723c87f4becb9ddc3eaa181bb267e04323"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜三角形面積公式\n> 「三角形の面積公式」＝「三角形面積公式」：S = ½ab sinθ。a、b 是兩邊長，θ 為其夾角，S 為面積。",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "bdf79544f88d09bb3cb3dedea04d6ab0d490f30c5be28fcf9c2063d72a9177ed"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "#### 作りたい時期もあって当然",
+      "translation": "#### 當然也可以有只想創作的時期",
+      "source_sha256": "0519321a014b371de11c3914ffc9ace6f8d17a2bfc85a53b3167ae376e74e581",
+      "translation_sha256": "bfdfbd0c3b6c91199d83405178ea9ad12b13d573d0f82d9675c4dae0469f8366"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "もちろん「*今は勉強とかいうんじゃなく、とにかく自由に作りたい！*」という時期もあって然るべきでしょう。それもすごく大切です。その時の作曲経験は、いざ理論を勉強する時にもかなり助けになります。やっぱり実戦経験があれば、「ああ、コレってこんな名前だったのか」と“復習”の要領で勉強できますし、自分で「これはイイ!」という手法を見つけるのも楽しいし、それが後になって理論で紹介されたりすると、「わたし、センスあるじゃん!」っていう自信にも繋がります。",
+      "translation": "「*現在不想念書，只想自由創作！*」這種時期，當然可以有，而且很重要。那時累積的作曲經驗，也會幫助之後學理論。有實作經驗，就能像複習一樣想著「原來這個叫這個名字」。自己發現好用的方法很有趣，之後又在教材看到，也能建立「我還滿有感覺的嘛！」的信心。",
+      "source_sha256": "08d7f7c8fd8821802a691ea3ce07d75eb7d5be10d22b2522fdb794b2d086de7d",
+      "translation_sha256": "6a133efe187a434530c68672777f29b1989714bfb32738110bfe0ef031cba2f2"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "だから、《音楽理論は学ぶべきなのか?》という問いを立てるよりも、《音楽理論を学ぶとしたら、そのタイミングは今なのか?》という風に考えると、結論が出しやすいかなと思います。",
+      "translation": "因此，比起問「應不應該學樂理」，不如問「如果要學，現在是不是適合的時機」，也許更容易做決定。",
+      "source_sha256": "50d41347bdc71576f97979e112e5f6a48f14f9f99c9ac82ae3be14ac7654df9e",
+      "translation_sha256": "96e344de13d5f321ab79da71d00dfe04e382e89f9930d795f5030760797b77e3"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "### 様式レイヤーのメリット",
+      "translation": "### 風格層的好處",
+      "source_sha256": "d6823eda55221a2683828d64475aed3e4529a7114d5d517e045c39f5c7fd6947",
+      "translation_sha256": "e82340c25d5f4b150af3990794089de812a7110f929a21becace39a75d48af1f"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "「様式レイヤー」のメリットも、基本的には「効果レイヤー」と同じですね。様式レイヤーは、簡単に言えばジャンルごとの違いやアーティストの特徴を明確化してくれるものです。  \n例えばJ-Popと洋楽とでは、コード使いの傾向に明確な差があります。あるいは民族調、クラシック調、ジャズ調・・・そういったジャンルごとの様式は、自力で研究するのはかなり大変ですからね。",
+      "translation": "風格層的好處，基本上與效果層相同：讓不同類型、不同音樂人的特色變得清楚。  \n例如，J-Pop 與歐美流行歌曲的和弦偏好，就有明顯差異；民族風、古典風、爵士風等各種風格，若全靠自己研究，會很費力。",
+      "source_sha256": "5c8f942721b8c935903c73b0484c7dbb434f43f3108bd53edbc4ad4275413a9e",
+      "translation_sha256": "b85a2706b64a02d73eefca3fb23f28b11e53cc11e33aefac79fd293d3d73fd4a"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "#### 様式は自力で習得できる場合も",
+      "translation": "#### 有些風格，也能自行掌握",
+      "source_sha256": "7df3dd668438279ae2201a9eeb2704bb6c5bc817d4a4dfebc3c1a7fc4cc0f167",
+      "translation_sha256": "1ac2c68b62b8d8a0e64a46751c3f8c966faf2a9b3a0e485f182cbea6738e0fff"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "逆に言うと、「自分はもうこのジャンルしか作らないし、このジャンルの感じはだいたい掴んでる」という人にとっては、*理論の重要性は落ちます*。特にパンク・ロック、EDM、ヒップホップなんかは使うコードもシンプルだし、メロディの節回しも割と決まっていますから、理論を学ばなくてもカバーや耳コピなどでそのジャンルの流儀が身に付く可能性は十分にあります。",
+      "translation": "反過來說，對「只想做這個類型，而且已經抓到感覺」的人，*樂理的重要性就降低了*。尤其龐克搖滾、EDM、嘻哈等，和弦通常較簡單，旋律句法也有一定慣例，不學理論，也很可能透過翻奏、聽寫學會這個類型的做法。",
+      "source_sha256": "e7b4ca4dd8604d7dac4dd7153934054ddbaddc395a6d642c8efd72e71e17490e",
+      "translation_sha256": "1558276d15035af5b335d092fad955e6b1559d5ad3a90cc5258ee1dd40fd40ba"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "こういう方面の音楽であればあるほど、理論書に載っているような複雑な技法を学ぶ価値自体が低まることは否定しません。それは前回やった音源の比較実験でも明らかなとおりです。  \nだからこのサイトの目次のページには大量の記事が並んでいますが、あの全てが実践に役立つという人は多くないはずです。基本の基本だけ学んで後はセンスと経験で補うという選択肢も当然考えられますし、それを決して挫折とか頓挫とは呼びません。そして、“見よう見まね”でカバーや耳コピで身につけた技術が、理論的知識より低級だとか低俗だとかいうことも全くありません。それもそれでれっきとした生きた知識です。",
+      "translation": "越偏向這類音樂，學習理論書裡複雜技法的價值，確實可能越低。上一單元的音源比較，也顯示了這點。  \n因此，本站目錄雖然列出大量文章，真正能把全部都用在實作上的人，應該不多。只學最基礎，再靠美感與經驗補足，也是完全合理的選擇，不能因此就叫作放棄或半途而廢。靠觀察、翻奏、聽寫學到的技巧，也絕不比理論知識低等；它們同樣是活生生的知識。",
+      "source_sha256": "e5812e5c069320e07537484e28d644398dd5cba52400880a433c20c32d39af62",
+      "translation_sha256": "4584b017dc695047c00acf4e50999cc97aea8b63120a78d32108a117e4b87d38"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "## 8. 理論を学ぶデメリット",
+      "translation": "## 8. 學樂理的壞處",
+      "source_sha256": "2a17c5c99980889ea7d9467b9917f0380d021303327cca3075cddcf1648cf3c4",
+      "translation_sha256": "20abda269f3e4dad48dd99395f23d91fd5df8af5c2384c48614d6a8228bc9d83"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49
+      ],
+      "source": "音楽理論と言えば、よくセンスや感性が失われてしまうという懸念がされます。そこも簡単に確認しておきましょう。",
+      "translation": "人們常擔心，學樂理會失去品味或感性。我們也簡單確認一下。",
+      "source_sha256": "0ac1c108fead07ea64102bb931036a45c5f8e446e875a6fff03f022b095afb7e",
+      "translation_sha256": "75cc1aec6f3474f51d70851d9932b8c3b81ce1855dde8fc626f327f14459d318"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        50
+      ],
+      "source": "もちろん、100年200年前に作られたシステムを唯一絶対の正しい音楽理論であるかのように教わった人が、型にはまって苦しい思いをするのは当然のことです。",
+      "translation": "如果把一、兩百年前的系統，當成唯一絕對正確的樂理來學，當然容易受限於框架、感到痛苦。",
+      "source_sha256": "8ac83deb82bc2ec4d1d9abd2865cd1624d1b103e57aa99273b0094bb0faee193",
+      "translation_sha256": "c09b471b18219a75bd726b407305c3002f0dc575cf335ff8e4d66b862be45983"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        51,
+        52
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜被規則束縛的創作者\n> 上方：「我……不是天才？」\n> 環繞人物的詞語：「正確的音樂」「基本模式」「普遍法則」「偉人們的感性」。",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "ab9f48cfa43ab136d57b827eabe0d9e341591b9b8b7b129dccc236abed486217"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "でもあなたはもう、音楽理論の正体をちゃんと知っています。音楽理論がひとつではないことも、理論をマスターした巨匠たちがバキバキに理論を破壊してきた歴史も知っています。そんな今であれば、理論によって自由な精神を奪われることはないはずです。",
+      "translation": "但你已經認識樂理的真面目：它不只一套，熟悉理論的大師也一再打破理論。知道這些後，應該就不會讓理論奪走自由精神。",
+      "source_sha256": "640fcea744999eae063fdbe7f5fbd345103a3cc48c54380aca6bb33eb004e04b",
+      "translation_sha256": "03d9315bf69840c331b049c2a4d5992902b6e48a542c7d26894750f75e906c54"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "色の名前を知ったら自由に絵が描けなくなるのでしょうか。シナリオの定番パターンを知ってしまったら、もう奇抜な展開が思いつかなくなってしまうのでしょうか。そんなわけないですよね。むしろ逆で、“お約束”を知ったらそのぶんだけ斬新なアイデアも思いつきやすくなるものです。",
+      "translation": "認識顏色名稱，就不能自由畫畫嗎？知道編劇的常見模式，就再也想不出奇特的發展嗎？當然不是。反而知道慣例後，更容易想出新點子。",
+      "source_sha256": "31313d2d8a5fe5b406d6b4da4c35ef45583626c21b308ae48915cc6fef4bc346",
+      "translation_sha256": "a815219e330d5661425b44fc2f986faa219949663e7be515b6e9c1edc05e63d3"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "理論と感性は、そもそも対立関係にありません。感性を活性化させる道具のひとつとして、理論があるのです。",
+      "translation": "理論與感性，本來就不對立。理論是活化感性的工具之一。",
+      "source_sha256": "ffb1b84fc593703fa35cc9384481583abb00706541f3533427aeb45ddcd21a8e",
+      "translation_sha256": "045a4052ca005aa444b3e12074a33f53097b3c5ce3f83722567edfe839b67a3b"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "### ワクワクの喪失",
+      "translation": "### 探索驚喜的減少",
+      "source_sha256": "afedfed84509983a7826f3a5d087945af9ce909a49d37dbbd938f8966e5b6c47",
+      "translation_sha256": "0f13bd2508dea2a39943f2c495a90c02ac824d1f68a72c445554b2c81b2bd644"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "ただ確かに、「こうすれば疾走感が出るよ」「こうするだけで今の流行スタイルになるよ」などといわば“タネ明かし”をされてしまうわけですから、興醒めする気持ちはあるかもしれません。それは言ってみれば、目の前にたくさんの絵の具があって、混ぜたらどうなるだろうとワクワクしてる時に、「紫が作りたかったら赤と青を混ぜるんだよ」って、先に言われちゃうってことですから。",
+      "translation": "不過，當別人告訴你「這樣就有疾走感」「這樣就能做出現在流行的風格」，像把魔術揭密一樣，確實可能讓人有點掃興。就像正對著一堆顏料，好奇混起來會怎樣，旁人卻先說：「想要紫色，就把紅色跟藍色混起來。」",
+      "source_sha256": "e7f079ab46899a5b2c8e4cace7f4e9991342bd805fc138abc8bee0f325d5ef9f",
+      "translation_sha256": "6d697fc32c8e5d9f4de901126c21d398976c3e6c1881d1df5562dab3ec5f1f44"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "ただし、理論学習をスタートした後でも、*まだ学んでいない領域が残っている限りはそこをセンスで対処することになる*し、理論が取り扱わない領域というのも当然ありますから、作曲作業自体にはたくさんのワクワクが依然として残ります。",
+      "translation": "但開始學理論後，*只要還有沒學過的領域，就仍需要靠感覺應對*。而且，也有理論未涵蓋的面向，所以作曲仍會充滿探索與驚喜。",
+      "source_sha256": "804d097fd36ff08a815a9b8da9938398c22ae16a53aa71f7df180aaae6b73889",
+      "translation_sha256": "53fafa80e63cff91bf4913905b5d3297705589ed7b7aa2291667fee904ac5af0"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "### 音楽との接し方の変化",
+      "translation": "### 與音樂相處方式的改變",
+      "source_sha256": "e63c47174995e248ff55cf83cb1bf313266f5b541d8c3bb2a5c8354d9d82e90f",
+      "translation_sha256": "19ecf9f8a8e9792418bb4f88c5315ac77dbcfaa0fb14724c704c1b9119bb24d7"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "もうひとつ怖いのは、なまじ理論を知ってしまったばっかりに、**理論で見える部分だけしか見なくなってしまう**危険があります。例えば曲のコード進行だけを抜き出して、「この曲もこの曲もみんな同じコードだ、つまらん」などという結論を下してしまう。本当はそこにどんなメロディが乗るか、どんな歌詞か、どんなサウンドか、そういう組み合わせにこそ音楽の奥深さがあるにもかかわらずです。  \n他にも、「ド定番と呼ばれる手法が結局やっぱり聴いてて気持ちがよくて、ついそれを使ってしまう。それが没個性でカッコ悪いことなのではと悩んでしまう」みたいな妙な悩み方をしてしまう可能性もあります。",
+      "translation": "另一個風險，是因為懂了一點理論，反而**只看得到理論能解釋的部分**。例如只抽出和弦進行，就說「這些歌全用一樣的和弦，真無聊」，忽略音樂的深度其實存在於旋律、歌詞、聲響等各種元素的組合。  \n也可能產生奇怪的煩惱：「那些老套手法，聽起來真的很好聽，我也忍不住想用；但這樣是不是很沒個性、很遜？」",
+      "source_sha256": "3d0c26bd13965c50e85fd2370c9157c548e61b8ea95cd391d6d4f439003418b2",
+      "translation_sha256": "128ff311a45a5d560e0be14a8e4abda8aced9e1943e5c6a90a20e962b83a3a3e"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "この辺りは心がけや考え方しだいで防げることではありますが、まあ理論を学ぶ前ならば生じ得ないリスクとして、こういった類のことは考えられます。  \nだから、ひとまず自分で色々試したいという時期は、絶対にあっていいです。でも忘れてほしくないのは、その初歩レベルでのロマンよりも遥かにワクワクする世界が、理論を学んだ先には広がっているということです。",
+      "translation": "這些問題可以透過心態調整來避免，但確實是沒學理論時不會出現的風險。  \n所以，想先自己探索的時期，絕對可以有。只是別忘了：學過理論之後，還有比初學階段的浪漫更令人興奮的世界。",
+      "source_sha256": "8ec0c316fe02c970637bb544d5f0bff463ff3d76e212ded644e62bc9a5ace151",
+      "translation_sha256": "a247e0852686a0d47de83a59894c93e286f345a7914311f7774597bfd8472187"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        64
+      ],
+      "source": "音楽理論のメリットの話は、これくらいで十分でしょう。「*データ化*」と「*時間の短縮*」。この2つは、単純ですけど、絶大なものですからね。つまるところ音楽理論とは、音楽の**情報テクノロジー**です。音を記憶し、分類し、再構築するための言語であると共に、過去の情報が集積されたデータベースでもあるわけです。",
+      "translation": "關於好處，說到這裡應該足夠了。「*轉成資料*」與「*節省時間*」，這兩點簡單，影響卻極大。樂理說到底，就是音樂的**資訊科技**：既是記憶、分類、重組聲音的語言，也是累積過往資訊的資料庫。",
+      "source_sha256": "660c97d28ea5d3bc23b263d434d7f6ac9c8aa52ef39345f9cb16c295440de1a4",
+      "translation_sha256": "2e3dbe30514989adaf760fde5606ad84242593aac2710b031911aab577f32213"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        65
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 重點確認",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "c5535292d2ac723332695e19abc7a2516c9c9988252f04e882e490fe6fe4dc34"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        66
+      ],
+      "source": "音楽理論の本質は、音をデータ化する“言語”としての機能である。目に視えない音は、言語化によって初めて効率よく記憶・分析・記述することが可能になる。",
+      "translation": "樂理的本質，是作為一種把聲音轉成資料的「語言」。看不見的聲音，經過語言整理，才能更有效率地記憶、分析、描述。",
+      "source_sha256": "6d243e498ae87917b028bf948db32a5a036231ce15c229d9da8b607eccd0fd63",
+      "translation_sha256": "3ff8581c6409bc6ccc5df00d90aac3fde2ddf78ed6a4c59fa190d9a41abcf5a3"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        67
+      ],
+      "source": "また、その言語を獲得することで、何がどんな曲想を生むのか、何が定番で何が斬新なのか、あるジャンルやアーティストを特徴づけるものは何なのかといった、必要な情報を調べて学習することも可能になる。",
+      "translation": "掌握這種語言後，也能查找、學習所需資訊：什麼會產生什麼氛圍？什麼是慣例、什麼是創新？哪些元素形成某個類型或音樂人的特色？",
+      "source_sha256": "f420f4b98138d5cb34e2ea3e66a8e5d6984c6de9fc5554dd9a1dba540b9bd987",
+      "translation_sha256": "4463fe52f9ba6e4244400a638d5f43e0528ee4f1f7d90afa9a404f14d840c924"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        68
+      ],
+      "source": "音楽理論を学ぶことで、「全てを独りで手探りする自由」を失う代わりに「独りでは一生かけても探しきれないものを知る自由」を得ることができる。",
+      "translation": "學樂理，少了「所有事情都靠自己摸索的自由」，卻多了「認識一輩子獨自探索也未必找得到之事物的自由」。",
+      "source_sha256": "0f11c19c59a61fd66f9b99c2605c55086ee1329c12055a276bfd74a3e2b486c5",
+      "translation_sha256": "a59816714710b603d2d52f21034ceb1b6e5368a64d00659ced878c053b16c086"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        69
+      ],
+      "source": "#### けっきょく、流派をどうすれば?",
+      "translation": "#### 所以，究竟該選哪個流派？",
+      "source_sha256": "5bcd4d92d7c5b1628bd36a7f1465cf4d753b3071381bc96b7fc978a844196c89",
+      "translation_sha256": "7896e8d306117c3030c5f532487ba9e3cadfcfac302ec5796bd152253bbfb98d"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        70
+      ],
+      "source": "やっぱり音楽理論がもたらす利益というのは、計り知れないものがあります。もしまだ理論をほとんど知らないという状態であれば、もう数歩だけ足を踏み入れるぶんには、メリットの方が勝つ見込みはかなり高いはずです。  \nしかし、いざ勉強するとしても、どの流派を選べばいいかという問題があります。クラシック理論もジャズ理論も、そのミックスで作った“普通の音楽理論”も、現代の音楽には対応しきれていない部分があるという話でした。",
+      "translation": "樂理的好處確實難以估量。如果現在幾乎不懂，先多踏進去幾步，通常很可能是利大於弊。  \n但真正要學，還有選流派的問題。古典、爵士，以及混合兩者的「一般樂理」，都有無法完整對應現代音樂的部分。",
+      "source_sha256": "088b3ed7c2f8a651641abcd7bd83a415cc67ac8286620b01ec11893a4fe38e99",
+      "translation_sha256": "b348394dd6eff8e586be8b5a1e3615e1e11a1ab0b329f704b2a30c95cfdd93f5"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        71
+      ],
+      "source": "次回はその問題をどういう風に解決するかを考え、最終的に今音楽理論を学ぶべきなのかどうかの結論を下します。",
+      "translation": "下一單元會思考如何解決這個問題，並最後決定：現在到底要不要學樂理。",
+      "source_sha256": "4347ce19d5b64dbd08845536d85b09a1126c40f9ec2d9cf0e9a39c7d61ef79ec",
+      "translation_sha256": "8d69b9766e7576d74717bc9b0cc3ecfc6eaca6a9692214c0710793a4a3fdc271"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

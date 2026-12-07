@@ -1,0 +1,746 @@
+{
+  "section": "melody",
+  "unit": 16,
+  "review_notes": [
+    "完整比對 Kernel／Shell 雙層結構、四種 Shell 試聽、和弦進行、導引音及結論。",
+    "修正和弦大／小性質與調性的混淆，移除五音支撐響度的額外說法。",
+    "2026-12-01：目視核對原圖，新增 9 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/16-body.md": "7fc3708e4efee227e6691db4075ae2b70a5d6ab0aa4112434045ccf2971eaf07",
+    "_sources/melody/16-translation-template.md": "469eb54c0ec11a123194868be939f56dc961fa7c52c8ead7f28354d5675db145",
+    "_sources/melody/16-zh-draft.md": "c14714602b48335d4eb03ea89a903443955811bf738784225abe12cc0aad5444",
+    "03-旋律篇/02-旋律與和弦/zh-TW/16-調性引力論⑤Shell.md": "29262e99acc09024608cbcbf5a07702272a459aa4a2684d6c1506413b90a2ad2"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.629676+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/16-body.md",
+      "sha256": "7fc3708e4efee227e6691db4075ae2b70a5d6ab0aa4112434045ccf2971eaf07"
+    },
+    "template": {
+      "path": "_sources/melody/16-translation-template.md",
+      "sha256": "469eb54c0ec11a123194868be939f56dc961fa7c52c8ead7f28354d5675db145"
+    },
+    "draft": {
+      "path": "_sources/melody/16-zh-draft.md",
+      "sha256": "c14714602b48335d4eb03ea89a903443955811bf738784225abe12cc0aad5444"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/16-調性引力論⑤Shell.md",
+      "sha256": "29262e99acc09024608cbcbf5a07702272a459aa4a2684d6c1506413b90a2ad2"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい言葉を知る*」回です。",
+      "translation": "這一回要*認識新的用語*。",
+      "source_sha256": "cb5fda474041e7ea291ec2ee8dfbf4efa44dc5f0597d32be6068d05573fdf0f4",
+      "translation_sha256": "53fa70cf43777e244b6a75502e60de654f07062859c8042d96e20d46ba6986e5"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "またもコードとメロディの関連性について論じます。表現力を高めるうえでとてつもなく重要な理論であり、最終的には編曲技術にも繋がります。作曲の根本を成すコンセプトですから、ジャンルを問わず最重要です。",
+      "translation": "我們繼續討論和弦與旋律的關係。這套理論對提高表現力極為重要，最後也會連結到編曲技巧。因為涉及作曲的根本概念，不論什麼曲風都值得掌握。",
+      "source_sha256": "de8e4563762e78101d7cf21ff4b95a5dc6f43c8fdfbac0cabf91a636a9d40e0e",
+      "translation_sha256": "5de38a9bba02b63cc8dcac1263a342b9a65a431f11509e934c1a5fea7472ea64"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechartks” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”100,100,100,100,100,100,100″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop、爵士、古典、影視配樂、電子、流行、搖滾均為 100。",
+      "source_sha256": "05d3c5c04e227ac18d3ff25d2534647def97c342575b2800f6e2715d56c35421",
+      "translation_sha256": "c3ea249e5d643f89ecfe026ab276b2bf7490fe82d765461dc04abf4dc816bfc0"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "前回、「コード内ディグリー」という概念を導入しました。コードのルートから見て何度の位置にメロディが居るかが、メロディの印象に重要な影響を与える。そこで今回学ぶのは、*基本である１・３・５・７度それぞれが持つ意味*です。",
+      "translation": "上一回介紹了和弦內音級：旋律相對於和弦根音是幾度，會明顯影響聽感。這次要認識的，就是*基本的一、三、五、七度各有什麼意義*。",
+      "source_sha256": "9f3fbfc9d807f71e2dd5902eeff4b58083d17cdfecd5e6d365b96ad07f2ef54b",
+      "translation_sha256": "b68a395b85ed8b490dcfa9802e1ca15aa3258f5d1d10f14bff30be32297c6536"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜不同 Shell 的特徵\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。下方「それぞれに特徴がある」＝「各自都有其特徵」。\n> <!-- sq-image-note: melody-16-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "6900528bc1c3c2c5c683abf9a9d52561c9a40d8c357ff3e2d410ddd964ceb331"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "1・3・5・7の「奇数度」たちは傾性論で言うと音本来の傾性を抑える効果を持っていて、そこに関する差はほぼゼロです。じゃあメロディメイクのさい、どの度数をとっても音楽的に同一なのか？ もちろん、そんなわけはない。",
+      "translation": "從傾向性來看，一、三、五、七這些奇數度，都能抑制音原本的解決需求，在這一點上差異不大。但難道寫旋律時，選哪一個都一樣嗎？當然不是。",
+      "source_sha256": "9b32077ef57e74fd9d576206957be953301301126c9537c904bbc73eaf204102",
+      "translation_sha256": "8269351a18178c87293f122900712791fa20beba6aa81555886498c9486fd238"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "例えばコードがCのとき、メロディが「ド」ならそれはメロディが「*ルートの響きを補強している*」ということですし、メロディが「ミ」なら「*3<sup>rd</sup>の響きを補強している*」ということです。メロディは人間にとって最も耳につきやすい部分なわけですから、そのメロディが**どこの響きを補強するのか**というのは、当然曲想に強い影響を与えます。",
+      "translation": "例如 C 和弦上，旋律唱 Do，就是*強化根音的聲響*；唱 Mi，就是*強化三音的聲響*。旋律是人最容易注意到的部分，因此**它強化了哪一種聲響**，自然會明顯影響音樂表情。",
+      "source_sha256": "14f2073a6ffe87085b3974e7372d0fb130ba6fbea918cc0fcb39cb1725163fe7",
+      "translation_sha256": "46a3350b4fd7416fa920f9ec6d4cef9ab5ac7815d5076f2ed414faa1a95a9fb5"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 1. 表質<sub>(Shell)</sub>",
+      "translation": "## 1. 表質（Shell）",
+      "source_sha256": "fb623e251d52f2be6c374b222677060e5ca4fa168d761564ec6a291c3675da85",
+      "translation_sha256": "e06e764a27f5c31effd024ba73bd66b15dce25a176ed09b91aef205400b324d2"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "I章で述べたとおり、メロディの各音はまず本来的に「カーネル」を備えていますが、コードが鳴ることによってそこにさらなる役割、性質がプラスで上乗せされることになります。たとえば本来的に傾性の小さい音であっても、それがコードの中で「偶数度」になってしまうと話が変わってきて、少し傾性が強まる。それは、*コードとの関係性によって付加的な性質が与えられている*ということです。",
+      "translation": "第一章說過，每個旋律音本來就有 Kernel。當和弦加入，又會在原本的性質之外，疊加新的角色與特性。例如原本傾向性很弱的音，一旦成為和弦的偶數度，傾向性就可能提高。也就是*和弦關係賦予了它額外的性質*。",
+      "source_sha256": "e715e5b1c24b5d124279e07a673515179b0168b5e30f173c94902afb1289214b",
+      "translation_sha256": "263f87cc78f7302d87df3fce3568ec6d822b206a2e3d63cba2563415525204c6"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11,
+        12
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜和弦位置對傾向性的影響\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。左側「傾性を弱める」＝減弱傾向性；右側「傾性を強める」＝增強傾向性。七度另以中間色表示。\n> <!-- sq-image-note: melody-16-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "7fb2b84ab4702b8c5d710073a0891d50046c9cd3135dc899c03b62def1e828b4"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "メロディの元々の性質には「*カーネル*」という名前をつけましたけど、この「付加的な性質」にはまだ名前が付いていません。やっぱり名前がないとどうしても、今後の解説に差し支えます。また新しく、名前をつけるしかないのです。  \n自由派音楽理論では、そのような「*コード内ディグリーに応じてメロディに与えられた“付加的な性質・役割”*」のことを**表質<sub class=\"eng\">Shell/シェル</sub>**と呼ぶことにします。",
+      "translation": "原本的性質已經叫作 Kernel，但附加的性質還沒有名字。為了方便後續說明，自由派把*依和弦內音級而附加在旋律上的性質與角色*，稱為**表質（Shell）**。",
+      "source_sha256": "15ad8f06da69ec8a4efd7dcde3cc95ceb7f26fe843813c30d0fd7c5a2c3cd17c",
+      "translation_sha256": "e5d4a36faeed7f114d3bc5539c251e579a682d19419a0e65f83f3e6a4264b9ba"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "…ちょっとここ数回で用語が渋滞してきたので、もう一度まとめましょう。",
+      "translation": "最近幾回的新用語不少，先一起整理。",
+      "source_sha256": "d2059f02c854a5c64d3474977391a09b07bcdedb45ab2601180d608b31d7653a",
+      "translation_sha256": "e4374fc73609342f229cd7559b5a2cbcd0f47b59cae25a00379523a355cc98ab"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "|  |  |  |\n| --- | --- | --- |\n| 和名 | *原質* | *表質* |\n| 洋名 | カーネル  (Kernel) | シェル  (Shell) |\n| 意味 | 調の中心音からの相対的な距離によって生まれる役割や性質 | コードのルートからの相対的な距離によって生まれる役割や性質 |\n| 決定要素 | スケール・ディグリー | コード内ディグリー |",
+      "translation": "| 比較項目 | 原質 | 表質 |\n| --- | --- | --- |\n| 英文名稱 | Kernel | Shell |\n| 意義 | 相對於調性中心的位置所產生的角色與性質 | 相對於和弦根音的位置所產生的角色與性質 |\n| 決定因素 | 音階音級 | 和弦內音級 |",
+      "source_sha256": "c4dfd4fe9d1e7752e394d389ad532ab141659b631114c7efdf27adca62c53674",
+      "translation_sha256": "4d09f66aed25597cca67e18ee280bc682f4ab43469d21c24cf148570cb04c3c0"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "こうなります。I章で学んできたメロディ単体の性質は「カーネル」で、これを意識したライン作りは「水平的な作曲」です。対してII章でここから学ぶ「コードとメロディの関係から生まれる性質」が「シェル」で、これを意識することで「垂直的な作曲」もできるようになろうということです。",
+      "translation": "第一章學到的旋律自身特性，是 Kernel；重視它的線條設計，屬於水平型作曲。第二章接下來要學的，是由和弦與旋律關係產生的 Shell；注意到它，就能進一步進行垂直型作曲。",
+      "source_sha256": "8331089aef679da7d6ae405445e32617477b6da8fc59ea3398714603fdb4e6ee",
+      "translation_sha256": "1f57932ef9286f74f45a940eab3c5efc80b21171bacb4f9475212491b5c79897"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "メロディ一音一音が中心核カーネルを持っていて、そこにコードが重なることで、メロディは外側にもう一枚の殻シェルをまとい、より複雑な姿に進化する。コードによって、まとう殻の色形は異なる。メロディの仕組みを、そんな風にイメージしてほしいのです。",
+      "translation": "可以想像，每個旋律音內部都有一個 Kernel 核心。當和弦疊上來，它又在外面披上一層 Shell 外殼，成為更複雜的存在。和弦不同，外殼的顏色與形狀也會改變。",
+      "source_sha256": "e7e13c4f7dc27eb4914ecab7cd2eac3a3ddc22145cdf9f13db3ec9405e7f20ca",
+      "translation_sha256": "adf877295dcb21744612d4498b6ba5d0f6c118bac41d2e5f215ac9e95b36c1f8"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜原質與表質\n> Kernel＝原質，指向內部核心；Shell＝表質，指向外層。沿用本篇的術語。\n> <!-- sq-image-note: melody-16-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "9b9e4befd5f2de8eca3e6a6c6ff2d325bd5a075c519679408857b31f91d37443"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "カーネルとシェルという“二段階構造”でメロディを捉えられるようになると、楽曲分析の際に見える情報量が劇的に増えます。そして作曲・編曲の際にも、この概念が強力なガイドラインになります。",
+      "translation": "能用 Kernel 與 Shell 的雙層結構來理解旋律，分析時看見的資訊就會大幅增加；創作與編曲時，這也會成為很有力的指引。",
+      "source_sha256": "29964b634ba04693da1a3f4d6f83c0626ceaf555225374e23b2985590a4b36cf",
+      "translation_sha256": "9962c40d31a35c82bbf8ce74158e631284cf84575ff3a1d0c37fde91d98d9985"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "## 2. カーネルとシェル",
+      "translation": "## 2. Kernel 與 Shell",
+      "source_sha256": "b3ed25b2d00aa31915161b0798705d808ffa484b2b5bb6fb9418119769b3f941",
+      "translation_sha256": "07cc40f94c97f7c6f6ead148c2cb8e6313748a3c159ebce0a93da591026be004"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "ある音のカーネルは、キーが変わらない限りずっと変わることはありません。一方でシェルは、コードを付け替えさえすれば別のものに変わります。この点からして、カーネルの方がより根幹的な性質、対するシェルはもう少し付加的で表面的な性質と言えます。極端な話、メロディが同じことを繰り返している間にシェルだけを付け替えるということだって可能です。",
+      "translation": "只要調性不變，一個音的 Kernel 就不會改變；Shell 則只要更換和弦，就可能改變。因此，Kernel 是較根本的性質，Shell 則較接近附加的表層。甚至可以讓旋律一直重複，只更換它的 Shell。",
+      "source_sha256": "881e99496d0b27fa606476ffb56960a1226e268022cd1b118c50dea5ad200af3",
+      "translation_sha256": "e7ed63b787d732fa9b17952468f09b4199ecd4016b0714168aaa9dc121aa87f1"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "こちらはI章でも紹介した「リコリス」という曲で、サビがひたすらミの音(Key:Aなので実音はC♯)の連打で成り立っているのでした。しかしコードが進行していくことで曲の展開は担保されている—。そしてこのとき起きているのは単にコードが変わるというだけでなく、*同音連打のメロディの響き方もその都度着せ替えられている*のです。",
+      "translation": "這是第一章介紹過的〈リコリス〉。副歌不斷重複 Mi；因為是 A 大調，實音就是 C♯。即使旋律維持同音，和弦進行仍然讓歌曲往前走。而且改變的不只是和弦，*同一個旋律音的聲響，也隨之一次次換裝*。",
+      "source_sha256": "8aeafd954e5994c2011e188ef5f5b7b1be823286d15f1ed7a643fd562f5d0294",
+      "translation_sha256": "ea3e28d5e599164272d778335493dc6bcc706d1b6c82bbea5eb97a3a14aa16c2"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜〈リコリス〉的和弦內音級\n> 出處：Spitz（スピッツ）〈リコリス〉；作曲：草野正宗。ICD＝和弦內音級；數字是旋律相對當下和弦根音的位置，羅馬數字及 m 則保留作為和弦代號。\n> <!-- sq-image-note: melody-16-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "004ddb1825c82c2150ef6cdfad70f03daa173a612f8019a9d3fd3019a3421ec9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "このように、少し濁った7度の状態から始まり、よりシンプルな奇数度になったり、時に偶数度になったりして、緊張と弛緩の波が自動的に発生しているわけなのです。  \nコードが作り出すシェルは、メロディにとって“仮面”のような存在です。ミの音はミというカーネルの役割から逃れることはできませんが、コードを変えることで違うシェルに“着せ替え”してあげることはできます。",
+      "translation": "它先從帶有些許摩擦的七度開始，變成較單純的其他奇數度，有時又成為偶數度，張力與放鬆的波動便自然出現。\n\n和弦創造的 Shell，像是旋律戴上的面具。Mi 無法離開自己作為 Mi 的 Kernel，卻能藉由更換和弦，穿上不同的 Shell。",
+      "source_sha256": "b1340bbf4634474ebd770838b675637b39f28d1b7212918c0cc0091881c5e36c",
+      "translation_sha256": "184924695964c2142d954ff986b0942d2c182b2a94a678fb28d05b6b4b043367"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "これまでコード進行はコード進行、メロディはメロディで別々に考えるような頭の働かせ方がきっと基本だったと思いますが、メロディとコードが相互に関係していて、コードを動かせばメロディの響きも変動するというまるでパズルのような仕組みに頭を慣らしていくことがここからは重要になってきます。",
+      "translation": "過去我們可能習慣把和弦進行與旋律分開思考；接下來要慢慢熟悉這種拼圖般的關係：兩者互相影響，只要移動和弦，旋律的聲響也會改變。",
+      "source_sha256": "a3f4d94f244b0e16a73879582559d212c80c51f77f6decbd6d6bf415401885dd",
+      "translation_sha256": "7e3aed2b4febf4e3981f1df33fd17734facb75da00744d0cf9651238e5533508"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "## 3. シェルの違いを知る",
+      "translation": "## 3. 認識不同的 Shell",
+      "source_sha256": "3f207dce0ee9e85f29b2954c7d4a6de2b55b07c77c1d26bdb1a3f4d8d9c8eeb4",
+      "translation_sha256": "6f5a9640f0816536e851c61d4faebf7a7b0e7a094ff09a35c17c2d21fba32f70"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "そんなわけで、I章で「カーネル」についてはかなり深く理解しましたが、この「シェル」に関してはまだビギナーだったことが判明したわけです！ メロディ理論の世界は広い。まずは基本である1・3・5度と、それからジャズでは同じく基本に含まれる7度がもつそれぞれのシェルの特徴を見ていきます。濁りの強い2・4・6度の特徴は理論的に高度なところなので、また後ほどにしましょう・・・。",
+      "translation": "第一章雖然深入認識了 Kernel，對 Shell 卻還只是初學者！旋律理論的世界很寬廣。先從基本的一、三、五度，以及爵士中同樣視為基本的七度開始；摩擦較強的二、四、六度，理論上更進階，留到後面討論。",
+      "source_sha256": "8eb03d409ef88238c6a9d5d41cd727c61e7a04c8058b951ae0deffc35d05a950",
+      "translation_sha256": "c2aa9f03745896196dfd081115be6b39b0036cf6f6c85e61c4a6264380ff6466"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "#### 度数の法則から考える",
+      "translation": "#### 從音程度數的性質推想",
+      "source_sha256": "cfd775b9436aa9f48ab5ea25393ee03042f1973bf9e807d62f7d596b223964a6",
+      "translation_sha256": "87b83a81d07de9a071716f7f6b8ae2b62a11406e11117c52811091e39207be72"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "「シェル」の理論は、コード理論と深く繋がっています。コード編I章でメジャーコード・マイナーコードについて学んだ際には、[コードトーンを分解する](SQPROTECTED015TOKEN)作業を通じて、度数が持つサウンドについても少し確認しました。3度はコードの長短を決める大事な度数。それに対して、5度は無色透明で響きをサポートする働きがある。そうして和音のサウンドが決定されていくのでした。",
+      "translation": "Shell 理論和和弦理論密切相連。和弦篇第一章學大、小三和弦時，我們曾透過[拆解和弦音](SQPROTECTED015TOKEN)，認識不同度數的聲響。三音決定和弦的大、小性質；五音則近乎無色透明，負責支撐聲響。和弦的質地就是這樣形成的。",
+      "source_sha256": "803e4f7f94413ba064f1dd30e2aa8ed56f2847ca6e8cd8c9750eb14388a964b9",
+      "translation_sha256": "d0f26c7799bf26cbb0ef5776f36ae21760f4834d59fb388793a55377ef298787"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜三音的性質比喻\n> 兩側的「無属性」＝無屬性；中間「闇属性」＝暗屬性；右方「暗い響き」＝陰暗的聲響。圖中以這個比喻表達中間音帶來的和弦色彩。\n> <!-- sq-image-note: melody-16-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "27407a8b5a7227807ef5c366615fbfd9de0b14cd43be50c5b310da2ff55cf030"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "したがって、Root・3rd・5th・7thそれぞれが生み出す「シェル」がどのようなものかは、必然的に導かれていきます。",
+      "translation": "因此，根音、三音、五音、七音所形成的 Shell，也能由此推想。",
+      "source_sha256": "fa7989ee576a597534c4b28462647ef45a5a95f37e87def35f4d9b484f918727",
+      "translation_sha256": "21023fb8617cccf84d91d589b3a59efa83ee41c14d978c30c80392199692305d"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "- Root Shell : 和音の底を支える基本の音。多くはベースと同じ音を奏でることになるので、ストレートで力強い。長短の強化はしないので、彩りには乏しい。\n- 3rd Shell : コードのクオリティ(長短)を明示する形になるので、カラフルで情感豊か。\n- 5th Shell : Rtと似て、無色透明でストレートだが、Rtと比べれば少しだけ響きは豊か。\n- 7th Shell : セブンス特有の「濁り」を押し出すので、複雑で大人っぽいサウンド。",
+      "translation": "- Root Shell：支撐和弦底部的基本音。常與低音同音，因此直接而有力；不強化和弦的大、小性質，因此色彩較少。\n- 3rd Shell：清楚呈現和弦的大、小性質，因此色彩鮮明、情感豐富。\n- 5th Shell：和根音相似，直接、無色透明，但比根音多一些聲響的豐富度。\n- 7th Shell：凸顯七和弦特有的摩擦，聲響較複雜，也比較成熟。",
+      "source_sha256": "aee580eecdbf0c44ab2d344515aadbbef395899c032e557e42dbd9a7d541b4ee",
+      "translation_sha256": "8c8b70f2238d6e53a6ab6417a5e279d94ad40685c08b8d371d2a357a3350d942"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "論より証拠。音源で聴き比べてみましょう。",
+      "translation": "不只用文字理解，接著實際聽聽比較。",
+      "source_sha256": "a9002e9125905c762d4994142c5b0e44f79d42216de34f9e8db1b98025916388",
+      "translation_sha256": "4bf3e5ce17cd6eb6aee00ef967fa6b546f7519e2f59ad6f222bffafb8b483607"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "### Root Shell",
+      "translation": "### Root Shell",
+      "source_sha256": "411dab562c4ea3395f4d17d15c066b835375ab8d1f323804ac89f3d13322540c",
+      "translation_sha256": "411dab562c4ea3395f4d17d15c066b835375ab8d1f323804ac89f3d13322540c"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41,
+        42
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜Root Shell 範例\n> Rt＝Root，即根音位置。橘色連線標出旋律與和弦根音之間的關係。\n> <!-- sq-image-note: melody-16-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "d3876cf1a5565ad8093e72c49eca8559899d2cf418b45a89397a04aa4a3d3693"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        43
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> III <sub class=\"symbol-quality\">m</sub> IV I II <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub> VII <sub class=\"symbol-quality\">m</sub> <sup>(-5)</sup> III",
+      "translation": "VIm → IIIm → IV → I → IIm → VIm → VIIm(♭5) → III",
+      "source_sha256": "c24aad165e021ec1cd899f4a16175bf5c75c69384df00722bd294c9fe6580406",
+      "translation_sha256": "819e5e7adbd59beffb48e5585dbdd7ba7ce1356751e3bf53647364636983ba4c"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        44
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "メロディの印象に大きく関わる、「各コードが変わった時の最初の音」を必ずルートになるようにしてラインを作りました。まだ比較対象が無いので分かりづらいですが、非常にストレートなサウンドで、それが素朴な印象を生み出しています。",
+      "translation": "這段旋律把每次換和弦時的第一個音，都安排為根音。這些位置對整體印象影響很大。雖然目前還沒有對照組，但已能聽出聲響非常直接，也因此帶有樸實感。",
+      "source_sha256": "6034cdd2fce8ca5e6a63cdd3907c021df7958bda715aa5a20a8cf11fe77ab134",
+      "translation_sha256": "cd50bc7ea6549e28ee279d2e642a2262d8386e055cc5c2b49a43c7768e2b9461"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "実はRoot Shellは意外とクセモノで、こうやって何度も続くと、*ベースと動きが一致しすぎていてサウンドの多様性に欠けてしまいます*。冒頭のキッパリした感じはなかなかイイですが、Iに解決した時がちょっと単純すぎてつまらない感じがありますね。",
+      "translation": "其實 Root Shell 並不容易一直用好。像這樣連續出現，*旋律與低音的動作太一致，聲響容易缺少多樣性*。開頭斬釘截鐵的感覺不錯，但解決到 I 時，可能就顯得太單純、少了趣味。",
+      "source_sha256": "95cd1d8684c7af6a581a45fa79e8eb9c50bdb84fa68d9844c50e756b7947a914",
+      "translation_sha256": "72e7a922cf0a01911b065fa3e3f2902d0c0ae9232186708e8098bcb7aaae2740"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "ただこのストレートさが生きる場面というのもあるので、それは今後の個別の記事で紹介していきます。まずは比較を進めていきますね。",
+      "translation": "當然，也有特別適合這種直接感的場合，之後的個別文章會再介紹。先繼續比較。",
+      "source_sha256": "b1cb1e22d6d433beaa19ed814323a79b681899ebc4a5a27166a42bc652822a78",
+      "translation_sha256": "9e2d55758abdd53f07f8b63840a8e91ad8b38b0cc49117830e9ed48cee44bd14"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "### 3rd Shell",
+      "translation": "### 3rd Shell",
+      "source_sha256": "0aa9d1c2516b2a81c755a941802a079be93ca50c19cb1d376d3a92b09d0b036a",
+      "translation_sha256": "0aa9d1c2516b2a81c755a941802a079be93ca50c19cb1d376d3a92b09d0b036a"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        49,
+        50
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜3rd Shell 範例\n> 3rd＝三度位置。橘色連線標出旋律與和弦根音之間的關係。\n> <!-- sq-image-note: melody-16-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "e30074a520afa76fb47651a4dc2b7178fa0c5c9418762d620d9f49f9d6fdf3e0"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        51
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        52
+      ],
+      "source": "うってかわってこちらは、コードの変わり目がすべて3<sup>rd</sup>です。3<sup>rd</sup>中心のメロディは、鳴るたびに長短のカラーをプッシュしてくれるので、情感が豊かに感じられます。メロディメイクにおいては、この**3<sup>rd</sup>が間違いなくエース的存在**です。",
+      "translation": "這次每個和弦轉換點都改成三音。以三音為主的旋律，每次都會凸顯和弦的大、小色彩，因此情感更豐富。對旋律創作來說，**三音無疑是王牌般的存在**。",
+      "source_sha256": "d2917d3a3d71fd968b9782780cbe10bf9fb753e9638bd93daf446a19e1b38932",
+      "translation_sha256": "6c57573e82e9e46e1706a41f69048938ac9a2371d6c125e6c422377363f276c8"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        53
+      ],
+      "source": "3<sup>rd</sup>はとにかく作りやすく聴きやすく、外れにくい便利な音でもあります。ずーっと3<sup>rd</sup>でも、全く問題ありません。今回は暗い曲調で、長短が強調される3<sup>rd</sup>という話でしたが、「悲しい」というより「ノスタルジー」を感じさせる雰囲気で、そこまで鬱々とはしていないですね。それは暗さだけでなく明るさも強調されるためかもしれません。",
+      "translation": "三音容易寫、容易聽，也比較不容易失手；就算持續選三音，也完全可以成立。這段雖然是偏暗的曲調，三音又會強化和弦的大、小性質，聽起來卻比較像懷舊，而不是純粹悲傷或鬱悶。作者推測，這可能是因為三音除了強化暗色，也同時強化了亮色。",
+      "source_sha256": "fcdd0e7f12ec994b2afc3ff98db81620c10fab8dc524905b05e8005b112be98b",
+      "translation_sha256": "90f0a8734adcaae799e37ddfefdbdcb0ac69109f18da9db45c671ca7c4e2b8b2"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        54
+      ],
+      "source": "### 5th Shell",
+      "translation": "### 5th Shell",
+      "source_sha256": "0dea04e321608c00c044493d971cde2c86c394798e1c72c10a1103f39c1a9f2a",
+      "translation_sha256": "0dea04e321608c00c044493d971cde2c86c394798e1c72c10a1103f39c1a9f2a"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜5th Shell 範例\n> 5th＝五度位置。橘色連線標出旋律與和弦根音之間的關係。\n> <!-- sq-image-note: melody-16-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "8be77213c6bc4f084460e5ef207433d15f0ebdf6ae047e050dd1771c2c7ef2fd"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        58
+      ],
+      "source": "3<sup>rd</sup>の時の「情緒」とは違う、力強いものがあると思います。短調のもつ「悲しみ」の感じがいちばん強く出ているのはコレかもしれませんね。3<sup>rd</sup>に比べるとずっと直線的で、刺さるような質感があります。それは、5<sup>th</sup>が長短に全く影響しない音であることが大きく影響しています。",
+      "translation": "這裡有一種不同於三音細膩情緒的力量。四個版本中，或許這一個最直接呈現小調的悲傷。比起三音，它更直線，也更有刺入感；五音完全不影響和弦的大、小性質，對此有很大的影響。",
+      "source_sha256": "7e2a4026ae3d5080a3343eece01a528bc640133ce43217fde46f7d0645547487",
+      "translation_sha256": "552b1a99934a8dbcee0499a9941435740a6d5548d8226754ae2d1e969ee155f9"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        59
+      ],
+      "source": "ストレートさという点ではRtとかなり類似していますが、ベースとユニゾンにならない分だけ、ある程度響きの豊かさが確保されているのがポイントです。",
+      "translation": "直接感和根音很接近，但因為沒有與低音同音重疊，仍保留了一定程度的共鳴與聲響豐富度。",
+      "source_sha256": "116703afd00eb7b7648a24a0977c88798519bf7e3ffbb72a7eb537f7c6a9f2ed",
+      "translation_sha256": "b9a215be77aa5279c526d66e1b0faaa60a44f4208f1741393cbbfef82f61883d"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        60
+      ],
+      "source": "### 7th Shell",
+      "translation": "### 7th Shell",
+      "source_sha256": "cca37041b688150b16fa85abcb944438a5242c8a1eea92c3720ab5f68d12719b",
+      "translation_sha256": "cca37041b688150b16fa85abcb944438a5242c8a1eea92c3720ab5f68d12719b"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        61,
+        62
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜7th Shell 範例\n> 7th＝七度位置。橘色連線標出旋律與和弦根音之間的關係。\n> <!-- sq-image-note: melody-16-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "693e90602c677136b9312cbd1a9a68e57889f3ff281a910cb58be7f90c37a329"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        63
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        64
+      ],
+      "source": "情緒という点では3<sup>rd</sup>に似ていますが、響きが複雑なぶん、伝わってくる質感も複雑なものになっています。全体の響きが濁ってホンワカした結果、「短調だ」という感じをいちばん感じさせませんね。大人っぽい表現に長けている反面、ストレートさやパワフルさはほとんどありません。",
+      "translation": "在情緒性方面，它和三音相似，但聲響更複雜，傳達的質地也更複雜。整體摩擦增加、變得柔和朦朧，反而是四個版本裡最不容易直接感到「這是小調」的一個。它擅長成熟的表達，代價是直接感與力量感較弱。",
+      "source_sha256": "6c143f979a8e3b6067614cec80ca71665089bce09f3d840421296c35933f5395",
+      "translation_sha256": "311eb85ea1da82a1d70efad5f19f2240ecc4e2bac4bfe6b85c7dbda8db048d3a"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        65,
+        66
+      ],
+      "source": "このように全く同じ短調のコード、同じリズムとサウンドでも、基軸になる度数が変われば全体の醸し出すものが変わるというのが体感できたかと思います。いちばんストレートなRtシェル、それに次ぐのが5<sup>th</sup>シェル、長短のカラーを司るのが3<sup>rd</sup>シェル、サウンドの複雑さ・リッチさをコントロールするのが7<sup>th</sup>シェル。  \n上の四曲は、**それぞれ統一した度数を押し出した結果、それぞれが個性を帯びました**。ですからこのような質感の差異に敏感になることは、メロディ作りにおいてはかなり重要なのです。",
+      "translation": "同樣的小調和弦、同樣的節奏與音色，只要改變作為主軸的度數，整體氣質就會不同。最直接的是 Root Shell，其次是 5th Shell；3rd Shell 掌管和弦的大、小色彩，7th Shell 則影響聲響的複雜與豐富程度。\n\n這四個範例，**都因持續凸顯同一種度數而形成自己的性格**。能敏銳分辨這些質地差異，對旋律創作非常重要。",
+      "source_sha256": "cd2bcc5203d76766d1b07a164dbe483d1e3db6168507117ab03f5d6d0d433a08",
+      "translation_sha256": "a119b2102bdcbfca15fb9a875d19c3aaf168bc0023d91c84f10d2a538aebe07c"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        67
+      ],
+      "source": "#### ガイドトーン",
+      "translation": "#### 導引音",
+      "source_sha256": "53b815fd8daa340279410315aee6b12e8ca99b9103d801d86e6abd02575d36a0",
+      "translation_sha256": "fd499aed7d7b159902574ee33a4e52c43d669e3d8a8f2f8e5fe5ffd78c7f5233"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        68
+      ],
+      "source": "3<sup>rd</sup>と7<sup>th</sup>の音は、コードのクオリティを決定する音であるという点で、特別な意味を持った音です。ジャズ理論では、3<sup>rd</sup>と7<sup>th</sup>の音を**ガイドトーン<sub class=\"eng\">Guide Tone</sub>**と呼びます。3rdシェル、7thシェルは「ガイドトーン」をメロディでしっかり提示しているから、コードの質感がクッキリ出る…なんていう風に説明できますね。",
+      "translation": "三音與七音都能決定和弦性質，因此具有特殊意義。爵士理論把它們稱為**導引音（Guide Tone）**。也可以說，3rd Shell 與 7th Shell 讓旋律清楚呈現導引音，所以和弦的質地也更鮮明。",
+      "source_sha256": "27ca6fb97488676de0412f81c9d5c8110bcca5544e0e5048ca4ec42b94b08e33",
+      "translation_sha256": "8ce8e5d5dcd42a4a90ecb1327728dd9a1880b21b4526dac33767a8bc21d291bb"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        69
+      ],
+      "source": "#### カーネルとシェル",
+      "translation": "#### Kernel 與 Shell",
+      "source_sha256": "e9dd4fba0c3c34cd34f36f019eb7b8ad170283594bdb88e2f157524d213d67a4",
+      "translation_sha256": "29e83b46feb189b4fa99f5c75bda80fc3baed6676ba17f9df712222cb277b1e6"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        70
+      ],
+      "source": "もちろん、メロディ一音一音のシェルを意識しながらラインを作るというのは高等な行為です。ましてや、I章で知った「カーネル」の側面もないがしろにしてはいけないとなると大変です。しかし、世のメロディメイカーたちはこういう質感差とその使い分けを理論か経験から修得して、魅力的なメロディを作っています。I章の冒頭で述べたように、メロディ理論は理解するのは簡単でも、体得するまでが長いです。",
+      "translation": "一邊留意每個旋律音的 Shell，一邊設計線條，的確是較進階的工作；還得同時顧到第一章的 Kernel，就更不簡單。但優秀的旋律創作者，正是透過理論或經驗掌握這些質地差別與用法，才寫出吸引人的旋律。就像第一章開頭說的，旋律理論不難理解，真正內化卻需要長時間。",
+      "source_sha256": "e5b8908e51df0cef04f3dacd472e8d7cc049421ae209c733f26b6abeceaf3027",
+      "translation_sha256": "2c5e4a8b4f740fe04c9ef89d54f91e8b6da8e5985ba597c840b2ae45e9f206b7"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        71
+      ],
+      "source": "II章ではこの「シェル」をいかに構築していくかについてどんどん論じていきます。次回以降は、各シェルの活用法を実例と共に解説していきます。",
+      "translation": "第二章接下來會持續討論如何建構 Shell，並以實際歌曲介紹各種 Shell 的活用方式。",
+      "source_sha256": "ad296f0c4bef14928c98d9dd6029cbcfd34327857660b714bd9c0c2333bd1c85",
+      "translation_sha256": "5b48248e34f1edeb2f5680ef8cb2fbfcc56aef62281df57a5fb17326954f7e4d"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        73
+      ],
+      "source": "- コード内ディグリーに応じてメロディに付加される音響的性質のことを、「表質」、「シェル(Shell)」と呼びます。\n- 根本的性質である「カーネル」と付加的性質である「シェル」、この二層の重なりがメロディの表現内容をおおよそ決定します。\n- Rt – 5<sup>th</sup> – 3<sup>rd</sup> – 7<sup>th</sup>の順にパワフル(ストレート)な響きから情緒的(リッチ)な響きへと変わっていきます。",
+      "translation": "- 依和弦內音級而附加在旋律上的聲響性質，稱為表質，也就是 Shell。\n- 根本的 Kernel 與附加的 Shell 互相疊合，大致決定旋律的表現內容。\n- 由 Root、5th、3rd 到 7th，聲響大致從有力、直接，逐漸走向情緒細膩、豐富。",
+      "source_sha256": "ab36d963014c62638f1ad63732bfa089665aa704b14b808e1209aa9ffeeca5d5",
+      "translation_sha256": "ce9614371cd40ff981f95df75e389b9b16815cd7742197ff2f095a8aabc02ee3"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

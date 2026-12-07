@@ -1,0 +1,1022 @@
+{
+  "section": "intro",
+  "units": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "updated_utc": "2026-11-29T03:53:53.722231+00:00",
+  "status": "completed_with_one_legibility_limit",
+  "asset_files_inspected": 98,
+  "annotations_added": 38,
+  "limits": [
+    "獨立人工審校未完成。",
+    "第5篇和聲法封面的部分人名與小字職銜不清晰，未猜補；書名、副標、系列與出版社已處理。"
+  ],
+  "units_detail": [
+    {
+      "unit": 0,
+      "published": "01-序論/zh-TW/00-閱讀指南.md",
+      "draft": "_sources/intro/00-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/intro/00/images/79cb78c1a1-mobile-help.jpg",
+          "asset_sha256": "b2051f5a392f4c2984719d5e695a74ae3980670baf8191a06a2a0c0438fa73b5",
+          "annotation": "> [!note] 圖內文字譯註｜行動裝置的術語說明卡片\n> 畫面上方的文章：圖示和弦由 Sol♯、Si、Re、Fa 疊成，七音恰好是「調內音」。不過，有些和弦的七音會帶降記號這種臨時記號，這種色彩也可能不適合當下的情境。\n> 卡片標題：「相對於調的調內音」（Diatonic to the Key）。意思是某個音或音階，相對於目前的調「不帶臨時記號」。\n> 例句：「在 III7 中，♭13 延伸音是調內音。」「使用平行小調和弦時，七音及延伸音也可以選擇原調的調內音。」\n> 反義詞：相對於調的調外音。出現章節：和弦篇第 II 章。參照項目：〈大和弦的五度變位〉、〈延伸和弦②〉。",
+          "source_block": 21,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "5303c369cdb8347a95f446c7d48a0c440bcfe9a5fdd83d099a4d1b57f7f7c769",
+      "previous_published_sha256": "2f07ec33498e9f91997acbc30ed7df5b884ad42f1e07ffa32aeb06ab63c39d16"
+    },
+    {
+      "unit": 1,
+      "published": "01-序論/zh-TW/01-什麼是音樂理論.md",
+      "draft": "_sources/intro/01-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/intro/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+          "asset_sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+          "annotation": "> [!note] 圖內文字譯註｜音樂理論的三個層次\n> 由下往上：①名稱（名前）→②效果（効果）→③風格／樣式（様式）。",
+          "source_block": 15,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/intro/01/images/05475242b0-nexus-cate_notation.svg",
+          "asset_sha256": "9a5b74be6f101911a6dce5f0b179d4690427888c37be6b2ff06f955943ac2897",
+          "annotation": "> [!note] 圖內文字譯註｜記譜法\n> 記譜法：樂譜的讀寫。",
+          "source_block": 45,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/intro/01/images/8678666e26-nexus-cate_acoustics.svg",
+          "asset_sha256": "68efda58e11d906bd47b56c02069e4e2f94de4c1628c3cfe406fae8cf4da1b3d",
+          "annotation": "> [!note] 圖內文字譯註｜聲學\n> 聲學（音響学）：聲音的物理學與生理學。",
+          "source_block": 46,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED009TOKEN",
+          "asset": "_assets/intro/01/images/1d5e9bdb71-i-when-who-for-what.svg",
+          "asset_sha256": "6e2c0060fd2154d11dcf0c08a9c2f26454b7e0167f0f03399ece37df86d1b77f",
+          "annotation": "> [!note] 圖內文字譯註｜理解理論的三個問題\n> 由左至右：「在什麼時代？」「由哪裡的哪些人？」「為了什麼樣的音樂？」",
+          "source_block": 68,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED010TOKEN",
+          "asset": "_assets/intro/01/images/372ba11284-nexus-timemachine.png",
+          "asset_sha256": "a5fb5b4346df95d2c229e420152bff2610bc67716e809e1058c346ccad9701f1",
+          "annotation": "> [!note] 圖內文字譯註｜時光機\n> 「GO GET IN THE TIME MACHINE!」：快坐上時光機吧！",
+          "source_block": 70,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED007TOKEN",
+          "asset": "_assets/intro/01/images/978551e409-chord-cheatsheet-0.png",
+          "asset_sha256": "d3232580653478e8482ba7cd3424d4a8b36fb74fd8be5392e91824a7eacaf760",
+          "annotation": "> [!note] 圖內文字譯註｜和弦創作的基本方法（完整圖文）\n> 以下依圖中的 ①～⑥ 翻譯；Do、Re、Mi、Fa、Sol、La、Si 對應圖中的 ド、レ、ミ、ファ、ソ、ラ、シ。\n> ①音階：剛開始寫歌，把使用的音限縮在 Do、Re、Mi、Fa、Sol、La、Si 這七個音會比較容易！旁白：「光靠這七個音，就能寫出夠好聽的歌喔。」寫完後若不適合演唱音域，使用音樂軟體輸入時，可以把全部音一起升降，調整整首歌的音高。\n> ②和弦的組成：像 Do–Mi–Sol 這樣，每隔一個音取一個音，疊成三層或四層的「丸子串」，就能做出和弦！圖示依序是 Do、Re、Mi、Fa、Sol、La 和弦。三層聽起來清爽俐落，四層比較成熟；只有 Si 和弦比較難用，所以先從基本項目中省略。旁白：「再加更多音也很有趣，但也可能變得混濁而奇怪喔。」\n> ③和弦的個性：這六個和弦在歌曲裡接續時，會呈現各自的氣氛與發展感。\n> | 個性 | 穩重踏實 | 輕飄浮動 | 強烈鮮明 |\n> | --- | --- | --- | --- |\n> | 明亮型 | Do 和弦 | Fa 和弦 | Sol 和弦 |\n> | 陰暗型 | La 和弦 | Re 和弦 | Mi 和弦 |\n> 旁白：「只要讓四個和弦循環，也能成為一首歌喔。」明亮型與陰暗型的比例，可以營造歌曲的氣氛；搭配穩重、輕飄、強烈三種個性，可以安排情緒逐漸升高的流向。\n> ④和弦的排列方式：可以把丸子串中的音移到上方的音域，讓和弦排列得更開闊。鍵盤圖標示「這裡是一個音域區段」「高一個區段的音域」及「底部」；示例把 Mi、Si 移高，底部保留 Do、Sol。不過，把底部的音移高，聲響印象可能變得像另一個和弦，要留意。貝斯手基本上以底部的音為中心演奏；旁白：「基本上，貝斯負責傳達正在演奏哪個和弦。」\n> 以下為應用篇。\n> ⑤改變個性：把丸子串正中央的音移到緊鄰的琴鍵，明亮型和陰暗型就會翻轉，能拓展歌曲的表情。中央音的位置決定和弦的個性：Mi 和弦把 Sol 升成 Sol♯，就會明亮化；Fa 和弦把 La 降成 La♭，就會陰暗化。陰暗型往右移會明亮化，明亮型往左移會陰暗化。\n> ⑥改造丸子串：加音或減音，就能產生新聲響；可以想像成混入其他和弦的性質。旁白：「組合無限多！」但若加的是緊鄰原本和弦音的音，會產生強烈混濁感，必須確認是否帶來好的效果。最下方的鍵盤圖區分「隔兩個琴鍵的相鄰音」與「真正緊鄰的音」。",
+          "source_block": 56,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED008TOKEN",
+          "asset": "_assets/intro/01/images/8bad9fb23b-chord-cheatsheet-1.png",
+          "asset_sha256": "4dff0b8e9975ea5bf053a154e4624ee30a821712b6df9c942080a729330e7656",
+          "annotation": "> [!note] 圖內文字譯註｜和弦理論入門（完整圖文）\n> ①音階：作曲時使用 C 大調音階最容易。圖示音名為 C、D、E、F、G、A、B。旁白：「光靠這七個音，就能寫出夠好聽的歌喔。」寫完後若不適合演唱音域，使用音樂軟體輸入時，可以把全部音一起升降來移調。\n> ②和弦音的堆疊：和弦以 C–E–G 這類三度堆疊為基礎，基本形式是三和弦或四和弦。圖示依序為 I、IIm、IIIm、IV、V、VIm。初學時，宜先理解基本聲響，不任意加音。通常三和弦較協和，四和弦則會包含不協和音程；vii° 是減三和弦，用法較受限制，此處省略。\n> ③和弦性質與功能：六個和弦分為兩種性質；在調內的作用又分成三種功能。\n> | 和弦性質（Quality） | 主功能（Tonic） | 下屬功能（Subdominant） | 屬功能（Dominant） |\n> | --- | --- | --- | --- |\n> | 大和弦（Major） | I | IV | V |\n> | 小和弦（Minor） | VIm | IIm | IIIm |\n> 功能的分類標準因流派而異，源自各理論體系的差別；爵士體系常將 IIIm 視為主功能。和弦的接法可能改變對大、小調的感受，也可能形成不同終止式。大、小和弦的比例影響歌曲的大、小調感；透過主、屬、下屬功能的終止式，建立緊張及其解決。\n> ④和弦配置：把音以八度為單位往上移，可把密集配置改為開放配置。圖示保留低音 C、G，把 E、B 移高。由低音聲部呈現根音，在聲響上最穩定；若把根音移高，使其他音成為最低音，就形成「轉位」，聲響的穩定感也會改變。\n> 以下為應用篇。\n> ⑤改變和弦性質：把三音升降半音，可以改變大、小和弦性質，拓展歌曲的表情。三音是決定和弦性質的要素之一。Em→E：G 升為 G♯；F→Fm：A 降為 A♭。大和弦的三音降半音會成為小和弦，小和弦的三音升半音會成為大和弦。\n> ⑥延伸音與附加音：加上延伸音，可以產生新聲響；可以想像成混入其他和弦的性質。圖中和弦代號及譜例保留原樣。組合雖多，仍是有限的。與和弦音相距上方小九度的延伸音，混濁感強，會被分類為避免音（avoid note）。",
+          "source_block": 59,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "7678df4245cecb12c23c471daf9111cbcbb850db6ba34ca66cfd3cb29e231db9",
+      "previous_published_sha256": "cce4294f86a8931d924eef999c9f85231ac184f8a5af93ec135ffc2e7bcc5f41"
+    },
+    {
+      "unit": 2,
+      "published": "01-序論/zh-TW/02-西方音樂理論的歷史與流派.md",
+      "draft": "_sources/intro/02-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/intro/02/images/ec03a6b6ac-i-theory-as-pressure.svg",
+          "asset_sha256": "2819bc903c86bf6f17732f035fe6f0830cc61aa2bddee513dc85a0ed5ab0ee01",
+          "annotation": "> [!note] 圖內文字譯註｜把理論當成壓力的對話\n> 講台上的人：「所謂音樂理論，是人類覺得好聽的聲音法則，是天才們感性的結晶。憑你的感性，贏得過他們嗎？」\n> 左下角的人：「雖、雖然很不甘心，卻反駁不了……」\n> 講台標語：「THEORY WE CAN BELIEVE IN」＝「我們可以相信的理論」；「MUSIC THEORY RULES THE WORLD」＝「音樂理論支配世界」。",
+          "source_block": 1,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED016TOKEN",
+          "asset": "_assets/intro/02/images/3d493da712-i-change-of-styles.svg",
+          "asset_sha256": "bb5d4eb188019f698fdd7a3b5a1d6bceb4fe914ddb1b1ea63f4e11ac32cf44ab",
+          "annotation": "> [!note] 圖內文字譯註｜音樂風格的變化\n> 由左至右：「旋律之間的交錯呼應」→「主旋律與伴奏」。",
+          "source_block": 56,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED055TOKEN",
+          "asset": "_assets/intro/02/images/4496abf184-intro-tekizai.svg",
+          "asset_sha256": "179ac0b3e3702a14f50152fe509be625da80f41d5d312efbe56b0280827fbf88",
+          "annotation": "> [!note] 圖內文字譯註｜適材適所\n> 「適材適所」：依用途選擇適合的工具，讓各種工具各得其所。",
+          "source_block": 167,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED056TOKEN",
+          "asset": "_assets/intro/02/images/53aac0c2c2-i-history-highlight-2025.webp",
+          "asset_sha256": "0a3e0f2019f289bcdfa6a6340a8752f3f349d654bca4a62a88bc6bfb21ab0d03",
+          "annotation": "> [!note] 圖內文字譯註｜理論史回顧中的對話\n> 以下由左至右，保留原圖的戲劇化口吻；不是人物的歷史原話引述。\n> 約 1300 年：維特里「新理論！」；旁邊的反對者「別鬧了啦！」。\n> 約 1500 年：札爾利諾「新理論！」；文琴佐「拿出實際成果吧！」。\n> 約 1600 年：蒙台威爾第「打破規則！」；阿圖西「討厭的傢伙！」。\n> 約 1700 年：拉摩「新理論！」；莫札特「借我點錢」；盧梭「什麼？你這傢伙！」。\n> 接近 1800 年：佛格勒「幫你整理好了」；C. P. E. 巴赫「幫你整理好了」。\n> 約 1800～1900 年：李斯特、荀貝格、德布西各喊「打破規則！」；黎曼「幫你整理好了」。\n> 約 1900 年以後：羅素「我的理論！」（My 理論！）。",
+          "source_block": 170,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED067TOKEN",
+          "asset": "_assets/intro/02/images/e1b48c6185-intro-jazz-impro-clash.svg",
+          "asset_sha256": "90d7e77980107b32647aa19dfaa45c3e1f242cdee9930b837989632294db855f",
+          "annotation": "> [!note] 圖內文字譯註｜即興演奏時的困惑\n> 左邊：「咦？」「剛才是什麼？」右邊：「嗯？」「奇怪？」",
+          "source_block": 200,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED079TOKEN",
+          "asset": "_assets/intro/02/images/27f48d5e69-i-theory-branch-philo.png",
+          "asset_sha256": "56e20b38921e6dfcbc4398aca1967dfd49854c97d95696e42a8f2ad35bccd7fb",
+          "annotation": "> [!note] 圖內文字譯註｜兩個流派的理念\n> 左側「古典派理論」：精密的作曲、讀五線譜、四重奏的聲部分配、完整的和諧。\n> 右側「現代爵士理論」：即興演奏、讀和弦代號、重新編排標準曲、擺脫和諧。",
+          "source_block": 238,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED080TOKEN",
+          "asset": "_assets/intro/02/images/dd0c1f64fc-intro-theory-worldmap.svg",
+          "asset_sha256": "c36bd7db4194e6d8ce201d3e26973a20aac5774cf554d06879d90905390f3374",
+          "annotation": "> [!note] 圖內文字譯註｜理論發展的地理中心\n> 歐洲區域：「古典派理論的中心地帶（18 世紀）」。北美區域：「爵士理論的中心地帶（20 世紀中葉）」。",
+          "source_block": 240,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "c8c6c8e457f3763508524e3bfeecc211478a14ba5dceb8f3f88f31db8d62f79b",
+      "previous_published_sha256": "e5021ae4467a85d927b81b6d47c12825835ddaa882d96d8f3ce1597cbcf3aa7c"
+    },
+    {
+      "unit": 3,
+      "published": "01-序論/zh-TW/03-流行音樂理論的流派.md",
+      "draft": "_sources/intro/03-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/intro/03/images/580df5c5e9-intro-simplest-history.svg",
+          "asset_sha256": "cfc97a6e607d4f90c8c4422dfba5997c1f7abc45c64fd32f1f592a9ea04c2bde",
+          "annotation": "> [!note] 圖內文字譯註｜最精簡的音樂理論史\n> 沿圖中的時間軸依序閱讀：\n> - 約 900 年：「開始出現和聲。」接著：「把和聲整理成理論。」\n> - 約 1600 年：「和弦理論逐步發展。」\n> - 約 1800 年：「古典派理論普及。」\n> - 約 1900 年：「創作現代音樂的理論。」\n> - 約 1960 年：「爵士理論普及，流行音樂興起。」",
+          "source_block": 1,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/intro/03/images/a6bf1932a6-nexus-pillars.svg",
+          "asset_sha256": "97676f5cce678b6ca0e6f7b9a97d23bf818be07dec1e12f7829ff289f8b333e6",
+          "annotation": "> [!note] 圖內文字譯註｜兩個理論支柱\n> 「古典派理論」：追求清澈、精密作曲、安穩的發展。\n> 「現代爵士理論」：追求混濁、變化洶湧的發展、即興演奏。圖中的縮寫字樣「古」「モ」分別指兩者。",
+          "source_block": 3,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/intro/03/images/ffeb5812d2-classic_and_jazz_kasanari.svg",
+          "asset_sha256": "001be4c8924369ef557beabc0e7469a02c9053eee0db639b2aeeaef099387763",
+          "annotation": "> [!note] 圖內文字譯註｜兩個流派與現況\n> 「古典派」「爵士」：兩個相互重疊的領域；上方另畫一個「最近的實際狀況」領域，同時與兩者重疊。",
+          "source_block": 8,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/intro/03/images/6d4f75319c-intro-which-is-standard.svg",
+          "asset_sha256": "ca676ecef4307d6ae0cc7263e7568038c3f98f9cb943587b82fdbf4b598f3b41",
+          "annotation": "> [!note] 圖內文字譯註｜哪一本才是標準\n> 左邊：「這本是音樂大學出身的人寫的，當然是對的啊。」右邊：「這本也是音樂大學出身的人寫的，而且還是美國的。好，反駁成功。」\n> 圖中虛構書名：左為《標準音樂理論》，右為《大標準和弦理論》。",
+          "source_block": 11,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/intro/03/images/d1037eba5d-I-kenkai-soui.svg",
+          "asset_sha256": "5fa0b9a59f6bf8a99ec73710b5fee21c40514a3558ad35eece20b8383cfb0644",
+          "annotation": "> [!note] 圖內文字譯註｜不同理論對和弦進行的評價\n> 圖示和弦進行：A♭ → Cm → E♭ → B♭ → Fm → A♭。下表依每一步接續的位置，翻譯原圖的評價；這是原圖對兩個流派的呈現。\n> | 接續 | 爵士理論的看法 | 古典派理論的看法 |\n> | --- | --- | --- |\n> | A♭ → Cm | 弱 | 不可 |\n> | Cm → E♭ | 弱 | 不可 |\n> | E♭ → B♭ | 不算強，但可用 | 典範 |\n> | B♭ → Fm | 逆行 | 不可 |\n> | Fm → A♭ | 弱 | 不可 |",
+          "source_block": 18,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "bdf11d911af10a2b1df9ca3df72b27a8ebd965f3b7fff7aea65a7cfecafc31af",
+      "previous_published_sha256": "a846d12e3368303f01c9f54bebfd7a02f3dd9bf250b5f640c694685b084d78b6"
+    },
+    {
+      "unit": 4,
+      "published": "01-序論/zh-TW/04-學習音樂理論的意義.md",
+      "draft": "_sources/intro/04-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/intro/04/images/71c91ba6d4-nexus-3layer-rev2.svg",
+          "asset_sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+          "annotation": "> [!note] 圖內文字譯註｜音樂理論的三個層次\n> 由下往上：①名稱（名前）→②效果（効果）→③風格／樣式（様式）。",
+          "source_block": 2,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED004TOKEN",
+          "asset": "_assets/intro/04/images/7a74b7fce0-nexus-innocent-movie.svg",
+          "asset_sha256": "21e6a3ee325bb375e4c8ac87c09b800f1e4edca45b1f5f01b4ac1438fe8d3e4c",
+          "annotation": "> [!note] 圖內文字譯註｜第一次看見不了解的內容\n> 左邊：「雖然不太懂，但總覺得很厲害。」螢幕上的英文「Beef or chicken. That is the question.」意為：「牛肉還是雞肉？這就是問題。」",
+          "source_block": 24,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED007TOKEN",
+          "asset": "_assets/intro/04/images/2ff2afa20c-absint.svg",
+          "asset_sha256": "dc24b136a194557b96d644ea47524e7e175ebd4ebc705cf535ba1ae0d7a2884f",
+          "annotation": "> [!note] 圖內文字譯註｜三角形面積公式\n> 「三角形の面積公式」＝「三角形面積公式」：S = ½ab sinθ。a、b 是兩邊長，θ 為其夾角，S 為面積。",
+          "source_block": 35,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED008TOKEN",
+          "asset": "_assets/intro/04/images/e78ec881c9-nexus-kase.png",
+          "asset_sha256": "0cb0429c7e961cfe47c95a614f76a8efee721dc10ae27517ccbc8b42eee4e7b4",
+          "annotation": "> [!note] 圖內文字譯註｜被規則束縛的創作者\n> 上方：「我……不是天才？」\n> 環繞人物的詞語：「正確的音樂」「基本模式」「普遍法則」「偉人們的感性」。",
+          "source_block": 48,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "afbbd559513e98dffae0e741bfd6f594a429d162426fe74a69198fea3f3e3bb3",
+      "previous_published_sha256": "1fa1baa62c069a3e5dc529ab17fbb69f3ec731de6d77b5ce4cb6b719b104baf3"
+    },
+    {
+      "unit": 5,
+      "published": "01-序論/zh-TW/05-決定是否學習音樂理論.md",
+      "draft": "_sources/intro/05-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/intro/05/images/56f4d13aea-pixel-factory.svg",
+          "asset_sha256": "af19384ec744c79edcf368cf838b436919fcaa64132e85354326b29072559340",
+          "annotation": "> [!note] 圖內文字譯註｜把既有理論重新包裝\n> 左邊：「這樣應該就行了吧？」右邊：「嗯，行得通、行得通。」書堆上的 CLA 指古典理論，JAZZ 指爵士理論，重新貼上的 POPS 則指流行音樂。",
+          "source_block": 5,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/intro/05/images/156ae01f60-nexus-mikata.svg",
+          "asset_sha256": "44c18616ace31ad3210cdf4958942ea05e4242138c33545bf9085779a3398305",
+          "annotation": "> [!note] 圖內文字譯註｜理論成為創作者的夥伴\n> 右邊：「你們的音樂並不是『脫離模式的音樂』，反而是『最新型的音樂』。請讓我把它納入理論的一部分，還請多多指教。」\n> 左邊：「嗯，要是這麼說，感覺倒也不壞。」",
+          "source_block": 10,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/intro/05/images/6888817d4e-0-0-divercity.svg",
+          "asset_sha256": "e66bc1e38941c1f1e33874bfe79480ea3005bad759c4ad6febc66ab8f618ed05",
+          "annotation": "> [!note] 圖內文字譯註｜容納不同流派的觀點\n> 古典流派：「是 A。」爵士流派：「是 B。」自由派：「……存在這樣的差異，而這是來自接下來要說明的理念差異……」",
+          "source_block": 14,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/intro/05/images/63ce7cb72b-area_liberal.svg",
+          "asset_sha256": "98a4ef5a8c43c25e22a1bbf8ac86fc7e3743c720a8490f8a760ac109d6b29dd8",
+          "annotation": "> [!note] 圖內文字譯註｜自由派涵蓋的範圍\n> 圖中由近代往歷史回溯的學習路徑：\n> - 第 I～V 章「流行音樂理論」：「首先，當然要從容易親近的流行音樂理論開始。」\n> - 第 VI 章「爵士的世界」：「只學流行音樂理論還不滿足的人，就來學爵士吧。」\n> - 第 VII 章「古典的世界」：「了解正統古典音樂的理念，打造更進階的聲響。」\n> 時間標示為 2020、1950、1900、1800；領域標籤為「流行音樂」「現代爵士」「古典派」。",
+          "source_block": 18,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED004TOKEN",
+          "asset": "_assets/intro/05/images/4496abf184-intro-tekizai.svg",
+          "asset_sha256": "179ac0b3e3702a14f50152fe509be625da80f41d5d312efbe56b0280827fbf88",
+          "annotation": "> [!note] 圖內文字譯註｜適材適所\n> 「適材適所」：依用途選擇適合的工具，讓各種工具各得其所。",
+          "source_block": 20,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/intro/05/images/b8f3372133-41Z6RG5TD0L.jpg",
+          "asset_sha256": "2a3dc314fd4bcde8522bad3dfe0c60504522ff60dc65f3efdd8ab527ad3ab241",
+          "annotation": "> [!note] 圖內文字譯註｜和聲法書籍封面\n> 封面書名可譯為《明解和聲法〔上卷〕——為了音樂與音樂人》；「作曲講座系列 XI」。英文 HARMONY 意為「和聲」。書名翻譯供理解，查找書籍仍請用原名《明解 和声法［上巻］音楽を志す人々のために》。\n> 封面日本姓名保留原圖，出版社為音楽之友社。原圖中的部分人名及小字職銜不夠清晰，此處不猜補。",
+          "source_block": 34,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED007TOKEN",
+          "asset": "_assets/intro/05/images/9775e0f937-41DZ1SXJQQL._SX372_BO1_204_203_200_.jpg",
+          "asset_sha256": "89bfbdb8d9592d640644a1904a70a99b7d1ed55f0e05cce2a69e33b5c1886774",
+          "annotation": "> [!note] 圖內文字譯註｜爵士理論書籍封面\n> 「ザ・ジャズ・セオリー／THE JAZZ THEORY BOOK」：可譯為《爵士理論》。作者 Mark Levine；出版社 ATN。此為書名理解譯註，查找時可使用封面原名。",
+          "source_block": 36,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "3ac59577dff7149322f8ff4380f3e2a03b9fc3263bf4a9bb15baaa3683a9d258",
+      "previous_published_sha256": "9e7a849627c6529c3521259f3305278c075d053aa56efa7f2794049f3ff63b24"
+    },
+    {
+      "unit": 6,
+      "published": "01-序論/zh-TW/06-規劃學習目標與進度.md",
+      "draft": "_sources/intro/06-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/intro/06/images/afb442f5f4-planning_create.svg",
+          "asset_sha256": "8fcd71c552c6e95f428c09f7cab6a2437046e059f95cf64dccb75fc319295685",
+          "annotation": "> [!note] 圖內文字譯註｜創作\n> 「制作」＝「創作」：實際創作新的歌曲。",
+          "source_block": 4,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/intro/06/images/c1f2da35ea-planning_learn.svg",
+          "asset_sha256": "95ca2d1ed6a88ac2296a6036fd7d6d0f251aa9e3c042a2039dcd57bb9a68a10d",
+          "annotation": "> [!note] 圖內文字譯註｜學習\n> 「学習」＝「學習」：學習音樂理論。",
+          "source_block": 5,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/intro/06/images/885755bf68-planning_study.svg",
+          "asset_sha256": "774967ba7c544ea886431a8e803036cb61f92cc09c40b409248086dfcff54625",
+          "annotation": "> [!note] 圖內文字譯註｜研究\n> 「研究」＝「研究」：用理論分析喜歡的歌曲。",
+          "source_block": 6,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/intro/06/images/c1f551c444-i-planning-cycle.svg",
+          "asset_sha256": "64630f1252290490c997f8061fab367c2390b87c7d2e49706af0fef7fc5a6fe8",
+          "annotation": "> [!note] 圖內文字譯註｜掌握理論的循環\n> 中心：「掌握理論的循環」。三個環節相互連結：\n> - 學習：學習音樂理論；理論的輸入、音樂的輸入。\n> - 研究：用理論分析喜歡的歌曲；理論的輸出、音樂的輸入。\n> - 創作：實際創作新的歌曲；理論的輸出、音樂的輸出。",
+          "source_block": 13,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/intro/06/images/cbdc292872-avatar_order_restriction.svg",
+          "asset_sha256": "5ad213b66f55513a022b942ebc27db3b5d72fa8f96375bb7198c963b0e6ba2dc",
+          "annotation": "> [!note] 圖內文字譯註｜有先後依賴的學習順序\n> 「旋律篇第 I 章：旋律的基本結構」與「和弦篇第 I 章：和弦的基礎知識」的箭頭，都指向「旋律篇第 II 章：旋律與和弦的關聯性」。也就是先具備前兩項基礎，再進入後者。",
+          "source_block": 21,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/intro/06/images/38828e8dfe-guideline_goals.svg",
+          "asset_sha256": "9a3199cca6bfed9197cb3d89a3dfef32cf0626578524f8a3661e0577f8d618b5",
+          "annotation": "> [!note] 圖內文字譯註｜各種目標的學習範圍\n> 上方羅馬數字 I～VIII 為章別；以下依圖面由上到下翻譯。箭頭終點是圖示的學習範圍參考。\n> | 音樂類型／目標 | 圖示章別 |\n> | --- | --- |\n> | 電子音樂各類型、簡單的搖滾、西洋風格流行音樂、嘻哈 | I |\n> | 搖滾、簡單的流行音樂 | II |\n> | 風格較時髦的搖滾 | III |\n> | J-Pop、吉他自彈自唱、鋼琴自彈自唱 | IV |\n> | 遊戲音樂、電影配樂、各種技巧性較高的音樂 | V |\n> | 爵士 | VI |\n> | 古典時期古典音樂 | IV，另以點線延伸至 VII |\n> | 近代古典音樂、合唱曲 | V，另以點線延伸至 VII |\n> | 理解多個流派 | VII |\n> | 音樂理論愛好者 | VIII |",
+          "source_block": 24,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED007TOKEN",
+          "asset": "_assets/intro/06/images/56e9b3080b-ss-gateway.jpg",
+          "asset_sha256": "2cc07e773dfe78c68bc8f63c360bc8b4d207ff8b4a45a8d59997d0e6d5dc12a2",
+          "annotation": "> [!note] 圖內文字譯註｜章末關卡頁面\n> 標題：「關卡：和弦篇第 II 章」（Gateway）。\n> 「這裡可以測試自己是否掌握和弦篇第 II 章以前的內容。」\n> 「測驗內容：所有題目都出自和弦篇第 II 章以前的內容，共 15 題；各題分數依難度而異，較難的題目配分較高。」",
+          "source_block": 29,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "0bd8aaea20b9635bcdfeb884f5f66fd947f3b07496910f6d12500437f389490c",
+      "previous_published_sha256": "a9a4612c3573ae440f8891b26ce523abe2e13681c757ea960e8410437b58913a"
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/intro/00/images/57a096fd5a-M5-do-haromonize-T0123.svg",
+      "sha256": "aabc30f2c1cf7f881c63cfd9b61afe6684ffe828d81445aebf1c662e721b007b",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/00/images/79cb78c1a1-mobile-help.jpg",
+      "sha256": "b2051f5a392f4c2984719d5e695a74ae3980670baf8191a06a2a0c0438fa73b5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/05475242b0-nexus-cate_notation.svg",
+      "sha256": "9a5b74be6f101911a6dce5f0b179d4690427888c37be6b2ff06f955943ac2897",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/1d5e9bdb71-i-when-who-for-what.svg",
+      "sha256": "6e2c0060fd2154d11dcf0c08a9c2f26454b7e0167f0f03399ece37df86d1b77f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/372ba11284-nexus-timemachine.png",
+      "sha256": "a5fb5b4346df95d2c229e420152bff2610bc67716e809e1058c346ccad9701f1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/606e518481-math_evolve.svg",
+      "sha256": "efc3522d9f592912b1fc29ca46502d610d6fa07d949f816bf0941a5ab7acdc5f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+      "sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/8678666e26-nexus-cate_acoustics.svg",
+      "sha256": "68efda58e11d906bd47b56c02069e4e2f94de4c1628c3cfe406fae8cf4da1b3d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/8bad9fb23b-chord-cheatsheet-1.png",
+      "sha256": "4dff0b8e9975ea5bf053a154e4624ee30a821712b6df9c942080a729330e7656",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/978551e409-chord-cheatsheet-0.png",
+      "sha256": "d3232580653478e8482ba7cd3424d4a8b36fb74fd8be5392e91824a7eacaf760",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/01/images/a6326e29b9-i-canvas-colors.svg",
+      "sha256": "e8670d1bff399a6af11a4193d8578a4d50c93c47d26c92a9f9cf7d4339460090",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/004233eba7-flag-fr.png",
+      "sha256": "227f9f4106027b7f518c95cc3b9422cf8972fe8a3a086a0f31d85af744f0c207",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/08ef2762c8-riemann.jpg",
+      "sha256": "7a94adcdbe39a3adb095718d49a18609e3bf16922e67c687f14c55b6d6bde623",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/090ae13248-helmholz.png",
+      "sha256": "e3e2a39124a6779e530064815eb0a69e87321d07fd8325a38bcc7c76bd88764c",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/0d3a001c5f-rameau.jpg",
+      "sha256": "314e1538c5b98d709d3c30119e3e6d7439c328c0172c8ef8cfff0eceff71ef98",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/1b97dc0968-i-lute.svg",
+      "sha256": "72122544e910537a4c9f8dff1ffe47605675854861d07be48765a907f8a05f1c",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/1f7a994023-vogler.jpg",
+      "sha256": "41ea305498b07ce645d5e80baeb206f136d8688c757a2113869668ec37fce95e",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/20b1c4552f-flag-br.png",
+      "sha256": "db1962dcf396ec30e158ff52aa3452d3e333ad9f25ce3e09234429505932d8e6",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/2135fb831e-mozart.png",
+      "sha256": "60d0325a9c885b94c4602f567da036b1a6a36a5df3fb29acfbd21d045dc07539",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/21c9c50365-artusi.png",
+      "sha256": "89faa253e3722c06b8d6812beefc0f9fa20174b9bd12b82507751a3a5b78f728",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/27f48d5e69-i-theory-branch-philo.png",
+      "sha256": "56e20b38921e6dfcbc4398aca1967dfd49854c97d95696e42a8f2ad35bccd7fb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/2eec1cb60d-claman.png",
+      "sha256": "bfbcd8459a23386678eedb1f1145af9048308f5f96509ff6562dd468866ac073",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/303690f57c-flag-at.png",
+      "sha256": "1543b270e84f8e98d6325560abc42e74bbf646198d2b2c07acd8a0fc23056964",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/391543f72d-harris.jpg",
+      "sha256": "0683523d1481cf2ffd9abc02254512995f092ebcb69c866ee1c105959059118e",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/3d493da712-i-change-of-styles.svg",
+      "sha256": "bb5d4eb188019f698fdd7a3b5a1d6bceb4fe914ddb1b1ea63f4e11ac32cf44ab",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/3e7c206357-flag-it.png",
+      "sha256": "1643d4f56dcf408c80368f7d019db585d1d039903e03cc7a101bc12a4cfd8f1f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/426501753a-flag-de.png",
+      "sha256": "0f1062984f30a85061413271c03496396a79077174865ed3ee0822120febda76",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/4496abf184-intro-tekizai.svg",
+      "sha256": "179ac0b3e3702a14f50152fe509be625da80f41d5d312efbe56b0280827fbf88",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/480ad0df92-pytha.jpg",
+      "sha256": "d67aa3eebfd55ef4a4bb4648f28e4fcb62b82e7ff0e487433affb0f085915fb8",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/4cb562a5d1-flag-ru.png",
+      "sha256": "ba14678375ece288be4adaca218344be540519dadbdcf0c5c81240d9a57c55a5",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/4f62277c1c-flag-be.png",
+      "sha256": "7ac21aa265e1de566c8f4133ffb7b9aadda21e9ccfc8088faba674cf918cf28b",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/5147af6072-zarlino.jpg",
+      "sha256": "4076a076f522a8b386e02020c953c742a28169ee0580b71fa99144e3038e3428",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/52a0d96849-rousseau.jpg",
+      "sha256": "9f5ad27fbe43052cdcc2386e11005c4ac201befeb67046d6990caec863f13336",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/53aac0c2c2-i-history-highlight-2025.webp",
+      "sha256": "0a3e0f2019f289bcdfa6a6340a8752f3f349d654bca4a62a88bc6bfb21ab0d03",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/5486fe3996-flag-de.png",
+      "sha256": "0f1062984f30a85061413271c03496396a79077174865ed3ee0822120febda76",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/554831b6d9-1625-alfabetto.png",
+      "sha256": "68d7ef8c6e970e03879f66ded31a1e82bee06a74c026a9c79d03550a1fd9d186",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/58e473e793-cpebach.jpg",
+      "sha256": "3c67e757453581d52e21a9b739e1c0e351b941a21ca5b772f04ad7fdc4156471",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/5ba1004f82-flag-gr.png",
+      "sha256": "b318ee64a4fb526b000c70e7252adca6d5b9c8ffbaeafa7a5092a59f9757de08",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/72f1bd6444-debussy.jpg",
+      "sha256": "56c6649755fb46f6398b6ac325552d234fe2838361de410c9affee5b4b7b49d2",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/7493f7a600-vincenzo.jpg",
+      "sha256": "b889470c1c97f55619dd99a1de9fdd8126357b898679ff377d5f0dee7a4da8ef",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/790e8764cb-monteverdi.jpg",
+      "sha256": "421fe9a2efb9862496a4ac48051f12097db12f47cf90910916fb68117d32abbf",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/7cba4f0f8a-russell.jpg",
+      "sha256": "5cf4f1f2011d059aa0a721f65e7198293576ae1c133b2f09dc2d109c6a82938a",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/7d5f97e80f-mehegan.jpg",
+      "sha256": "4ecceb9344bdca61b2630a871a01d4a4e6ec986d878b6a282a529dd44d517054",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/7f0c525ecc-dalembert.jpg",
+      "sha256": "b99d691b860b92674e7974d612b02257eccf6652184cbefb7a3f358e5a9040e8",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/87129a00ec-flag-it.png",
+      "sha256": "1643d4f56dcf408c80368f7d019db585d1d039903e03cc7a101bc12a4cfd8f1f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/8b5f94ab61-flag-en.png",
+      "sha256": "fc77328efe38010c18b2bce544af0977f759fa1f54d6b0b11c67fffd113e60df",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/8d9daca25e-vitry.jpg",
+      "sha256": "069c69e63a1d484ceabc70d405445066a7c17c6acafe591c98774210f86c2d8f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/94216bd2ee-mozart.jpg",
+      "sha256": "68b56db25ba2afcaca0ddd4dbfa412db0a8c63c87f398e125e290fd03f9075bb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/a6a4c2e18d-flag-us.png",
+      "sha256": "c56a9b0d1cca4ea5f4a8e120b427c8eb2bf97b11db678471174e06ee47d82047",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/a969bc5594-1722-rameau.png",
+      "sha256": "4e352df9714c0855724ff78e34c09c2d3bd0c66457f87a06590eee7646b6cf4f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/ae069434ed-christianL.jpg",
+      "sha256": "bac8e7ecc1c11635f5f6ea50749cc1819c48fb1beaddf8f00430b83eb3ff44d0",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/b456e872e6-flag-cu.png",
+      "sha256": "aaf88a46793944b5ffdf3ef5a77f251b2773f5e9f321cb0e02218a68fc50578b",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/b6a379d169-boethius.jpg",
+      "sha256": "8be0a7269f5e269cd8f6a8e9716819712851248fb9c48c4537765ca05c3b094b",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/bf7763ac8c-aebersold-young.jpg",
+      "sha256": "fb1a7ecf27657e8748294d3e8bb68315d1bde60792a6d957f5245684c1276db6",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/c11992234e-kingsley.jpg",
+      "sha256": "31f5a024fbf3b0ee198c6e5371cdb7a23c30235263179765c34e20363288bf3d",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/c4a902e397-2019-toussaint-geometry.jpg",
+      "sha256": "06f546bb4666e6e4b4830adaec15d87c73a4113a171b24ac0e93c3f0d77139e0",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/dbc4c78ec3-stumpf.jpg",
+      "sha256": "7cc81276321683fedba349a3d9e048f46ca2747e1f09ecc48d428238884debf2",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/dd0c1f64fc-intro-theory-worldmap.svg",
+      "sha256": "c36bd7db4194e6d8ce201d3e26973a20aac5774cf554d06879d90905390f3374",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/e1b48c6185-intro-jazz-impro-clash.svg",
+      "sha256": "90d7e77980107b32647aa19dfaa45c3e1f242cdee9930b837989632294db855f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/e41ea57b60-schoenberg.jpg",
+      "sha256": "d74fbe259638be04fc3130fda95882e1f1272e5a25203af7304f4cba187f5c53",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/e63ee9fcd0-ehrenfels.jpg",
+      "sha256": "b3491dd77b57eb3b7bf84da3055e0057dffe552a21089236dca1eae4c184cacb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/e9238c0aad-UNT-floyd-graham.jpg",
+      "sha256": "3f01c5b3da9abf74a871aafaa3421d2f15c3699cf56508b6319e0d879fb333f9",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/ec03a6b6ac-i-theory-as-pressure.svg",
+      "sha256": "2819bc903c86bf6f17732f035fe6f0830cc61aa2bddee513dc85a0ed5ab0ee01",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/02/images/f915def418-flag-us.png",
+      "sha256": "c56a9b0d1cca4ea5f4a8e120b427c8eb2bf97b11db678471174e06ee47d82047",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/580df5c5e9-intro-simplest-history.svg",
+      "sha256": "cfc97a6e607d4f90c8c4422dfba5997c1f7abc45c64fd32f1f592a9ea04c2bde",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/6d4f75319c-intro-which-is-standard.svg",
+      "sha256": "ca676ecef4307d6ae0cc7263e7568038c3f98f9cb943587b82fdbf4b598f3b41",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/a6bf1932a6-nexus-pillars.svg",
+      "sha256": "97676f5cce678b6ca0e6f7b9a97d23bf818be07dec1e12f7829ff289f8b333e6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/d1037eba5d-I-kenkai-soui.svg",
+      "sha256": "5fa0b9a59f6bf8a99ec73710b5fee21c40514a3558ad35eece20b8383cfb0644",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/03/images/ffeb5812d2-classic_and_jazz_kasanari.svg",
+      "sha256": "001be4c8924369ef557beabc0e7469a02c9053eee0db639b2aeeaef099387763",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/2ff2afa20c-absint.svg",
+      "sha256": "dc24b136a194557b96d644ea47524e7e175ebd4ebc705cf535ba1ae0d7a2884f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/57dca5acad-0-0_color-pattern.svg",
+      "sha256": "3d35fdfd4023e700216dae80b8484fb324d13421367319ba1380d787f6c9b9f3",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/6701e130d3-nexus-break.svg",
+      "sha256": "5dbcaa18f28d237415e0a5b2342aca277d6af234c62a37112d079ce753023fdd",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/6d72e16e0d-1-1_niteru.jpg",
+      "sha256": "bbd2eb3dae1b50ae31192cf87322965abd5d9d5dd3f2cbc81c8c3dcc51b694e2",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/71c91ba6d4-nexus-3layer-rev2.svg",
+      "sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/7a74b7fce0-nexus-innocent-movie.svg",
+      "sha256": "21e6a3ee325bb375e4c8ac87c09b800f1e4edca45b1f5f01b4ac1438fe8d3e4c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/e78ec881c9-nexus-kase.png",
+      "sha256": "0cb0429c7e961cfe47c95a614f76a8efee721dc10ae27517ccbc8b42eee4e7b4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/04/images/edf3fa562f-_nexus-access-info.svg",
+      "sha256": "2969e5e5d813e1ec29f7367145376cd5b9d62e9a7c8e32054fbfb3150b12fca3",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/156ae01f60-nexus-mikata.svg",
+      "sha256": "44c18616ace31ad3210cdf4958942ea05e4242138c33545bf9085779a3398305",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/16cf86da71-sonny.png",
+      "sha256": "30a9f5c6a98265a14c8115ab7919683cb85042b0c49ea7a73596151bdc324e57",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/4496abf184-intro-tekizai.svg",
+      "sha256": "179ac0b3e3702a14f50152fe509be625da80f41d5d312efbe56b0280827fbf88",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/56f4d13aea-pixel-factory.svg",
+      "sha256": "af19384ec744c79edcf368cf838b436919fcaa64132e85354326b29072559340",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/63ce7cb72b-area_liberal.svg",
+      "sha256": "98a4ef5a8c43c25e22a1bbf8ac86fc7e3743c720a8490f8a760ac109d6b29dd8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/6888817d4e-0-0-divercity.svg",
+      "sha256": "e66bc1e38941c1f1e33874bfe79480ea3005bad759c4ad6febc66ab8f618ed05",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/9775e0f937-41DZ1SXJQQL._SX372_BO1_204_203_200_.jpg",
+      "sha256": "89bfbdb8d9592d640644a1904a70a99b7d1ed55f0e05cce2a69e33b5c1886774",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/05/images/b8f3372133-41Z6RG5TD0L.jpg",
+      "sha256": "2a3dc314fd4bcde8522bad3dfe0c60504522ff60dc65f3efdd8ab527ad3ab241",
+      "status": "annotated_with_legibility_limit",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/38828e8dfe-guideline_goals.svg",
+      "sha256": "9a3199cca6bfed9197cb3d89a3dfef32cf0626578524f8a3661e0577f8d618b5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/56e9b3080b-ss-gateway.jpg",
+      "sha256": "2cc07e773dfe78c68bc8f63c360bc8b4d207ff8b4a45a8d59997d0e6d5dc12a2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/7fb7a04856-avatar_routing_free.svg",
+      "sha256": "5e3bfaec394bf95c786c5b7fd62f56057e250b924edded63d4842444592b1647",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/885755bf68-planning_study.svg",
+      "sha256": "774967ba7c544ea886431a8e803036cb61f92cc09c40b409248086dfcff54625",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/afb442f5f4-planning_create.svg",
+      "sha256": "8fcd71c552c6e95f428c09f7cab6a2437046e059f95cf64dccb75fc319295685",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/c1f2da35ea-planning_learn.svg",
+      "sha256": "95ca2d1ed6a88ac2296a6036fd7d6d0f251aa9e3c042a2039dcd57bb9a68a10d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/c1f551c444-i-planning-cycle.svg",
+      "sha256": "64630f1252290490c997f8061fab367c2390b87c7d2e49706af0fef7fc5a6fe8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/intro/06/images/cbdc292872-avatar_order_restriction.svg",
+      "sha256": "5ad213b66f55513a022b942ebc27db3b5d72fa8f96375bb7198c963b0e6ba2dc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "original_assets_unchanged": true,
+    "prior_prose_recovered_after_removing_annotations": true,
+    "annotations_once_in_draft_and_published": true
+  }
+}

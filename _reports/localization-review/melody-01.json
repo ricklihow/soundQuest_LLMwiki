@@ -1,0 +1,885 @@
+{
+  "section": "melody",
+  "unit": 1,
+  "review_notes": [
+    "逐段確認旋律認知、頂音、分組、低音線、對旋律、五章概要與兩則註腳。",
+    "補回 JASRAC 名稱及作者玩笑語境，完整重譯菅止戈男引文，明確保留大六度、長音與慣性；展開投籃比喻及內化論述。",
+    "恢復大／小音階無法創造其他音階世界觀的原主張，未將其弱化成不容易。",
+    "2026-11-29：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/01-body.md": "04e640f35a17fc5c50d563e4d1126b05568f97faa0a738a2c8b0215dc9b11155",
+    "_sources/melody/01-translation-template.md": "faaa826fce459b5723297a637547becc4a3aad7a50d4b1ab80d810298a68b8a5",
+    "_sources/melody/01-zh-draft.md": "2c9f9a76e44cbf1e8ee03d50cec785593d779ab023ade51f8b0525b0fd295775",
+    "03-旋律篇/01-結構拆解/zh-TW/01-開始學旋律理論.md": "e7861128fba569cbe2aef4674cb108e952167deb6ba37fb074d67e78009d4816"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.464268+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/01-body.md",
+      "sha256": "04e640f35a17fc5c50d563e4d1126b05568f97faa0a738a2c8b0215dc9b11155"
+    },
+    "template": {
+      "path": "_sources/melody/01-translation-template.md",
+      "sha256": "faaa826fce459b5723297a637547becc4a3aad7a50d4b1ab80d810298a68b8a5"
+    },
+    "draft": {
+      "path": "_sources/melody/01-zh-draft.md",
+      "sha256": "2c9f9a76e44cbf1e8ee03d50cec785593d779ab023ade51f8b0525b0fd295775"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/01-開始學旋律理論.md",
+      "sha256": "e7861128fba569cbe2aef4674cb108e952167deb6ba37fb074d67e78009d4816"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. メロディとは",
+      "translation": "## 1. 什麼是旋律？",
+      "source_sha256": "148b960257d49ddd7b8967626bcf26533a8f9e774e06ca41cb8d32663c74e856",
+      "translation_sha256": "b0e3a6e87d06a82eb16fa205a1596f2f062807514291e237d25424d6009a8dd3"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さて、メロディ理論を進めていくにあたって、今一度メロディとは何かというところから軽く見直していきたいと思います。**旋律<sub class=\"eng\">Melody/メロディ</sub>**とは、簡単に言うと私たちが*音の横の連なりを一本の線のように捉えたもの*です。",
+      "translation": "開始旋律理論前，先重新看看什麼是旋律。簡單說，**旋律（Melody）**就是我們把*依時間接續的音，理解成一條線*。",
+      "source_sha256": "7551fe897733a9559cb31b3180738d34c4aa50c6e5904774a664d54ffdc48d25",
+      "translation_sha256": "77a3247c493f290dedfa4366c5997b3a60fce4c00a7373e31c95af8dc35df2af"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2,
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN  ",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜〈青蛙之歌〉的歌詞（第 1 處）\n> 音符下的「かえるのうたが」意為「青蛙的歌聲……」。原圖假名依歌唱音節配置，位置保留。\n> <!-- sq-image-note: melody-01-000 -->",
+      "source_sha256": "e3e0b90e8621a2bf82882153033170a74999b09d940b041a06f73e6706547861",
+      "translation_sha256": "59bacb7ba869dc43a5ec606d17f25f1ab6db5a57b37133c0e5c2f0e1a1be0c33"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "こちらはおなじみ「かえるのうた」の冒頭を、ピアノだけで簡素に演奏したものです。このような場合に理論として、上段の「ドレミファミレド」という横のラインを「メロディ」、下段の「ドミソ」の連打をいわゆる「伴奏」として、切り分けて扱います。",
+      "translation": "這是用鋼琴簡單演奏日本童謠〈青蛙之歌〉開頭。理論上，我們把上方 Do、Re、Mi、Fa、Mi、Re、Do 的線稱為旋律，下方反覆的 Do–Mi–Sol 和弦稱為伴奏，分開討論。",
+      "source_sha256": "6dcc45d6b4d56a33bad6c18cea0f7fc3702dac8acb13285225a937932db93613",
+      "translation_sha256": "8d57e6f769f384f1abfd6da695167c43d7b61dc51a860ea5e3f472b503ca2b3f"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜旋律與伴奏\n> 橘色標籤「メロディ」＝旋律，指上方連成線的聲部；綠色標籤「伴奏」＝伴奏，指下方方框中的和弦。\n> <!-- sq-image-note: melody-01-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "9968ca2109fa2cd1841a179e95ecac96b57ddc3f9d8ef12991e53cc39630130f"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        8
+      ],
+      "source": "和音がどう繋がっていくかを論じるのは「コード理論」の領域であり、メロディはあくまでも単音の繋がりを論じます。",
+      "translation": "和弦如何連接，是和弦理論的領域；旋律則先聚焦於單音的接續。",
+      "source_sha256": "6d7cc4d759a25e412845c345de4c9aabe7ac12eb1fc5cc4f522ccbca50a219de",
+      "translation_sha256": "935508062d036cc86300f0d4cd1d0d0e10c1116db536a20d6ac2caab88e2441a"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        9
+      ],
+      "source": "### メロディの認知",
+      "translation": "### 如何感知旋律",
+      "source_sha256": "81b911f7baf13d4adb5932f2f3fd08bc48e188ae21f047f8d2df48cde49d5a0c",
+      "translation_sha256": "12f2cbeb25dd7332d94670e8160d0a33c1c7ec4bb22eacddce1d72935df30bcb"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10
+      ],
+      "source": "では伴奏のようにジャーンと和音のカタマリを弾いていくだけではメロディが発生しないのかというとそうとも言えず、演奏のうち**目立つ音たちが自然と繋がってメロディとして認知される**ことが多々あります。",
+      "translation": "那麼，只彈一組組和弦，就沒有旋律嗎？也不盡然，因為**比較突出的音，常會自然連起來，被聽成旋律**。",
+      "source_sha256": "bb1fe3b5f98975f4d0656e753376b2e775096856d402f39131d81ae13a38158d",
+      "translation_sha256": "45ac8afa4a36745e581c8ea6a02340abfb52daf58e49b328c6d051d09369274b"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "#### トップノートから生じるメロディ",
+      "translation": "#### 從最高聲部形成旋律",
+      "source_sha256": "3b5bf6e01a7c77c830d4c41e92ced32a4b01e715a66c24e945dda61c1245667b",
+      "translation_sha256": "fb3523a392003cc27680e28d844eb846f949d620917248afc7c5ae6c63faae83"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "こちらは先ほどの「かえるのうた」のようなメロディ/伴奏の区別がなく、ただコードがつらつらと流れていくだけですが、各所の一番高い音を繋ぐと「ドレミファミレド」となっていて、気づくとそれがメロディのように聴こえてくるはずです。",
+      "translation": "這裡沒有明確分開旋律、伴奏，只是連續彈和弦；但把每個和弦最高的音連起來，就是剛才那條旋律，不知不覺就聽出來了。",
+      "source_sha256": "11a00ffbbf9a9d865ef63d9491c0e0b0ea2024d44b34aca5ef4bacbcac458564",
+      "translation_sha256": "c2c7e8b838e0a44f0e02ea197ac3644bd37d33cd5510af599f8cef7c5a0acdc6"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "コードの中で一番高い音のことを**トップノート<sub class=\"eng\">Top Note</sub>**といいます。トップノートの繋がりは十分メロディとして認識されうるものです。",
+      "translation": "和弦中最高的音，叫作**頂音（Top note）**。頂音的連接，完全可能被認知為旋律。",
+      "source_sha256": "c643acd7869d133ccd10dde06188d2acb6b1ea1800e4983c0397ebfbd622daec",
+      "translation_sha256": "066910795067e35cea103c91d885bf9817cd166315df5afc0f2f3d5c057bbf88"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "#### グルーピングから生じるメロディ",
+      "translation": "#### 從分組形成旋律",
+      "source_sha256": "9b8d6105e4141a193274b6bc89d0abc480a78e94efd91054f0aa680e8ac3cabb",
+      "translation_sha256": "bf3d198bcb89992b34b7c68aabfd17af327fa3c5cdb3f406026c273f620571a5"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "逆に単一の楽器が単音をつらつらと奏でていても、一部が勝手に「伴奏」側に回ってしまうこともあります。",
+      "translation": "反過來，單一樂器連續演奏單音，也可能有部分音自動被聽成伴奏。",
+      "source_sha256": "5984f75e722bd0f2349d1cc9b55ba1ce819704ff4899fcf53db64a007af13867",
+      "translation_sha256": "f9f1ad2759b91706a6f164a4b819318c387c222c85423d88af199e790ba9872e"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "こちらは「ドソ レソ ミソ ファソ…」と単音を演奏しているのですが、どうも合間の「ソ」がオマケに思えて、自ずと耳が「ドレミファミレド…」という「かえるのうた」のフレーズを追ってしまうと思います。",
+      "translation": "這裡彈 Do–Sol、Re–Sol、Mi–Sol、Fa–Sol……但夾在中間的 Sol 聽起來像附帶的，耳朵自然追著其他音，聽出原來的童謠。",
+      "source_sha256": "54a0965be8808e10b757ecceaecd7785ffebfbbb022a415661c207d84015d0ec",
+      "translation_sha256": "6de8943b560037a91ea6d8c39cf9daa49dd9eb3da3eadd9010840bdfefb84cc4"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED005TOKEN一部の目立つ音だけを無意識にグルーピングしてしまう",
+      "translation": "SQPROTECTED005TOKEN\n\n我們會無意識地把部分突出的音分成一組",
+      "source_sha256": "ee3b1b623054be0bac01c1d1ae06a345483b2a6df9e222c5733e790885d8d7b8",
+      "translation_sha256": "ec0a37a8ef44a90322bfdbf201e765258737425ea3998d05fc9fc58a5491b235"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "誰がどう見ても、これはかえるのうたを演奏しています。そういう風にしか聴こえません。もし「ドソレソミソファソ」と弾いているからこれは別の曲だ!と主張して新作としてリリースしても、JASRAC怒られ案件になってしまうのがオチでしょう。",
+      "translation": "不論誰來聽，這都是在演奏〈青蛙之歌〉，幾乎不可能聽成別的。如果硬說「我彈的是 Do、Sol、Re、Sol、Mi、Sol、Fa、Sol，所以這是另一首曲子！」，還當成新作發表，恐怕最後只會惹來日本音樂著作權協會 JASRAC 的責難。〔這裡保留作者用來說明旋律辨識的玩笑，並非法律判斷。〕",
+      "source_sha256": "87ec1421ced0f3e16347152ca68f1ed001ae32725d292fa751146c8cb24f13b7",
+      "translation_sha256": "92694813bb107b669c363089d7679ea87f518aab99cf7e53b6681468917e4ef3"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "つまりメロディとは、音楽の中に私たちが見出す線なのです。音楽の中に線が見えたら、それはメロディであると言えます[^sq-1]。",
+      "translation": "換句話說，旋律是我們從音樂中辨認出的線。只要聽見這樣的一條線，就可以稱為旋律[^sq-1]。",
+      "source_sha256": "ca1093a0881e715402fbcc1b06675bb433407e8d196e7e73a4677f7b142d628a",
+      "translation_sha256": "22c462fcb5f47f030acef86adde51764f0d5b13d3396e47c73365dd833463a93"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "メロディ <sub>(Melody)</sub>",
+      "translation": "旋律（Melody）",
+      "source_sha256": "c37201d5c63b90ddfc865ad4e18a017c01c0ab66cb7f08c4b87c8cf91c96567a",
+      "translation_sha256": "63e7f169793c600183fb15c0c1aaeceb5b6f7e9d161445e0b5889268f8726bd3"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "ひとつながりの線のようなまとまりとして認知される、ピッチを伴う単音の時間的な連なり [^sq-2] 。",
+      "translation": "帶有音高的單音，沿時間接續，並被認知為一條連貫線條的整體[^sq-2]。",
+      "source_sha256": "96e6d63c301a7e8252ff2ddb4ae29dfb486d92a2e4c68d95e2b2aed670a15ed8",
+      "translation_sha256": "b70bffad0b8e06847b90169e8b2f12544c021be51fb4aa6cc6f2f9f0a55d3e9b"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "…なんかちょっぴり哲学的な話になってしまいましたが、まあ実践上はとにかく、伴奏隊の演奏もメロディラインを描くし、だからここで学ぶメロディ理論は主旋律だけでなく伴奏のフレージングを考えるうえでも役立ちます！ということです。",
+      "translation": "……有點哲學了。不過，實際要說的是：伴奏也能畫出旋律線，所以這裡的理論，不只幫助寫主旋律，也能幫助安排伴奏樂句。",
+      "source_sha256": "4a63f217d90ce0ae24a6695a0460d1a4bb3e24366ba736cf426d47ef8a78d3ce",
+      "translation_sha256": "04989387430abc4cd3061ce230158e8d33df98c9bde8e6abff4ffe5249b14c87"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "### ベースライン",
+      "translation": "### 低音線",
+      "source_sha256": "15e92c03287311bac4ffa0abdadacc3f2b7d972ef5a6ec714bbfb60576ba3809",
+      "translation_sha256": "aa689d656400fb9ebb4121fc7deba447284e0043ea86626a8dd43048d02db15d"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "上では「メロディ or 伴奏」というザックリな二分をしましたが、準備編では曲の構造をドラム・低音部(ベース)・ウワモノ・メロディという四層の区分で紹介しましたね。",
+      "translation": "剛才只粗分旋律、伴奏，但準備篇曾把歌曲分成鼓、低音、上層伴奏、主旋律四層。",
+      "source_sha256": "4e2f955fefd6a96140d28ad5d7a318906cf4a6c6de33a98a27034ef3e0e2608d",
+      "translation_sha256": "4684323dee55dc6c82bf6f91629f39b3815a31166aa2d3e09f7dc68830283a80"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28,
+        29
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜編曲的四個層次\n> 由下往上：「ドラム」＝鼓組；「低音部」＝低音聲部；「ウワモノ」＝低音與鼓組以外的伴奏聲部；「メロディ」＝主旋律。\n> <!-- sq-image-note: melody-01-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "4f4f5ccdfbc4027dbd810d92ecf6dbad2f01804e5271b39d9a897c6e3d361146"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "「伴奏」というのをより細かく分ければ、ドラム・ベース・ウワモノとなる。",
+      "translation": "把伴奏細分，就是鼓、低音與上層聲部。",
+      "source_sha256": "3e759a43d1a8ba4d5f5177ac4c3cb0a4c9f9b17fc652c4bb7d1221b2199d8399",
+      "translation_sha256": "60db3ea3fa620c964fd4988a82bf8711f3de654fbac665670525b868d3dd152e"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "このうち「ベース」も単音の横の連なりを作りますけども、これはもっぱら**ベースライン<sub class=\"eng\">Bass Line</sub>**と呼ばれます。先ほどの定義から考えればベースラインもメロディの一種と言えそうですが、音楽における役割やフレージングなどが全く異なるため、実践上ベースラインをメロディと呼ぶことは基本的にありません。理論のうえでもハーモニーの底を支える存在としての位置付けが強く、やっぱり別モノ扱いです。このメロディ編でも、ベースラインの動きについてはほとんど扱いません。",
+      "translation": "低音也形成單音接續的線，通常稱為**低音線（Bass line）**。依剛才的定義，它似乎也算旋律，但角色、句法與主旋律差很多，實務上通常不這樣稱呼。理論也比較把它視為支撐和聲底部的獨立角色，因此本篇幾乎不討論低音線的移動。",
+      "source_sha256": "3f61615da4d3338d32da3d06a658549406ecc63e5141debad83ef10becd4f087",
+      "translation_sha256": "b469dc0032d6014eceb0971541c9c2035ce900ac0fa8c9c9df53178171948110"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "### カウンターメロディ",
+      "translation": "### 對旋律",
+      "source_sha256": "ce3bc637ce310fd5cc03bb5cf2134bdd77ddb5e3b8a6f3a6f23cb148ea4aa220",
+      "translation_sha256": "d26dcb10f2a078c74a4b0bec6176488f4c1c8f52d7d81b0bca59b605bf855968"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "「ベース」が特別扱いである一方で、「ウワモノ」のパートが、伴奏でありながらもメロディを奏でるということは当然ありえます。",
+      "translation": "低音比較特別，但上層伴奏當然也能演奏旋律。",
+      "source_sha256": "17bc4352f64f6da80098fa92ca0ba31be3b8ae4f7ea681095b9d1ad8340116c0",
+      "translation_sha256": "d9757a02a0ab98ad660ad4b1e634ba8d0ba54a3a5f1528c21a4338e6edbc2f62"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "こちらは冒頭のサビで、中央から聴こえてくるボーカルのメロディとは別に、左右ではストリングスのフレーズが演奏されています。何ならメインメロディよりも激しく動いていますよね。",
+      "translation": "這首歌開頭的副歌，中央是人聲，左右則有弦樂樂句，甚至比主旋律動得更激烈。",
+      "source_sha256": "a3a6fd5d8381b0b5d08b51d9c3f8dbf35a3932619cd3a2708f443f3ed768d4cd",
+      "translation_sha256": "95ad37b842f3e6e817e9607c668672e838a382db37ea9c99bb599a988987b906"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36
+      ],
+      "source": "このストリングスは「伴奏」であり、さっきの四層でいうと「ウワモノ」に入りますが、しかし同時に一つのメロディでもあります。このような補助的なメロディは**カウンターメロディ<sub class=\"eng\">Counter-melody</sub>**などと呼ばれます。",
+      "translation": "弦樂在四層架構裡屬於上層伴奏，但同時也是旋律。這種輔助性旋律，稱為**對旋律（Counter-melody）**，也常被稱作副旋律。",
+      "source_sha256": "534e75c116e86b40329e84f38743518885a44b1a6b3839e1b765b2e9bf1775d8",
+      "translation_sha256": "dcd2c3773de4f3486f9e48346cc4056dc9c8b68e8f7ff2c38b04a8fcd1d8b69d"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        37
+      ],
+      "source": "カウンターメロディは音楽を豪華にしてくれますが、主旋律を邪魔するくらい目立ってしまうと逆効果なので、音色・ボリューム・空間配置などにはバランス感覚が必要です。",
+      "translation": "它能讓音樂華麗，但太突出、蓋過主旋律就適得其反，因此音色、音量、空間配置都要兼顧平衡。",
+      "source_sha256": "175febbd087000ff11a4e3235b8fedaebe4bd98327f17aa3705d15446a76fe48",
+      "translation_sha256": "e4f8fbc43e9635332e05db7a925f4243e944c372832d1c1779df6e29bd585464"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        38
+      ],
+      "source": "## 2. メロディ編の概要",
+      "translation": "## 2. 旋律篇的概要",
+      "source_sha256": "43a09e0244f146b437e4d024686d999dc511d4ec5c8ae81f701fc5b602757097",
+      "translation_sha256": "06fc914af4a469a617411e2ae30eedd9ae18402e5695d2652cf72dae67a28bf1"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "そもそも世間一般の音楽理論コンテンツにはメロディに関する理論内容が少なかったり、初めから「コード理論」とだけ銘打っているものも多いですから、「メロディ理論」といってもその中身の想像がつきにくいかもしれません。そこで、V章というボリュームのある本編がどう進んでいくのかの概要を先に説明しておきたいと思います。",
+      "translation": "一般樂理教材談旋律的內容常不多，有些甚至只以和弦理論為主，因此大家可能不容易想像旋律理論在學什麼。先介紹這五章會怎麼展開。",
+      "source_sha256": "1b501b0e1b3c100c066fb554b625eef6719d168e19d8e0baf9fe8eae5b044a80",
+      "translation_sha256": "e740377de424fc4905104ad8f4463acd252aee6ff613a71f39fe61b38c07ec5f"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "### I章 : 語彙と概念の修得",
+      "translation": "### 第一章：掌握詞彙與概念",
+      "source_sha256": "10d4c1cae225bc859fdd1034564d96ab67e43a68710e78e207fbcf7a0183cb8c",
+      "translation_sha256": "e0eadd9f6cfc31e1f6afad2c5e696746fd2a75886c5404a758b29ca31de78a76"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "序論でも述べたとおり、音楽理論とは音のデータ化(言語化)であり、目に見えない音楽を情報として扱いやすくする手段です。I章ではまず、**メロディの動きを言語化**していきます。",
+      "translation": "序論說過，樂理是把聲音轉成資料、用語言描述，讓看不見的音樂更容易處理。第一章先把**旋律的動作化為語言**。",
+      "source_sha256": "f9f9c2d078c730fe98f8a8d2865fd5ab23053603e7eb4cdb750dddde039bb99a",
+      "translation_sha256": "2ff9f0981bc0a8a2eae27318c3b178633df57533927e31f0b87f8062e82dbabf"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜〈青蛙之歌〉的歌詞（第 2 處）\n> 音符下的「かえるのうたが」意為「青蛙的歌聲……」。原圖假名依歌唱音節配置，位置保留。\n> <!-- sq-image-note: melody-01-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "4c2fa44d69a59fc9823df3514c3cdac5d868763076b1dc20e3ef8fd118c57cfd"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "例えばこの「かえるのうた」のメロディは「ゆったりと上がって下がる」ラインですが、*この動きひとつひとつにも名前をつけていきます*。そうすることで、名曲と呼ばれる楽曲やあなたの好きな曲のメロディが持っている特徴を、きちんと言葉にできるようにします。",
+      "translation": "例如童謠旋律是緩緩上行再下行，*這些動作也會各有名稱*。有了它們，就能清楚說出名曲、喜愛歌曲的旋律特徵。",
+      "source_sha256": "6e3fd6477a8f3d6d3beec12914cd5d709aa76a8c9de22a781fff7efb539192a1",
+      "translation_sha256": "c489e98c74caff5a7a995409a8073bc7e4167b31fa9e016ebcccd29a3f7f7537"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "それから、普段さほど意識しないような**メロディ一音一音が持つ音響的効果**というものに詳しく触れます。上のメロディがドから始まりドで終わることの意味、中盤にてファで折り返してミへと進む意味。それがより言語的に理解できるようになります。",
+      "translation": "此外，也會仔細介紹**各個音的聲音效果**：從 Do 開始、在 Do 結束有什麼意義？中間在 Fa 折返、走向 Mi 又帶來什麼感受？這些都能用語言理解。",
+      "source_sha256": "96909c6cdd541d11453f440cc8a8610c1ba9912e63e50ea065da08b33cb6b2c4",
+      "translation_sha256": "f56dcb8b43a6e2695c17f01adedab585f0406addcfda71b28b542db5261d6f99"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "### II章/IV章 : コードとメロディの関係性",
+      "translation": "### 第二、四章：和弦與旋律的關係",
+      "source_sha256": "54eaccf4d6ccd8aa2f48a15cdc2542a8b733090dc335f04a190a26dcfa888208",
+      "translation_sha256": "216118647df9478c925bc6d34a53288d57267c36e1f8f4db1482ac41d4f5586e"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "II章はメロディ理論の中核と言える部分で、**コードとメロディが織りなす関係性**について論じます。",
+      "translation": "第二章是核心，討論**旋律與和弦如何互相作用**。",
+      "source_sha256": "e5539e7ff5d7c3c1e0c17850d5f57a646c27568b4c251e3330b2bab46aae2456",
+      "translation_sha256": "df9ca5dc992776ff5d63cbedefea6462e9ce2b6b377b829d4fba17d88cec280c"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜〈青蛙之歌〉的歌詞（第 3 處）\n> 音符下的「かえるのうたが」意為「青蛙的歌聲……」。原圖假名依歌唱音節配置，位置保留。\n> <!-- sq-image-note: melody-01-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "f504cf891b25f687a08228fbcf30f2a72fe361d3299ab3850989a4f0d6fe7499"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "「かえるのうた」の冒頭は、「ドミソ」の和音に対して「ド」の音を乗せる所から始まります。「ドミソ」のコードに対して「ド」をあてる。じゃあレだったら、ミだったらサウンドはどう変わるのか? この*組み合わせ論*を深めるのがII章で、これを知っておくだけでも楽曲分析の際に見えてくる情報量がケタ違いに増えます。",
+      "translation": "童謠開頭，是在 Do–Mi–Sol 和弦上放 Do。如果改放 Re、Mi，聽起來怎樣？第二章就深入這種組合。光是掌握這點，分析時能看出的資訊就會大增。",
+      "source_sha256": "a5c64f601bc5a927ac15eba9be99053343052fefbd371b057d04781beabf71c9",
+      "translation_sha256": "aa21ccbc4e47634c3a9e9e80d534561ed5a493f9a54cf761e17a6d95a3caedec"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "またIV章も同様に、この内容をさらに詳細に突き詰めることになります。",
+      "translation": "第四章則會沿著這個主題，進一步研究細節。",
+      "source_sha256": "b90c4390de3cca5722bf6a816a30ce7ccfe67e314ef1c313608cecac8022cce5",
+      "translation_sha256": "10cd8c649f0ebf812457b41aef1cecfd1896d1edc2638ae67664c7eee4fbc9af"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "### III章 : 音階の知識を広げる",
+      "translation": "### 第三章：拓展音階知識",
+      "source_sha256": "aa7e115503e0616e56c7f82ae292bffb02b47453ab5f082edc3f30f371460c73",
+      "translation_sha256": "573b835b93e682ff1b6a5d34cda3114d0508f9f95a192a39182229b13b31c043"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "III章では趣向を変えて、**さまざまな音階**に詳しくなります。準備編でもあったように、音階しだいでかなり抜本的に異なる雰囲気の音楽を作ることができます。",
+      "translation": "第三章換個方向，認識**各種音階**。準備篇已提過，不同音階能形成根本不同的氛圍。",
+      "source_sha256": "bef5aae4b62f19bf1747b2eeda0f16e9909d2bdff27cd70cccaf4c7b9b0836e5",
+      "translation_sha256": "0207e72a53d10de4f807c56c0b8590d4b0f465ef8230ce293526149c2bfbd100"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "上品なクラシック調の音階",
+      "translation": "優雅的古典風格音階",
+      "source_sha256": "cb00a55ebc2de9cdc9b6305eea8bd839e570b19baf4b27dbbd2ff4b8e7a8c390",
+      "translation_sha256": "ddeb48496b78bac0322f680e7ca29e23f75e62da7367e7d4de06af741a52abdf"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        56
+      ],
+      "source": "異国の民族風の音階",
+      "translation": "異國民族風格音階",
+      "source_sha256": "82df8fdca0fe50d720e7eb4966f9d6cb76f423c9299333da6839da5a173ac94d",
+      "translation_sha256": "fe54bfd4dce3d1182809a4a17830647ed9391fdb736bc32938b8bd6a87cf17bf"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "ブルース/ジャズ風の音階",
+      "translation": "藍調、爵士風格音階",
+      "source_sha256": "d47885fabe923c76d3146dadf4d5492dcbb9226b639880d71f177b9854a1f6e7",
+      "translation_sha256": "a35753e91ee76c0974da37f58a55f33cad003c99f4dd0bb1cac42db8d2fe43e6"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "奇怪な雰囲気の音階",
+      "translation": "奇異氣氛的音階",
+      "source_sha256": "90b84fd17ba9b5e80910452070357ef02e50f4e72f2bb63412b550586bd256ac",
+      "translation_sha256": "fdd7e7712142fc63669f655a99fee150bb01e9eeff34025db2d2e9920b484fcc"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63
+      ],
+      "source": "どれもこれも、メジャースケール/マイナースケールだけでは作り出せない世界観です。音階を知ることで表現の幅を広げるという趣旨の章になります。",
+      "translation": "這些都是只用大音階、小音階無法創造的世界觀。這一章的目的，就是透過認識更多音階，擴展音樂表現的範圍。",
+      "source_sha256": "8835d7728e0db3cef56037bebcbe57fe13e5a7603ceaef141f1387c3eb08c6ee",
+      "translation_sha256": "8ed6dd585e1f2f711d37c4cda3f661c9d45334a277d031822cd53dc2dff17d7b"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        64
+      ],
+      "source": "### V章 : コード付けの作業を理論化する",
+      "translation": "### 第五章：把配和弦的過程理論化",
+      "source_sha256": "91bd357a4a5a8dd3fc0ef3c19de0c59ac0db4b31ceee521c34cca5546f602d44",
+      "translation_sha256": "b48b880db2fc2246b042fb9edd9684469127cc89f188225f8d581b571e2a97ec"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "V章はかなり専門性が高く、「メロディが先にあって、そこにコードをつける」という作業を徹底的に理論化します。",
+      "translation": "第五章相當專門，徹底分析「先有旋律，再為它配和弦」的過程。",
+      "source_sha256": "b6f74687b8cb7ee7fb7e774c9b9b79a31047d707e4fbd9b92d0aae6966c3485d",
+      "translation_sha256": "bcb9cec40037b271cc433c7cf1bfb4d0adb32699c9805c418933c1ec388ba293"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        67
+      ],
+      "source": "こちらはV章にて登場する「メロディがドの時に、どんなコードが付けられるか挙げてみよう」という図。全てを理論で掌握したいという人向けの高度な内容になります。",
+      "translation": "這張圖出自第五章，列舉旋律是 Do 時，可以配哪些和弦。這是給想用理論全面掌握的人看的進階內容。",
+      "source_sha256": "5d58ca3e16b21eb3fc73ebe524dd74737b2b41ff4949890f1f7ed77d6dc3c0f4",
+      "translation_sha256": "cacf36a10dd92b5516cb87f78f1b042c3b398cca0b834ceb7ef6965449d04fe2"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        68
+      ],
+      "source": "コード編と比べると、メロディ編のI~II章は「*内容がカンタンなわりには実践で役立つ*」というお得な側面が強いです。一方でIII章以降はなかなか内容も難しいものが登場し、ややマニアックなレベルへ入っていきます。",
+      "translation": "比起和弦篇，旋律第一、二章相對有「*內容不難，實作卻很有用*」的優勢。第三章之後就逐漸深入，開始出現較專門、艱深的內容。",
+      "source_sha256": "deda51589b658ab8c4242d8569df2adb96ecd5ef979c1419da48f65ecfb53fd7",
+      "translation_sha256": "5376f49a639f0dbf9fdae1b5b09c1f119f5617432f9847773cfa97d4cb64b255"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "## 3. メロディ理論と感性",
+      "translation": "## 3. 旋律理論與感性",
+      "source_sha256": "2f76423fe0682bb2c47171f24a26bbf26a1ba9321669e70ebe756983503ec95f",
+      "translation_sha256": "3349cd0e0923e080dedc9ba1107cbbf4637802ba91ad010bc1ec7e351e698691"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70
+      ],
+      "source": "メロディまでを理論化するというと、ちょっと窮屈なイメージを抱くかもしれません。確かにクラシック系理論では「こう来たらこう進め」とか、ジャズ系理論では「このコードならこの音では伸ばすな」とかいう“ルール”が書かれていたりしますが、そのようなメソッドを自由派はとりません。あくまでも感性やセンスを補佐するための“*ツール*”として理論を活用します。",
+      "translation": "連旋律都理論化，或許聽起來有點拘束。古典教材有時說「這樣來，就該那樣走」，爵士教材則可能說「這個和弦，不要在那個音上停留」。但自由派不採這種規定式方法，而是把理論當作支援感性、美感判斷的*工具*。",
+      "source_sha256": "905af2fd7b6059fac39e3f549bd08f591a8f1de9027e10140686e1f094cca0a6",
+      "translation_sha256": "e90355b5d6899df5e874598b757b32791afa66b321c806f71063f5f6a0d150a5"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        71
+      ],
+      "source": "例えばスガシカオさんや桜井和寿さんといった一流のメロディメイカーでも、メロディの分析に音楽理論を利用していると語っています。",
+      "translation": "菅止戈男、櫻井和壽等優秀旋律創作者，也談過如何使用樂理分析旋律。",
+      "source_sha256": "eb182e2fc8e2dc0dfa1de5baaa3538cf0ba2ab80dc76fec80a8994abcac85845",
+      "translation_sha256": "54615ba09bdee818a12bb6bbb8eaf032bf1548174b5951d4a35e766836ed10cd"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        72
+      ],
+      "source": "> コードが展開していく中で、ルートの音に対して何度の音が好きか、何度の音を気持ちよく聴かせるかという自分の好みがあるんですね。それがメロディを決定するんです。例えば、メジャーの６度の音が好きだったら、無意識のうちに６度の音が一番気持ちよく聞こえるメロディを組むんですよ。それがメロディの癖になっていく。例えば何度の音でロングトーンを使うか、とか。それもいつも同じだったりする。この話は桜井（和寿）くんに聞いたんだよね。彼はものすごく音楽的にモノを考える人だから。\n>\n> スガシカオ. 愛と幻想のレスポール (Kindle の位置No.203-209)",
+      "translation": "> 和弦逐步發展時，你會有自己的偏好：喜歡根音上方幾度的音，想讓哪個度數聽起來最舒服。這些偏好會決定旋律。例如，假如你喜歡大六度的音，就會在不知不覺中，寫出讓六度音聽起來最舒服的旋律；這就漸漸成為寫旋律的習慣。譬如，長音要停在哪個度數上，這件事也可能每次都一樣。這是櫻井和壽告訴我的，他是個非常會從音樂角度思考的人。  \n> 菅止戈男，《愛と幻想のレスポール》，Kindle 位置 203–209。〔依原文引文翻譯〕",
+      "source_sha256": "d2844cab43cd4459f83e64105cc65cb029f7dc56e8464b8bdc3170d7c6a0e187",
+      "translation_sha256": "614bdb0ddd752094ca4c8970549d2b7dd3dcece782967c40d3296d50bf8b7804"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        73
+      ],
+      "source": "ちょっと内容が難しいですけども、「メジャー」とか「6度」とか、準備編で学んだ言葉が使われているのが分かるかと思います。スガさんの場合、自分のメロディのクセに自覚的になり、マンネリから意識的に脱却するために理論を活用しているようです。",
+      "translation": "內容雖稍難，但能認出準備篇學過的「大調」「六度」等術語。菅止戈男似乎把理論用來察覺自己的習慣，主動跳出重複模式。",
+      "source_sha256": "aa1eb8b9855c10212456151e509e3269bafbe2d682bb57d644c9e72c4a413981",
+      "translation_sha256": "338446ce33cc1c1f474da52ac28ceb43b7b1bf6374c9d94aae16198c27f385f7"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        74
+      ],
+      "source": "そんな風に自分のクセを外しにいくのにも理論は使えるし、逆に自分のクセを個性として貫き通すのに理論を活用するというやり方も考えられますね。",
+      "translation": "理論既能幫忙改變習慣，也能反過來幫助你認清特色，選擇堅持自己的風格。",
+      "source_sha256": "9aad9181e37b3782c091995507611cb2fbb9cc2efe11f645f50a3350e618a472",
+      "translation_sha256": "9f399f4083ef9a04a78f466c7bf7b659d40dec6584776cf7284303edd00ec16e"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        75
+      ],
+      "source": "### 習得ではなく体得",
+      "translation": "### 不只學會，還要內化",
+      "source_sha256": "affd2651c0f0e6acc08acfcd31ffba48ee725c6785f4ef03cf55a34c8436aa12",
+      "translation_sha256": "180144772f0c5af1d93ec4c98faca3719a0741ce0673aa8c992ab5300cbb1bc2"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        76
+      ],
+      "source": "メロディ理論は、メロディの構造を高さ・長さ・位置関係・繋がりといった個々の要素に分解することで見通しをよくします。これは例えばバスケのシュートのフォームを、手のひら・手首・ヒジ・ヒザと個別に解説していく感じに似ています。一個一個の動きはすごくシンプルで簡単に感じますが、しかしいざメロディを作るとなると、現実はそれら全ての合算であり、全てが連動して動く複雑な世界です。そのため「ポイントは頭で分かっているけど、いざ作るとなると理論的に考えられない。全部を気にしていられない」という事態は十分起こりえます。",
+      "translation": "旋律理論把旋律結構拆成音高、長度、位置關係、接續等個別元素，讓整體更容易看清。這就像講解籃球投籃姿勢，分別說明手掌、手腕、手肘、膝蓋。單看每個動作，都很簡單、似乎不難；可是實際寫旋律時，卻是所有因素加在一起、彼此連動的複雜世界。因此，完全可能出現「重點在腦中都懂了，真正要寫時卻沒辦法照理論想，也沒辦法同時顧到所有事情」的情況。",
+      "source_sha256": "cab7f14439a67717bb075a776dd46393bab32feaaf548891abefc323ba336830",
+      "translation_sha256": "da65f7641de7499b467b67f7450baf685b39c00bf31140b4de910531950622c4"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        77
+      ],
+      "source": "でもそれで良くて、**メロディを分析する「ものさし」が頭の中に備わっていること自体に価値があります**。ただそれだけで、音楽を聴いたり分析したりするときの感度が変わり、得る情報の密度が変わるからです。そうして創作と分析を続けているうちに、メロディに対する感性が研ぎ澄まされていきます。",
+      "translation": "這樣也沒關係，**腦中具備分析旋律的尺，本身就有價值**。聆聽、分析時的敏感度與接收到的資訊密度，都會改變。持續創作、分析，感性就會更精準。",
+      "source_sha256": "d3f26fbb6e709e25f2d181bf4444bda149a172b62f2225068470d599a8dd13a6",
+      "translation_sha256": "f4290b616e99da87709b1297190623a9743eef3da0f006be5a2fabfc1fc57d01"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        78
+      ],
+      "source": "ですのでメロディ理論に関しては、内容を「習得」するのはゴールではなくスタートという感じで、そこからじっくり時間をかけて「体得」するようなイメージになります。スポーツの「合理的な動き」と「センスや発想」が表裏一体で互いを高め合う関係であるのと同じように、メロディも理論と感性は表裏一体です。理論を体得することが、センスを磨くことに直結するのです。",
+      "translation": "因此，對旋律理論而言，「學會」內容並不是終點，而是起點；之後還得慢慢花時間，讓它成為身體真正掌握的能力。就像運動中「合理的動作」與「感覺、創意」是一體兩面、互相提升的關係，旋律的理論與感性也同樣是一體兩面。把理論內化，會直接幫助你磨練音樂感。",
+      "source_sha256": "390bd9af8a03ed983b06b01c2c4f8e5e27f9c48d7a4076aa14f29ffac7d85b00",
+      "translation_sha256": "eb28b0f47c92a47609288ed86975ca75a3a7731594ff5c311cafbdee54113b42"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        79
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        80
+      ],
+      "source": "[^sq-1]: このようなまとまり構造のことをドイツ語で「ゲシュタルト」といい、この種の認知現象について研究しているのが「ゲシュタルト心理学」で、エーレンフェルス、ヴェルトハイマーといった心理学者が始祖的存在となっています。現在の音楽心理学の礎となっている、重要な研究分野です。",
+      "translation": "[^sq-1]: 這種整體組織在德文稱為 Gestalt，研究相關認知的領域叫完形心理學，艾倫費爾斯、韋特海默等是早期代表。它也是現代音樂心理學的重要基礎。",
+      "source_sha256": "15ffa7aeed8b4174d86fca5d0615d2e013ff7f1ee79dc3d2bf570bc5263f9e33",
+      "translation_sha256": "ca306a71461241490e040c27fce70d46e8899e88fa0966420563180d7442ddd7"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        81
+      ],
+      "source": "[^sq-2]: ###### 参考引用\n    \n    Ringer, A. L. (2002). Melody: Definition and origins. In The New Grove Dictionary of Music Online,  \n    Macy, L. Editor, Macmillan Online Publishing. “pitched sounds arranged in musical time in accordance with given cultural conventions and constraints.”",
+      "translation": "[^sq-2]: **參考引文**\n\n    A. L. Ringer，2002，〈Melody: Definition and origins〉，收於 L. Macy 編《The New Grove Dictionary of Music Online》，Macmillan Online Publishing。定義指出：旋律是依特定文化慣例與限制，安排於音樂時間中的帶音高聲音。",
+      "source_sha256": "77ad0842cacb85afbc9b0d249359dd9b608cd82395e14d5c4251c2b2ab98eaf5",
+      "translation_sha256": "897f3542ca6471e89d4112c802f017f56a97255c833d99d3c23d8dd18d49a949"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

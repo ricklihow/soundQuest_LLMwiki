@@ -1,0 +1,100 @@
+{
+  "schema_version": 3,
+  "unit": 2,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv6/ttj-chord-system/"
+  ],
+  "counts": {
+    "img": 10,
+    "audio": 3,
+    "iframe": 5,
+    "video": 0
+  },
+  "footnotes": 2,
+  "headings": 14,
+  "text_fragments_checked": 129,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://www.youtube.com/embed/NQ2z-C8HdiA?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/Gsz3mrnIBd0?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/ZEcqHA7dbwM?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/_QkGAaYtXA0?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/BhqQFs7huwU?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/ttj-chordsymbol.svg": {
+      "path": "_assets/chord-jazz/02/images/dc22683d4b-ttj-chordsymbol.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/dc22683d4b-ttj-chordsymbol.svg",
+      "bytes": 164870,
+      "sha256": "c1a38464635da6d7c06f6e69cc730c9056849b0e5ac769080953138e6f5b1e35"
+    },
+    "https://soundquest.jp/files/svg/ttj-diatonic7th.svg": {
+      "path": "_assets/chord-jazz/02/images/b0014847d6-ttj-diatonic7th.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/b0014847d6-ttj-diatonic7th.svg",
+      "bytes": 116463,
+      "sha256": "05a366195b86e0736739edd16d1ee4ffc8cb1c9a59fef47b9ddbf15c0a916868"
+    },
+    "https://soundquest.jp/files/svg/ttj_7ths.svg": {
+      "path": "_assets/chord-jazz/02/images/a8231e3dad-ttj_7ths.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/a8231e3dad-ttj_7ths.svg",
+      "bytes": 16127,
+      "sha256": "c5903a409d7e66ce7a550d15129fb874cc9fdea68ba31c28f217f475261bba07"
+    },
+    "https://soundquest.jp/files/svg/ttj-jazz_concept.svg": {
+      "path": "_assets/chord-jazz/02/images/dc9ab8d5e7-ttj-jazz_concept.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/dc9ab8d5e7-ttj-jazz_concept.svg",
+      "bytes": 19888,
+      "sha256": "a2ffe621d3c4d76a91132fede7170182e0b49b776c81eb6d994eeaa56b2a8791"
+    },
+    "https://soundquest.jp/files/svg/nexus-jazz6.svg": {
+      "path": "_assets/chord-jazz/02/images/b8a4f91fa1-nexus-jazz6.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/b8a4f91fa1-nexus-jazz6.svg",
+      "bytes": 17271,
+      "sha256": "bf0951dac1adc34fc757761072af8b3d5d199d3144638a5eba6ff8162fdafa3c"
+    },
+    "https://soundquest.jp/files/svg/ttj-parallelminor-function.svg": {
+      "path": "_assets/chord-jazz/02/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+      "bytes": 79265,
+      "sha256": "3edbd4ace76081703ef776034b957e49d2f3d70b8a8dd58b2eed385e66e0d014"
+    },
+    "https://soundquest.jp/files/svg/ttj-bracket-arrow.svg": {
+      "path": "_assets/chord-jazz/02/images/e16686c66e-ttj-bracket-arrow.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/e16686c66e-ttj-bracket-arrow.svg",
+      "bytes": 26625,
+      "sha256": "c915703e4104ba3722d2140c3a9e093068154ef98a201332f0ee4022cbc8c3bb"
+    },
+    "https://soundquest.jp/files/themes/imgs/phai.svg": {
+      "path": "_assets/chord-jazz/02/images/2b459c9b77-phai.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/2b459c9b77-phai.svg",
+      "bytes": 1451,
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741"
+    },
+    "https://soundquest.jp/files/themes/imgs/flat.svg": {
+      "path": "_assets/chord-jazz/02/images/5265793960-flat.svg",
+      "relative": "../../../_assets/chord-jazz/02/images/5265793960-flat.svg",
+      "bytes": 2374,
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb"
+    },
+    "https://soundquest.jp/files/audio-nx/nx-jazz251.mp3": {
+      "path": "_assets/chord-jazz/02/audio/d1a7391a61-nx-jazz251.mp3",
+      "relative": "../../../_assets/chord-jazz/02/audio/d1a7391a61-nx-jazz251.mp3",
+      "bytes": 151153,
+      "sha256": "15113adc1cbfd752a5002ebf8edecc3eb6ba124b8b02230ccad48d91e79d4c0a"
+    },
+    "https://soundquest.jp/files/audio2/ttj-minor251.mp3": {
+      "path": "_assets/chord-jazz/02/audio/dc1ab3a92e-ttj-minor251.mp3",
+      "relative": "../../../_assets/chord-jazz/02/audio/dc1ab3a92e-ttj-minor251.mp3",
+      "bytes": 151153,
+      "sha256": "051ad8ee815d3658d2766ee49025020008d133b18c3bfe6e87d8e1d0abbfffa5"
+    },
+    "https://soundquest.jp/files/audio2/jazz-1625.mp3": {
+      "path": "_assets/chord-jazz/02/audio/45a934d806-jazz-1625.mp3",
+      "relative": "../../../_assets/chord-jazz/02/audio/45a934d806-jazz-1625.mp3",
+      "bytes": 293566,
+      "sha256": "c472edf39040f10f5b3cf7dc125d4768f010d778f63e93641cd3181838dbd323"
+    }
+  },
+  "failures": [],
+  "advanced_pipeline_version": 2
+}

@@ -1,0 +1,860 @@
+{
+  "section": "prerequisite",
+  "unit": 8,
+  "review_notes": [
+    "零距離一度、日期比喻、三度合聲、關係音階、十度／加七、等音異寫、簡易／詳細度數、音程／音高／度數定義與英文註腳逐段核對。",
+    "保留原文三度合聲的歌詞定位短句；將兩組合併定義重新分段，提供完整一一對照。",
+    "2026-11-29：目視核對原圖，新增 4 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/08-body.md": "abfc5395012abc6b999e3632c28a62e55b1d5a48e7dd8d9fc8cbdf32cfbf8eda",
+    "_sources/prerequisite/08-translation-template.md": "83c70e15957260a0050adce7e76a59a4c61ec39d7d632af871bfa7bf21623920",
+    "_sources/prerequisite/08-zh-draft.md": "2ac4d61485a5e03908060e8658fbe57977207af5a400f512f2fde5c355bbc5c4",
+    "02-準備篇/zh-TW/08-度數與音程.md": "c36af9f6585fe2d19a7f936ef689e189b03d4d1994a27bf210571697b99ea48a"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.435702+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/08-body.md",
+      "sha256": "abfc5395012abc6b999e3632c28a62e55b1d5a48e7dd8d9fc8cbdf32cfbf8eda"
+    },
+    "template": {
+      "path": "_sources/prerequisite/08-translation-template.md",
+      "sha256": "83c70e15957260a0050adce7e76a59a4c61ec39d7d632af871bfa7bf21623920"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/08-zh-draft.md",
+      "sha256": "2ac4d61485a5e03908060e8658fbe57977207af5a400f512f2fde5c355bbc5c4"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/08-度數與音程.md",
+      "sha256": "c36af9f6585fe2d19a7f936ef689e189b03d4d1994a27bf210571697b99ea48a"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は、音楽理論を本格的に進めていくに当たって重要になる概念を紹介します。それが「**度数**」です。",
+      "translation": "這次要介紹深入樂理的重要概念：**度數**。",
+      "source_sha256": "2a8eef1e99124faa95838d861eb1e7b981745bf744fa785c3a12e7122d5c4004",
+      "translation_sha256": "dc198ee5eff1871bdcd178266637c2e7c33a10520f94d8066e77609e53ccd472"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 度数とは",
+      "translation": "## 1. 什麼是度數？",
+      "source_sha256": "c68d89c30c7fc674640a230805e85eddf596e6c13868f749bbab3ed3a54594b7",
+      "translation_sha256": "2b8db0bc079c77918cc157a9e87ff5babf7eb6e2a860aae768e494daf7f9981a"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "突然ですが、ここに「ドとミ」がありますね。",
+      "translation": "先看這裡的 Do 與 Mi。",
+      "source_sha256": "f8978ebc47e08fb50fac81ea89389bc1fa515153f9c6a7813cb7829783a84439",
+      "translation_sha256": "95e8f16f804dd2629e1b2bf0c0bb8070c3ce338a983d8ebee6d183e5d8a4574b"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "もちろんこの世界には「ドとソ」もあります。",
+      "translation": "當然，也可以有 Do 與 Sol。",
+      "source_sha256": "a5876cc42dba16e28904b7652fb3a6ad3ce998d0a0116da8c31ee67e692e0b65",
+      "translation_sha256": "74559e0cba9a3af33b17ec87af30aae13e7e107a0c30104b9b821aa229306e93"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "それでは問題です。「ドからミ」と、「ドからソ」。*2つの音の距離がより離れているのはどちら*でしょうか?",
+      "translation": "問題來了：Do–Mi 與 Do–Sol，*哪一組距離比較遠*？",
+      "source_sha256": "39b0c7cf942ac219e0758b32c21a365a05c500c62f442fa6ed5f79223296385e",
+      "translation_sha256": "2a891e55c2355fc677abdc76800a2c909297f630c9a8a3df10f58a44d19d0328"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7,
+        8
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜思考時間\n> 「考えてね／THINKING TIME」＝「想一想／思考時間」。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "95bb28d0ecae2fe9a1c09f04c894d293ad4914b59520e9f975184bf50f6e39a5"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "・・・こんなの考えるまでもなく、「*ドとソ*」の方ですよね。",
+      "translation": "……不用想也知道，是 *Do–Sol*。",
+      "source_sha256": "3e7b535dcd6a85d2fd60f836106a0e20d3a07e131bad068dadc1253986e9558f",
+      "translation_sha256": "742b1f7cecbdc0236d08dc7dad3af89a191208150c3b89aa96ca130c2e8de45f"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "それでは第二問です。「ド」と「ソ」は、*どれくらい*離れているのでしょうか?",
+      "translation": "第二題：Do 與 Sol，到底*差多少*？",
+      "source_sha256": "46a4f102580985c85c33fc27420cdd622d783b83bd1b0a614c120e7b25dc029a",
+      "translation_sha256": "bf99879b47329170efdf5bb0d48d926bc335bf7a2f87f47eadfcff2d283dbe08"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11,
+        12
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜相距多少\n> 「どれくらい……？」＝「相距多少呢……？」",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "f19757a36c1bb111faaf49d526bde9d0841a36ae590a88df329d42d354e4203d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "そう、こんな簡単なことひとつとっても、*名前をちゃんとつけていなかった*ことに気づきます。音楽とは、音の重なり。それを説明していくためには、こういう**「音の距離」を表す単位が必要**なのです。",
+      "translation": "這才發現，即使這麼簡單的事，我們也還沒有給它適當的名稱。音樂是聲音的組合，要說明它，就需要**表示音高距離的單位**。",
+      "source_sha256": "9e6d08f4c4d3d0e1a531df992b359c01fb48c426aa33b58098be5317768424ba",
+      "translation_sha256": "8ba690af854918f0d8eb0b4749e274282814f3331a8d3c2c277d3ad5d080fdba"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "もちろん、音の距離を測るのにセンチメートルとか使うわけはないですし、周波数を示すHz(ヘルツ)とかを使うのもややこしい。どう数えるのがいいでしょうか? 選ばれたのは最も原始的で直感的な方法 ── 「ドレミの数」です。",
+      "translation": "當然不能用公分，用頻率 Hz 也太麻煩。於是，人們選了最直觀的方法：數 Do、Re、Mi 等音名。",
+      "source_sha256": "a171390b412e4a6530575560b25523122349583aa99b7c49a8e43c2ca938d6e0",
+      "translation_sha256": "8b7d82f1cbece1e82026cc5e06e08da9b0d876d464b75b793acc4a6b674c525b"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "「ドからミ」は、ド・レ・ミで3つの音を挟むので、距離は「*3度*」であるという風に表現します。「*度*」という単位を使う。そして、この単位のことを「**度数<sub class=\"eng\">degree</sub>**」と言うのです。「ドとソ」だったら、ド・レ・ミ・ファ・ソだから「*5度*」です。",
+      "translation": "Do 到 Mi，連同兩端一起數，是 Do、Re、Mi 三個，所以叫*三度*。「度」就是這個單位，數出來的關係稱為**度數（degree）**。Do 到 Sol，則是 Do、Re、Mi、Fa、Sol，所以是*五度*。",
+      "source_sha256": "d0ebc7cf591f25b2bef25e6263940902802780b88143fa60b171203171abbdd5",
+      "translation_sha256": "a27a9affea0fe87bdd33f3e266b028409af7e6acb35cabc86a0f8ba7831aab8c"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "### 数え方に注意",
+      "translation": "### 留意計數方式",
+      "source_sha256": "a467b618a52a3b08db6507d44cc738074fc4e6cba128ec5488758b64aba6e647",
+      "translation_sha256": "6d4ddfafbb8d3fdc4b988bd15c586696cb3124a05c503b64f18b1771801c9f05"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "念押ししておくと、スタート地点の「ド」もゴール地点の「ソ」も、数えるときに呼び忘れないというのが大事ですね。うっかり「ドからソの度数は・・・レ・ミ・ファ・ソで4度か!」という事案が発生しがちです。",
+      "translation": "再提醒一次：起點與終點都要數。很容易不小心從 Re 開始，數成「Re、Mi、Fa、Sol，四度！」，這就錯了。",
+      "source_sha256": "cb2fbc4411cc3916ecd270b9b205280e93e96b5363f26c58fc6eec64817e5014",
+      "translation_sha256": "535c871b8227697594b5a090b95a747a91e09b5451de559cd2c0e1ecb8a70721"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "度数の数え方は、**カレンダーの日数の数え方と同じ**です。最初も最後も勘定に入れる。それさえ覚えておけば間違えません。",
+      "translation": "這種算法，**就像計算包含首尾的假期天數**，兩端都算。",
+      "source_sha256": "8ad6346211cd66f770dfeec73ee8973f3ff4296a0a8a4b4d80152307e4529719",
+      "translation_sha256": "13370c9f6e07a81283c46e06adb3eec0b8e300dc5eabebe283afd7910ab73d74"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜把起點也算進去的例子\n> 日曆由左至右是 8 月 1 日、8 月 2 日、8 月 3 日；下方「3日間」＝「三天」。",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "1e3218aa467b587b606e7295b295758372af72403f1eed20b93a0d7621ecfff6"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "例えば8/8〜8/15までお休みだったら、これ7連休じゃなくて8連休なんですよね。いまだに一瞬、混乱する時があります…。度数も同じシステムです。",
+      "translation": "例如 8 月 8 日到 15 日都放假，是八天，不是七天；有時還真會一瞬間搞混。度數也是這樣算。",
+      "source_sha256": "bd0bc269a22299534c8f7853b2f73d17fb74936d5d0f0a267c67685e32b41642",
+      "translation_sha256": "4288b411bbf39b74895942a43b7e6daf13ebe941cb8bd1bc53a20a147925010a"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "そうすると、「ドからド」という、要するに「*距離ゼロ*」の状態も、*「ド」という1つの音を数えるので「1度」*となります。そこも要注意です。",
+      "translation": "因此，同一個 Do 到同一個 Do，雖然*音高距離為零*，仍因數到一個音，稱作*一度*，也要注意。",
+      "source_sha256": "fbeff5545e6099b6ec6c39a3e8db47465a74e2c01df3a079052d1910a11da8ad",
+      "translation_sha256": "346e3093a79fa1c24a0bb08281f952eefed4e91803bc26ed7731a413049e2148"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "#### なぜ距離ゼロが1度?",
+      "translation": "#### 為什麼零距離叫一度？",
+      "source_sha256": "d8bb9975fcea51140ffb850bb46fbc5cd60926a30c9f4c756515393dcef6d671",
+      "translation_sha256": "965239592c8f554f78e6e492b56d85d3ed2f726b19b23a726bab3e28894fb537"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "なぜ数え方が0からではなく１からスタートするんでしょうか? 一説によると、*ゼロの概念が発明されてヨーロッパに持ち込まれるよりも先にこの度数の測り方が浸透していた*とか言われています。最初は違和感があるかもしれませんが、慣れたら何てことでもなくなりますよ。",
+      "translation": "為什麼不從零開始？有一種說法認為，*這套計數方式在零的概念傳入歐洲之前，就已普及*。一開始也許不習慣，但熟悉後就不難了。",
+      "source_sha256": "9422a1bae76172db8c4c17e5b51d09fd7b8f7712d21409b9209f30a2b44683fb",
+      "translation_sha256": "7369596d2c123e3e36d7768537ecc90c67de08f64fea0fe49137fdb6b4572f76"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "## 2. 実際の用例",
+      "translation": "## 2. 實際用法",
+      "source_sha256": "e9f9f5ac360f93eff5ba5ab75e430b973e0f65c75392e80796001f2d8d57dbce",
+      "translation_sha256": "bf8c9f5505b3813a8d822a313f1f9cd000d22e4d2fad0895a57642825f85fe03"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "度数は、コード理論に限らず、音楽全般においての基礎単位です。例えば歌モノをやっている人だったら、「*3度下でハモリを入れる*」なんて言葉を、聴いたことはありませんか?ミスチルの曲にも、「だけど3度下を歌いたがった」なんて歌詞が登場します。",
+      "translation": "度數不只用在和弦，是音樂各領域的基礎。做歌曲的人，可能聽過「*在下方三度唱合聲*」。Mr.Children 的歌曲裡，也有「だけど3度下を歌いたがった」（但還是想唱低三度）的歌詞。",
+      "source_sha256": "786d04cf068e4c0de5ef968b849150c26c0cfcbf54035a86db986e8ecf88c007",
+      "translation_sha256": "b740d58b6a43058f67020edbc221ea05af897767a0370dff8be72b552f1abf34"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "2:15〜のところですね。「3度下でハモる」とは、例えばメインメロディが「ドレミー」だったら、綺麗にその3度下、つまり「ラシドー」というコーラスでハモるという意味。",
+      "translation": "約 2:15 的段落。「低三度合聲」例如主旋律唱 Do、Re、Mi，合聲就唱下方的 La、Si、Do。",
+      "source_sha256": "1684a45a4d02887ea1552e2d9aa6a10dcd1ef7f0a21b030dcfc0189aeeaf986a",
+      "translation_sha256": "56c6e74f875ea88aaa00a4f6c9940ce1bf5f5c34a2c3bd32c6ea51af53f76c8b"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "source_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89",
+      "translation_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "ハモリを歌うときは、「3度下」で歌うのが定番中の定番です。ちなみに、ハモリを「3度上」に変えるとこんな感じ。",
+      "translation": "下方三度是很常見的合聲方式。改成上方三度，則是這樣。",
+      "source_sha256": "2cfe6350a8dffeb972d823cbd2b5174bb9e5c1ebc81e7e675992eeb8c26ef2c0",
+      "translation_sha256": "61961561f92076c6ff41fab42f679ce67ffb11ddeeb947ad998eb575a9ba92f9"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "「3度上」のハモリも、非常に一般的なハモり方のひとつです。",
+      "translation": "上方三度也非常普遍。",
+      "source_sha256": "4f16db8fae1266e0c7fd014b47cd902ae2c4215ef6662ed1b42a613688dd4941",
+      "translation_sha256": "e1392c030139a57c5bf2edda17f714b77555c2015c1d9fc897e0682c55385790"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "#### 音階の話",
+      "translation": "#### 音階的例子",
+      "source_sha256": "6dfe60c3ce9061236eadec01801f87918e7170dc4985a336ee998de2e6309980",
+      "translation_sha256": "2cc5f6b424a32ee61ed0eb415ad031f3ff1c3dac900c44701ba7566234ee43a6"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "他の用例としては、例えば前回話した「レラティヴなスケール」を説明するとき。「構成音が同じで、中心だけをずらした音階」がレラティヴなスケールでした。",
+      "translation": "另一個例子，是前面談的關係音階：構成音相同，只有中心不同。",
+      "source_sha256": "9ac779608dabf86af610fdce31fface858ba50b4c9c092cdaf4dd211b21943dd",
+      "translation_sha256": "3a631d8c16695a06fce82c71af02d5415ebb94c307b50ceb432be5005c0ab580"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "これについてもこれまでは「Cメジャースケールの中心を*２つ下*にずらすと、Aマイナースケール」と説明しましたが、これも“度数”で言うと話が変わって、「Cメジャースケールの中心を*3度下*にずらすと、Aマイナースケール」と言うことになります。",
+      "translation": "之前說「C 大音階的中心往下移兩個音階步距，就成為 A 小音階」。改用度數，就會說「中心*向下移三度*」。",
+      "source_sha256": "8dfa93b758a1999cc97c5e4f03999ab230fa58ae67688e813b55fea94c83dd0e",
+      "translation_sha256": "740ece386f7a0d3433582dd3d133a6204e1d7b143928459d992ac759d949b780"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "### またも距離ゼロに注意",
+      "translation": "### 再次注意：零距離也算一度",
+      "source_sha256": "d3352c0f54fd146af155c4da4dc415df23ef3660007787948eb144c1fe4c8705",
+      "translation_sha256": "0900f6723b1c2733da9aba4dcd723959776a5fdf5fffabfed2aef350923fe59f"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "この「3度上」とかいう言い方が本当にややこしくて、「ドの3度上」とか言われると、やっぱり「レ、ミ、ファ」と数えたくなるのが人情。でも違います。ドの3度上と言われたら、ミを指すのが慣習です。",
+      "translation": "「上方三度」很容易讓人想從 Do 往上數 Re、Mi、Fa，但慣例指的是 Mi。",
+      "source_sha256": "d808d9c32167f8314bc2da1ff67890d74765cb93160343edd16c179908c23f42",
+      "translation_sha256": "ccaaa02d31512d7c1570247c9a2114397762a626cb1c28d6cc657f15742979f0"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "これは*数学的・算術的な感覚とは合致しない*ので注意してください。「ドの3度上の音」という言葉の意味するところは、「ドと3度の関係になる、上方の音」ということなんですね。",
+      "translation": "這*不符合單純加減法的直覺*，請注意。它真正的意思是「與 Do 構成三度關係，而且位於上方的音」。",
+      "source_sha256": "e5bf386d767c0717a85d6ed588df35c7db31b4d6de4b59700ed5f09af9be0ffd",
+      "translation_sha256": "0b679dda90e048804dd59db94f0f67a6ad385e40c12e138792edada4d460a94c"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜上方三度的音\n> 鍵盤上的「ド」＝Do、「ミ」＝Mi。Mi 說：「在與 Do 相隔三度的音之中，我位於 Do 的上方，所以我是『Do 上方三度』的音。」",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "0c627af2a78bea355ab0573ca7d57b7f6ddf3352f890061f21cc90c253545180"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "慣習として「3度上」という言い方になっていますが、「上の3度」と捉えた方が実情に近いです[^sq-1]。",
+      "translation": "雖然常說「高三度」，把它理解成「上方的三度音程」，更接近實際概念[^sq-1]。",
+      "source_sha256": "caba64edb9fcd7c7e134c72e6107d4ca6b24848cb4e4bcd078d4afd2a22410e5",
+      "translation_sha256": "d805e671e202b74e77d937b54b7ed0268cdaf4cce637fbf5f10c268167f15416"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "ですからこの「度数」の世界では、**「1度下」とか「1度上」と言う言葉が出てくることは基本的にありません**。ドの1度下は(強いて言うなら)ドだし、ドの1度上もドだから、そんな妙な言い方をすることは現実的に無いわけです。",
+      "translation": "所以，**基本上不會說「高一度」「低一度」**。Do 的一度仍是同一個 Do，這樣說沒有實際意義。",
+      "source_sha256": "3a81d2f0cf3aec2472e102172ef510c9f44ccfc99d110eadc8160f149d03fbcd",
+      "translation_sha256": "2496d69f622295f20a9f20aec66cbff4a34b923648de89927e5340bc08d0aa83"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46
+      ],
+      "source": "### オクターブ以上離れている場合",
+      "translation": "### 超過八度時",
+      "source_sha256": "0d21584f895fcc27ba4c0519a2f8b307f3d538102181f675d85cc9070aad4eec",
+      "translation_sha256": "2363aefeee518e4956bf12893b1144645373aefcaac73ba868b0beee06fafb22"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        47
+      ],
+      "source": "もちろん1オクターブ以上離れても、数え方は同じ。だから「ドと、そのオクターブ上のミ」だったら、以下のようになります。",
+      "translation": "相隔超過一個八度，照樣數。例如 Do 到上一個八度的 Mi。",
+      "source_sha256": "a45adc0e28578e4058a2556d2826ad651e7718d73f02fb28a5a2bd952a746ecf",
+      "translation_sha256": "d06ea39d0daf32af37baf0ba228584b18c8760200f10d54d645e953f2960db42"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        49
+      ],
+      "source": "「10度」になります。ただのド〜ミと比べると、鍵盤を7つ多く跨いでいますから、3度だったのが10度になったのです。ここから考えて、「*1オクターブ距離を広げる = 度数の数字は7増える*」という公式が成り立ちますね。",
+      "translation": "結果是十度。比起原來的 Do–Mi，多跨七個音名位置，所以三度變十度。由此可得：*增加一個八度，度數增加七*。",
+      "source_sha256": "c868d15949c05c196ceb7b9a8ff6e1e9ebbf799493887c1c2433a56cef792145",
+      "translation_sha256": "488fb7bc270d8575f4df2dd36766d567dd2e3572f7b8d70f7685d5863427b250"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "## 3. 黒鍵を使う場合",
+      "translation": "## 3. 有黑鍵時",
+      "source_sha256": "c6c9d0f4fe0c91ed15e0257ff2da7ac4abdacc1117f47b45e6aa364338f7fa63",
+      "translation_sha256": "0f4f39a093309544d1be615f8cc12c45b0dae4c37597b0bd6b5d2fee3ced3c02"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "たとえば「ミ♭」のように、フラットやシャープがついていたとしても、数え方は変わりません。「ミ♭〜ラ」だったら、ミ・ファ・ソ・ラで「4度」です。",
+      "translation": "即使有升降記號，算法也不變。例如 Mi♭ 到 La，數 Mi、Fa、Sol、La，是四度。",
+      "source_sha256": "e3b826095bd74060c68328e912949b29df327b28f5ed4610d45c5c040bb2e597",
+      "translation_sha256": "be0f565a9a078e749d7871180319ef12266424407931515c3b7a7fbadc33d6d4"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "ただ、「ミ♭」は位置的には「レ♯」と同じですよね。これを「異名同音」と言うのでした。実践の場面では、キーだとか前後関係からどちらで呼ぶべきなのが判別できます。もしコレの正体が「レ♯」だった場合には、レ・ミ・ファ・ソ・ラで「5度」ということになります。",
+      "translation": "但 Mi♭ 與 Re♯ 在鍵盤上是同一位置，也就是等音。實際命名要依調、前後文判斷。如果應該寫成 Re♯，那就數 Re、Mi、Fa、Sol、La，變成五度。",
+      "source_sha256": "3e77a5ef9c699a1d82f92f8297258af5211deece0c8e16d32252ebcf099e0d74",
+      "translation_sha256": "f50a3d144f6a73539e82b4dee4423e29d3b497bf69cd27c51239f76967609e6a"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "なんだかややこしい気もしますが、「ミ♭」とみるべきか「レ♯」とみるべきかは、理論を学び実践する中で次第に見えてきます。",
+      "translation": "也許有點複雜，但隨著學習與實作，就會逐漸懂得何時用哪種名稱。",
+      "source_sha256": "3eeaf69a44bfaf058527f941423861dc51de5a819e2a51cf467af4f9e9f6d4b2",
+      "translation_sha256": "e0e298117ba16113521c9a5264fcd11a491f6d2ec2bcd6f518b8c039d4ac1e97"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56
+      ],
+      "source": "## 4. 正確な度数",
+      "translation": "## 4. 更精確的度數",
+      "source_sha256": "084246277e2e663aee36e0f8668480cb1c902332e62d54434fe88338c42ee029",
+      "translation_sha256": "7c291653bfe6abec7043fd7b3c120aa50e964ba50838380094f1f806a3738e25"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "しかしながら、実はこのままでは少し不完全な状態なのです。お気づきでしょうか? この方式では、**「ド〜ミ」も「ド〜ミ<sup class=\"symbol-accidental\">♭</sup>」も同じ「3度」になってしまいます**。",
+      "translation": "不過，這套方法目前還不完整。你發現了嗎？**Do–Mi 與 Do–Mi♭ 都會被算成三度。**",
+      "source_sha256": "f65259d6747a570463aa9f0e138a02219fef7271511276439fbe716b75360374",
+      "translation_sha256": "cc11568cecd8119a28c6e55dda953fbd05e122acf9b035b3c1d22464779f8790"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "こちらもやっぱりド・レ・ミで3つぶんですから。このままでは細かい話をする時に困ってしまいます。",
+      "translation": "因為兩者都數 Do、Re、Mi 三個音。若要談細節，這就不夠了。",
+      "source_sha256": "df4061872392d92ef060e030e115aa6bf465e76bf00bbe5bb6a00951ed454886",
+      "translation_sha256": "de68450a7c9670cc3e438f7abf926cc39f3f0ef5db409b78367757bf13b24d12"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "ですから、正確を期すための「もっと細かい名付け」が存在するのですが・・・その命名規則はなかなかややこしくて、理論を学ぶうえの壁のひとつでもあります。正直メロディについて論じるくらいであれば、数字だけの度数でもだいぶ成り立ちます。ですから、「準備編」である今回では、ここまでにしておこうと思います。",
+      "translation": "因此，還有更精細的命名方式，但規則較複雜，也是學樂理的一道門檻。其實，討論很多旋律問題時，只用數字已能做不少事，所以準備篇先到這裡。",
+      "source_sha256": "b9cb56a1793f09ee43ba77acf641bd5a8fc874772bd9ac5ad1b48feda070e1ed",
+      "translation_sha256": "cafe810222888dbc4e0aee8b0deb85933f71a58af3dc8a8cc47f2e87fe5b6d75"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "一方で、コード理論を論ずるのであれば、詳しい命名も少し必要になってきますから、「コード編」の方では詳細な度数について取り上げます。自由派音楽理論では、今回学んだカンタンな数え方を「**簡易度数**」、後にコード編で学ぶ正確な数え方を「**詳細度数**」と呼び分けることにします。",
+      "translation": "和弦理論則需要更精確的區分，會在和弦篇介紹。自由派把這次簡單的算法稱為**簡易度數**，之後精確的命名稱為**詳細度數**。〔這是本教材用來區分教學階段的名稱。〕",
+      "source_sha256": "37574043a5c37b00d065299769f2970889c0f083162268f11ce77a99c2ebadc7",
+      "translation_sha256": "4330ec160029ce8e108bcf471f6ff6343511ab2b8a15f99e93e040bd74f0011f"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "## 5. 音程と音高",
+      "translation": "## 5. 音程與音高",
+      "source_sha256": "ed9102377abf8b3e2acff956dc451ccf1c893a3bb471083ada45c9a3c813185b",
+      "translation_sha256": "198e33d0ac120367e29c6ce4512b006478810f5a8050de967cd5afd9d7cf8796"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63
+      ],
+      "source": "さて、ここまでずっと「音の距離」という言い方をしてきましたが、この2つの音の相対的な距離のことを、音楽理論では「**音程<sub class=\"eng\">Interval/インターバル</sub>**」といいます。",
+      "translation": "前面一直說的「兩音之間的距離」，正式名稱就是**音程（Interval）**。",
+      "source_sha256": "79c7730dc7acddc2a63f2c20893b50b49f14a75d9f4b3cc6f42f7a1ce4e9d5e0",
+      "translation_sha256": "6f3ea05e64feb3c8d167ee026acecb5e648a6bdf1eae7870f0d00eb5a491f41e"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        64
+      ],
+      "source": "一般に「音程」と言えば、それは音の高さのこと。歌を歌うときなんかに、「音程がズレてる」って言いますよね。しかしあれは厳密にいうと誤用で、そういった音の高さについては「**音高<sub class=\"eng\">Pitch/ピッチ</sub>**」という言葉があります。「ボーカルにピッチ補正をかける」って言いますよね。あの「ピッチ」は「音高」。音程は「二音間の距離」なのです。",
+      "translation": "日常日文有時把「音程」當成音高，例如唱歌時說音程不準，但嚴格而言，某個音的高低應稱為**音高（Pitch）**。錄音時所說的「音高校正」，就是 pitch correction；音程指的則是兩音間距。",
+      "source_sha256": "7eac3f8506ac6570391dde450db2d4ce571e3265bf978332621a1208d422d9fc",
+      "translation_sha256": "84ac228d84a54706379758be93966a4b6ab46c47b11a1434af8f44e8f916d587"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        65
+      ],
+      "source": "音程 <sub>(インターバル)</sub>",
+      "translation": "音程（Interval）",
+      "source_sha256": "65b82d61a8bc489c5374dbd626062e561c98c8eae2acb185523d0e1d23b72c6f",
+      "translation_sha256": "d7c33956086d6a588af3f674a13c034ca7740322a1aed090d6518fedb864e60e"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        66
+      ],
+      "source": "二つの音の高さのへだたり。「度数」という特有の単位で表現するのが通例。",
+      "translation": "兩個音的音高差距，通常用度數表達。",
+      "source_sha256": "2c46eaa4a280704beb28c8e127a5a773940e72dd11bc1248e5c265bfdc0c9bff",
+      "translation_sha256": "b69db14e0fa203e1f7487fa2ca9a66edd719bd7716f1836781ee127a91e1eb7a"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        67
+      ],
+      "source": "音高 <sub>(ピッチ)</sub>",
+      "translation": "音高（Pitch）",
+      "source_sha256": "817485b6f3cccf69666cb261f90671b3511bf78924cacbcce71f87e0c58a8f07",
+      "translation_sha256": "42a70024b380ed5dc257589c3a6fbef03135582d1a63635133b16fa1c6a6ee25"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        68
+      ],
+      "source": "音の高さのこと。",
+      "translation": "聲音的高低。",
+      "source_sha256": "bf607407becdba31f6b668fe3bc6c440757a2f2fbdc5e4ce81569748200f6d9d",
+      "translation_sha256": "285a8f144cf288fdb49164d8205483ee581be36af0b929b98e6788c6243e3b20"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        69
+      ],
+      "source": "「A4」「B♭1」のようにアルファベット音名と数字で表す方式がある。さもなくば、周波数で表す。",
+      "translation": "可以用 A4、B♭1 等字母與八度編號表示，也能以頻率描述。",
+      "source_sha256": "74e368e7b11f4d4e4170cc111e73b4971a6e1bcb20a69744fa2079813fc904fb",
+      "translation_sha256": "e4a349ba4196eaa6b2f710d6de7add9f82c2d1946e6ff7567114ea7f050dff4b"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        70
+      ],
+      "source": "度数 <sub>(ディグリー)</sub>",
+      "translation": "度數（Degree）",
+      "source_sha256": "9ef73e29fc88e64fd8266ba62c97c5cdfe834077229545c8ad2ece7ce07bb918",
+      "translation_sha256": "bbdc6cb8d359edb7645ba9b6d23e26b02bcbc3452193474652e0b7479b01ae31"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        71
+      ],
+      "source": "二つの音の高さのへだたりを測る際に用いる単位。",
+      "translation": "衡量兩音間距的單位或計數方式。",
+      "source_sha256": "bfe49c0026236925907b810a9d8fc5ee515899edc9cd398aaef307b95563131c",
+      "translation_sha256": "7805bc6d449398e5426d7c432162f4a983955465ddecf1a1c1228f549c210086"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        72
+      ],
+      "source": "ドレミを跨いだ数で測る。",
+      "translation": "以跨越的音名數量計算，包含首尾。",
+      "source_sha256": "efe4b850383547924d33e7fc7874e7dd90b7f09a90fec2d530dcb4893bc7ec09",
+      "translation_sha256": "1f8b191da24693a32bb623ed631a35f917d63496ece367a22b6f560512e176ca"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        73
+      ],
+      "source": "「音程」という言葉は、現在ではすっかり元とは違う意味で広まっています。そのためこのサイトでは、誤解を生みうる「音程」という表現はなるべく使わず、どちらかというと「度数」という言葉を使っていきたいと思います。音の距離は「音程」で、それを測る単位が「度数」ですから、「音程を調べる」と「度数を調べる」はほとんど同じ意味になりますのでね。",
+      "translation": "由於「音程」在日常用語中可能被理解成別的意思，本站會比較常用「度數」，避免誤會。音程是距離，度數是表示它的方式，所以「查音程」「算度數」在這裡大致是在做同一件事。",
+      "source_sha256": "43423dc0ab82096b8fc1b8fe1996966da8af26051ae283765f18165e6eaa6905",
+      "translation_sha256": "50abdfde99861af999c6f29fabde02de86a72eee4dc0e9bfa94c32cc19f8b827"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        74
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        75
+      ],
+      "source": "- 2つの音の間の距離を鍵盤の数で測った数値、あるいはそのような数え方を、**度数**といいます。\n- 音の距離は、端的に言えば「ドレミの数」で測ります。その際、最初の音を勘定に入れることを忘れないでください。",
+      "translation": "- 把兩音間跨越的音名位置數出來，得到的數值或這套算法，稱為**度數**。\n- 簡單說，就是數 Do、Re、Mi 的數量，而且一定要把起點算進去。",
+      "source_sha256": "1a2dc678ce79d8acd3191c67aad147ece3216b310efc39def7a3e89a55fd8b3d",
+      "translation_sha256": "04b71052c6388f0ea28cdfd46d16f91c7395bef8e7f2739b920db7cf69bf72a8"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        76
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        77
+      ],
+      "source": "[^sq-1]: 英語では、例えば「EはCの3度上です」は「E is a third above C」というふうに、冠詞がついた序数になります。冠詞がついているということはthirdは名詞であり、“もの”として認識されているということです。つまり度数というのはそれぞれが固有の“種(しゅ)”であるようなイメージであって、測定した“数値”であるという捉え方からは少し離れています。「上方にある、3rdという種別の音距離」というようなニュアンスなのです。",
+      "translation": "[^sq-1]: 英文會說「E is a third above C」。Third 是帶冠詞的序數名詞，表示一種類別，而不只是算術數值。可以想成「位於上方、類型為三度的音程」，會更接近它的用法。",
+      "source_sha256": "98d1d040400b8304574f8e2776e4df0fc8302aea8e6dcf1ea7e1fb0260cb6d13",
+      "translation_sha256": "509ace6d06d4797e232dc8c4200c5baba2325c0c31c355bf5bc3905975701a31"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

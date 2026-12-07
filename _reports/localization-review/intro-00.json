@@ -1,0 +1,494 @@
+{
+  "section": "intro",
+  "unit": 0,
+  "review_notes": [
+    "網站功能、音源試聽與登入建議、SVG、術語說明、註釋、顯示設定及三種語言標示例子逐段比對。",
+    "無正文漏段；圖檔內文另列後續範圍。",
+    "2026-11-29：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/00-body.md": "fbc8d431bf3204a102676e2b823dcf09f6cf8db367a4d2b137c5b3a9e6dc1b67",
+    "_sources/intro/00-translation-template.md": "a6a433a5f803c92558233b276b259d88a7fe3798c430e3a4bb63387654a6503d",
+    "_sources/intro/00-zh-draft.md": "72ca4da17e66b1b26c99f41336d4587b89a148d3e9d7b246477a1103f473b950",
+    "01-序論/zh-TW/00-閱讀指南.md": "78a53094f25890781e47472be4f483be900eaecc7afe3e8656dc61d00869fa33"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.293879+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/00-body.md",
+      "sha256": "fbc8d431bf3204a102676e2b823dcf09f6cf8db367a4d2b137c5b3a9e6dc1b67"
+    },
+    "template": {
+      "path": "_sources/intro/00-translation-template.md",
+      "sha256": "a6a433a5f803c92558233b276b259d88a7fe3798c430e3a4bb63387654a6503d"
+    },
+    "draft": {
+      "path": "_sources/intro/00-zh-draft.md",
+      "sha256": "72ca4da17e66b1b26c99f41336d4587b89a148d3e9d7b246477a1103f473b950"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/00-閱讀指南.md",
+      "sha256": "78a53094f25890781e47472be4f483be900eaecc7afe3e8656dc61d00869fa33"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "このページでは、このサイトの基本的な機能について解説しています。",
+      "translation": "這一頁介紹本網站的基本功能。",
+      "source_sha256": "a090058b2c3c39b1639346cf5080c5a5342c2a9acf896711984cb275374b7c17",
+      "translation_sha256": "ace4701ea9e185ae9f1fb4ea9d003cbd8aadff381946d736a3db0814981dbed5"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## サイトの使用に関して",
+      "translation": "## 關於網站的使用",
+      "source_sha256": "1bd4620f7f4e642f3f8ed45eea45db04d5d4a79914c673fe94f3e65d190ec9a8",
+      "translation_sha256": "25e5df9a651f30d362132656af6ba19f6992df6fef9dd14a3e6cf275157766ef"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "### 音楽ファイルについて",
+      "translation": "### 音樂檔案",
+      "source_sha256": "0f883258b55ee8e8b696ab4aacdb0a5e64dcf833563b311f2c986e0bd1ed04b8",
+      "translation_sha256": "1356a214857af0f9de917d1d2f07839d84b587894e3ca9ab21c0008b4df0d6f2"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "音楽ファイルは、次のようなプレイヤーで再生されます。",
+      "translation": "音樂檔案會透過下列播放器播放。",
+      "source_sha256": "e75e46fdf2d130ce7eaf075adf81f594350d8eaa4877cc1c08d14fe453112e70",
+      "translation_sha256": "1749d7f0e497fa462004ebf08722e35f80820e17e9f133c2559a44dfd0be033b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "![](../../_assets/intro/00/audio/e8ffdab127-3-6_BGM.mp3)",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "5400c228297258747b2533ffe0ec897dcf358cf88f858f80eb2014ca7728cf2d"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "*ページ全体が読み込み終わっていない段階で音源を再生しようとすると、うまくいかないことがあります*。うまく再生されない場合は、ページを再読み込みすると解決する場合がほとんどです。",
+      "translation": "*在整個頁面尚未載入完成前播放音訊，有時可能無法正常播放*。遇到這種情況，大多只要重新整理頁面就能解決。",
+      "source_sha256": "7fd006199df70ddfc4c649003772e0767d7f8879fc5a1dc8933bffd4b79c9d64",
+      "translation_sha256": "7aff276f996309d206d0f89314cfe50db1d15dc77f86e82bae2112a3affe8f7a"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "#### 外部音源の埋め込みについて",
+      "translation": "#### 外部音源的嵌入",
+      "source_sha256": "1c6d77c3b180dfaf296c822fdec35c45cedcd63666e6d044a9c403dd919f80af",
+      "translation_sha256": "584ca195a7bb83bb9525c9767bd9a0ed476cef7103c274a7644ec3584cde197a"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "実際の楽曲を参照する際には、YouTubeに加えて、*Apple MusicやSpotifyのプレビューリンク*を活用します。",
+      "translation": "介紹實際歌曲時，除了 YouTube，也會使用 *Apple Music 與 Spotify 的試聽連結*。",
+      "source_sha256": "ba810bb55d10d871c67f5bba0e4f892b5a3a5f8b1d0909192d5e92abbb390015",
+      "translation_sha256": "db579fea5d97ca67d805bc5c898d4df95bc73b48ccf8175d91f67635982a65f2"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED003TOKEN)",
+      "translation": "[外部媒體（需連線）](https://embed.music.apple.com/jp/song/1210094302&app=music&at=1001lKWt)",
+      "source_sha256": "f53e90e5f4e32c6e0ebe23a68d963fefd670b0c384be12f4f6a6f06792437d5a",
+      "translation_sha256": "9c34e0145ac94a09340856fcfebde8c878878f6ec2ca7ce80f3269dfa7857ec6"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "translation": "[外部媒體（需連線）](https://open.spotify.com/embed/playlist/2ARfNah27iNogdX7pPI1Zl?utm_source=generator)",
+      "source_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94",
+      "translation_sha256": "ff19d4e9ce149638f0783e10c64395d4d9eb37ac663f4b976396fb0756f8261c"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "いずれのサービスも、サインインしなくても30秒のプレビューが聴けて、**その30秒に解説したい内容が含まれるものを選んでいるため、サインインして頂く必要はありません。**むしろサインインしていると、逆に説明の該当箇所がどこなのかが分かりにくくなる可能性があるため、サインアウトした状態で閲覧することが強く推奨されます。",
+      "translation": "這些服務即使不登入，也能聽到 30 秒的試聽片段；**本站挑選的歌曲，都是在這 30 秒裡就包含想說明的內容，因此不必登入。** 反而在登入後，可能更難找到解說對應的段落，所以強烈建議以登出狀態瀏覽。",
+      "source_sha256": "efb0dfceb44088028f9de264b0cb0a7984387927ee6c92f4a4151d4ea9eb83fa",
+      "translation_sha256": "a77a7a829c78e5949ca0b8d12a4eed880bd34c306d4c51fffcb090687ea967d6"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "こうした音楽サービスのプレビュー音源は状況により接続がうまくいかず、音源が読み込まれない可能性があります。その場合はページをリロードするか、それでも改善しない場合は時間を空けて再度アクセスしてみてください。",
+      "translation": "這類音樂服務的試聽音源，有時會因連線狀況而無法載入。遇到時可以重新整理頁面；如果還是沒有改善，就隔一段時間再試。",
+      "source_sha256": "fcd449c710049ea2ddb79508442be5a2c199b09f2b59d90629852cfb2d942c33",
+      "translation_sha256": "8c0330e40cec118319de811a6575f0cd1b77cfbb7acfdd4ab0183b89c98c8490"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "### 楽譜ファイルについて",
+      "translation": "### 樂譜檔案",
+      "source_sha256": "c08b4a7b6cd1f420afc8c55a9fcb4bb32f04cf97ce50fd0fb5a7e27720c41533",
+      "translation_sha256": "8bc3272e5ae048e5298b0110261aa3154b2bc783b94ee84ad5afea39e541eb44"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "[![樂譜圖片](../../_assets/intro/00/images/57a096fd5a-M5-do-haromonize-T0123.svg)](https://soundquest.jp/files/svg/M5-do-haromonize-T0123.svg \"樂譜圖片\")",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "81efcb944a691825b170e5cd00cb3bdd4847938ac753d0d7d41ce1eb6926b419"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "コード編の楽譜など、サイトの多くの画像は「svg」というファイル形式を使用しています。svgは  \nいわゆる「ベクター」形式の画像で、jpgやpngと違って*伸縮しても画質が粗くならない*のが特徴です。",
+      "translation": "本站許多圖片，包括和弦篇的樂譜，都採用 SVG 格式。SVG 是所謂的「向量」圖形，與 JPG、PNG 不同，特點是*放大、縮小都不會讓畫質變得粗糙*。",
+      "source_sha256": "b88c9a86cfbc86c6bac6467f463157251cd5221f3f873fc02ae3b930d90566b1",
+      "translation_sha256": "d7560a2367b5ee5777201b9962b247f323f025bdd30311b06a3d0f833645fdaa"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "「どれだけ画像を拡大しても綺麗なまま表示される」というメリットがある一方、古いInternet ExplorerやAndroid機では表示されない可能性があります。しかし今後ベクター形式はどんどん一般的になっていくと思うので、このサイトでは特に古いブラウザへの対応は致しません。",
+      "translation": "優點是「不管放大多少，圖片依然清晰」，但舊版 Internet Explorer 或較舊的 Android 裝置可能無法顯示。不過，我認為向量格式未來會越來越普及，所以本站不特別支援老舊瀏覽器。",
+      "source_sha256": "cf742e6c87f57c13e3bbe642c23e48e8d1b5f6447ee089c20b1a12b1a249dc17",
+      "translation_sha256": "967bf062d855cc86650da09a27af0c2942a8877eb85840c40d0dcdb56ed9d0da"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "### ヘルプ機能について",
+      "translation": "### 術語說明功能",
+      "source_sha256": "b358c2bae94e5392fa7f2f4786faf8e428447882aff7421cfb593ccc5efe777f",
+      "translation_sha256": "ec010cbf00b42ed6ef1bdbaae38c159f4966d0ddd49bafd88129f61d999967fc"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "音楽理論学習における最大の敵の一つは、「専門用語を説明する中の専門用語の意味がわからない」という現象です。それを避けるためにこのサイトが実装しているのが、*ヘルプ機能*です。",
+      "translation": "學樂理的一大障礙，就是「用來解釋專有名詞的說明裡，又出現看不懂的專有名詞」。為了避免這種情況，本站設置了*術語說明功能*。",
+      "source_sha256": "3fbcab72e516ac1c389b927aa91e54eb2deb87e281306dc0b3c00cb81ce12c67",
+      "translation_sha256": "89c23ac591fa39cb92588ae20c05f4d5f49e3f640b4df092238803d7d83c1c02"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "・増4度  \n・シェル",
+      "translation": "・增四度  \n・Shell（日文作「シェル」）",
+      "source_sha256": "fe4c67086bfa5f4f78fffcaeac0730ae4ca545dc7359023b93e54ed9272e03ea",
+      "translation_sha256": "def17157ea386f723b3055547ce68b9593d6b613a541e873fa28830eb71026c0"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "↑パソコンならカーソルをホバー、モバイルならタップをしてみてください。ポップアップで意味が表示されるはずです。これがヘルプ機能。読みやすさを重視して、**見た目上の違いは全く無くしている**ので、分からない単語があった場合は、データベースに登録されていることを期待してカーソルをあててみてください。",
+      "translation": "↑ 使用電腦時，請把游標移到詞語上；使用行動裝置時，則可以點一下。應該就會跳出解釋，這就是術語說明功能。為了讓文章好讀，**這些詞語在外觀上完全沒有特別標示**。遇到不懂的詞，不妨試著把游標移上去，看看資料庫裡是否有收錄。",
+      "source_sha256": "a0f55d5c28fab3d32a57dc98b62ac41ff8f91577231370a80e44d1f5136008b5",
+      "translation_sha256": "87fd349f8c85385f0e3ab099bc3da5a387ab8c52fdd8c4f7bd274f3a23024e29"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "モバイル環境の場合、正しく表示されれば下の画像ように、下部にカードが重なるようなデザインになるはずです。",
+      "translation": "在行動裝置上，正常顯示時，應該會像下圖一樣，在畫面下方出現一張疊加的說明卡片。",
+      "source_sha256": "d2d6c1170e92bbfbc1e903c3b1c8cba2b1092c7115327108687d54836a2362fb",
+      "translation_sha256": "1e0ad25dd469b71142d42aca3c942075cf04ca18563b754e995db00824aa2e24"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "![](../../_assets/intro/00/images/79cb78c1a1-mobile-help.jpg)\n\n> [!note] 圖內文字譯註｜行動裝置的術語說明卡片\n> 畫面上方的文章：圖示和弦由 Sol♯、Si、Re、Fa 疊成，七音恰好是「調內音」。不過，有些和弦的七音會帶降記號這種臨時記號，這種色彩也可能不適合當下的情境。\n> 卡片標題：「相對於調的調內音」（Diatonic to the Key）。意思是某個音或音階，相對於目前的調「不帶臨時記號」。\n> 例句：「在 III7 中，♭13 延伸音是調內音。」「使用平行小調和弦時，七音及延伸音也可以選擇原調的調內音。」\n> 反義詞：相對於調的調外音。出現章節：和弦篇第 II 章。參照項目：〈大和弦的五度變位〉、〈延伸和弦②〉。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "105dded460ec0e9181e9456fc635fde3d8b6d4f9fb90ef4367fb6ad3f36e8f0e"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "モバイルにおいては、ポップアップの外側の領域をタップすれば、閉じることができます。",
+      "translation": "點一下彈出卡片以外的區域，就能關閉。",
+      "source_sha256": "354c8537603266806d5b29d10630a5590539d77b81a8aadbbe8d7142bf307375",
+      "translation_sha256": "4344deee988ed28673212a60f52a9baf63543209d2505f1cba0a44129ed2d682"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "しかし、もしヘルプの説明の中にも知らない単語が出てきてしまった場合は、もうどうにもなりません😭  \nその場合には、[用語索引](SQPROTECTED005TOKEN)のページから単語を探すことをおすすめします。なお、**後ろの章へ進むにつれて基礎的な用語はポップアップされなくなる仕様**となっています。これは記事のレベルに対して明らかに初歩的な用語でポップアップが出てくるのはかえって邪魔になるという判断からです。",
+      "translation": "但如果連術語說明裡也有不懂的詞，那就真的沒辦法了😭  \n這時建議從[術語索引](https://soundquest.jp/index/)查找。另外，**隨著章節深入，基礎術語就不再跳出說明**。這是因為，對文章程度而言明顯太初階的詞，如果還一直跳出提示，反而會妨礙閱讀。",
+      "source_sha256": "fbfada0dd616e51139bd5a3e8cd28a0976c258e19d3a64d22844aedca3eb89c1",
+      "translation_sha256": "87267ce9910c17b4f0607da69252993bc3ff2f17fe9e1276fad2e2cbd5e2418d"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "### 注釈機能と出典について",
+      "translation": "### 註釋與資料來源",
+      "source_sha256": "0dedc9f0b8d6a51a38f4d0635653914fb6bace91face5b9adcb0e0c791844080",
+      "translation_sha256": "ec4e424b0978837330a476f6af4f8f627af5e83eca5fc2d6dbf62a0082f4f2f4"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "ヘルプとは別に、注釈によって情報を補足する場合があります。→ [^sq-1]",
+      "translation": "除了術語說明，有時也會透過註釋補充資訊。→ [^sq-1]",
+      "source_sha256": "38c1ce09cdda721f442245eed093edfad36281443e2df7871693586364f370f6",
+      "translation_sha256": "d0dfde3d534c7b9e27e545c1bbe849383b34ebb44e144290ce93bc1e8d76f27f"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "注釈を使うのは基本的に「この説明だとこんな疑問を抱く人がいるかも」という場合に備えての*補足説明*か、内容に関してソースを明示した方が良さそうな場合に*出典*を示すときです。また出典を明記するのは内容が洋書から引っ張ってきた珍しいものだったり論文での研究成果だったりなど、自力で調べづらいようなものに限ります。  \nこうした注釈はあくまでも「細かいことが気になる人向けの補足」なので、これを読まずに進めても理論の理解には問題をきたさないようになっています。",
+      "translation": "基本上，使用註釋有兩種情況：一是預想到「有人看到這裡，可能會產生這樣的疑問」，因此提供*補充說明*；二是覺得內容最好附上依據，因此標示*資料來源*。而需要特別註明出處的，通常限於較難自行查證的內容，例如外文書籍中的少見觀點，或學術論文的研究成果。  \n這些註釋主要是「給在意細節的人看的補充」，因此即使先跳過，也不會妨礙理解理論。",
+      "source_sha256": "624fec9b4c5069a6377afd41db3d88de8efd88da045ad8a417a61a9ff2bcc679",
+      "translation_sha256": "bec8a1e528e4bde8bdc4c1515e5a59b60e471e3254fb7b96dcd18046c4f80082"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "## 表示オプションに関して",
+      "translation": "## 關於顯示設定",
+      "source_sha256": "ffcec6458dcf64dfec6fe1fc20d906ad4a43a385bad98ec090af454bfc6a6376",
+      "translation_sha256": "12690ef64eaa1a0e9dd4a9bfd2266af36fd4493e36464ced5a4a93e0f9ef34bd"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "ログインユーザーは「[プロフィール・設定を編集](SQPROTECTED006TOKEN)」のページから、表示に関するオプションをいくつか選択できます。",
+      "translation": "登入後，可以到「[編輯個人資料與設定](https://soundquest.jp/user/?um_action=edit)」頁面，選擇以下顯示選項。",
+      "source_sha256": "b97a7d8fcfd2e5082d5de7c12fd3092e30d45561c4754ac29b839c544ff674c8",
+      "translation_sha256": "e750ca3c63f7caf524615676b4ae4fcb337e1e94bc9f3a50ce6d28617890f905"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "- *表示フォント*  \n  本文の表示フォントをいくつかの中から選択できます。\n- *ヘルプキーワードの明示*  \n  ヘルプをポップアップできるキーワードに対して、点線で下線を引いてヘルプが出せることを明確化します。\n- *カラーユニバーサルデザイン*  \n  緑〜赤を用いたカラーリングを減らし、明度の違う青やしましまを利用したデザインに置き換えます。",
+      "translation": "- *顯示字型*  \n  可以從幾種字型中，選擇正文的顯示字型。\n- *標示可查詢的術語*  \n  在能跳出說明的關鍵詞下方加上點狀底線，讓人知道可以查詢。\n- *色彩通用設計*  \n  減少綠到紅的配色，改以不同明度的藍色或條紋來區別。",
+      "source_sha256": "ac56fad1f6987fa7ef326f2d659dd962a557fb506e1f7d2b12cfd6b5fbc8bb12",
+      "translation_sha256": "3bdadc727b13f572eaa943d7512a01f0198348032afe052cfa6ccef8f4c03c38"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "## 音楽理論の表記に関して",
+      "translation": "## 關於樂理的標示方式",
+      "source_sha256": "2326df0418ca4bd0eefdfed4c6bc38a1939c55b2b04d81cdb2b350b80b1f0321",
+      "translation_sha256": "d1c63776091b9fca977eb25516b67b08f7c3988f1028e0ac21ea069ff152951c"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "### 表現言語について",
+      "translation": "### 術語使用的語言",
+      "source_sha256": "2c17e775633d72fa7048fad3636129180635da485bdc8c441ba4fc07a567d744",
+      "translation_sha256": "ad5172af7adedb223f1fcabb2eb54cc579b0e7f0b3831e2f2566e0cdb72c8e8d"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "音楽理論の用語は、言語が様々です。英語のまま使われているもの、日本語訳の方が浸透しているもの、日本語しかないもの、ドイツ語から来ているもの・・・。このサイトでは、以下のような形でそれを表現しています。",
+      "translation": "樂理術語來自許多語言：有些直接使用英文，有些日文譯名比較普及，有些只有日文，也有些源自德文……本站會用下列方式呈現這些差異。",
+      "source_sha256": "b67e0fbb3b9a24149001a7fce7fdac9f052f87fefbbdf8b765cc3e0e197b2dfe",
+      "translation_sha256": "009a63f50b5aa551639e8e6025048530443bb50866584090f3447f6cf64ed429"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "###### **根音<sub class=\"eng\">Root/ルート</sub>**",
+      "translation": "###### **根音（Root／ルート）**",
+      "source_sha256": "97cd2ba6f9052d5eb8b514e60a4fb3a269a0e47e679c77633cf1f91d5f7551bc",
+      "translation_sha256": "785427cbbb181ff921efe15238adac9af175b005ffc5b62ce847fc796084e3df"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "上のようにカタカナの表記がある場合、これは日本でも英語の名称が一般に使われていることを示します。",
+      "translation": "像這樣附有片假名，表示在日本也普遍使用英文名稱。",
+      "source_sha256": "bfa888affaa2acb862324e3446c02c785f66286e2ef4211c8de5799427a12cf1",
+      "translation_sha256": "ccc5a5d4ee8fed2911af9fe7cec7edfcf2e58ccce6646a30f59b2872171371d4"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "###### **拍子<sub class=\"eng\">Time</sub>**",
+      "translation": "###### **拍子（Time）**",
+      "source_sha256": "e6349fa798efd499fcb6394ba0c6afd613e5c4c1c3711e5272d55e1eb8eb30fb",
+      "translation_sha256": "761bd330a54b9963d122adcde7cc35a3aff43da088b7ce0899d901ab62ff86f9"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "逆にカタカナがない場合、英語名は日本ではあまり使われていないことを示します。単なる参考として英語名を載せているだけ、ということです。",
+      "translation": "反過來說，沒有片假名，就表示這個英文名稱在日本不太常用，只是列出來供參考。",
+      "source_sha256": "b50481e9c1de35fff43a709b939ed4be52ffc612dd0c8cf4758f0fb45390e663",
+      "translation_sha256": "ecae6c592873bfb4363d73c64ff55a5089501422363c4527d6af3284d5cbb364"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "###### **ペダルポイント<sub class=\"eng\">Pedal Point</sub>**",
+      "translation": "###### **持續音（原文：ペダルポイント／Pedal Point）**",
+      "source_sha256": "5e880ef3bec68d8cd2cd0a99c73b01ab5d62e98753ac2fe1b7532c2d9f5d9435",
+      "translation_sha256": "6086b8aeedbc466a9cf35ffa223d0c514593c7f735dffdb2122a7244014088c1"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "「カナとアルファベットのみ」の場合、これは対訳が存在しないか、あったとしてもあまり使われていないことを意味します。",
+      "translation": "如果原文「只有片假名與英文字母」，就表示沒有日文對譯，或即使有也不太常用。此處的「持續音」是為了方便台灣讀者理解而補上的中文名稱。",
+      "source_sha256": "a5f6cee1923b88505ecd93d4fda724d0c17a5de84800e253227c638e948108e2",
+      "translation_sha256": "17c494022fcdcaec4fa12574ea51c34be606586501a4247222081e90b7f7cc28"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "和名・英語名の両方が使われている語については、クラシック界隈では和名、ポピュラー界隈では英語名が用いられる傾向にあります。好みのものを覚えればよいでしょう。",
+      "translation": "至於日文名稱與英文名稱都有人使用的術語，古典音樂圈傾向用日文，流行音樂圈則傾向用英文。選擇自己喜歡的名稱來記就可以了。",
+      "source_sha256": "b3cfe068c662d30c0e7b83b07834716b87ff8c7596ad6904b47e36b4dc767fce",
+      "translation_sha256": "e4da8868f0a915d928ba5e9b7214cd6a34624e1ad98abab4bf9945ad88cd4da4"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "[^sq-1]: このようにして、ポップアップで注釈が表示されます。",
+      "translation": "[^sq-1]: 就像這樣，註釋會以彈出視窗顯示。",
+      "source_sha256": "136dbacf588c9fefb1fbff335b354bce39f96a6812cd86636030d8788a300822",
+      "translation_sha256": "21175ffd1ccd6a9312142bc3c95520ecc4eea93752e6ed2e8da6e6b9b84377bd"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

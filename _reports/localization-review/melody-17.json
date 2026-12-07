@@ -1,0 +1,509 @@
+{
+  "section": "melody",
+  "unit": 17,
+  "review_notes": [
+    "完整比對 Root Shell 特質、限制及所有西洋／日本歌曲案例與時間點。",
+    "補回 Adele、Creepy Nuts、back number 與無詞哼唱的分析定位。",
+    "2026-12-01：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/17-body.md": "462b0b8b8184985669563d8cf893c26186f1da87788d64fc66c17b43f1ee35f7",
+    "_sources/melody/17-translation-template.md": "6f1b360d7dc006f6e786fad3ba1a32fda1ac5bfc92a309d252a2fc445c487b4d",
+    "_sources/melody/17-zh-draft.md": "b97c0d75f23cdedd7e943dc74bfb21ca732ecacecdeb7910da5dee6e3e255043",
+    "03-旋律篇/02-旋律與和弦/zh-TW/17-Root Shell的用法.md": "139ca1df95c3a66e7d348706a76e752ca8f58c25efb2c7794e75bc582af2a219"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.641929+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/17-body.md",
+      "sha256": "462b0b8b8184985669563d8cf893c26186f1da87788d64fc66c17b43f1ee35f7"
+    },
+    "template": {
+      "path": "_sources/melody/17-translation-template.md",
+      "sha256": "6f1b360d7dc006f6e786fad3ba1a32fda1ac5bfc92a309d252a2fc445c487b4d"
+    },
+    "draft": {
+      "path": "_sources/melody/17-zh-draft.md",
+      "sha256": "b97c0d75f23cdedd7e943dc74bfb21ca732ecacecdeb7910da5dee6e3e255043"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/17-Root Shell的用法.md",
+      "sha256": "139ca1df95c3a66e7d348706a76e752ca8f58c25efb2c7794e75bc582af2a219"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "前回の内容をおさらいすると、こうです。メロディは、コード内ディグリー(コードのルートに対してどの位置を取るのか)によって多大な影響を受ける。各度数が、それぞれのキャラクターを持っている。",
+      "translation": "先回顧上一回：旋律會深受和弦內音級影響，也就是相對於和弦根音所占的位置。每種度數都有自己的性格。",
+      "source_sha256": "532398b09980eee26fa13382d93b404aa46bafbe6bc61b2696fb73e7c2e36ec9",
+      "translation_sha256": "3745f8d69093c5ca74fe04181b3be6a4b00388ae509954abe0ed893c81c08f1e"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1,
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜不同 Shell 的特徵\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。下方「それぞれに特徴がある」＝「各自都有其特徵」。\n> <!-- sq-image-note: melody-17-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "b0938b2e78dcfc402a4ff5ef87f81e2dbd43676c09767f8cf794894059c04d3f"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "そこで、その漠然とした性質に「シェル」と名前をつけ、きちんと分析していこうというお話でした。まずは、コードのルートをメロディが位置取る、*Root Shell*の用法からです。",
+      "translation": "為了清楚分析這些性質，我們把它命名為 Shell。接下來先看旋律位在和弦根音上的 *Root Shell*。",
+      "source_sha256": "c6756367811b0c6cfc25b0bf4e7a254250d3670f5c99dd98b74a802eaf022bee",
+      "translation_sha256": "f630e0b21c54e0eaf85df7f3f25e08af9b4b454a13138e1e356d86354f3e8724"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. Rootシェルの特質",
+      "translation": "## 1. Root Shell 的特性",
+      "source_sha256": "8ac149bfdcfc8fb7ef3e55d74d14804d1a7689cc9e94cdeb502e3d745a393ba0",
+      "translation_sha256": "32648d6f4cd8d46fa966b3db7e6529233eaa2a16d6572d90e78c036e033d509b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "こちらは*ルート*を中心にして作ったメロディラインの例です。コードが変わった頭は全てルートで統一しました。前回の比較でもそうでしたが、かなりストレートな響きがしています。",
+      "translation": "這是以*根音*為主軸設計的旋律，每次和弦轉換後的第一音，都統一選根音。就像上一回的比較，聲響相當直接。",
+      "source_sha256": "ce3b5bee613ea9d188a8265a85091596ea4377c7e7b356cb853bf61e8ed1243e",
+      "translation_sha256": "540ee6b16b966b9c445719b93e5a7f558a4d3f66130114c9b3ed0d2a14ee2c28"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "ルートは当然ながら和音の根っこを成す音であり、最も和音の性質を明確に反映します。Rootシェルの性質はパワフル、素朴、ストレート、シンプル。そういった類のものになります。",
+      "translation": "根音是和弦的根基，最明確地反映和弦本身。Root Shell 的特色，可以概括為有力、樸實、直接、簡單。",
+      "source_sha256": "ab06df2425f9d0ee17d2dfb791f019f20d4844d2acd211584f899818a1943e7d",
+      "translation_sha256": "7d28f09dfed2384f972d71de9ac7064812b1cfb3f25a9f56665eef8c0261f794"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "### Rootシェルの注意点",
+      "translation": "### 使用 Root Shell 要留意的地方",
+      "source_sha256": "15158298c5ef626610172a91ca10fa66142e49698a67a90cab046b0042b85a31",
+      "translation_sha256": "9135b284b9d9fce431c6bbef56e27e15d3acf807ff67fe95b29664be35444673"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "ルート音ということで、いちばんの基本に思えそうなこのRootシェルですが、実は意外と使いどころを選びます。",
+      "translation": "既然是根音，看起來應該最基本、最好用，但 Root Shell 其實頗挑場合。",
+      "source_sha256": "66841f26d1887d5f9316246d823a2c9318562502e31077d65b2cee4b9e7f54cc",
+      "translation_sha256": "244e99fd724a70a4e31fe96eb4d11a6474f1c230c4c9c1da0f3d69b3cbc1f591"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "音響にカラーを与える3<sup>rd</sup>や7<sup>th</sup>に対し、Rtはひたすらまっすぐ。そのため、どうしても響きが貧弱になりがちなのです。特に楽曲のたいていの場面ではベースがルートを弾くので、Rootシェルのメロディはそれとユニゾンすることになりますから、どうしてもルートだけが目立ってしまってバランスが悪くなりやすい。したがってその**ストレートさが生きる状況で使ってあげることが望ましい**のです。",
+      "translation": "三音與七音能增加色彩，根音卻是一味直線前進，因此聲響容易顯得單薄。而且多數時候，低音本來就在演奏根音；旋律再選 Root Shell，就會與低音同音，讓根音過度突出、破壞平衡。因此，**最好在能發揮它直接感的情境中使用**。",
+      "source_sha256": "e59e0ef0ab9c4c4ed0bbf77031cc53f16c4f81a6c9f37bb81ae8d7b722a801cd",
+      "translation_sha256": "1616019a92b8ec2ad548648a91a21427320f72cb72008f29450b4afbe5339b78"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "## 2. Rootシェルと洋楽の実例",
+      "translation": "## 2. Root Shell 的西洋歌曲實例",
+      "source_sha256": "54496abe5137df43d188830b16e2e9fe30a173657920f7d2e256c6a48e699626",
+      "translation_sha256": "e57567ad74b07c859e8061caa47338dcaf5b49e86cd8a9ee24e1a4b5246254d5"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "実際にRootシェルの良さを活かした曲例を見てみましょう。まずは洋楽から…",
+      "translation": "來看看實際歌曲如何發揮 Root Shell 的優點。先從西洋作品開始。",
+      "source_sha256": "68bb0b2b83da3355e170a4510dbede5d0bbd97eb2db375322ecedc5ba34b370b",
+      "translation_sha256": "bbe15c1ee8b1a7dc02eb35f75a17ec4bdf4581c6bf736283d7d19b4f431f55c3"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "#### Hot Chelle Rae – Tonight Tonight",
+      "translation": "#### Hot Chelle Rae – Tonight Tonight",
+      "source_sha256": "357a8694fe787e35a4f61b40aaa3a79a3ccf33d81f45def6175086473aab543b",
+      "translation_sha256": "357a8694fe787e35a4f61b40aaa3a79a3ccf33d81f45def6175086473aab543b"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED002TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED002TOKEN)",
+      "source_sha256": "846de151e706c04e9eeefbe4e18098d9e03e855b8781639b6acefe56b023ac53",
+      "translation_sha256": "846de151e706c04e9eeefbe4e18098d9e03e855b8781639b6acefe56b023ac53"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "明るさを全面に出したこちらの曲では、何度も登場する「ラーラーラ」の部分が、ほとんどベースラインとメロディがユニゾンするRootシェルになっています。  \nこれは本当にRootシェルの典型的な活かし方で、余計な飾りなくシンプルにベースとメロディが重なることで、最上級にキャッチー、分かりやすい音楽を演出しています。ジャズのような大人っぽさはありませんが、代わりにまたとない元気さがありますよね。",
+      "translation": "這首把明亮感充分展現出來的歌曲，反覆出現的「ラーラーラ」（啦、啦、啦）段落，幾乎都讓旋律與低音線同音，形成 Root Shell。\n\n這是非常典型的活用：不加多餘裝飾，讓旋律與低音簡單重疊，形成極好記、容易理解的音樂。它沒有爵士般的成熟感，卻有格外鮮明的活力。",
+      "source_sha256": "1fb78e535c95c1c41844e018e1e4601074c9e61a38a9150d3466e3ab8d5cfa00",
+      "translation_sha256": "61c6695649d62b0afacd0f6526df6effe4a39d7ca059f2087b6ce4bf69efc583"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "#### Adele / Rolling in the Deep",
+      "translation": "#### Adele / Rolling in the Deep",
+      "source_sha256": "709bcf78c3abf5f80a227f85190d7bde3116cb93e216733cfbd3b31b872f3a55",
+      "translation_sha256": "709bcf78c3abf5f80a227f85190d7bde3116cb93e216733cfbd3b31b872f3a55"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED003TOKEN)  \n熱情的なサビの歌い出し、「We could have had it all」のロングトーンが、VI<sub class=\"symbol-quality\">m</sub>のコードにメロディも第vi音を伸ばすという、めちゃくちゃストレートなメロディになっています。  \n特に2周目「You had my heart inside of your hand / And you played it」のところは、VI<sub class=\"symbol-quality\">m</sub>VIVそれぞれでルートを歌うという、ルート3連発です。",
+      "translation": "[外部媒體（需連線）](SQPROTECTED003TOKEN)\n\n熱情副歌開頭「We could have had it all」（我們本來可以擁有一切）的長音，在 VIm 和弦上延長第六音，也就是根音，非常直接。第二輪的「You had my heart inside of your hand / And you played it」（你把我的心握在手裡，卻玩弄了它），更依序在 VIm、V、IV 上唱根音，連續使用三次 Root Shell。",
+      "source_sha256": "a38a506508701c8ed86e3453bb1359dab7e92cdaaf0ccb759930b9e9f34f5abd",
+      "translation_sha256": "d2356c6ca2fb76d4655a053f268475574648d7bf560f348f6932cd95addb521b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "この曲は、失恋ソングなのに一切メソメソせず、むしろ怒っているという変わったテーマの曲。ですからそのパワフルな感情を削がないという点で、ルートを中心にしたメロは最適と言えます。一切の回り道なしに、ストレートパンチでハートを殴りにきている感じですね。",
+      "translation": "這是一首失戀歌，情緒卻不是哭泣，而是憤怒。以根音為主的旋律，恰好不會削弱那股強烈情感，像是不繞路，直接一拳打向內心。",
+      "source_sha256": "0ec4fdacda361afb9c3a9ccc46cea43ea8ac448d2a7c240114bd15f885170433",
+      "translation_sha256": "fc449327312d19d582539c140de79d939b52e16b21b9095adcaff7f4c5855f80"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "#### Heartbreaker / Led Zeppelin",
+      "translation": "#### Heartbreaker / Led Zeppelin",
+      "source_sha256": "6f83cc7950ea478a9a161b149e7632acae5a09ba7d147d0169b9072691017a02",
+      "translation_sha256": "6f83cc7950ea478a9a161b149e7632acae5a09ba7d147d0169b9072691017a02"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "source_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94",
+      "translation_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "このサンプルの方はブリッジ部分なのですが、ギター・ベース・メロディの三者が全員でリフのフレーズをユニゾンしています。「このリフが最高なんだから、全員このラインでいいじゃん！」という潔さがいいですね。このストレートさは、他では出せない、ルート・シェルだけの特質です。",
+      "translation": "這個片段是 bridge，吉他、貝斯與人聲三者一起演奏同一條 riff。彷彿在說：「這條 riff 已經夠棒，大家全部跟著它就好！」這種乾脆、直接的效果，正是 Root Shell 獨有的性格。",
+      "source_sha256": "911cd94a13c2c79f2a7a139eacbeef58a81800bba63c2ea78ed42c057d264d1e",
+      "translation_sha256": "418796a1ca0523a21c9021e6ce809ae452799f4fe2becb93d5be3a9537591940"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "#### The Robots / Kraftwerk",
+      "translation": "#### The Robots / Kraftwerk",
+      "source_sha256": "eb27a5dd0cc3d5172356246d24ff4ad7d132accc445ec5652eedf5e3b40b7879",
+      "translation_sha256": "eb27a5dd0cc3d5172356246d24ff4ad7d132accc445ec5652eedf5e3b40b7879"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "こちらはテクノの始祖とも呼ばれるグループ、クラフトワークの代表曲のひとつ。0:39から歌が始まりますが、メロディはほとんどベースラインとユニゾンしています。ロボットという感情のない存在、それを音楽的に表現するにあたって、「ルートからほとんど動かないメロディライン」というのはまさに情緒の排除であり、ぴったりの手法ですね。",
+      "translation": "這是常被稱為 techno 先驅的 Kraftwerk 代表作之一。0:39 起進入人聲，旋律幾乎一直與低音線同音。要用音樂表現沒有感情的機器人，「幾乎不離開根音」的旋律，正好能去除細膩情緒，是很合適的做法。",
+      "source_sha256": "60da29a64120820ccb7066706ba2edca092bb42ee65f6bedb67f02c40506905d",
+      "translation_sha256": "a87b0eb0ab30b5b01ed523d00785b09a6aad39ca9b8ea88299b4199702eed103"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "## 3. Rootシェルと邦楽の実例",
+      "translation": "## 3. Root Shell 的日本歌曲實例",
+      "source_sha256": "6c12f76bf80fc3df3fa31d31e702eca0b7fd28965eeedbf8b476ed865f73ec23",
+      "translation_sha256": "cdf9875d09136f36a01efb42baf7c28d16c2c6ca560677711901da7b4d2b8a92"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "やや複雑な音楽が一般に浸透している邦楽ではRootシェルが打ち出された楽曲はそんなに多くありませんが、いくつか発見したものをピックアップします。",
+      "translation": "作者認為，日本流行音樂普遍接受較複雜的寫法，因此以 Root Shell 為鮮明主軸的作品不算多；以下挑出幾個例子。",
+      "source_sha256": "25c06d837f8f02e9da4b3521dc63eeebc061b9335e33dc189f632da58b1e1fae",
+      "translation_sha256": "0a64acea9112646184edd4bf8fbe66e49608e1724155a67f11a63e698ad3f649"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "#### 助演男優賞 / Creepy Nuts(R-指定&DJ松永)",
+      "translation": "#### 助演男優賞 / Creepy Nuts(R-指定&DJ松永)",
+      "source_sha256": "b2e537976e84c42d0f53adbb1f1698d72595d3dd0d36b74e97ba3aa22b4293cb",
+      "translation_sha256": "b2e537976e84c42d0f53adbb1f1698d72595d3dd0d36b74e97ba3aa22b4293cb"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "ラッパーとDJによるユニットの曲。「Six Manで上等」から始まるサビ部分が特徴的で、ほとんどルートをなぞるような形でメロディが進んでいきます。ちょっとコミカルな曲で、ましてやHIP-HOPですから、こういう音楽は単調なシェルが痛快に聴こえたりするものです。先ほどのLed Zeppelinの例と同じですね。シンプルで飾りっ気ないのが曲のテーマとマッチしていて、クセになる魅力を生み出しています。[MV](SQPROTECTED007TOKEN)もとてもシニカルで面白いですよ。",
+      "translation": "這是饒舌歌手與 DJ 組成的團體作品。從「Six Man で上等」（當第六人也挺好）開始的副歌很有特色，旋律幾乎沿著根音走。歌曲略帶詼諧，又是嘻哈，單純的 Shell 反而聽起來很痛快，和前面的 Led Zeppelin 範例相似。簡單、不加修飾，正好貼合主題，也帶來讓人上癮的魅力。[MV](SQPROTECTED007TOKEN) 同樣充滿諷刺趣味。",
+      "source_sha256": "74cd4a5d8419338c35b12c25dcd1fb6cc57e21b2f766eef7cf45e65961757db5",
+      "translation_sha256": "6c04dfa6cc01c4f980bb51e6a4d8d3d013cc4a899f9119be4181d9625aabbe38"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "#### 花束 / back number",
+      "translation": "#### 花束 / back number",
+      "source_sha256": "740a4e73d5192a8613c99d50a0741a2ac27693743ab515dc9befe7dbf7bd0af0",
+      "translation_sha256": "740a4e73d5192a8613c99d50a0741a2ac27693743ab515dc9befe7dbf7bd0af0"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34,
+        35
+      ],
+      "source": "1:14からのBメロ、「浮気しても言わないでよね」が、II<sub class=\"symbol-quality\">m</sub>VIVI<sub class=\"symbol-quality\">m</sub>のコードのルートにピタっと沿ったメロディになっています。リズムも8分音符の連続が多く、かなり単純。 Aメロは逆に細かく動いて情緒的な作りになっているので、それとのコントラストが際立っていますね。  \n歌詞のセリフの子供っぽさと、ストレートなルート・シェルの質感が相性ぴったりって感じですね。",
+      "translation": "1:14 起的 B 段「浮気しても言わないでよね」（就算劈腿也別告訴我喔），旋律緊貼 IIm、V、I、VIm 的根音。節奏也多為連續八分音符，相當簡單；相對地，A 段動作細密、情緒較豐富，因此對比格外明顯。\n\n歌詞對白帶點孩子氣，和 Root Shell 直接的質地十分合拍。",
+      "source_sha256": "e21887f7cd752fccec1717cd3e2c8d9c8b0c57f5210df7c8aba72b6cefcc63e2",
+      "translation_sha256": "46df6b636a8461ce64f34c6fea2d740287ee442b66ddcf3c93c74ea33b662e6e"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36
+      ],
+      "source": "#### 200ギガあげちゃう",
+      "translation": "#### 200ギガあげちゃう",
+      "source_sha256": "0ef2599cdc759e0ea26155d6efd53ffe2854f7127c924b57a231e89fe170f2d5",
+      "translation_sha256": "0ef2599cdc759e0ea26155d6efd53ffe2854f7127c924b57a231e89fe170f2d5"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        37
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        38
+      ],
+      "source": "ソフトバンクのCMソングです。冒頭のパートのメロディが最初から最後までずっとルートという、ポップスでは珍しいシェルの取り方をしています。単に学割を宣伝したいだけの曲ですから、余計な情緒は不要、という感じでしょうか。コードも IVIVV というパンクバンドのようなシンプルさで、完全に”やりきっている”ので、このシンプルさが曲の個性になっています。",
+      "translation": "這是 SoftBank 的廣告歌。開頭段落從頭到尾都唱根音，在流行音樂裡算少見。畢竟主要是宣傳學生優惠，或許不需要額外的情緒層次。和弦也像龐克樂團一樣，只用 I、V、IV、V 的簡單進行；徹底貫徹後，簡單反而成了特色。",
+      "source_sha256": "bfc4591376690cee439e8e0042e707553ec1e279da85b441c5cceaa3449fb9db",
+      "translation_sha256": "b59b8f38f1e2f9fb4e74f51273139b8230ed1071955365fe9d2277b32573252a"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "#### 楽天ラクマ CMソング",
+      "translation": "#### 楽天ラクマ CMソング",
+      "source_sha256": "54475d4b15e46c8634c2c2d0214055089b6e3d59d8a85aca90daf1352605bdcb",
+      "translation_sha256": "54475d4b15e46c8634c2c2d0214055089b6e3d59d8a85aca90daf1352605bdcb"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "こちらもCMソング。メロディはずっと単調なコードにルート・シェルです。",
+      "translation": "同樣是廣告歌，在單純的和弦上，一直使用 Root Shell。",
+      "source_sha256": "0b34f12f0db2656502f8135da14cfd64048dbfc3d233d230eb6f3add63db074a",
+      "translation_sha256": "cca3a4a967cfec40d5295d9281db094ca830779f18425d08db115f5330f10b95"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "だんだん見えてきたと思いますが、ルート・シェルは、*シンプルだからこそインパクトがあります*ね。そしてベースやギターと同じフレーズを重ねる結果にもなりやすいので、ロックさ、パンクさを演出するのにも適しています。  \n3rdシェルや7thシェルは彩り豊かで魅力的なのですが、彼らはここまでストレートにはなりたくてもなれません。コードと同じで、**それぞれのシェルに個性と役割があるのです**。",
+      "translation": "應該漸漸能看出來，Root Shell *正因簡單，才有衝擊力*。它也容易讓旋律與貝斯、吉他疊成相同樂句，因此很適合製造搖滾或龐克氣質。\n\n3rd Shell、7th Shell 雖然色彩豐富、很吸引人，卻無法同樣直接。就像不同和弦一樣，**每種 Shell 都有自己的個性與角色**。",
+      "source_sha256": "9d5995fb7976e16ba898ea32df2b3df88cd31625c400264985379d18ca301a4e",
+      "translation_sha256": "28ef9348b439b2bbed45883399c1c71099fe8358234bcc0dbe33dcab0316c425"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "これから3rd、5th、7thのシェルを理解するとまたさらに面白くなっていきます。先へ進みましょう。",
+      "translation": "接著認識三音、五音與七音的 Shell，會更有意思。繼續往下看吧。",
+      "source_sha256": "033ad2166bf8436147f553dbfdd38b2c68af299c823b76e660cb2de2c6a1bdaa",
+      "translation_sha256": "aa007ea3fa39a533803037958e1377dbd1ede9929022a9ca9bfe473a046c13a1"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "- Rootシェルは、「パワフル・素朴・ストレート」を特徴に持ったシェルです。\n- ベース音とユニゾンすることになるため、音響のパワーバランスが偏りがちであるという弱点があります。その特徴を生かすことが望ましいです。",
+      "translation": "- Root Shell 的特色是有力、樸實、直接。\n- 因為常與低音同音，聲響的比重容易失衡；最好順著這個特色來發揮。",
+      "source_sha256": "c71c1c8b3ebca2e1de33c38a7f45225ef7062aa68654d9b91207c1353f7689ab",
+      "translation_sha256": "c724794f2dfb41b5dc5d812addab31f3d73553b11b266b626f23f65a7935f220"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

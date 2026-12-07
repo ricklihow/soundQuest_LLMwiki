@@ -1,0 +1,99 @@
+{
+  "title": "減和弦的和弦音階",
+  "blocks": {
+    "0": "書籤",
+    "1": "到上一課，已介紹二十一種和弦音階。",
+    "7": "數量已相當多，不過還有幾種重要音階沒解說，再陪我多看一點。",
+    "9": "## 1. 兩種減和弦類音階",
+    "10": "這篇處理*對應減七和弦的和弦音階*。之前二十一種，只有 Altered Super Locrian 對應減七，這部分較薄弱，現在補強。",
+    "11": "#### 兩種填入度數的方式",
+    "12": "用一般音階當母體，不容易產生減七，頗麻煩。反過來，以減七和弦音為前提，填入中間的音。",
+    "14": "填法很多，但有正式名稱、常被使用的有兩種：*在各和弦音上方半音，或下方半音加入音*。",
+    "15": "###### 加在上方半音",
+    "17": "###### 加在下方半音",
+    "20": "上方半音那種，間隔整齊交替半、全、半、全；下方半音那種，則是全、半、全、半。",
+    "21": "兩音階相似，卻各有特色。仔細分析，學會區分。",
+    "23": "### 屬減音階（Dominant Diminished）",
+    "24": "先看上方半音填入的版本，稱**屬減音階<sub class=\"eng\">Dominant Diminished Scale</sub>**<a id=\"easy-footnote-1-56990\"></a>\n[^sq-1]。",
+    "26": "減七的異名同音很難處理。原本拼寫由前後關係決定，但單獨抽出和弦在理論裡討論，很難斷言哪個正確。CST 因此容許減七和弦的拼寫變動，唯獨這一類如此<a id=\"easy-footnote-2-56990\"></a>\n[^sq-2]。",
+    "27": "這裡暫時把譜面、度數的減七度改成大六度介紹。",
+    "28": "非和弦音全在和弦音上方半音，因此都是避用音。名稱冠 Dominant，是因為**這個音階也恰好包含屬七和弦的全部組成音**。",
+    "29": "大三度、完全五度、小七度，全齊了。因此雖為減七準備，也能在屬七上發揮。",
+    "31": "一換成屬七，就成為沒有避用音、延伸音豐富又好用的和弦音階，因此也常以「用在屬七上」介紹。",
+    "33": "### 減音階（Diminished）",
+    "34": "另一種在下方半音加入音的版本，簡稱**減音階<sub class=\"eng\">Diminished Scale</sub>**。",
+    "36": "不同於屬減音階，這裡加入小三度、增四度、增五度、大七度這種特殊組合，所以不對應減和弦以外的和弦，因而正式冠上減音階之名。",
+    "38": "### 關於延伸音",
+    "39": "減音階的延伸音，見解不統一。有的認為應遵循當下調音階，避免過度干擾調性<a id=\"easy-footnote-3-56990\"></a>\n[^sq-3]；有的只提醒九音、十一音刺激強，使用要小心<a id=\"easy-footnote-4-56990\"></a>\n[^sq-4]。到了這個程度，應該依自己想要的聲響判斷。",
+    "42": "這是經過減七和弦加入延伸音的實例。<sup class=\"symbol-accidental\"><img alt=\"♯\" decoding=\"async\" src=\"../../../_assets/chord-jazz/16/images/12211c67d1-sharp.svg\"/></sup>V°(M7) 加入首調 sol，相當於 III7(♯9) 省略根音，這樣理解，就知道自然聲響從何而來。因為是調內延伸音，所以自然。  \n最後 <sup class=\"symbol-accidental\"><img alt=\"♯\" decoding=\"async\" src=\"../../../_assets/chord-jazz/16/images/12211c67d1-sharp.svg\"/></sup>I°(9) 加了 re♯，實質帶來與 mi♭ 相同的藍調音聲響。減七也能這樣輕鬆加入延伸音，這種想法不學 CST，確實不容易看見。",
+    "44": "### 各種別名",
+    "45": "這兩種音階有不少別名，整理成表。",
+    "47": "②名字很有氣勢，伯克利系基本採這組。③名實相符，W、H 代表全音、半音，清楚易懂，似乎常用於日常場合，傳達性或許第一。",
+    "48": "④ Combination of Diminished 似乎是日本特有名稱，可簡寫「コンディミ」，好念、因此很普及。本站覺得①直接連結對應和弦性質、較好懂，因此優先使用。",
+    "50": "## 2. 調內減音階（Diatonic Diminished）",
+    "51": "減七配音階還有另一種方法：**用當下調的自然音階音填空隙**。  \n尤其是副屬和弦省根音形成的經過減七，為適度維持調性，推薦這個方法。",
+    "53": "這是來自 VI7 的經過減七 <sup class=\"symbol-accidental\"><img alt=\"♯\" decoding=\"async\" src=\"../../../_assets/chord-jazz/16/images/12211c67d1-sharp.svg\"/></sup>I°7 的範例。仔細比較，與剛才屬減音階、減音階都有細微不同。",
+    "54": "《The Berklee Book of Jazz Harmony》稱這類和弦音階為**調內減音階<sub class=\"eng\">Diatonic Diminished</sub>**。度數結構隨根音位置改變，所以這只是通稱、總稱。",
+    "55": "實際內容，接近**原先尚未省略根音的副屬和弦所對應的音階**。",
+    "57": "上一課的 Phrygian Dominant 加 ♯9，就與這個 C♯ 調內減音階相同，只要把第三音當根音演奏。",
+    "58": "稍保守的《The Chord Scale Theory & Jazz Harmony》用「必須依賴」這種強烈語氣，說半音上行的減七一定要這樣選音階。但剛才已示範，經過減七加入音階外延伸音，也能很美。一路確實磨練、實踐到這裡，已能相信耳朵自行判斷。",
+    "60": "## 3. 調式與和弦音階",
+    "61": "再確認用詞。CST 裡的 Mode，基本帶有母音階產生子代的語感。",
+    "62": "因此，之前二十一種稱為 Lydian Augmented Mode 等，非常自然。",
+    "63": "但這次的減音階、屬減音階、調內減音階，都不是從母音階產生，所以少稱 Dominant Diminished Mode，多稱 Dominant Diminished Scale。",
+    "64": "Mode、Scale 怎麼分，每人差異很大。最輕鬆或許是**兩個都不加**。只說 Lydian Augmented、Dominant Diminished，也夠傳達與記憶。這方面不必過度拘泥，寬鬆處理即可。",
+    "66": "這次減和弦內容，應該帶來一些發現。尤其減七還能以延伸音增色，很刺激創造力！輕鬆提供自己不容易想到的點子，正是樂理美妙之處。",
+    "67": "[^sq-1]: 如同之前的 Diminished，正確英文發音為 /dɪmɪ́nɪʃt/；日文「ディミニッシュ」是省去末尾 /t/ 的日常稱法。",
+    "68": "[^sq-2]: Mulholland, Joe; Hojnacki, Tom. The Berklee Book of Jazz Harmony (p.161). Berklee Press. Kindle 版. “the diminished seventh chord is the only chord type in which enharmonic spelling is deemed acceptable.”  \n    譯文：「減七和弦是唯一容許異名同音拼寫變通的和弦類型。」",
+    "69": "[^sq-3]: 「Berklee College Of Music – Harmony3」:  \n    “If the target for any diminished seventh chord is diatonic, the available tensions must be diatonically oriented.”,  \n    以及《コード理論大全》，p.222–223。  \n    引文譯文：「若減七和弦的目標是調內和弦，可用延伸音也必須依循該調。」",
+    "70": "[^sq-4]: “The Berklee Book of Jazz Harmony”:  \n    “The nondiatonic tensions 9 and 11 really give this chord an acidic bite. Use with caution!”  \n    譯文：「音階外的九音與十一音，確實給這和弦帶來酸辣刺激，請小心使用！」"
+  },
+  "image_labels": {
+    "メジャーキーのモード": "大調的調式",
+    "MMのモードたち": "旋律小音階的調式",
+    "七つのモード": "七種調式",
+    "半音上": "上方半音",
+    "半音下": "下方半音"
+  },
+  "semantic_review": {
+    "status": "agent_full_text_reviewed",
+    "reviewed_utc": "2026-11-26T09:27:54.336639+00:00",
+    "source_sha256": "8fb718315f14eb7c78360cc7b93ce42cda366240625dd67191b97f25eef56049",
+    "translation_sha256": "0ae234eb829b7f48daa33f4ff3e771d9ffa5329535bfe12f68f856c1e933bd9f",
+    "notes": [
+      "全部來源區塊已讀取並逐段對照；保留定義、對話、例證、限制條件、表格、註腳及引文。",
+      "VI-11、12、14、16 使用本輪補存的登入後 HTML 重建全文。區分調主音、和弦根音、母音階、調式、和弦音與延伸音；保留不同教材的見解。",
+      "原圖內日文未重繪；圖片替代文字已在譯稿中在地化。此紀錄為助理校訂，不是獨立人工審校。"
+    ],
+    "independent_human_reviewed": false
+  },
+  "image_annotations": {
+    "56": [
+      "> [!note] 圖內文字譯註｜音階標題：A 弗里吉安屬音階（±9）\n> A 弗里吉安屬音階（±9）。\n> <!-- sq-image-note: chord-77-56 -->"
+    ],
+    "52": [
+      "> [!note] 圖內文字譯註｜音階標題：C♯ 調內減音階\n> C♯ 調內減音階。\n> <!-- sq-image-note: chord-77-52 -->"
+    ],
+    "35": [
+      "> [!note] 圖內文字譯註｜音階標題：C 減音階\n> C 減音階。\n> <!-- sq-image-note: chord-77-35 -->"
+    ],
+    "30": [
+      "> [!note] 圖內文字譯註｜音階標題：C 屬減音階（用於屬七和弦）\n> C 屬減音階（用於屬七和弦）。\n> <!-- sq-image-note: chord-77-30 -->"
+    ],
+    "25": [
+      "> [!note] 圖內文字譯註｜音階標題：C 屬減音階\n> C 屬減音階。\n> <!-- sq-image-note: chord-77-25 -->"
+    ],
+    "5": [
+      "> [!note] 圖內文字譯註｜和聲小音階的七調式總表\n> 標題：由和聲小音階衍生的調式。由上而下：III 增五度伊奧尼安；VI 升二級利底亞；V 弗里吉安屬音階；I 和聲小音階；IV 升四級多利安；II 本位六級洛克里安；VII 變化超洛克里安。\n> 右側分類由上而下：增大七、大七、屬七、小大七、小七、半減七、減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-5 -->"
+    ],
+    "13": [
+      "> [!note] 圖內文字譯註｜減七和弦的琴鍵圖\n> Diminished Seventh：減七和弦。\n> <!-- sq-image-note: chord-77-13 -->"
+    ],
+    "4": [
+      "> [!note] 圖內文字譯註｜旋律小音階的七調式總表\n> 標題：由旋律小音階（上行型）衍生的調式。由上而下：III 增五度利底亞；IV 利底亞屬音階；V 降六級混合利底亞；I 旋律小音階；II 降二級多利安；VI 降五級愛奧利安；VII 超洛克里安。\n> 右側分類由上而下：增大七、屬七、小大七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-4 -->"
+    ],
+    "3": [
+      "> [!note] 圖內文字譯註｜大音階衍生的調式總表\n> 標題：由大音階衍生的調式。由上而下：IV 利底亞、I 伊奧尼安、V 混合利底亞、II 多利安、VI 愛奧利安、III 弗里吉安、VII 洛克里安。\n> 右側和弦分類由上而下：大七、屬七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-3 -->"
+    ]
+  }
+}

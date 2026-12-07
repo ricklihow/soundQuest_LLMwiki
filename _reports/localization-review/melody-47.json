@@ -1,0 +1,973 @@
+{
+  "section": "melody",
+  "unit": 47,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/47-body.md": "a0de5cd758085d1fbeee5452e0de34c7f13ec5ec98879e3dc1a75e21e960bac2",
+    "_sources/melody/47-translation-template.md": "355dc7086ee0ebede65d8959dbcc333d6f21bf0776cffc56eb66f6a1a9c3489e",
+    "_sources/melody/47-zh-draft.md": "468a636fb7bb941b7a46d75292c941e2ad7b7588bc8f063e46261f79a3faeccd",
+    "03-旋律篇/05-和聲配置解析/zh-TW/47-單音的和聲配置.md": "ef1e95b317bc8b2981dd29f235bfa5af020e2401f9b7c05d7e2ce8d21644d628"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.946130+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/47-body.md",
+      "sha256": "a0de5cd758085d1fbeee5452e0de34c7f13ec5ec98879e3dc1a75e21e960bac2"
+    },
+    "template": {
+      "path": "_sources/melody/47-translation-template.md",
+      "sha256": "355dc7086ee0ebede65d8959dbcc333d6f21bf0776cffc56eb66f6a1a9c3489e"
+    },
+    "draft": {
+      "path": "_sources/melody/47-zh-draft.md",
+      "sha256": "468a636fb7bb941b7a46d75292c941e2ad7b7588bc8f063e46261f79a3faeccd"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/47-單音的和聲配置.md",
+      "sha256": "ef1e95b317bc8b2981dd29f235bfa5af020e2401f9b7c05d7e2ce8d21644d628"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ひとつ前の記事で「シェル傾性」について確認したわけですが、ここからの記事群においては、いくぶん解像度を落とした「パリティ」による二分割方式を中心に話を進めていきます。",
+      "translation": "上一回細分 Shell 傾向性；接下來先稍微簡化，以奇偶性 Parity 為主要分類。",
+      "source_sha256": "ed11e7ff1d65b337bf997e0da8598250954edcedb86f3c82a76ef376a9868f77",
+      "translation_sha256": "33c6daba1ff04276aa188e26a50a2fbee364dcfb01e4b60e8d054748c7910bda"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1,
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜從音程到奇偶性\n> Interval＝音程；Parity＝奇偶性。左組奇數 Shell 記為 o，右組偶數 Shell 記為 e。R＝根音；M／m＝大／小；P＝完全；+＝增；o（音程前綴）＝減，後接度數。\n> <!-- sq-image-note: melody-47-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "4874a8638f125f6e9b5794ec7e81d8b06ae96000b03527e0c6f401005b53ebd1"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "本当はそれぞれのインターバルに特色があるわけですが、そこまで踏まえたハーモナイズ論は流石に冗長になりすぎます。同じ奇数シェルでも個性が異なることはII章でやったし、偶数シェルそれぞれの微妙な違いについてもIV章でガッツリやりました。ですので、そこに関してはもうこちらでクドクド説明しなくても理解できるという前提でいきます。",
+      "translation": "每個音程當然各有特色，但全部細講會太冗長。奇數差異第二章已談，偶數差異第四章也詳述過，這裡預設你能自行結合判斷。",
+      "source_sha256": "9f75aa22739190e9d86e2b9f6ef6cab2e83d8961db28ee19fd7f83bcaca8cb0a",
+      "translation_sha256": "c4312a317f388b8415388987acdd95625371d9cc6c00b226e1e39b9c76981cc6"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. ハーモナイズの思考回路",
+      "translation": "## 1. 配和聲的思考方式",
+      "source_sha256": "7716a7e9e119c4ec68ae64991c98e19c003af75126cd37df3cb5d1d2c3dd4f9a",
+      "translation_sha256": "327665d66f099070fa0f8a419a4fee71c2fdf8859354c1222b8bd610685e7667"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "さて、実践では複雑に動くメロディに対してハーモナイズをするわけですが、まずスタート地点として、この回では**単音に対してのハーモナイズ**から始めます。",
+      "translation": "實際要處理移動中的旋律，但先從**單音的和聲化**開始。",
+      "source_sha256": "c8ed0bba6f603e5cfdfcee0ba7cc76aec886feb4d14962b1630a9961a16abb6d",
+      "translation_sha256": "fe0934f8f9b25e2f846be6f0876156dc7c42dd9b5634a3fc99550b6b4c80d02b"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "単音に対しての音のあて方が分かれば、それを応用して実際のメロディラインにも綺麗にコードをあてることができるはずですからね。",
+      "translation": "理解單音選項後，就能延伸到整條線。",
+      "source_sha256": "e741876e0970a12a3715a34098d359faef62e20dedc0a6403a8608e52038b640",
+      "translation_sha256": "e949c966e4cdce932c587da2c074a643fac278aa1c38d93c5c7cf9df41b0a8a1"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "### フォルダ指向とタグ指向",
+      "translation": "### 資料夾思維與標籤思維",
+      "source_sha256": "3ba91c5a1e0239436ed14bcabd0c955d8ad39f950fcc1e90e3b302b84aa2c032",
+      "translation_sha256": "534176b6d9770bae4738c7acedbd7bbf8a5ff26672ffb3cf210590c99ddb4c44"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "ただハーモナイズの作業は流動的で、基準がひとつではありません。ルートが決まっている時もあれば、機能が決まっている時もあるし、もっと抽象的に「過激にしたい」とかを基準にする場面もありますよね。V章の言葉で言うなら、ここでもまた「*オーダー*」が複数考えられるのです。",
+      "translation": "配和聲沒有唯一篩選條件：有時根音已定，有時功能已定，也可能只想更大膽。用第五章的話說，Order 有很多種。",
+      "source_sha256": "38a51c6ca5fc487f6bfd8ffd20e5fca9da5b0b89fe32181158f64c8327cb67fb",
+      "translation_sha256": "1b3b0375e96af3f5be4d06aa67571242fda3db355be77050548b7a5380e3d62d"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "しかしその際、これまでコード編で学んできたコード理論の体系というのが、*この作業にあまり適していない*ことに気づきます。というのも、コード理論の体系は「二次ドミナント」「パラレルマイナーコード」「転回形」など、**コードの理論的な解釈を元に分類してまとめているから**です。",
+      "translation": "但先前的和弦分類，未必最適合這項工作，因為教材往往依**理論來源與解釋**，分成次屬和弦、同主音小調借用、轉位等。",
+      "source_sha256": "1ade2aed72ea670732c68d317bb5198a0e973f4b7fb57926b2b4cd7969b6a764",
+      "translation_sha256": "1c63a0f0eb29049d6b22e1bfa88bc9605241c3d2c7fa5b9e849bded248b7cbe7"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "こちらは基本的なパラレルマイナーコードたちで、私たちはこれを見て「ああ、共通する仲間が集まってるな」と感じるわけですが、実際には*ルートも機能もバラバラ*なのですから、**ハーモナイズに関してはこの7人はちっとも仲間じゃない**のです。「ここで短調の雰囲気を混ぜ込ませよう」というような限定的なタイミングでしか、彼らをグループとして見ることはない。",
+      "translation": "看到這些借用和弦，我們會覺得它們是一家人；實際上根音、功能都不同，**對配和聲來說，未必是一組同類選項**。只有想加入小調色彩時，才特別需要整組看待。",
+      "source_sha256": "aba89ecc91823c6b463bb44cd5a98f79affe768418fbf06f14825f5b06306942",
+      "translation_sha256": "043d13848f389d28290d518e0e1e8f57bd926cb6d165d36a5fb0570dedfeaca1"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "ですので、頭の中でコードたちが理論書どおりにくっきり“フォルダ分け”されていると、それって実は*ハーモナイズをやりにくい思考環境*になっているということなんですね。",
+      "translation": "因此，腦中若只照教材分資料夾，可能反而不易快速配和聲。",
+      "source_sha256": "1319d718784b6ba09b8659778e2ce8d96c59e90e4b5e223ad692187da83a59f8",
+      "translation_sha256": "3bda142c503e25be6e44744f8fb688d4bb4aa31c295cde1e04913411fecd3a07"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "#### フォルダ的な脳内",
+      "translation": "#### 資料夾式整理",
+      "source_sha256": "c11e5b05b8d176ff42e94e0a0bfab3fbdc0f533dc6d0d0670eb673be8cb469e8",
+      "translation_sha256": "18957fa791836251074d434c186d14927ced9606addb062d2a23c84cde7ac7c0"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜以資料夾整理和弦\n> 最上層：腦。分類資料夾：調內和弦、次屬和弦、掛四和弦、減七和弦、三全音代理、轉位、持續低音、同主音小調。\n> 同主音小調下的音階資料夾：自然小音階（三個降記號）、多利安（兩個）、和聲小音階（兩個）、混合利底安降六（兩個）、和聲大音階（一個）、旋律小音階（一個）、混合利底安（一個）。\n> 選取檔案 IVm△7.chord；延伸音：9、+11、13；最後使用日期：2020 年 2 月 22 日；プレビュー＝預覽。和弦檔名與符號保留。\n> <!-- sq-image-note: melody-47-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "b3ba45feb71a4181d00be6f7096f0fbdd3c2af63760d0fd53cb5f867d9048a1d"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "イメージでいうと、こういうことです。脳の中での情報整理が“フォルダ型”になっていると、他のコードを探しにいく時、いちいち上のフォルダに戻っていかないといけなくて時間がかかるわけですね。",
+      "translation": "想找另一類，就得先回上層，再進別的資料夾，速度慢。",
+      "source_sha256": "cf33f3d587596749044bce6a2f2d28726b48e2505227850f2ba51ffbead5e66b",
+      "translation_sha256": "01ebe02792467cd17228f5ce92423d8fe3fe10ddf529af11ad4682cb5c21f725"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "ハーモナイズをスムーズに行うには、もっと横断的、かつ複合的にコードを絞り込んでいける形でコードを整理しておく必要があります。じゃあそれは何か。そう、**タグ**です。",
+      "translation": "需要的是能跨分類、複合篩選的方式，也就是**標籤**。",
+      "source_sha256": "10747fb81ec9d6375f0f65737c6eedcb49f0e6313cf095d268ee5393d6605d75",
+      "translation_sha256": "d3ca7433e579e3c1a2d4eb7c05a50d58109fdb288f4321853dfef36b70ddc802"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### タグ的な脳内",
+      "translation": "#### 標籤式整理",
+      "source_sha256": "dcff2dedc82c05f26edec25cbcbe18f60318979c2f806cb6cf0590cb8a788e5b",
+      "translation_sha256": "c81c7b1519ab6f7ade17f58c402964cc040d51fb2625928294d0fc1885cd521b"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜以標籤整理和弦\n> 帳號名稱：腦內和弦整理機器人（@chord_matome）；Share＝分享。貼文：「IVm△7(9,+11,13)，真的超有情感。」標籤依序：根音 IV、下屬功能、調外和弦、同主音小調、降系、m△7、感傷、La♭。\n> <!-- sq-image-note: melody-47-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "0a5142dd013308e8cd6943453d59b750e94aa25fa301a76eed516ba4bf06133f"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "一見ゴチャゴチャしている気もしますが、実際にはこのイメージの方がハーモナイズの理想環境に近いです。すなわち、階層的にコードを管理するのではなく、*ある特徴を持つコードをワンクリックで引き出せる環境*です。",
+      "translation": "看似凌亂，其實更接近理想：不只依階層，而能立即取出具有特定特徵的和弦。",
+      "source_sha256": "34b6ec29cbabe69876ce6026a83673e0adde9fa0834ca5f8c9d597eff6203a0d",
+      "translation_sha256": "a3122426682211e059592926c042af2a3ac0c656f37b471a1a372d20bada555b"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "“タグ付け”がきちんとなされた状態であれば、そこから“フィルタリング”の機能を使って瞬時に目当ての音を見つけ出すことだって簡単にできます。",
+      "translation": "標籤齊全，就能快速過濾。",
+      "source_sha256": "cafa0a20d023201fb912f653b84b0ab1744f0b379650b61bad81c170adb41922",
+      "translation_sha256": "904bdba2763885609a5e4a7aef1bb3e6f0a826c5afbca1879fefb49563a3d9bc"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24,
+        25
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜腦內和弦搜尋介面\n> 標題：腦內和弦搜尋；取消。基本設定：旋律 Do；奇偶性僅選奇數；根音範圍 I～VII。功能選項：主、屬、下屬；變位選項：無、升系、降系。下方按鈕：篩選。\n> <!-- sq-image-note: melody-47-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "723b7c9ff061a336aed9b9f496f324fbaf54a8bad1207719ddf3922e7e35bda1"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "こんなアプリがあったらいいな・・・ではなくって、実際に*脳内にコレを搭載するのが目標*ということですね。状況に応じて、ルートだけ固定したり、パリティを制限したりといった「絞り込み検索」を、頭の中でススっと出来るようになるのが理想です。",
+      "translation": "目標不是等待一款軟體，而是*在腦中建立這種能力*。依情況固定根音、限制奇偶，快速找聲音。",
+      "source_sha256": "9063ef35b0047cb5bd3ac79bc89fec30fc8b887e0cd6994cbaaacffc6b7d77b9",
+      "translation_sha256": "9f9a38f9547a13f0f6035854fcd8ebe70a089d1bdf2588ea3e0dea27b6b20000"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "#### 機能で検索",
+      "translation": "#### 依功能搜尋",
+      "source_sha256": "cee460410cc7518dc51babaaed44fa906565ca2f7030435f3ae16795fd063e51",
+      "translation_sha256": "a4a07011494baa04e97fa07b59c7b86ce54afb56adcc5dc0eb42831edcb0fe70"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "これまでの課程の中ですでに習得しているフィルタリングというと、*機能を元にした検索*がいちばん確立されていると思います。",
+      "translation": "前面較熟悉的，就是*依功能找和弦*。",
+      "source_sha256": "4f765c637af82e85bd23783739a8fee52b354322c0019fee743fe317a4f15225",
+      "translation_sha256": "56c37af98f52f8909d42cbf7f9aabd86d87a2c75f3d2893ed606cf62af416c1b"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "こうやって、トニック機能と定めたうえで、代理コードや転回形といったバリエーションを考えていくのは定番のやり方ですね。ただ、このようなコードオーダーの方法論だと、コードを代理した結果メロディとぶつかって、メロディの方を変えたという経験もこれまでに一度はあるのではないでしょうか? そんな風にコードに振り回されることがないよう、この記事では*メロを固定した状態からのフィルタリング能力*を強化していこうと思います。",
+      "translation": "先決定主功能，再找替代、轉位，是常用方法。但也可能換完才發現與旋律相撞，只好改旋律。為了避免被和弦牽著走，這篇練習*固定旋律後的篩選*。",
+      "source_sha256": "5b9905996a3e784b754b38a4faaee219bca5bb576b824539678c0f28b92f887c",
+      "translation_sha256": "045a799c4a8ace97f90a57fa623e4c94d3cd09a1dae236fcd6e8f025ef0fa0f8"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "## 2. ダイアトニック検索",
+      "translation": "## 2. 搜尋全音階內和弦",
+      "source_sha256": "6c24ba5a4b3cf75b2887ae8fa2b07028ee70a724e4e7f393687d05692386bd54",
+      "translation_sha256": "eab5c1704b5daa251f0c20f96e9e3dfeaa10f768ddc06b33b5006baadd1bd16c"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "今回は代表例として、*「ド」のハーモナイズ*を試みます。ひとくちに「メロ固定のハーモナイズ」といってもその先のオーダリングの仕方はさまざま。今回はリアルの場面で実際によく行うオーダーを踏襲しながら解説していきます。",
+      "translation": "以替 *Do* 配和聲為例。後續還有不同排序方式，這裡沿實作常見步驟說明。",
+      "source_sha256": "88a182d8abef6f9e0e93ba840b448c3017a9b48bd9e4e36db5f64d1185d13b76",
+      "translation_sha256": "b431cef55e1186cff04335c0b29a122ddba2d452f01b28eaab51972f5d97d1e5"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "ハーモナイズのスタート地点はやはり、臨時記号の一切ないダイアトニックコードの世界からです。まずは何の加工もせず、7つのダイアトニックコードをそのままあてていきます。",
+      "translation": "先不加臨時記號，直接試七個全音階內和弦。",
+      "source_sha256": "8eca6cf40bb06964cdb19d6e31ded9a5b85fcfc938b0facbae90361da37d8a90",
+      "translation_sha256": "8831cb01abe3caf30b5295e56579e694e938d8222565b063b9c4ef654afff4b4"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "「パリティと接続系」のときにやったことを思い出して、Rtシェルになる状態から3度ずつドロップしていくと、奇数シェルを順に総取りできるのでおすすめ。いざ並べると、*奇数パリティの範囲ではドミナント機能のコードが存在しない*ことが分かります。そして右の3つはいずれも高傾性シェルですから、これらでハーモナイズをすることは「ドを緊張役として使うこと」を意味します。間違っても「これらのコードではハーモナイズできない」ではないですからね!",
+      "translation": "從旋律是根音的位置出發，低音每次下三度，就能依序找到奇數 Shell。可以看出，*奇數那一側，沒有典型屬功能和弦*。\n\n右邊三個傾向較強，若採用，就是讓 Do 扮演張力音，不代表不能配。",
+      "source_sha256": "134828689348dcd3bdea34f16f95022a8860a950528eb504efcd29b9af28322a",
+      "translation_sha256": "99a48156250750f35b4cb8412f4dee9597b92e4802fd7f62c4e131e16c4bd574"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "#### 高傾性シェルの活用",
+      "translation": "#### 活用強傾向 Shell",
+      "source_sha256": "da22d4f2efaabba8fd34ed520d590b7b7ae2161473ba07acaa3032660f6e12ce",
+      "translation_sha256": "c483fa75101673c96a0ff0df6c3b60c989af32c50f7b2d22b1d950da3ad8e37a"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "万にひとつ、VII<sub class=\"symbol-quality\">SQPROTECTED008TOKEN7</sub>の上でドをガッツリ伸ばすのはダメと思っている人がいるかもしれないので、念のため実例を置いておきます。",
+      "translation": "若以為 VII<sub>SQPROTECTED008TOKEN7</sub> 上不能延長 Do，先聽實例。",
+      "source_sha256": "7ca3e89fcadddd343dd1b8dee1a5988c46c80c8025114c08fc5e3d6b4a1c93d8",
+      "translation_sha256": "4a03ed4cb97404ad8f69aa72d93d9cd9449e984856a38bd2f22f8697a365ff06"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED009TOKEN\nSQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED009TOKEN\nSQPROTECTED010TOKEN",
+      "source_sha256": "5da8e549778ba630c64bc5da98e598cf1556cf5deff6f1954e99910d845ac50a",
+      "translation_sha256": "5da8e549778ba630c64bc5da98e598cf1556cf5deff6f1954e99910d845ac50a"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        40
+      ],
+      "source": "ジャズ系理論で理論上禁止されているハーフディミニッシュでの揺さぶりも、実際にはこのように有効な技法のひとつ。メロディオーダーの作曲においては、まず可能性を簡単に切り捨てないことが大切です。",
+      "translation": "爵士理論在理論上禁止的半減七和弦張力，實際上也能像這樣成為有效技巧。以旋律主導作曲時，先別輕易刪掉可能性。",
+      "source_sha256": "fa62ed3522fcc444378c167fe57d82be2ad413252104dcf9b89b6d60d06990e1",
+      "translation_sha256": "8a3a7ad728e15bf6584beb6849052c3c9b81ba1dd96fb14932a793b520a3d888"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "### スラッシュコードを検索",
+      "translation": "### 搜尋斜線和弦",
+      "source_sha256": "d04a4e46af677527ee4a882f6bf5ec710f2da04804d9277e5b87617129d391da",
+      "translation_sha256": "6ae99d4f44b48b14b0f6bcbeb11976d74db64695e83fc0ed3df83b8f8d6182e0"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "閑話休題。ここで転回形やsus4などに視野を広げるとさらにバリエーションが生まれて、IIIやVをルートにした状態でドの音を快適に伸ばすという選択肢が生まれてきます。",
+      "translation": "再加入轉位、sus4 等，就有以 III、V 為低音，仍能舒服延長 Do 的選項。",
+      "source_sha256": "f1f83631cd8cb199f5a9a8a6c14d7675ebff293f112c827dcf40a640f45208a4",
+      "translation_sha256": "e6f2d52b8404f2fb2e0e3dd0d9f2393bb44830b4b1a1c8290a8aef7b16d33418"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "元来ドと相性が悪いIII・V・VIIをルートにして、パリティを奇数に限定するなら、この辺りが候補となります。これで満足できなかった場合は、臨時記号を伴うノンダイアトニック世界に進むか、sus4などの方面で工夫をするかになってきます。  \n臨時記号アリならまたルートの選択肢が増えるし、ルートに満足したものがあれば、それを固定してクオリティやスラッシュコード化するかの決定へ進むことになります。",
+      "translation": "若想在原本較不配 Do 的 III、V、VII 上，取得奇數 Parity，可以從這些配置找。還不滿意，就引入調外音，或再探索 sus 類。\n\n找到合適低音後，再固定它，決定品質及是否用斜線和弦。",
+      "source_sha256": "c781f711d18dfbecfa2281acf9cbbd17163da78a8bd710b8280c1a86dd0dd4ce",
+      "translation_sha256": "8878d232363638835758aab030a7eb666d6461c82b03aff588bcf3d25d29a28a"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46
+      ],
+      "source": "## 3. 全ルート検索",
+      "translation": "## 3. 搜尋所有根音",
+      "source_sha256": "3b75b9ad6856cbd73f053384d359b48542015015d481bfa0db36e99252eaa999",
+      "translation_sha256": "8ff2bdb0f92e5dbaa768509c8b141baaf05817ef35a0041bda8b66396da2e85d"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        47
+      ],
+      "source": "せっかくなので、ここはひとまずフラット・シャープを含む全ルートでの可能性を模索します。",
+      "translation": "這裡先完整看包括升降音的可能。",
+      "source_sha256": "7b0f58765c9297ab6acb806697407446d325fbeecb7d474a356a387f30c46ea0",
+      "translation_sha256": "fc8d0bc1a99a1aef3e861670273f07a9f328421cfac00bacab31cc09040eeed3"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48
+      ],
+      "source": "#### フラット系",
+      "translation": "#### 降低音類",
+      "source_sha256": "0502a718a406ad18d5047bf5cbaf61df68214d3950c05db10314f8acabdda6f9",
+      "translation_sha256": "3a5070c2eaad67681e917fb44381c397110d2b7aaccba48bbdbf52af479a8454"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        49
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "まずフラット系で代表的なコードはこんなところ。<sup class=\"symbol-accidental\">♭</sup>III、<sup class=\"symbol-accidental\">♭</sup>VIIでは、右側の例のようにスラッシュコード方面から探せばやっぱり奇数パリティのものを発見できます。ここにはコード編の各所で紹介された複数の技法が混ざっていますが、今は混ぜこぜでもよい。こうして解釈という「フォルダ」の垣根を取り払って、サウンドを純粋に見つめる時間なのです。",
+      "translation": "代表例子如圖。♭III、♭VII 若從斜線和弦角度看，也能找到奇數配置。不同章節的技法可以混用，不必受理論資料夾限制，先直接看聲響。",
+      "source_sha256": "8edbb450ea8dca52776633e1b1514f0ca36c41c3e39c7281f697a31aba4632bb",
+      "translation_sha256": "ee6fc9f988ea097dabb472e8b31f937a092a2e2085d10b74709b4c9709aabfc8"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "#### シャープ系",
+      "translation": "#### 升高音類",
+      "source_sha256": "295a376cb4db0e2c0c9fa669180a8e9b78c76124691735e2d1ac24af5805f54e",
+      "translation_sha256": "0b4b23578dc6baf4d6216760d21e9d1af1b1e238d2b1090c97449c3e8b90e10f"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "ルートがシャープをとるコードというと、IV章の「ハーフディミニッシュの応用」「パッシング・ディミニッシュ」で紹介したものたちが候補に上がってきます[^sq-1]。",
+      "translation": "可用和弦篇第四章的半減七應用、經過減七等材料[^sq-1]。",
+      "source_sha256": "5133c2303bd330f68490f991c561e8a57d091dc16c6b728f519cc5ab4cbd2f5a",
+      "translation_sha256": "11ce985b0cb2935a40289833202e773f669ec098a8e175f3aa066aeeeee96c81"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "みんな前後のコード進行の選択肢が限られていて、差し込めるタイミングは限られていますね。とはいえまあこうしてみると、**コード編IV章までの知識をフル活用すれば、任意の音をルートに取ることができる**ということが分かります。",
+      "translation": "它們通常要配合前後進行，不能隨時插入，但可見：**充分運用到第四章的知識，幾乎任何音都能作為低音候選**。",
+      "source_sha256": "802da73b27b84f17d54b66211b5bc02faca80c5b8d206f08a515defdcdd003fc",
+      "translation_sha256": "2386ef8fae78fdd592223f6203fa0b88629b464162c017cbe4717b3d2c7d2481"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55
+      ],
+      "source": "中には「パッシングディミニッシュ+変位のキャンセル」のような複合技もあって、これはやっぱり感性だけでは辿り着きづらい領域だと思います。",
+      "translation": "有些還是經過減七加變位抵銷等複合手法，不容易單靠直覺完整找到。",
+      "source_sha256": "9ddd303ccb71fe4ebb64232652aeb10cc1bf68710db50736901ec0c5647e743b",
+      "translation_sha256": "ad0edc25c45dfdd8b5f8c5bca5b62644ce95a34d557a51a4ea0ed41c9ff7eaae"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        56
+      ],
+      "source": "II <sub class=\"symbol-quality\">m7</sub> V <sub class=\"symbol-quality\">7</sub> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> <sup class=\"symbol-accidental\">SQPROTECTED014TOKEN</sup> I <sub class=\"symbol-quality\">o7</sub>",
+      "translation": "IIm7 → V7 → IΔ7 → <sup>SQPROTECTED014TOKEN</sup>I°7",
+      "source_sha256": "a73f19664548a75398a20f2f4640f112dc65b05f547f8bd19ccd67b9d8583581",
+      "translation_sha256": "c464d7dff405216f142003414e473c50ee0e5c0056932cbc1e4fd55b45363171"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "こちらは<sup class=\"symbol-accidental\">SQPROTECTED016TOKEN</sup>I<sub class=\"symbol-quality\">o7</sub>の上にドを乗せた例です[^sq-2]。 独特な濁りが非常に魅力的ですよね。",
+      "translation": "這是在 <sup>SQPROTECTED016TOKEN</sup>I°7 上保留 Do 的例子[^sq-2]，摩擦很有特色。",
+      "source_sha256": "5cce01fdbea6683ab49e5439a976f49dc9429e4422644de03b8e5767a98c6395",
+      "translation_sha256": "cd8fa53d230e306d761d1b172e3c94b2a4992b8cfcc2117cd4d525ee645b39c7"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 4. 単ルート検索",
+      "translation": "## 4. 固定單一根音搜尋",
+      "source_sha256": "9a74461f3382a6d4e323c99fec7c15c4b2ee37f90b51a14a45a1551e41c220ed",
+      "translation_sha256": "18836fe93b072a05b02388e6605e8b1423316c16c8819b12221a0ce531d1a4a5"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "とはいえ実践では、12のルートを片っ端から探すということはあまりなく、前後の流れやメロディラインから、まあルートはこの辺だろうと決まることが多いと思います。その場合は、次に**ルートを固定してのバリエーション検索**を走らせることとなります。",
+      "translation": "實務很少把十二個全試一遍，通常由前後脈絡先選幾個低音，再**固定低音，找內部和聲變化**。",
+      "source_sha256": "f8429862f5983aba8c16d72730a867ddaa56144cf9f44ef896713705442bfb57",
+      "translation_sha256": "57d1eddab5388e8f8c31d3c84294aa7f7675f5b80742f114998b4ad50ec52343"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "今回はせっかくなので、理論知識がないとハーモナイズしにくい、Vをルートにしたパターンで考えてみます。",
+      "translation": "這裡選需要一些理論幫助的 V 低音。",
+      "source_sha256": "288cf99580929c171a1abd9faaa13f653ffd4667acf4466489301b227b691351",
+      "translation_sha256": "12c84d20837c34ec24bec307bde1f32828cecb5e800559b37bc9d2cb6550fa5d"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "### 偶数シェルのままにする",
+      "translation": "### 保留偶數 Shell",
+      "source_sha256": "b6820064dcb8bab7024086daae41b4445ac11883aa77dd2096f178e39f901205",
+      "translation_sha256": "526fe021784ce820acfb85f17eaac07b0d898c0a93c5094f54323a4e9b12ab90"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63
+      ],
+      "source": "まずはスラッシュコードにせず、ストレートに偶数パリティの不安定さを味わうパターン。ここでは「シ」を入れて和声的傾性を高める路線はさすがに回避して、それ以外のコードクオリティを考えます。",
+      "translation": "先不做斜線和弦，保留偶數的不安定；但暫時不加入 Si，避免額外強化與 Do 的衝突。",
+      "source_sha256": "b9ce1fc0eb39ac40d46287a2a6231d37a2c9f41e28e6621a5f9dd9d786c0e781",
+      "translation_sha256": "8bf8dbb7a72d9185d7ceed5027db9313a7d78e16e006e675224c67f0db20e35d"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        64
+      ],
+      "source": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "source_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605",
+      "translation_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "パワーコード、sus4、sus2、クオリティチェンジしてマイナー化。この辺りが候補となりますね。この中では、やはり右端のV<sub class=\"symbol-quality\">m7</sub>系列が、3rdがしっかり満たされているため充実したサウンドになります。",
+      "translation": "強力和弦、sus4、sus2、改成小三和弦，都是候選。其中 Vm7 類因三音完整，聲響較充實。",
+      "source_sha256": "869be7ac77b4f473979e1ba5240f19ce543545c78161ebc5fdfa009a40c08cd8",
+      "translation_sha256": "e4856d62d8a2630bfb9ee2a4e127b715c92a3b249eef013d53fbefa8a5f9fc16"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> III <sub class=\"symbol-quality\">7</sub> VI <sub class=\"symbol-quality\">m7</sub> V <sub class=\"symbol-quality\">m11</sub>",
+      "translation": "IVΔ7 → III7 → VIm7 → Vm11",
+      "source_sha256": "d3ebe24eb19a79bdc9fc12f49643872ea4fc0bc35ae6463f0114409c25f20f50",
+      "translation_sha256": "aba6584139d71b784124f84be621692f3200f08f4ba4b02f683af740a0dca1e4"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        67
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        68
+      ],
+      "source": "こんな感じ! この進行の場合、おなじみのV<sub class=\"symbol-quality\">m7</sub>I<sub class=\"symbol-quality\">7</sub>の流れをひとつにまとめてしまったようなサウンドで、とても魅力的です。",
+      "translation": "像把熟悉的 Vm7→I7 結合成一個聲響，很有魅力。",
+      "source_sha256": "f58b59cdc516bdd03b66ccaf9647da8268a22c2df521c818729ba6261815827a",
+      "translation_sha256": "cbebd8cce75a99ca7f4a75600399a55629ddd802765dd58bfd6b54543d1eccdd"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "### パリティ転換する",
+      "translation": "### 改變 Parity",
+      "source_sha256": "37ee699f164874352c3d1e3b3e7ca58abc84f2684312deb57372eaafc0355858",
+      "translation_sha256": "3d94bcd084bea004b805d0c1d1d9237bdb1002c8a2fda2244bb04b663234f824"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70
+      ],
+      "source": "偶数パリティの不安定さを解消しドッシリさせたいならば、ウワモノをドの仲間にしてスラッシュコード化、パリティ転換してシェル傾性を軽減するという方向になります。",
+      "translation": "若想減少偶數張力，就讓上方聲部與 Do 結合，形成斜線和弦，改變分子側奇偶。",
+      "source_sha256": "4b573de77f6a7c5f81da17cacd5923cd7f4ccf196a927fd986c975f6fb45494e",
+      "translation_sha256": "619550de20b62d8eff0162d317ee2f906cc4d92f586498176cc36776f1c79c95"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        71
+      ],
+      "source": "SQPROTECTED020TOKEN\nSQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED020TOKEN\nSQPROTECTED021TOKEN",
+      "source_sha256": "4431ee606bd41c0881e0b74d56cf78cf58556810348a9ad18f5f2de43425bf4f",
+      "translation_sha256": "4431ee606bd41c0881e0b74d56cf78cf58556810348a9ad18f5f2de43425bf4f"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        72
+      ],
+      "source": "このうちポップスで一番の定番は、左から3番目のII<sub class=\"symbol-quality\">m7</sub><sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">V</sub>でしょう。パリティが奇数になるだけでなく、分子目線ではドが7thのガイドトーンになっていて、響きとして非常にリッチ。すごく華やかで、カラフルなサウンドを求めるポップスでは、これがナンバーワンの選択肢になってくるはずです。",
+      "translation": "流行音樂最典型的是左邊第三個 IIm7/V。不只變奇數，Do 還成為上方和弦的七音導引音，聲響華麗豐富，很適合追求色彩的流行歌曲。",
+      "source_sha256": "2333cc24858e51b95aa8acb3b91b2c1286e078bacf3334e4d65b51c9429102ec",
+      "translation_sha256": "0a35c0fd268fd0a043cd9aec7ba6b6af5390fa4e667efd26857561be496c1273"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        73
+      ],
+      "source": "多少攻めた選択肢といえるのが右端で、構成音のひとつであるラ<sup class=\"symbol-accidental\">♭</sup>がベースに対して半音に乗るので、緊張を生んでいます。メロとは関係ないところでケンカが起こってるわけです。",
+      "translation": "最右邊較大膽，內部 La♭ 與低音相距半音，摩擦發生在主旋律之外。",
+      "source_sha256": "8962626958efedd6c11baeb4b83988c5b909945abd5b1a1e22cae7384eb81e1f",
+      "translation_sha256": "fecffd06b27e51da47ed88cc4c9ec1e64805bc27d4d7f9434a68a4e8d7cddc1e"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        74,
+        75
+      ],
+      "source": "SQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED022TOKEN\n\n> [!note] 圖內文字譯註｜內聲部的對話\n> 左側：「怎樣，有意見嗎？」右側：「別以為帶著夥伴就能那麼囂張！」m2＝小二度。\n> <!-- sq-image-note: melody-47-022 -->",
+      "source_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294",
+      "translation_sha256": "f155ed6fc1ee9627b395d3e4b0fd7f6808d66fde83501f697631ae1d5cb0205f"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        76
+      ],
+      "source": "ですので、いつものIVmΔ7とは違って、独特の緊張感を持ったサウンドに仕上がっています。ベースのVによって、ドを着せ替えただけでなく、ラ<sup class=\"symbol-accidental\">♭</sup>の聴こえ方も影響を受けるのです。",
+      "translation": "因此，不同於一般 IVmΔ7，它多了特殊張力。改低音不只替 Do 換 Shell，也改變其他音的聽感。",
+      "source_sha256": "9b9e5f590b1b0d72d665c93190a533baa035f012b8c7abbd443facf115d01a25",
+      "translation_sha256": "9ad2373461265c3d605dab3fefb30270e06c3f66ef5664163051c829391855ee"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        77
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        78
+      ],
+      "source": "ハーモナイズの際の、代表的な“検索”方法はこんなところ。検索さえできれば、あとは前後関係や表現したい曲想から、最適と思われるものを選ぶだけです。",
+      "translation": "主要搜尋方式就是這些。找到候選後，再依前後關係與表達目標選擇。",
+      "source_sha256": "0898a0c3458dcbb6796b94139ef99435a1250945bd04fb6f7d315e02635e1aad",
+      "translation_sha256": "5c3d8455e3d60fc05a3ce89fd8fcdad47468dd91c7b3c54aca557db301390afb"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        79
+      ],
+      "source": "- *ダイアトニック検索*  \n  ひとまず7つのダイアトニックコードをあててみる。最も標準的なサウンド結果が得られるほか、ルートを選ぶ際の出発点にもなる。\n- *全ルート検索*  \n  シャープやフラットを含めた全てのルートを検索する。サウンドの幅が増えるのに加えて、傾性の微調整も可能。\n- *単ルート検索(パリティ維持)*  \n  ルートを固定して、内側のハーモニーを決める。3rdや7thが不確定な状況下では、クオリティチェンジやパワーコードといった選択肢がある。\n- *単ルート検索(パリティ転換)*  \n  ルートを固定したまま、スラッシュコード化することで逆パリティのコードを検索結果に含める。\n- *単機能検索*  \n  ルートや臨時記号の有無を問わず、機能を基準にして似たコードを検索する。",
+      "translation": "- *全音階內搜尋*：先試七個基本和弦，作為標準聲響與低音起點。\n- *全根音搜尋*：納入升降音，擴大音色與傾向選擇。\n- *單根音、維持奇偶*：固定低音，透過大小三和弦、強力和弦等改變內部。\n- *單根音、改變奇偶*：固定低音，利用斜線和弦改變分子側 Parity。\n- *單功能搜尋*：不限制根音、臨時記號，以功能找相近候選。",
+      "source_sha256": "1fdb7a77762f588f51901fdb4d6ce290d0f13dfba82e8ffe2661d3fb3e1ee082",
+      "translation_sha256": "ca197d1479d090fef0690b0fcd3cf59f9b69d9480ca2d6ae86a63f3691ec3035"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        80
+      ],
+      "source": "ほか、今回登場しなかった検索法として、以下のようなやり方も考えられます。",
+      "translation": "此外還有：",
+      "source_sha256": "1077b26129f959b2c7ef96601f2a9754ce21340d579e2cc4d5766a43b22374a1",
+      "translation_sha256": "abe85d2be5a838a399a1559707225be11d50d085f310170db1dbe8197c0641d4"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        81
+      ],
+      "source": "- *単音検索*  \n  「ファ<sup class=\"symbol-accidental\">♯</sup>を含む」など、特定の音を含んだコードを探す。\n- *転回形検索*  \n  ある特定のコードを定めて、その転回形を考える。\n- *シェル傾性検索*  \n  シェル傾性の上限/下限を定めてコードを検索する。音響的に落ち着かせたい、揺さぶりをかけたいといった方向性が決まっているときに便利。\n- *所属キー検索*  \n  「⚪︎⚪︎キーに所属しているコードで」など、キー情報から検索する。転調の際に便利。",
+      "translation": "- *單音搜尋*：找包含指定音，例如 Fa♯ 的和弦。\n- *轉位搜尋*：固定某和弦，嘗試不同低音。\n- *傾向範圍搜尋*：設定張力上限、下限。\n- *所屬調搜尋*：依調性找材料，適合轉調。",
+      "source_sha256": "826d52d2adca9f6baf0bbce3b93c5d2e6630ed7bcbd554b55bc5d5bae78da193",
+      "translation_sha256": "255f81411e84183766230d53e12e3546affbfdddd95c7ff05376da1d4d77bc57"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        82
+      ],
+      "source": "そして当然これらを複合した検索というのも考えられますね。",
+      "translation": "這些也可以複合使用。",
+      "source_sha256": "58d3d5c506d5e7e4c33456c436dd512fd118023db416c2dda6dabcb6eae1ce30",
+      "translation_sha256": "fd0ac4172463ba2679b0d90b88a004540da02070f2e6d4adc5b235f136be058f"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        83
+      ],
+      "source": "#### 習得から体得へ",
+      "translation": "#### 從理解走向內化",
+      "source_sha256": "10c0e648d997bd5a3956d694533a09672e8761120e2219ec9d6f6cb8dbdb9c53",
+      "translation_sha256": "9b191494e880b3711633a7af32c8cf0592569180080547a08e985bf36b764ce4"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        84
+      ],
+      "source": "ハーモナイズの作業は、言語化するとどうにも冗長で、しかも堅苦しいですね。ただこれはI章の時と同じで、ハーモナイズを「体得」するまでの効果的な過程です。まず一度でもこうやって可視化したモデルでもって眺めることで、雑然としていたものが輪郭を伴って見えてきます。",
+      "translation": "用語言拆解，難免冗長，但和第一章一樣，是培養直覺的過程。把模型看清楚一次，原本模糊的感覺就有輪廓。",
+      "source_sha256": "8243ad05fe2c08ebee854cf96d5e125c23eac53ab01b64d4b37a0366a5ecad0f",
+      "translation_sha256": "5df5cf42abf905b4eed089acb92a8068b0f90eed26c0d5a50f3c5203e3ab1ab1"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        85
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        86
+      ],
+      "source": "ヒザはゆったり、腕はL字、ボールは指先で掴む、左手は添えるだけ・・・と*ひとつひとつのパーツの仕組みを知っておくことで、理想のフォルムに効率的に近づいていける*んですよね。  \n単ルート検索はこう、パリティ転換はこう、傾性を減らすにはこう・・・とハーモナイズのプロセスを分解した今回の内容は、まさにこの作業と同じです。しばらくの間だけ、頭を使いながら作業をしていれば、いずれ何も考えずともスッと最適なハーモニーが呼び出せるようになります。",
+      "translation": "就像練投籃：「膝蓋放鬆、手臂呈 L 形、用指尖抓球、左手只是輔助……」，*逐一理解各部位的機制，才能有效接近理想姿勢*。拆解單根音搜尋、Parity 轉換、降低傾向性的過程，也是如此。先有意識練習一段時間，之後就能不加思索，自然取出最適合的和聲。",
+      "source_sha256": "14870ae75fbd67e53e743adf507d60622276b49dbf09ad17ea16ae3f41fb4cc1",
+      "translation_sha256": "923ca1eac4ece89f8ed7cea8399a8842ea69a492867ab59cc93f3e3c00e6d3c1"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        87
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        88
+      ],
+      "source": "- ハーモナイズにおいては、解釈を元にした分類よりも「特定ルート」「特定機能」といった横断的な検索能力が求められます。\n- ハーモナイズの発想プロセスは複数考えられますが、ダイアトニックコードを起点にして、ルート音かパリティ(シェル傾性)を元に絞り込んでいき、最終的にクオリティを確定させるという流れが基本パターンのひとつです。",
+      "translation": "- 配和聲需要跨越理論來源，依根音、功能等特徵搜尋。\n- 一種基本流程是：從全音階內和弦出發，依低音或奇偶、傾向縮小候選，最後決定品質。",
+      "source_sha256": "ff4fed24d43062a7e53cb37395457b29d194e1e12dc0d8817a3f39f0ba2d991d",
+      "translation_sha256": "dab2d64d9a2b21d1f6f6611ccbace1373bf3560f58ec81c7dc7413e0bd9a68de"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        89
+      ],
+      "source": "[^sq-1]: ディミニッシュセブンスは異名同音の解釈・表記とそれに伴う理論上の取り扱いが悩ましいところですが、基本的には音階の理論に沿って度数を数え、♯Io7の例では「減8度」、8度は1度と合同であるのでパリティは奇数と捉えます。♯IIo7の方もあくまで「減7度」でパリティは奇数と捉え、異名同音の「長6度」とは区別します。",
+      "translation": "[^sq-1]: 減七和弦的等音拼寫較複雜。本教材依音階音名計算：♯I°7 上的 Do 是減八度，視作與一度同類的奇數；♯II°7 上的相關音也按減七度，而不等同改寫後的大六度。",
+      "source_sha256": "e770a2bd902b615a4ad7b98f0ec901fe66f49387222ea66b468f092b10cf4aa0",
+      "translation_sha256": "b9353f589f67a8fb1a17cf9010911878108d38138a2a712d14db7b8814add658"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        90
+      ],
+      "source": "[^sq-2]: ジャズ理論ではこれを異名同音のシ♯と解釈しますが、自由派ではIV章で述べたとおり、「変位のキャンセル」とみなします。",
+      "translation": "[^sq-2]: 爵士分析可能把 Do 改寫為 Si♯；自由派則依第四章觀點，把它視為變位抵銷。",
+      "source_sha256": "0f3b39575d89a3931900a577a9d3e186d2f71fc1ca5385fc2c06f5f6a6e79e03",
+      "translation_sha256": "11c7ae8c8d86338d52c898e181a66d0e22020897ce2d85cdc4edec3e0a93f812"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

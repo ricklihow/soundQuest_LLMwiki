@@ -1,0 +1,1584 @@
+{
+  "section": "melody",
+  "unit": 31,
+  "review_notes": [
+    "逐段確認利底安與洛克里安、五調式用法總覽、所有表格、相對及平行關係與兩則註腳；補回省略音階清單、阿拉伯音階比較與日文簡稱問題。",
+    "2026-12-03：目視核對原圖，新增 9 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/31-body.md": "bf4a02e6f83bf1faf1bd3f35ac5279913cedb6e3cee96ab35eff0d735dd07d95",
+    "_sources/melody/31-translation-template.md": "3e38fed4fdd540aeeb125ee8f1c11bdfe5f7695ba76b6b834bda859fbecc4c50",
+    "_sources/melody/31-zh-draft.md": "0de7401cd24b0cd8046d404509481955510195b3101ec9d86ab6533176018f49",
+    "03-旋律篇/03-音階探索/zh-TW/31-教會調式總整理.md": "a35c923dbcd50d3acb3113fc39f2af14cc6807646742467391bc13c9becb45a1"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.746439+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/31-body.md",
+      "sha256": "bf4a02e6f83bf1faf1bd3f35ac5279913cedb6e3cee96ab35eff0d735dd07d95"
+    },
+    "template": {
+      "path": "_sources/melody/31-translation-template.md",
+      "sha256": "3e38fed4fdd540aeeb125ee8f1c11bdfe5f7695ba76b6b834bda859fbecc4c50"
+    },
+    "draft": {
+      "path": "_sources/melody/31-zh-draft.md",
+      "sha256": "0de7401cd24b0cd8046d404509481955510195b3101ec9d86ab6533176018f49"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/31-教會調式總整理.md",
+      "sha256": "a35c923dbcd50d3acb3113fc39f2af14cc6807646742467391bc13c9becb45a1"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ここまででドリア・ミクソリディア・フリジアの3つを紹介しました。これで残すところは「リディア旋法」「ロクリア旋法」なのですが……どちらも響きがかなり特殊です。ポピュラー音楽の世界での活用法が他3つと比べるとだいぶ限られてくるので、この記事内でまとめて紹介します。",
+      "translation": "前面介紹了多利安、混合利底安、弗里吉安，剩下利底安與洛克里安。兩者的聲響更特殊，在流行音樂中的用途也更有限，因此放在同一篇說明。",
+      "source_sha256": "5fa4791379e88ac700a36a2d738fadc17f83e30e6eee06f04254cf82b663aa53",
+      "translation_sha256": "dba3141297db3e3ce8dfe1ecffe13272bfcd70714aab43ac06006d3b26416d2d"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. リディア旋法",
+      "translation": "## 1. 利底安調式",
+      "source_sha256": "55436a4d108240b87e73c4a9b780a0ad41e954be80039fe89e822f4c1bb7e56b",
+      "translation_sha256": "c25da791a0315b59fc1dbd7b6259a816f350eca9fb068605f8f37ff019d47565"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "リディア旋法は、メジャー系の明るい旋法です。まずは、メジャースケールとの違いを決定づける「*特性音*」の確認をしましょう。",
+      "translation": "利底安屬於明亮的大調類型。先看它與大音階之間的特性音差異。",
+      "source_sha256": "84dc9c4b53a765d8f965494d7c361503d3807706d899659f698788b2b6a71afb",
+      "translation_sha256": "0c181eaab35dae1951369874e482392685e05a08fde8922b1cf427243d6df25d"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "**メジャースケールの第iv音をシャープさせたものが**がリディアンスケールとなります。これは*強傾性音の消失*という点ではドリア旋法と似ています。ファ-ミの解決ラインがなくなり、ちょっと浮ついた感じが生まれる。",
+      "translation": "**把大音階第四音升高半音，就是利底安。**它和多利安一樣，移除了原本的強傾向音：Fa→Mi 的解決不再相同，帶來較浮動的感覺。",
+      "source_sha256": "7b5bdf29e515107e90532f486c6169a15b5db7c06931ba0969259f2b600c00f2",
+      "translation_sha256": "74f2c990a90a2fdc73aabedf63b1a07f4c4346e4c4c2216665ea3c7bd3d77daa"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "シャープが1つ増えますから、シャープが1個多いキーと混同されないように死守する必要があります。Cメジャーキーだったら、Gメジャーキーに聴こえてしまう危険があるということですね。",
+      "translation": "多一個升記號，也就得防止被聽成升記號多一個的調。例如 C 利底安，就可能被聽成 G 大調。",
+      "source_sha256": "cef0817244c191863db5b3880a876fd4d8c53adc1cfa56484d70b2de412c4b64",
+      "translation_sha256": "5161ebe00c5b1db8e67ce4b72d84a4307d10ca0ffdaaf5725da2ba40b253b70d"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "### リディア旋法の困難さ",
+      "translation": "### 利底安的難處",
+      "source_sha256": "441c01f97262c2be08bd3b7d44650ff9abb81a5015b73f7ba818877b3e9196c0",
+      "translation_sha256": "7ef841137971f48e61bccc17fc94a9ab12bec0ffce6c2a8fc91e540c9a977554"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "リディア旋法の難しいところは、旋法音楽にとって大事である「中心音の強調」と「特性音の強調」を同時に行なった時にド-ファ<sup class=\"symbol-accidental\">♯</sup>という**トライトーンが形成されてしまう**点にあります。",
+      "translation": "調式需要強調中心與特性音，但利底安同時強調這兩者，會形成 Do、Fa♯ 的**三全音**。",
+      "source_sha256": "a961fb8c9c1a348b8049eaf306b308ab046b4e3fb5fd4796cb342075908aafe7",
+      "translation_sha256": "b2a6acc34c982a0a5fd50dcdad333912474888483e0cd38a565041e1a03b49b2"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN\nSQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED001TOKEN\nSQPROTECTED002TOKEN",
+      "source_sha256": "acb6902de85f65e96bbf18bec25c37e06f1ae2b54d0d58884e5edee95518b5d4",
+      "translation_sha256": "acb6902de85f65e96bbf18bec25c37e06f1ae2b54d0d58884e5edee95518b5d4"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "ド-ファ<sup class=\"symbol-accidental\">♯</sup>は厄介です。というのも西洋音楽のスキームでは、このようなトライトーンは半音ずつ移動して「シ-ソ」になって解決するというパターンが強固に存在しているからです。",
+      "translation": "在西方調性音樂的熟悉語法裡，這組音很容易被聽成要各走半音，解決到 Si、Sol。",
+      "source_sha256": "b421888c61c0564876dded62b1a3ab0516df7618a5405b8617e10b47215d079e",
+      "translation_sha256": "89139f38d9fafc18581dd36ca43ae2f7b199cc2d12f0e7ef274dfcbf1435fbc5"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "もしこう動いてしまったら、これはもうすっかりGメジャーキーの調性が生まれてしまいますよね。仮にここまで露骨に解決しなかったとしても、このド-ファ<sup class=\"symbol-accidental\">♯</sup>はドミナントの機能を思わせる匂いを常に放っています。ですので、これまで紹介した旋法と比べるとかなり調性が脅かされた状態での作曲を要求されるようなところがあります。",
+      "translation": "一旦如此，G 大調就建立起來了。即使沒有明顯解決，Do、Fa♯ 仍可能暗示屬功能。因此，比起先前幾種調式，中心受到的威脅更大。",
+      "source_sha256": "80bb33bd1b6db45f3b8edece04c1e599e544b3129ae4a8709960f7998e798cd1",
+      "translation_sha256": "3dd560e269e7b16b0ab9641f888b950b156aeeab46f6289a00362d74edc7ed14"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "例えばこれまでの方法論で考えたら、ベースをCで固定して、ファ<sup class=\"symbol-accidental\">♯</sup>を含むような「特性コード」…例えばDメジャーなんかをふんだんに盛り込めば旋法の雰囲気が出るはずですが……",
+      "translation": "依前面的做法，或許可以固定低音 C，再多用包含 Fa♯ 的特性和弦，例如 D 大三和弦。",
+      "source_sha256": "9c869df7b7f85a22311cb859082d0beb848b657f78c8649ec5fe90104f3d6445",
+      "translation_sha256": "0dc65b0f5c6d72551dfbfb20144d9c6972c206f57b544a17f65dfff3004844b8"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "C D <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">C</sub> の繰り返し",
+      "translation": "反覆 C → D/C：",
+      "source_sha256": "ecf545929f1afe156520f7804ca0cc3c42a3c4b46930324608d2c0919ba17e77",
+      "translation_sha256": "9c11c2d70c4ce007aeed1eb2ec25bae693052364c261990f9a32573c84828a6a"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "これだけやってもまだ、CがIというよりもIVに感じてしまうところはあります。ド-ファ<sup class=\"symbol-accidental\">♯</sup>が形成されるD<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">C</sub>がドミナントを思わせるというのもあるし、私たちがトニックに解決せずにIVVを繰り返すような音楽にすっかり慣れ親しんでしまっているせいもあります。",
+      "translation": "但即使這樣，C 仍可能像 IV，而不像 I。一方面 D/C 的三全音有屬功能氣味；另一方面，我們也早已習慣不真正解決、只反覆 IV、V 的歌曲。",
+      "source_sha256": "7ba29c34acfc6abd3a109f2a0b47d0f648b5e2af3454041023d7e91517f6f583",
+      "translation_sha256": "1f7abadc914726104ac47017e98a18116a7d05f47f0dc85c21660ac6d5e3f11f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED035TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED035TOKEN)",
+      "source_sha256": "5039a154bbf80bd9f2458a1cf8565b54022944fffaef3e34d167fb8eaa92d1b4",
+      "translation_sha256": "5039a154bbf80bd9f2458a1cf8565b54022944fffaef3e34d167fb8eaa92d1b4"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "こういうポピュラー音楽に慣れきった私たちの耳にリディアをリディアらしく聴かせるには、コード進行に加えて旋律の作り方でもだいぶサポートしてあげないといけません。",
+      "translation": "要讓熟悉這類流行音樂的耳朵聽出利底安，除了和弦，也需要旋律幫忙。",
+      "source_sha256": "4611c19538b6f6406bb6b968e5cb3b2dfaf663709fa422b217454af9be34b8c7",
+      "translation_sha256": "745b7124f1292d3caf084b574dc6feeee3e842083c216a9124ebef5b98daef2b"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "### リディア旋法のコツ",
+      "translation": "### 利底安的訣竅",
+      "source_sha256": "94da78152d03ca29c8635b7ddf4f939ba415246d620f1150ebb4a13abc584b5a",
+      "translation_sha256": "86b687c60a5b19f318aa62383888501732c33e73f9afca59758b77f05d9fc8f6"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED036TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED036TOKEN)",
+      "source_sha256": "b43980f0d6e1e76bebba85b95b5a7bf88144dc6c4e49ece895358f99df4f7c57",
+      "translation_sha256": "b43980f0d6e1e76bebba85b95b5a7bf88144dc6c4e49ece895358f99df4f7c57"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "ゲーム『ヨッシーストーリー』のステージ1-1のBGM『ヨッシーのうた』の冒頭部分は、リディア旋法がうまく形になった一曲です。構造に一切のムダがなく、冒頭のベースはまずド-ソの反復でドの中心性をアピールします。一方メロディはのっけからファ<sup class=\"symbol-accidental\">♯</sup>の音を鳴らしていて、ベースとの「ド-ファ<sup class=\"symbol-accidental\">♯</sup>」の構築は危険ではないか!?と思うところですが、すぐ**ミへと下行することで、このファ<sup class=\"symbol-accidental\">♯</sup>がソへの導音ではないことを強調しています。**  \nここが本当にうまくて、メジャースケールでお馴染みの「ファ-ミ」の解決ラインが変形して「ファ<sup class=\"symbol-accidental\">♯</sup>-ミ」になったのだという“感じ”が演出されています。",
+      "translation": "《耀西故事》第一關配樂〈ヨッシーのうた〉開頭，是成功例子。低音先反覆 Do、Sol，強調 Do；旋律卻一開始就唱 Fa♯。雖然與低音形成危險的三全音，卻立刻**往下走到 Mi，表明 Fa♯ 不是通往 Sol 的導音**。\n\n這個安排很巧，讓人感覺熟悉的 Fa→Mi，只是變成了 Fa♯→Mi。",
+      "source_sha256": "6219fdc48dc6b335c8706e853f9596bc31bf9bcccef8389294222d62ec8b513b",
+      "translation_sha256": "0dd9edff7a65a86d132b71e0bc881fcfdd2690018ae9bcb34e5c4a318aa9e39a"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "傾性論の基本原則から言えば、ファ<sup class=\"symbol-accidental\">♯</sup>は半音差であるソへと進むのがなめらかです。しかしそれをしてしまうとソが中心性を増してしまう。あえてミへ進むことで「ミが安定音である」という感覚が芽生え、それによって中心がソではなくドであるという認識が強固になっていく……といったところでしょう。",
+      "translation": "依一般傾向，Fa♯ 到 Sol 的半音最平順，但那樣會強化 Sol 的中心性。刻意走 Mi，則讓 Mi 成為穩定落點，支持以 Do 為中心的認知。",
+      "source_sha256": "48b0e6c35892ab0c2eea159b881d6cf487328e325f41a3db9e313964ae929860",
+      "translation_sha256": "7cd04023bf9d9f9d9a093cecf7657dc75cab6745257a659730842241118d03e1"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "ただやはりこれくらいケアをしてあげないと成立させられないため、色々なパターンを見せて展開を作っていくのは大変です。そこでこの曲ではその先でミクソリディア旋法を使ったり、通常のメジャーキー音楽に移ったりして曲を展開させています。",
+      "translation": "不過，需要如此細心照顧，也意味著不容易一直變換花樣。因此，這首後面改用混合利底安與一般大調，讓歌曲繼續發展。",
+      "source_sha256": "07f2fb37393100ff4447e36b8aa95fa4164ca69f3fb9f7ece82d133516003d67",
+      "translation_sha256": "59a3eefeac14ba2faf689d9476a44ee857b6371f9e04e34dfd6d8de9e1f8436f"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "## 2. ロクリア旋法",
+      "translation": "## 2. 洛克里安調式",
+      "source_sha256": "6491df7698927e9c71f0a30370231e9d8feb0ea7a93e0c1da0c90b930b62dd71",
+      "translation_sha256": "1f2afeed96b97ae24184c2a97c0761f4068df976057b055878a3a435a8033e08"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "残るロクリア旋法は、マイナー系の旋法。フリジアンと似た重苦しさがあるので、ちょっと並べて比較します。",
+      "translation": "洛克里安偏小調，也像弗里吉安般沉重，先放在一起比較。",
+      "source_sha256": "f39d6fb4eae4fca7f39a522b2000721f6ef7696e8a66a1e14d63caddb390fd10",
+      "translation_sha256": "52a235d844c8514652ff2ad78dd9f0e495208d0c96605757f9757bb069a9e165"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜三種以 B 為主音的音階\n> 由上至下：B 小音階、B 弗里吉安調式、B 洛克里安調式。色帶依序標出第二音與第五音降低的位置。\n> <!-- sq-image-note: melody-31-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "5f538fb6ad0ecc17010415e74b783024376f827d74ab5a1de3ebe25032944290"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "ご覧のとおり、マイナースケールが一段階暗くなるとフリジアン、そこからさらにもうひとつ暗くなるとロクリアンということになります。フリジアンと比べると、第5音がフラットしています。この音が、ロクリアンの特性音です。",
+      "translation": "自然小音階降低第二音，成為弗里吉安；再降低第五音，成為洛克里安。這個降低第五音，就是它相對於弗里吉安的特性音。",
+      "source_sha256": "e60f7a3959a9973da4c781caac083abded56694367b6ff0e2a4cb4e6455cf0cd",
+      "translation_sha256": "e60476e2e01a69e454314d7f166dbf8e340dc306561db97e0247e0a5bda03ce7"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "### ロクリア旋法の困難さ",
+      "translation": "### 洛克里安的難處",
+      "source_sha256": "1a10bbe49f30b6ea4818bd7bb3e26686687c5a9f4f0744c3f68ab754c215554c",
+      "translation_sha256": "5fa54921082d009190ff0db88e1dea606cc1e3109e84df750217e70c3fba5e71"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "スケールの5番目の音が変化しているため、ロクリアンにおいては主音から”お団子がさね”で和音を作ると、普通のマイナーコードが出来上がりません。**マイナーフラットファイブ**という、コード編III章で紹介される特殊なコードになってしまいます。",
+      "translation": "第五音改變後，從主音隔音疊和弦，不會得到普通小三和弦，而是**小三和弦降五音**，也就是和弦篇第三章才介紹的減三和弦形式。",
+      "source_sha256": "283cc6a805345d94456ad59a7de85a831a33df27312d903a78bb36fdd49d20ec",
+      "translation_sha256": "83cf1395b3bb7cf6bb866e08f2776374e591212a8ebfc0ec6e8567d2aa17fc0f"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "だから他の旋法と違って、「とにかく主和音を鳴らしていれば中心性を主張できる！」という“黄金の方程式”が成り立ちません。主和音を鳴らしていても、調性感がしっかりと確立されません。この点において、ロクリア旋法は他よりも特異で難しい存在なのです。",
+      "translation": "所以，其他調式常用的「大量彈主和弦，就能建立中心」，在這裡不那麼有效。主和弦本身不安定，很難靠它穩固調性，這也是洛克里安格外特殊的地方。",
+      "source_sha256": "5d7251f8c83b150d45150e66c2f856a77b415eb23af528dfd24a817f3cbdbe11",
+      "translation_sha256": "9aa2d910a3101ad30d4df8b4140bedfd922f20190da3dff50e0823ea70e15ec8"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "### ロクリア旋法のコツ",
+      "translation": "### 洛克里安的訣竅",
+      "source_sha256": "1bd65cbdb05fd9adb1de28fc7ee49b6ed92132244f71419f41ddb32e6e5e2a19",
+      "translation_sha256": "b4bb3a9fe86b632ff99b3b7d6996d7d75551d83c94e8a0305b77c926acafd1a7"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "そのためロクリア旋法で一曲を成立させるには、「3度堆積のコードとその進行」というクラシカルなシステムを使用せず、フレーズの重ね合いや反復で曲を形作っていくことになるでしょう。",
+      "translation": "可以暫時放下三度堆疊和弦及其進行的古典系統，改靠樂句重疊與反覆來形成音樂。",
+      "source_sha256": "53289a3ca891235fc18a09c69bb7a13a597284c5205d9fa2315bc2883c7ed729",
+      "translation_sha256": "237d7baab134c6df4ba02b1c0aad1f38562d138f7bbfeff98c185394c96ada8c"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "このようにひたすらモーダル・トニックを中心にしたフレーズを重ねていけば、狙いどおりの位置をリスナーに中心だと感じさせることができます。フリジアンよりもさらに重苦しい、宗教めいたようなサウンドが生まれます。少し日本古来の音階に似たところがあって、日本人にとってはやや親しみやすいかもしれません。",
+      "translation": "持續疊加以調式主音為核心的樂句，就能讓聽眾把預定音當中心。聲響比弗里吉安更沉，帶有某種宗教感；作者也聯想到日本傳統音階，對日本聽眾或許稍熟悉。",
+      "source_sha256": "ae92f11cea7c46b4455e9e59bd336bff4a3b49bcd397e30afb0547bddf832093",
+      "translation_sha256": "0c712f0ad947117b5df67e1df7ccfd503429e0930032b29e9e6670bbfa4fb344"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37
+      ],
+      "source": "旋律を作る際のポイントは、**マイナースケールと共通していてなおかつフレーズに絡めやすい、3・4・7番目の音を上手く使ってあげること**です。",
+      "translation": "旋律的重點，是**善用與自然小音階共通、又容易接入樂句的第三、第四、第七音**。",
+      "source_sha256": "d768151f8b96968dd41700d761198b38dc6249f95bc4723f352ddd51c28cd397",
+      "translation_sha256": "7a97b4eabfa282805c74364643914e2c4d9c21a43804504dfb83bd5f99eb6e7d"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜B 小調與 B 洛克里安\n> 上方 B Minor＝B 小調；下方 B Locrian＝B 洛克里安調式。藍色連線標出兩者共通的第三、第四與第七音。\n> <!-- sq-image-note: melody-31-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "a011d966120f4c36b356c7c9e537792f5b86eda0c938ba02aa54c814407c555a"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "この3つの音を主和音とうまく絡めれば、モーダル・トニックがトーナル・センターであると、リスナーに感じさせることができます。",
+      "translation": "讓這些音妥善配合主音聲響，有助於建立中心。",
+      "source_sha256": "6d75f02a471f70cc8e16e9e2662f69f6a99e9f1c5fef69bbd25358a37a2fe82e",
+      "translation_sha256": "142a6743d82c952d9e4b7f09f7db5898b58d0a2e63db8ffdf4a9fd6747e70912"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED037TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED037TOKEN)",
+      "source_sha256": "cc83a5d65de751738eba2d528c86dbce1b8403527c789745cfddb18259ef69ed",
+      "translation_sha256": "cc83a5d65de751738eba2d528c86dbce1b8403527c789745cfddb18259ef69ed"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "こちらはEDMでのロクリア旋法の使用例。難しい減5度の音を、「ブルーノート」的なワルい感じ、ダークな感じにうまく繋げていますね。",
+      "translation": "這是 EDM 的例子，把難用的減五度，連結成藍調音般的粗獷、黑暗氣質。",
+      "source_sha256": "e7922fe77bbe339dc8094af0bc94e6ef722f8129a9e1ba54748bedc16ee75684",
+      "translation_sha256": "4ab061a4c9ebfd39ed95c55efce15f2b83749abef805c1980bf9cc5e3430da4d"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "source_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7",
+      "translation_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "BLACKPINKの”Kill This Love”では、イントロとドロップでのブラスのフレーズが、Dロクリアンと思しきフレーズになっています。“思しき”と濁したのは、フレーズにD,E♭,G,A♭の4音しか登場せず、完全にロクリアンだとは明言できないためです。とはいえ前後でDマイナースケールが使われていることを踏まえると、そこにE♭とA♭が混ざってきたことでかなりここはロクリアンらしい世界観が構築されています。  \nフリジアンと比べると、やはり減5度となるA♭の音がさらなるダークさを生み出している印象です。",
+      "translation": "BLACKPINK〈Kill This Love〉前奏與 drop 的銅管句，像是 D 洛克里安。之所以保留「像是」，是因為只出現 D、E♭、G、A♭ 四音，不能完全確定。不過，前後使用 D 小音階，再混入 E♭、A♭，確實很有洛克里安的氣質。相較於弗里吉安，減五度 A♭ 也增加了黑暗感。",
+      "source_sha256": "c7bc720c8ee607ba19f748ae7286b65848bc23a731673c1545f77c337ecdcf25",
+      "translation_sha256": "1997d7018060e88de15fe4b805c5a87cc941a0f37875bf19b9268fc24ee8e735"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "source_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e",
+      "translation_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "こちらはメタルでの使用例。ギターソロの方は主に通常のマイナースケールを中心に弾いている感じですが、サイドでリフを弾くパワーコードがロクリアンになっています。主音と特性音が作るトライトーンの音程は「音楽の悪魔<sub>(Diabolus in Musica)</sub>」とも呼ばれますが、その悪魔的なサウンドもメタルとは相性ぴったりです。",
+      "translation": "這是金屬的例子。吉他獨奏主要像一般小音階，但伴奏的強力和弦 riff 使用洛克里安。主音與特性音形成的三全音，也有「音樂中的惡魔（Diabolus in Musica）」之稱，這種氣質與金屬很合拍。",
+      "source_sha256": "d04bd4a4eb3e3ab2d7da0a9492c696e5666c9e54beaee56eba941e1c1d513915",
+      "translation_sha256": "fa2593cc9a97415c3a486e25760e55c300b5dd4391c12afe3a4207d1706ffd1d"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "さて、これで教会旋法はひととおり説明し終えました。ただ、ドリア・ミクソリディア・フリジアには、*まだ紹介できていない別の使い方*がそれぞれあります。ですからここからは、ここ数回の総括ということで3つのモードの特徴を復習しながら、同時にその「残りの部分」を紹介いたします。",
+      "translation": "至此，各種教會調式都介紹過了。不過，多利安、混合利底安、弗里吉安還各有一些用法尚未談到。接著一邊複習，一邊補上。",
+      "source_sha256": "16178bceaa2556ad6e8628acd020f88d484503d15bbdd8039f13e97404601ec6",
+      "translation_sha256": "87d34dad2f1461f2e73c45d5cb4d20f6b4f523f8bc6659addf888d8b49b065ad"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49
+      ],
+      "source": "## 3. ドリア旋法の復習",
+      "translation": "## 3. 複習多利安",
+      "source_sha256": "2aac936a71c336c0701d837c5af88bdd4d9679feca141325913d127da25348fc",
+      "translation_sha256": "7cf3e2768ee4bfe6f02b18ce61416283ab5dc7fa3dd83a0596050ab2b8af0373"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        50
+      ],
+      "source": "まず教会旋法で最も使い道の幅広いドリア旋法。",
+      "translation": "先從用途較廣的多利安開始。",
+      "source_sha256": "591468fda0ede9fa8efc02d3bf231b3d0f2964bbc8cd6ba2b1d7b1f82ffa96b5",
+      "translation_sha256": "57e837e31a867a2541944d88df4e34d15348f6b7af99ac20e2caa9d9b07c9b6a"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        51
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        52
+      ],
+      "source": "|  |  |\n| --- | --- |\n| なまえ | Dorian Mode |\n| 系統 | マイナー系 |\n| 特性音 | ♯した第Ⅵ音 |\n| 曲想 | 民族的、異国情緒 |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 名稱 | Dorian Mode |\n| 類型 | 偏小調 |\n| 特性音 | 自然小音階升高第六音 |\n| 表情 | 民族風、異國情緒 |",
+      "source_sha256": "9e62d0f7e486d882dd07a74df469c1e7b4e70c9e088ba568830490cbbac618fb",
+      "translation_sha256": "6eab1d6daae0447af1f5f5b6155a6d13132fdb7a9818fa4dc70e1455941914df"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        53
+      ],
+      "source": "たまたまケルト音楽で使用される音階と合致しており、そのせいなのか異国情緒が漂う。それがドリア旋法でした。  ",
+      "translation": "它與塞爾特音樂常用的音階相合，也因此容易帶出異國風味。",
+      "source_sha256": "16b82b76fa121ed3adf6aeb878172ca8a37770c8c4c2fc1ac6127bb874ead7d9",
+      "translation_sha256": "cc7c7a768dcb1451cbca2400fcc36e4e5be091b3d65c5a98abc940f192aa56d9"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        54
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        55
+      ],
+      "source": "お手軽に「民族っぽさ」を演出できて、しかも「アラビアの音階」みたく特定の民族を想起させることがないため、ゲーム音楽のBGMでは引っ張りだこなんでしたよね。",
+      "translation": "它能方便地營造民族感，又不像「阿拉伯音階」那樣讓人明確聯想到特定民族，所以遊戲配樂很常用。",
+      "source_sha256": "0452de3ce3322a9e3cc7e5b433e1d0563fc92b4de5917a11b2ec3ca93c5a7156",
+      "translation_sha256": "952670f4bf8d90a9143774b791acdaaa0a65a17f87e6c2b39bbc26d933416945"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        56
+      ],
+      "source": "### ドリア旋法とコード",
+      "translation": "### 多利安與和弦",
+      "source_sha256": "2ce1916422cb55bd4e1780d3c9924c54d874dd600ac540412667aebaaa432862",
+      "translation_sha256": "1106e45e3b15759c397e87fbb2156fcae05def2c0af4a6c6b8820994bc3bd5ed"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        57
+      ],
+      "source": "主な使用コードもまとめておきましょう。",
+      "translation": "主要和弦整理如下。",
+      "source_sha256": "f481bac57c8c7e68ae7b8e9f42f2a985d41439d494fb64980c71df8dd833b21b",
+      "translation_sha256": "3929b7c508de3f047b4034fde71dafa156b421c6857a53d0a208fd10a2d6cd11"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        58,
+        59
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜調式和弦的分類標記\n> 圖下分類標記：「主」＝主和弦；「特」＝特性和弦；「共」＝共通和弦；「変」＝變化類；「補」＝補助和弦。括號也依原圖保留，表示作者另加的限定。\n> <!-- sq-image-note: melody-31-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "56c7ddba141c8f108d9112314e386427d17cc3dd25caa865b085206e611f6bd7"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "再確認すると、たとえ「共通コード」にまとめられているコードでも、実際の使用頻度には開きがあります。ドリア旋法では、IIImの使用頻度があまり高くありません。  \nVのコードにカッコがついているのは、セブンスまで乗せたときに通常のAマイナーキーにはないメジャーセブンスのサウンドが出来てしまうからでした。トライアドとして使うぶんには、十分自然に導入できますし、実際の使用頻度も高いです。",
+      "translation": "即使同屬共通和弦，使用頻率也有差異，例如 IIIm 較少用。V 加括號，是因為疊七音後，會變成原本 A 小調沒有的大七和弦；只用三和弦則很自然，也很常見。",
+      "source_sha256": "f3ad6fbcc67992379a1d8c353db2cbc9f8442074b93fec83f6c95f87025caab7",
+      "translation_sha256": "9c0f554b2270abdf42fbcac6e684008e7af21cd74192d6275b788db8ce0530e6"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "### ジャズやロックとドリア旋法",
+      "translation": "### 爵士、搖滾與多利安",
+      "source_sha256": "092df0b6ac7957dea89d338cc392caed82bd12db7e158f4136a4f46d60108268",
+      "translation_sha256": "a0f8bd6b942e98e62a6e128e903ea3c5cb928b38d79ea03abea1fee4fd131a7c"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62,
+        63
+      ],
+      "source": "ではここからが、隠れた用法の紹介です。そんなドリア旋法、必ずしも民族調の演出だけに使われるわけではありません。*ロックやジャズの即興演奏*の際に、よく使われるのです。その場合、コードはVI<sub class=\"symbol-quality\">m</sub>一発でそこにアドリブを乗せていくようなものがふつう。  \nSQPROTECTED012TOKEN",
+      "translation": "多利安不只用來表現民族風，也常用於*爵士、搖滾即興*。這時可能只維持一個 VIm，再在上面獨奏。\n\nSQPROTECTED012TOKEN",
+      "source_sha256": "ff28a29c49c8cd7ef1f6b28d11bd97c079442046b4200b56c4082632c9cb8341",
+      "translation_sha256": "07757576b04631a00344842434fc5b3aa09309c95d8575ab8f98ddcf5e6d5a7d"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        64
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        65
+      ],
+      "source": "こんな感じですね。ラドミの和音に半音上からかぶさるファがいなくなってファ<sup class=\"symbol-accidental\">♯</sup>になっているのでメロディラインがコードの邪魔をしにくく、それが即興演奏においてドリア旋法の好まれる理由のひとつでもあります。実際の曲例としては、マイルス・デイヴィスの「So What」、イエスの「Close to the Edge」など。",
+      "translation": "原本位在 La、Do、Mi 和弦音上方半音的 Fa，改成 Fa♯ 後，旋律較不會強烈干擾和弦，這也是即興喜歡它的原因之一。例子包括 Miles Davis〈So What〉與 Yes〈Close to the Edge〉。",
+      "source_sha256": "7726a9e1252ec4223fa60e2725a35a6f98f242b54500ca34012b29386e72a2bd",
+      "translation_sha256": "866519307519d62a8464070f40bba2e24152d968f7475af2c2237f416a3fc769"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        66
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)\n[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)\n[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "source_sha256": "48904fbb5439646280d812ff4d9e6696b780d5a7185cbaa11138510aa2d5af6e",
+      "translation_sha256": "48904fbb5439646280d812ff4d9e6696b780d5a7185cbaa11138510aa2d5af6e"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        67
+      ],
+      "source": "教会旋法はいずれも、ポピュラー音楽に取り入れられる中で、本来とは違った役割を得ています。面白い話ですね。",
+      "translation": "調式進入現代曲風後，也取得了不同於原本的角色，很有意思。",
+      "source_sha256": "7b890f22e270f0da30283fdca89d7d147062b8cd40e0690ea0e1d8e396d6d972",
+      "translation_sha256": "b92eab3483941fb8e8f4e21bc5234a60dab99a5d7eca3c693d325b92abb4e417"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68
+      ],
+      "source": "## 4. ミクソリディア旋法の復習",
+      "translation": "## 4. 複習混合利底安",
+      "source_sha256": "9753aa25b7262ff613dae87326bd7b91a75bb54d6209138ca3dcf8ab04085eab",
+      "translation_sha256": "671ba55d279f7f56758206c87180e10fc22f451d82a679ba92a3bfb0749d439f"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        69
+      ],
+      "source": "次はミクソリディア旋法をおさらいしましょう！",
+      "translation": "接著是混合利底安。",
+      "source_sha256": "4ec28dff3cc18dffc19cc3a56a83c9b79af3abf283dc0c6a503bf2c852c189dc",
+      "translation_sha256": "9b979bc7d423886ce4d6d2a34f2adb6288daaba8dfca2b60075ef5f9763143bb"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        70
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        71
+      ],
+      "source": "|  |  |\n| --- | --- |\n| なまえ | Mixolydian Mode |\n| 系統 | メジャー系 |\n| 特性音 | ♭した第vii音 |\n| 曲想 | 大胆・豪快・明るい |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 名稱 | Mixolydian Mode |\n| 類型 | 偏大調 |\n| 特性音 | 大音階降低第七音 |\n| 表情 | 大膽、豪邁、明朗 |",
+      "source_sha256": "ebac0de3bf02c3aafce349348b032e0e9b7790064235d5ffeb9eb6cd24350511",
+      "translation_sha256": "0aaeffada0040c22cda832d65cdf08e08c8ebe1b83a144bb0b8fe5894051f03b"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        72,
+        73
+      ],
+      "source": "メロディ構成においてとても大事な傾性音である「導音」が半音下がり、トーナル・センターとの関係が「全音差」になる。そのため、半音進行の滑らかさが消失し、結果として「豪快」だったり「あっけらかんとした明るさ」が生まれる。それがミクソリディア旋法でした。  \nサウンドやメロディラインの選び方次第では、ポップな感じにもロックな感じにもなります。  \nSQPROTECTED015TOKEN\nSQPROTECTED016TOKEN",
+      "translation": "導音降低後，與中心變成全音，少了半音的柔滑，增加豪邁或坦率明亮的氣質。依音色與線條選擇，可以偏流行，也可以偏搖滾。\n\nSQPROTECTED015TOKEN\nSQPROTECTED016TOKEN",
+      "source_sha256": "44802ba019970dc10fc02f96c4eac9c9d637dc7bfa6524eba39e8787c8bd629c",
+      "translation_sha256": "3f6a12f20d5c351f3035480c5eb0113e11813f21be4d374ee7473c79bf936732"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        74
+      ],
+      "source": "「シ♭・ド・レ・ミ」の全音差４連発のラインを強調すればファニーな感じになり、「ファ・ソ・シ♭・ド」あたりを中心にするとロック風になるんでしたね。",
+      "translation": "強調 Si♭、Do、Re、Mi 這四個連續全音相隔的音，容易有俏皮感；以 Fa、Sol、Si♭、Do 為主，則更像搖滾。",
+      "source_sha256": "b0e4849b3e21a29cb54d57883082ec2fb620a4355ffede142f9975657a4d2bdd",
+      "translation_sha256": "0d80bad52d9c7fad3453e70b3a63c6d4939653dbd11d01ae541ae5010450943f"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        75
+      ],
+      "source": "### ミクソリディア旋法とコード",
+      "translation": "### 混合利底安與和弦",
+      "source_sha256": "2fcb7e170719fc478609957563ffd756f51887ded3419543def0851965a26394",
+      "translation_sha256": "e7e3493258b0ba9c88f888d92aa3b91229b01b90951dfc9927fc5803ca0cd058"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        76
+      ],
+      "source": "ミクソリディア旋法とセットで使用する主なコードは以下。",
+      "translation": "主要和弦如下。",
+      "source_sha256": "6472d9cabf161afda7312f8d46db7657307346b814b700652bff6e1fed654a93",
+      "translation_sha256": "9be333c96c5f08fafe9db675783e48a6eebcd0fccbbc4b3a0c46efd9e463a1f6"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        77,
+        78
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN\n\n> [!note] 圖內文字譯註｜調式和弦的分類標記\n> 圖下分類標記：「主」＝主和弦；「特」＝特性和弦；「共」＝共通和弦；「変」＝變化類；「補」＝補助和弦。括號也依原圖保留，表示作者另加的限定。\n> <!-- sq-image-note: melody-31-017 -->",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "e607251fe122db4388af155596fe2093f632462819eea4dd3644452e80a1dd08"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        79
+      ],
+      "source": "IImとVImは暗くなってしまうので、実際の使用頻度は低め。補助コードを使いすぎるとドンドンCマイナーキーに寄っていくので、バランスが重要という話でした。  \nドリア旋法の楽曲は割と多彩なコード進行で表現したりしますが、ミクソリディアとフリジアはシンプルな方が、旋法の魅力が出やすいです。",
+      "translation": "IIm、VIm 會增加暗色，因此較少使用。輔助和弦用太多，也會逐漸靠近 C 小調，需要平衡。多利安可容納較豐富的進行，混合利底安、弗里吉安則往往保持簡單，更容易發揮。",
+      "source_sha256": "52fbe8afc10271a890d13d927437e07c19379ed4eab0314811b916ecec1e0ddf",
+      "translation_sha256": "53f3c28347ae7ae3e58b7c9d028d6b68643fefdbd2dba75dae6ed892ded207d3"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        80
+      ],
+      "source": "### ブルースとミクソリディア",
+      "translation": "### 藍調與混合利底安",
+      "source_sha256": "6f443fc608879fb6c2dad820d88cd253f57cb77355fee2fe60880161990e5e56",
+      "translation_sha256": "c022422ac4dcff1549d170e3a18287e42ba6a9ec2594b02c21610434d6ce8d8f"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        81,
+        82
+      ],
+      "source": "ミクソリディアの用法でまだ説明していなかったのは、*ブルース*でよく使われるということです。  \nSQPROTECTED018TOKEN",
+      "translation": "另一個尚未介紹的用途，是*藍調*。\n\nSQPROTECTED018TOKEN",
+      "source_sha256": "955144dd813abd57be4be60bb0ec88b3be177f8879c479f8050eb56ca948d042",
+      "translation_sha256": "08963980ae47e22ebb2652c74bf3ac077598544809127d60d07314dbd10ea601"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        83
+      ],
+      "source": "ブルースは、Cの代わりにC<sub class=\"symbol-quality\">7</sub>を使うことでお馴染みの、ちょっと音楽的には変わったジャンルです。それで、コードがC<sub class=\"symbol-quality\">7</sub>の時にソロを弾こうとすると、自ずとそこにミクソリディアンスケールが生じることになります。",
+      "translation": "藍調常以 C7 取代一般 C，這在傳統功能和聲看來相當特殊。要在 C7 上獨奏，自然就容易用到混合利底安。",
+      "source_sha256": "9e50470b3d99fe1fc542fded13383e0815658d03745819279942932026966b47",
+      "translation_sha256": "e7f8a9f5cd04a5343eab1ca70fe61f1cf24c302841db1e8a3ec9690ba7f25242"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        84,
+        85
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN\n\n> [!note] 圖內文字譯註｜C 混合利底安音階\n> C Mixolydian Scale＝C 混合利底安音階；左側 C7 是和弦代號。\n> <!-- sq-image-note: melody-31-019 -->",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "72fb34d93fc90b33dbee1a1ab9c444163ce87dfc749f129aa9d8f2e20255df5a"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        86
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        87
+      ],
+      "source": "ブルース音楽が持っている独特の明るさは、この「導音の消失」による影響があるのです。シに♭というのは、「ブルーノート」でも登場しましたね。そこと通じるものが、ミクソリディアにもあるわけです。",
+      "translation": "藍調特有的明亮，也與導音消失有關。Si♭ 同時在藍調音單元出現，兩者因此有共通之處。",
+      "source_sha256": "b790306fcd7788c2a65fdadfa1ead8a3d8f3b46cfbbf315495c62e73072bce8e",
+      "translation_sha256": "0be1343ee71da775dc4157e6a045b044921921348c6442a595cac6a3a25fa087"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        88
+      ],
+      "source": "## 5. フリジア旋法の復習",
+      "translation": "## 5. 複習弗里吉安",
+      "source_sha256": "5890717c591f56410846374647f25ed9cb3bef4b31011296fe0d6ad6b3e7b9af",
+      "translation_sha256": "1378b69e3a8085e239406f7bf458878f6044e6766f527c832f4ae4290148f152"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        89
+      ],
+      "source": "最後は、ついこないだやったフリジア旋法です。",
+      "translation": "最後是剛介紹過的弗里吉安。",
+      "source_sha256": "e816740b98ce315db661243eba66737a1914370138c8b210bfb5c21d82fc1f4d",
+      "translation_sha256": "ed2ed03c11d74018b4b61124bdf9c8d06fb358164334c880e583bec3685e7a64"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        90
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        91
+      ],
+      "source": "|  |  |\n| --- | --- |\n| なまえ | Phrygian Mode |\n| 系統 | マイナー系 |\n| 特性音 | ♭した第Ⅱ音 |\n| 曲想 | 重たい、どんよりする |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 名稱 | Phrygian Mode |\n| 類型 | 偏小調 |\n| 特性音 | 自然小音階降低第二音 |\n| 表情 | 沉重、陰鬱 |",
+      "source_sha256": "245705beba877819484b9e00eb12c294499d2342bab7b8c7e671e078815a9936",
+      "translation_sha256": "41786c79c8503f0b8b1e6cf116d0c33b5b1503c9424f68f0ef744bfa8dea33e7"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        92
+      ],
+      "source": "本来は上方へと引っ張られるはずの「シ」の音がフラットすることにより、下方への傾性の方が強くなる。その結果、「大地にへばりつくような重さ」が生まれるのがフリジア旋法でした。ドリア・ミクソリディアと比べるとトーナル・センターを確立しにくいため、コード進行はかなりシンプルにしてあげるのが良いんでしたよね。",
+      "translation": "原本容易向上的 Si 降低後，向下傾向增強，產生緊貼大地的重量。中心比多利安、混合利底安更難維持，因此和弦最好簡單。",
+      "source_sha256": "a06c8a2ab0fd3794f0a5d4aae05a178ef8ed659914bc9be362385354e470fcf1",
+      "translation_sha256": "3b64e53ba767069abea5c53bc5b9f9dcc952f78573d80e97b67148db1f934b56"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        93
+      ],
+      "source": "SQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED022TOKEN",
+      "source_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294",
+      "translation_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        94
+      ],
+      "source": "こうやってピアノ曲で使ったりすると、かなり淀んだ重たい雰囲気が出ます。そしてその重さゆえ、昨今のEDMととても相性がいい。",
+      "translation": "用在鋼琴曲，容易形成沉滯、厚重的氣氛；這種重量，也很適合 EDM。",
+      "source_sha256": "a353a7ca37bd217da4cd79664bafb2b3e1ae9b45f7a58b1ea827e36850f27427",
+      "translation_sha256": "3f51eccca29a5ef53dca6bf9b04cafd7ef522d51caa457868df4ebc286afec46"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        95
+      ],
+      "source": "SQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED023TOKEN",
+      "source_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e",
+      "translation_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        96
+      ],
+      "source": "独特の重さを活かしてあげることが、フリジア旋法のポイントでした。",
+      "translation": "善用重量，就是關鍵。",
+      "source_sha256": "167e26ba61b2379589c19c693b10f6b501cac878e06178eb0d3ad239a4c72360",
+      "translation_sha256": "09d77734a59561909cd597a48d06eeed92cec88644613171dbc847c7b4432f05"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        97
+      ],
+      "source": "### フリジア旋法とコード",
+      "translation": "### 弗里吉安與和弦",
+      "source_sha256": "67bfdfae94c0700d23ce58098b156de0ff536d7e1a7745ea99d3150460277c88",
+      "translation_sha256": "13827e9e145f988f197d2802f426e27a5f1b0e113af2d0825e3d39fd2add608c"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        98
+      ],
+      "source": "フリジア旋法の主な使用コードは以下です。",
+      "translation": "主要和弦如下。",
+      "source_sha256": "ddab3d61567eca08e71b5a377301b3175e7ac7e1e3091469b20ad5c941a423c2",
+      "translation_sha256": "9be333c96c5f08fafe9db675783e48a6eebcd0fccbbc4b3a0c46efd9e463a1f6"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        99,
+        100
+      ],
+      "source": "SQPROTECTED024TOKEN",
+      "translation": "SQPROTECTED024TOKEN\n\n> [!note] 圖內文字譯註｜調式和弦的分類標記\n> 圖下分類標記：「主」＝主和弦；「特」＝特性和弦；「共」＝共通和弦；「変」＝變化類；「補」＝補助和弦。括號也依原圖保留，表示作者另加的限定。\n> <!-- sq-image-note: melody-31-024 -->",
+      "source_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e",
+      "translation_sha256": "ab0d5f18099c3c7d8cf4444e1e22d16731311658616cdaa6f31a49b1eb9b143c"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        101
+      ],
+      "source": "そうは言っても、実際にはVImと<sup class=\"symbol-accidental\">♭</sup>VIIだけ使えば十分で、余計なことをするとドンドン調性感が揺らいでしまって、気持ち悪くなる危険があるという話でした。",
+      "translation": "實際上，先只用 VIm、♭VII 就夠了。額外加入太多，中心容易動搖，甚至產生不舒服的游移。",
+      "source_sha256": "3fc369d83f30ec12a4ce166247acd1c571403a29bfc0d310555b0dc0319477cf",
+      "translation_sha256": "b183dcfa2a9e1d19506daa26e42edf3346cef962e4ebf2dc5b05164eba74bc0a"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        102
+      ],
+      "source": "### スペイン音楽とフリジアン",
+      "translation": "### 西班牙音樂與弗里吉安",
+      "source_sha256": "e1be292668273a76b8d907ea0010e98726673e7d4d7aa2aec2e4cec46d137107",
+      "translation_sha256": "de95aa0f7bde56ccfe9cf2bf462372d85a3bd958672b66371777bc896af26955"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        103
+      ],
+      "source": "「重たさ」が基本のフリジアンなのですが、このVI<sub class=\"symbol-quality\">m</sub>と<sup class=\"symbol-accidental\">SQPROTECTED025TOKEN</sup>VIIの反復を、ちょっと速めのテンポで演奏するとどうなるでしょうか?",
+      "translation": "如果把 VIm 與 <sup>SQPROTECTED025TOKEN</sup>VII 的反覆，加快速度呢？",
+      "source_sha256": "54df5092f81ad0d01ffd883b19b771ce9ce42926214b4ae2c6ec0d6aa0eaa590",
+      "translation_sha256": "e56d2e5fbccdbf12e7b5c8743d8857b3a08d0cdfe87664ac4a34c6865794216d"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        104
+      ],
+      "source": "SQPROTECTED026TOKEN",
+      "translation": "SQPROTECTED026TOKEN",
+      "source_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab",
+      "translation_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        105
+      ],
+      "source": "なんだか、ちょっと毛色の違う感じがします。これは、何かを私たちに想起させる音色です・・・どこかで聞いたことがある・・・",
+      "translation": "似乎有不同的味道，讓人聯想到某種熟悉的音樂。",
+      "source_sha256": "eeed95cccc20c61f00f5555b89f8afca0697c8c7310d73cd5a633ac16774b4ce",
+      "translation_sha256": "e5242b288fc7f975a4d6f963a1423c368611c3903c6a510730540fae517573a9"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        106
+      ],
+      "source": "SQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED027TOKEN",
+      "source_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8",
+      "translation_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        107
+      ],
+      "source": "そう、スペインあたりのダンス音楽の感じです！フラメンコ風になるってことですね。当然このコード上にソロを乗せる場合はフリジアン・スケールがピッタリになりますから、そうすると同じフリジアンでも生み出される雰囲気は全く変わってきます。",
+      "translation": "沒錯，像西班牙舞曲、佛朗明哥！在這些和弦上用弗里吉安獨奏，同一音階也能產生完全不同的情緒。",
+      "source_sha256": "dd9177f29dc9d5903896f9ffdbd947d695ea1c3006c34f79f20a70a611ec4b0a",
+      "translation_sha256": "de3fed18d32c0f74034716b997cf9a4f13ca3b39012fab05ae3b923a5adfa16d"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        108
+      ],
+      "source": "SQPROTECTED028TOKEN",
+      "translation": "SQPROTECTED028TOKEN",
+      "source_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e",
+      "translation_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        109
+      ],
+      "source": "ギターの音色や激しいリズムのため、鬱々した雰囲気はやや影を潜めました。",
+      "translation": "吉他音色與強烈節奏，讓原本的陰鬱不那麼突出。",
+      "source_sha256": "88d6517a7c1597271eb40d8bf799ebadac0b365e0372505e4e0067f939af5dbe",
+      "translation_sha256": "8d7e18b33dcc45c39ed05c3445f7b528ffdfae5b9fffd58ad9232292d12f87ef"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        110
+      ],
+      "source": "### スパニッシュ・スケール",
+      "translation": "### 西班牙音階",
+      "source_sha256": "5bfbf40c4b0b5febe161c6adc317ccbe12889c14fc13f59f0cebc050ed63f95d",
+      "translation_sha256": "cb356ceb15567c1514a1b4fad39fa04f110e0234f852d57886a801513ba71181"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        111
+      ],
+      "source": "やや余談になりますが、フリジアンスケールは実際にスペイン音楽の音階と類似性があり、フリジアンスケールにたった一音加えると「スパニッシュ・スケール」と呼ばれる音階になります。",
+      "translation": "弗里吉安確實與部分西班牙音樂材料相近，再多一個音，就能形成此處介紹的西班牙音階。",
+      "source_sha256": "fadd657214188b9a7cfdd0b4e5d22bd4ce0bac1e4501bc53fa3c1e0e05507cf6",
+      "translation_sha256": "c0150aea129cf6714fd3dea960a57135d32a4db5c861a55649590d98f1f2ff25"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        112
+      ],
+      "source": "#### Eフリジアンスケール",
+      "translation": "#### E 弗里吉安音階",
+      "source_sha256": "95bcb0020cf37ff7320903c28539897f40695e56d9af2156ce8caa0b949e94cc",
+      "translation_sha256": "4dee12a3cdcbc800ff420dec23e79755408a619dfb9ff1e8a41d85e3c4c7dffd"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        113
+      ],
+      "source": "SQPROTECTED029TOKEN",
+      "translation": "SQPROTECTED029TOKEN",
+      "source_sha256": "51155072e214159f06c3cef9aba9c3c02ed153657886c9c7c4457d8bc5993ee6",
+      "translation_sha256": "51155072e214159f06c3cef9aba9c3c02ed153657886c9c7c4457d8bc5993ee6"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        114
+      ],
+      "source": "#### Eスパニッシュスケール",
+      "translation": "#### E 西班牙音階",
+      "source_sha256": "20094dc77b9b96bdda21173b42a9b0b4f1b6abc36962a51feba4692108d4391b",
+      "translation_sha256": "4024c492a3c1ef5a00d099a3e7c2a365656030f5bce895988d77d4080dd2ae1d"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        115
+      ],
+      "source": "SQPROTECTED030TOKEN",
+      "translation": "SQPROTECTED030TOKEN",
+      "source_sha256": "40863364360c2c47f248a33e1f77e05422280c84f6a7ff8d6aba1dbbd29264d0",
+      "translation_sha256": "40863364360c2c47f248a33e1f77e05422280c84f6a7ff8d6aba1dbbd29264d0"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        116
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        117
+      ],
+      "source": "1オクターブ中で８つの音を使うことになるので、これは「八音音階」です。それゆえ、このスケールは正式名称を「スパニッシュ・エイトノート・スケール」と言います。Eマイナーを作るG音と、Eメジャーを作るG♯音が混在する形になるので、非常にユニーク。クラシックやポップスにはない雰囲気が作り出されます。",
+      "translation": "一個八度裡使用八音，因此這裡稱為**西班牙八音音階（Spanish Eight-note Scale）**。它同時有形成 E 小三和弦的 G，以及形成 E 大三和弦的 G♯，很有特色，能做出不同於一般古典、流行的味道。",
+      "source_sha256": "79ec91501c9ae880cfd77bda737fb7f4a55066d160856a10bcc1504c8d63944f",
+      "translation_sha256": "f76822676c4d321a4db9b7c53bdf3567078f9280622a76503fbaa293d81784db"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        118
+      ],
+      "source": "SQPROTECTED031TOKEN",
+      "translation": "SQPROTECTED031TOKEN",
+      "source_sha256": "bdc627df340639b07f3d7d5165911640aa9ea0224be3def7dafd3f98bd0ee562",
+      "translation_sha256": "bdc627df340639b07f3d7d5165911640aa9ea0224be3def7dafd3f98bd0ee562"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        119
+      ],
+      "source": "こちらがスパニッシュ・エイトにしてみた例。やっぱりちょっとアラビアっぽい感じがしますが、これはスペイン音楽の音階。民族音楽というのは奥が深いですね。",
+      "translation": "這是改成西班牙八音的版本。聽起來仍有點阿拉伯風味，卻是西班牙音樂的音階；民族音樂的世界真是深奧。",
+      "source_sha256": "6202df69e2031b341b3751a78cbe1c5aea9d4ec53b487b22b519b383454a3866",
+      "translation_sha256": "6332172096597ff9362ddf0739b99fa02765175235a92c12f104791141646bb3"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        120
+      ],
+      "source": "## 6. 旋法同士の関係",
+      "translation": "## 6. 調式之間的關係",
+      "source_sha256": "45af96e9bfccd97d5fa195e8a699f20b974cdfaaf14faff23f8ad96b4371e2af",
+      "translation_sha256": "06187f27ea5122a98af72afdeb10dbc6c0a8c1c8695cfd1b4643112dccbaa905"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        121
+      ],
+      "source": "Ⅲ章でやってきた旋法たちは、ドレミファ順に並べるのでなく、その音の違いに着目してあげるとその全体像が見えやすいです。メジャースケールに近いのかマイナースケールに近いのか、そこから音が浮き上がっているのか沈んでいるのか。そういった観点から、明るい順にスケールを並べていくと、以下のようになります。",
+      "translation": "比起依 Do、Re、Mi 的起點順序排列，觀察音的差異，更容易掌握調式全貌：它較像大調還是小調？哪些音升高或降低？按這個角度，由較亮到較暗排列如下。",
+      "source_sha256": "5fcbf396d6f0464bfe73f879c6d899c48b274672ed9d3e4fa124c5840189eea3",
+      "translation_sha256": "6a1223a61843fb307d06c239d4577db15ea6bdec38ce8155f84d6cd268b124d8"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        122,
+        123
+      ],
+      "source": "SQPROTECTED032TOKEN",
+      "translation": "SQPROTECTED032TOKEN\n\n> [!note] 圖內文字譯註｜七種教會調式總表\n> 原圖由上至下：\n> | 調式 | 圖中的特徵說明 |\n> | --- | --- |\n> | Lydian／利底安 | Fa 升高，具有漂浮感 |\n> | Ionian／伊奧尼安 | 就是一般大音階，標準的明亮感 |\n> | Mixolydian／混合利底安 | Si 降低，與主音相距全音，具有力量感 |\n> | Dorian／多利安 | 小調唱名的 Fa 升高，帶有異國情調 |\n> | Aeolian／愛奧利安 | 就是一般小音階，標準的陰暗感 |\n> | Phrygian／弗里吉安 | 小調唱名的 Si 降低，與主音相距半音，沉重而低沉 |\n> | Locrian／洛克里安 | 小調唱名的 Mi 降低，與主音形成減五度，最陰暗且不穩定 |\n> 原圖這張表以各調主音為 Do 描述變化：多利安寫 La 升高、弗里吉安寫 Re 降低、洛克里安寫 Sol 降低；上表另交代本教材小調以 La 為主音時的對應，避免混淆。\n> major group＝大調類：大三度＋完全五度；minor group＝小調類：小三度＋完全五度；extra minor＝額外的小調類：小三度＋減五度。表情描述為原圖的概括。\n> <!-- sq-image-note: melody-31-032 -->",
+      "source_sha256": "65b1adce8f100223a7a65ea5c9b98bface08908b95144dfb6e86de7e257a7917",
+      "translation_sha256": "acef7c0201f19dcde7904cb8e558b539a4dda4d48c63a1f0bb0efd638fcd4fc4"
+    },
+    {
+      "source_block": 113,
+      "target_blocks": [
+        124
+      ],
+      "source": "そう、**こうやって一音ずつずらしていくと、全ての旋法を網羅することになります**。",
+      "translation": "**每次只變動一個音，就能依序走過所有調式。**",
+      "source_sha256": "eceb5f9284d97122a3d47750ee8bdbb2e19d14aec1c00f9f5cd63cd946f8ae3a",
+      "translation_sha256": "8e3118fca4be6c6447cd976a79536bc679402d49563a0fd94d6a5dcef4a74e77"
+    },
+    {
+      "source_block": 114,
+      "target_blocks": [
+        125
+      ],
+      "source": "トーナル・センターに対して長3度・完全5度の音を含んでいるのが明るいメジャーグループの音階たち3つ。「ミクソリディア」から3rdの音が下がって暗く転じると、「ドリア」になってマイナーグループに突入します。完全5度を失ったロクリアは、さらに不安定な構成になる。このようにして並べると、浮きすぎている「リディア」と沈みすぎている「ロクリア」が、最も曲を構成するにあたって難しい音階であることも頷けます。",
+      "translation": "含有相對主音的大三度、完全五度的三種，屬於偏明亮的大調群；混合利底安再降低第三音，成為多利安，進入小調群；洛克里安失去完全五度，又更不安定。如此也容易理解，為什麼最上浮的利底安與最下沉的洛克里安，較難構成穩固作品。",
+      "source_sha256": "db77e960c042604a0974e5abd477696c2ea3fe2db740fbd7b368421173583c3d",
+      "translation_sha256": "563e3f298f71b5fca9122750eb2d5136ef8a879750d4f990cb71b9e012485e8c"
+    },
+    {
+      "source_block": 115,
+      "target_blocks": [
+        126
+      ],
+      "source": "この見方はいわば、CメジャースケールとCマイナースケールを比べる行為と同じで、「*パラレルな視点*」から旋法を並べたものです。まさしく、似ているけどちょっとだけ違う、”パラレルワールド”が7つ存在しているわけです。",
+      "translation": "這和比較 C 大調、C 小調一樣，是*同主音、平行比較的視角*：七個相似、卻略有不同的平行世界。",
+      "source_sha256": "f320b307fc202683dea0773a4213e88535cf743baca20cd51bfa442fb45a83f6",
+      "translation_sha256": "d5efa5c62b8d8156586ecdeed001f34df94dfa4b1279ebaa99d288d92bd9e52b"
+    },
+    {
+      "source_block": 116,
+      "target_blocks": [
+        127
+      ],
+      "source": "### 長短と変化音でまとめる",
+      "translation": "### 用大小調與變化音整理",
+      "source_sha256": "e75aa5211c8ec1f332e794808e44436927b190deeab8a93d7a0dc16d08d72254",
+      "translation_sha256": "c98bfdde33b7735598b8261713c834e0dafab8d9e39e66c24c568b28e83e3fc9"
+    },
+    {
+      "source_block": 117,
+      "target_blocks": [
+        128
+      ],
+      "source": "あるいは、全てドを起点にまとめるのではなく、メジャー系/マイナー系で区分して、おなじみの「*レラティヴな視点*」でまとめても分かりやすいです。",
+      "translation": "也可以不全部用 Do 起頭，而分成大調、小調群，從熟悉的*關係調視角*整理。",
+      "source_sha256": "950fa6d2e6f0e1da9e87ec76dc17c7d365b5fa5c43f1beffa558b94c5c059953",
+      "translation_sha256": "8bb22562375151ce84a25d12af7335354bb1822d030fbde829f0ead3f14e1c8b"
+    },
+    {
+      "source_block": 118,
+      "target_blocks": [
+        129,
+        130
+      ],
+      "source": "SQPROTECTED033TOKEN",
+      "translation": "SQPROTECTED033TOKEN\n\n> [!note] 圖內文字譯註｜以大小調與變化音整理調式\n> 左欄「メジャー系」＝大調類；右欄「マイナー系」＝小調類。各列如下：\n> | 變化 | 大調類 | 小調類 |\n> | --- | --- | --- |\n> | Fa♯ | 利底安 | 多利安 |\n> | 無變化 | 大調 | 小調 |\n> | Si♭ | 混合利底安 | 弗里吉安 |\n> 中央雙向箭頭表示大、小調之間的關聯。唱名「ド、レ、ミ、ファ、ソ、ラ、シ」＝Do、Re、Mi、Fa、Sol、La、Si；小調列從 La 開始。\n> <!-- sq-image-note: melody-31-033 -->",
+      "source_sha256": "54636fadac15ee07cd3c256fea0f18e1d8e6f2008f4f7a1e7668c5514defd691",
+      "translation_sha256": "52d615f075389e146afdc9db8bd57645c09b9d7bab89875d61367ae5560f1a4f"
+    },
+    {
+      "source_block": 119,
+      "target_blocks": [
+        131
+      ],
+      "source": "「ロクリア」を仲間はずれにすれば、他の4人(ドリア、リディア、フリジア、ミクソリディア)はみなメジャー/マイナースケールからの一音変化しているだけ、しかも**変わる音はファかシのどちらか**です。",
+      "translation": "先不看洛克里安，其餘四種各只比大、小音階變動一音，而且**在本教材的階名中，改變的不是 Fa，就是 Si**。",
+      "source_sha256": "2418ea0618df6f6e96ae1c7914a4d78e4c0226f29793edd5f98d260dc83c499b",
+      "translation_sha256": "6a6ef0d9a00e49a3c3cbb158d4ba95b791aef241b6f0b65d11922d8b708e2629"
+    },
+    {
+      "source_block": 120,
+      "target_blocks": [
+        132
+      ],
+      "source": "このようにしてみると、メジャースケール/マイナースケールが互いに互いをずらした存在であるのと同様に、リディア/ドリアのペア、ミクソリディア/フリジアのペアも、互いに起点をずらしただけの関係であることがわかります[^sq-1]。",
+      "translation": "如此可見，正如大音階與小音階可由相同音組改變起點得到，利底安與多利安、混合利底安與弗里吉安，也各有這種關係[^sq-1]。",
+      "source_sha256": "4d008a22e842bf7c3cb56f94365082e7c69e580bdf39bb8d129c0f9ffe7e41ef",
+      "translation_sha256": "c05d701a6b23a0c1e6dc883af97a894942d1d7cde2efd2499d65ca94a7f8e8d7"
+    },
+    {
+      "source_block": 121,
+      "target_blocks": [
+        133
+      ],
+      "source": "上2つの表は、情報量は多いですけども、すごく大事な一覧表です。音の世界が互いに繋がっているような感覚を覚えますね。",
+      "translation": "這兩張表資訊不少，卻是重要的總覽，也讓人感覺不同聲音世界彼此相連。",
+      "source_sha256": "cb295671be0e334e945430dea132b7258421b5290231a7ce38ba0ab3a7b2a1f5",
+      "translation_sha256": "f7c74859348de435b81150bb59c3451970ce47d5d63ae71ceffb9c4cc4c77e23"
+    },
+    {
+      "source_block": 122,
+      "target_blocks": [
+        134
+      ],
+      "source": "#### 広義のレラティヴ",
+      "translation": "#### 廣義的關係調",
+      "source_sha256": "d3e28e8b9c8303d3f0fd831e5a16d5ec77f56ba14c83920958d669dbf41e0b5e",
+      "translation_sha256": "dfa2d7439e5b05b905073525ad4f3313748db38daff9d70e015dd3558fce63e1"
+    },
+    {
+      "source_block": 123,
+      "target_blocks": [
+        135
+      ],
+      "source": "メジャースケールとマイナースケールは、音階の構成音が同じで、中心の認知が違うだけ。これを「レラティヴ」の関係と呼ぶのでした。これまではメジャーとマイナーのペア関係を指す言葉として使っていましたが、七つの教会旋法もまた「音階の構成音が同じで、中心の認知が違うだけ」ですから、実は*7人全員がレラティヴ関係*ということになります。",
+      "translation": "大、小音階共用成員、中心不同，稱為 relative 關係。其實，同一音組的七種調式也符合，所以*七者全都是 relative*。",
+      "source_sha256": "4e8abc8c2e3b041493672c6ff657ec90b707cfe84dc6f278fbfd7581bdef29fd",
+      "translation_sha256": "941b0c9daa2a97d4f4e6cb15ea04cde6f6f431b519ad3f487875d34e7f46404a"
+    },
+    {
+      "source_block": 124,
+      "target_blocks": [
+        136
+      ],
+      "source": "レラティヴ <sub>(Relative)</sub>",
+      "translation": "**Relative**",
+      "source_sha256": "3504cf8212b4f20b82c03446f5501534e89deb85b785d65e8806d3945ca30b09",
+      "translation_sha256": "b96e7ad514dc4670b43e086a87562f185a33d11e9fa656f37c7b8446712cf107"
+    },
+    {
+      "source_block": 125,
+      "target_blocks": [
+        137
+      ],
+      "source": "ある2つの音階の、構成音が同じ(だが中心音が異なる)という関係性を指す言葉。",
+      "translation": "兩個音階使用相同成員，但中心音不同的關係。",
+      "source_sha256": "b63c9ea352c1688cc0446861c2dcc8a083b96612c912c82a8aa3d3d84b952c79",
+      "translation_sha256": "53ed081f859057663608c671394fa17b07982abe181bd027d1953535248fa327"
+    },
+    {
+      "source_block": 126,
+      "target_blocks": [
+        138
+      ],
+      "source": "「七つの教会旋法」は全員がレラティヴの関係にある。",
+      "translation": "七種教會調式，全都具有 relative 關係。",
+      "source_sha256": "5cc32098b3609e160bc5f591881fd7af809dde5deb5c8d0e19246d495b53194f",
+      "translation_sha256": "d928c71127da8e2af0729fea6cd3078a8f8b7efd9549ececd6298ca3535c9750"
+    },
+    {
+      "source_block": 127,
+      "target_blocks": [
+        139
+      ],
+      "source": "実は大家族(?)だったんですね。",
+      "translation": "原來它們是一個大家族。",
+      "source_sha256": "b5ca0a8abc9a0da3e2ca21e57b783bc4aed897f99521360cefcbd388ae358e33",
+      "translation_sha256": "8e1a8a465d96ba7ec68bed55bd0a638e3cbad2e3b629ff695d2a0bfd87fadf89"
+    },
+    {
+      "source_block": 128,
+      "target_blocks": [
+        140
+      ],
+      "source": "#### ダイアトニック・スケール",
+      "translation": "#### 全音階",
+      "source_sha256": "64b3a216c80b4f3e9296578c66117c3553ec63856fb8055949a5ce0cdfde5bb2",
+      "translation_sha256": "35f1bee0c1d98856870345fbf4aac4b73abf15d55e07da634e1794b6ee7d0428"
+    },
+    {
+      "source_block": 129,
+      "target_blocks": [
+        141
+      ],
+      "source": "この7人はみな「全全半全全全半」をグルグルずらした関係にある。主音が定まることでどの旋法か決まるわけですが、主音がまだ定まっていない状態のものにも**全音階<sub class=\"eng\">Diatonic Scale/ダイアトニック・スケール</sub>**という特別な名前が与えられています[^sq-2]。",
+      "translation": "這七種都是「全、全、半、全、全、全、半」循環換起點。主音確定後，便能辨認調式；這組排列本身，則有一個總稱：**全音階（Diatonic Scale）**[^sq-2]。",
+      "source_sha256": "b336682051097779fe416a114c904ae9e1ca1c0b8df400785c41f80c951c649e",
+      "translation_sha256": "016fbed34ce872d269df1da84052af06ee5fc398508bdfe7edb1c81da00d727f"
+    },
+    {
+      "source_block": 130,
+      "target_blocks": [
+        142,
+        143
+      ],
+      "source": "SQPROTECTED034TOKEN",
+      "translation": "SQPROTECTED034TOKEN\n\n> [!note] 圖內文字譯註｜全音階的圓形配置\n> 「ダイアトニックスケール」＝全音階。do、re、mi、fa、sol、la、si 為 Do、Re、Mi、Fa、Sol、La、Si；W＝全音，H＝半音。\n> <!-- sq-image-note: melody-31-034 -->",
+      "source_sha256": "4a6cbcd8a7eb4ae10d7395c24fc7bbc2e8ae7d860c62fee138d980a52fd340e2",
+      "translation_sha256": "9a00a48d211fbe630ff290f178a8dfcb985ddcd18855046ec30048ce5fac38dd"
+    },
+    {
+      "source_block": 131,
+      "target_blocks": [
+        144,
+        145
+      ],
+      "source": "実践ではたいてい主音は定まるわけなので、これは実践とはあまり関係ない、概念上の用語です。理論概念の世界では12音全部が出揃った音階は**半音階<sub class=\"eng\">Chromatic Scale/クロマティック・スケール</sub>**と呼ばれ、ダイアトニック・スケールと対義語のような関係をなしています。  \nそして、メジャー/マイナースケールや教会旋法を含め、このダイアトニック・スケールを中心に作られた音楽は「全音階的」で、それ以外の音がいっぱい使われると「半音階的」であるなどと表現されます。ちょっとこれは教会旋法の本筋とは関係ないオマケ情報でした。",
+      "translation": "實際音樂通常已經有中心，所以這裡主要是補充概念。十二音全部出現的音階，稱為**半音階（Chromatic Scale）**，常與全音階相對討論。\n\n以這些大、小音階及調式為主的音樂，可說是全音階性的；大量加入音組外音，則可說較半音化。這是本題之外的補充。",
+      "source_sha256": "fd261b654c4df5ce1c66eb77329dcc214b1ca93dd678eefaeb2b015e4008acc0",
+      "translation_sha256": "c0d36c2c722a53eb364e1ca8657dac707dd55cdfb3a2a544393695d9978ae71a"
+    },
+    {
+      "source_block": 132,
+      "target_blocks": [
+        146
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 133,
+      "target_blocks": [
+        147
+      ],
+      "source": "準備編のメジャースケール、マイナースケールから始まり、I章では「四七抜き・四抜き・二六抜き」。III章前半で「ブルーノート」に「ハーモニックマイナー」「メロディックマイナー」「ホールトーンスケール」を学び、後半では5つの教会旋法と「スパニッシュ・エイト」を手に入れました。これでもうなかなかの上級者です！",
+      "translation": "從準備篇的大音階、小音階開始，第一章學了「省略第四、第七音」、「省略第四音」、「省略第二、第六音」；第三章前半學了藍調音、和聲小音階、旋律小音階、全音音階，後半又學到五種教會調式與西班牙八音音階。現在已經相當進階了！",
+      "source_sha256": "93a98282521217229849df116c2b36544cb8a807e752c14747cc2fd862774957",
+      "translation_sha256": "f6c1a13a34950e33c60c83d78ecd1351bdda0500da24969c42b514bde7fa62f6"
+    },
+    {
+      "source_block": 134,
+      "target_blocks": [
+        148
+      ],
+      "source": "## 総括",
+      "translation": "## 總結",
+      "source_sha256": "dfd8f6dcf5b82ed6e47d6f1896b14f2694f3b7b2b7602bebf7ddcbc4ba01796f",
+      "translation_sha256": "3cf31f5d41d3d0eeb3c6fe5a5af42bdfa9bfcba5047f769bd146f7abf0b65d67"
+    },
+    {
+      "source_block": 135,
+      "target_blocks": [
+        149
+      ],
+      "source": "- リディアン・ロクリアンは他の旋法と比べ使用に難しさがあり、かなりの工夫が要されます。\n- 教会旋法は複数のジャンルで使われており、表現の仕方によって印象が変わります。\n- 教会旋法は、主音を揃えて並べるとリディアからロクリアまで一音ずつ変化していくような関係性になっており、このような「パラレル」の視点を持つと各旋法の立ち位置やアイデンティティが理解しやすいです。",
+      "translation": "- 利底安、洛克里安比其他調式難處理，需要更多安排。\n- 調式能用於多種曲風，呈現方式也會改變聽覺印象。\n- 把主音對齊，能看見從利底安到洛克里安每次變動一音的關係；這種平行視角，有助理解各自的位置與性格。",
+      "source_sha256": "bba5042ff856e5464bd4bf73b2f25b8b46096919a983a4531927ee131d811189",
+      "translation_sha256": "f42228d19a4c99aa10da3551f1aad4f260845b938a03257660c52742f7b25ede"
+    },
+    {
+      "source_block": 136,
+      "target_blocks": [
+        150
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 137,
+      "target_blocks": [
+        151
+      ],
+      "source": "[^sq-1]: とはいえ、メジャー/マイナーのペアのように、教会旋法どうしがレラティヴ間をくるくる行き来するようなことは基本的にありません。  \n    特にリディアとフリジアはトーナルセンターの植え付けに相当な労力が必要で、我々が旋法に親しんでいませんから、よっぽど巧みなやり方がないと「ｱｯいまAドリアからCリディアに変わった!」なんていう風にリスナーに認知させることは困難でしょう。  \n    そして曲想上の課題もあって、たとえばミクソリディアは大胆で豪快、フリジアは重く憂鬱…とキャラクターが大きく異なるので、このペアを行き来してもあまり音楽的方向性としてまとまったものになりづらいですよね。",
+      "translation": "[^sq-1]: 不過，調式之間基本上不像關係大小調那樣，頻繁在 relative 關係中來回切換。尤其利底安與弗里吉安需要花很多力氣建立中心，我們又不熟悉調式；沒有非常巧妙的安排，很難讓聽眾辨認出「啊，現在從 A 多利安轉到 C 利底安了！」。表情上也有差別，例如混合利底安大膽豪邁、弗里吉安沉重陰鬱，這一對來回切換，也不容易在音樂方向上形成整體。",
+      "source_sha256": "30f6725cf76db387249195ad494ecaa1ce86dfe135c68c23cdd5d1aa359f4294",
+      "translation_sha256": "1eb7956c010a14b7a900cf70dc92c6312bb714159e4f5e63e72d6d407be5d83a"
+    },
+    {
+      "source_block": 138,
+      "target_blocks": [
+        152
+      ],
+      "source": "[^sq-2]: III章中盤で扱った「全音音階(ホールトーン・スケール)」とこの「全音階(ダイアトニック・スケール)」を混同しないように気をつけましょう。「五音音階」を「五音階」と略してもコミュニケーション上差し支えませんが、この場合はそうはいかないのです。",
+      "translation": "[^sq-2]: 務必區分全音音階（Whole Tone Scale）與全音階（Diatonic Scale）：前者全部間距都是全音，後者則混合全音與半音。原文也提醒，日文可把「五音音階」簡稱為「五音階」，但不能照樣把「全音音階」簡稱為「全音階」，否則會混淆這兩個概念。",
+      "source_sha256": "b538c9aa0519ecaf4a61a875b912f1795b97650c26e2f16468a76e8f9899e54b",
+      "translation_sha256": "5676331f144bb9a30430216d2a7abc8247e3006881263c0f09264a97e940ee2a"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

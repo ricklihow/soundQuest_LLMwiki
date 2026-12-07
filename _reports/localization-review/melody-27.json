@@ -1,0 +1,719 @@
+{
+  "section": "melody",
+  "unit": 27,
+  "review_notes": [
+    "逐段確認七調式、中心音認知、三個中心與和弦協作及爵士用語差異；補回歷史敘述與無調性實驗。",
+    "2026-12-01：目視核對原圖，新增 3 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/27-body.md": "cb8dc5322eec91825c709112ab5a187206f41c89a1621cf0938d26594a7cc8f8",
+    "_sources/melody/27-translation-template.md": "2b8d67160ec9e30bb5d1ddd63b2ec2b544c37afa28625abea2d67e229f1c988e",
+    "_sources/melody/27-zh-draft.md": "821e54d0b64ba5d7f8ac9397e4f2f11585740bbf61a0959bcfa2bc7ecc22c841",
+    "03-旋律篇/03-音階探索/zh-TW/27-七種教會調式.md": "ffa67ce72df85724d876e25fb396b9b3388a6134a80754a73671e8d780a265af"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.713785+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/27-body.md",
+      "sha256": "cb8dc5322eec91825c709112ab5a187206f41c89a1621cf0938d26594a7cc8f8"
+    },
+    "template": {
+      "path": "_sources/melody/27-translation-template.md",
+      "sha256": "2b8d67160ec9e30bb5d1ddd63b2ec2b544c37afa28625abea2d67e229f1c988e"
+    },
+    "draft": {
+      "path": "_sources/melody/27-zh-draft.md",
+      "sha256": "821e54d0b64ba5d7f8ac9397e4f2f11585740bbf61a0959bcfa2bc7ecc22c841"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/27-七種教會調式.md",
+      "sha256": "ffa67ce72df85724d876e25fb396b9b3388a6134a80754a73671e8d780a265af"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい概念を知る*」回です。",
+      "translation": "這一回要*認識新的概念*。",
+      "source_sha256": "470785fd9287d57e4a1b6b11baa7a0f4179940d65e3099b25442c3c8f357f1d3",
+      "translation_sha256": "3ab15e9cd4161926925437bdd1a7f6dcd98358728e7b67d828904368e1c51ed0"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "III章後半では、「教会旋法」と呼ばれる特別な音階を学んでいきます。普通とは違う音階ですから、ポピュラー音楽で使われることはそこまで多くはありません。映画音楽やゲーム音楽のように、より幅広い曲想の表現が要求されるジャンルにおいて特に有効利用できる知識になります。",
+      "translation": "第三章後半要學習一組稱為「教會調式」的特殊音階。它們不同於一般大小調，在流行音樂裡未必常用；但電影、遊戲等需要更廣泛音樂表情的領域，就很有用。",
+      "source_sha256": "7a20817abe001bb149013181da593fefe9801c877c05d3645ee9c74142cd6251",
+      "translation_sha256": "01177d51b860fe177e8c8c07050cf036b95e77a4961efc8482bd80eb4e141f9f"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”30,100,0,100,10,30,30″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 30、爵士 100、古典 0、影視配樂 100、電子 10、流行 30、搖滾 30。",
+      "source_sha256": "85a97796377712028ec722b5d5da1dd7bcfe4c71cc546a4648989eb4e6a59989",
+      "translation_sha256": "aeae451d33e1c8f4308cf0491f953577ea178bb14f707d8cb81e572bf7c0c3d7"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. 教会旋法",
+      "translation": "## 1. 教會調式",
+      "source_sha256": "b601f396af3b32ee484cbaff34125fdbac20d645398dd87ba3a8386e65570988",
+      "translation_sha256": "d105273a707577ec9062ba33268258f49a9bf11a0597c6298cf9cf68f20acbb2"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "序論で述べたとおり、今の音楽理論の基盤というのは、17-18世紀ごろに確立されたものでした。その際には、「メジャースケール」と「マイナースケール」という2つのスケールを基本に据え、他の音階は一旦排除したという話も、準備編でしましたね。",
+      "translation": "序論提過，現今理論的重要基礎約在十七、十八世紀確立。準備篇也說過，當時以大音階、小音階為基本，暫時把其他音階放到體系之外。",
+      "source_sha256": "ea59a41d33e2d1fd3b2ecf0713e49b7d46ca200c3f63f6db6450089987fb04a1",
+      "translation_sha256": "709bd57bb8c9560fb1a7408869db3d61dc53ec5210722be1f573a43f09878166"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "今回解説するのは、メジャー/マイナーキーが音楽の基本として君臨するよりも前にヨーロッパの教会音楽で使用されていた、**教会旋法<sub class=\"eng\">Church Mode/チャーチ・モード</sub>**と呼ばれる独特な音階についてです。「*旋法*」という単語自体に聞き馴染みがないと思いますが、ひとまずは「昔の教会音楽に使われていた特別な音階を“旋法”と呼び、現代のメジャー/マイナーキー音楽とは一味違ったサウンドの音楽を作り出せるもの」と認識してもらえれば、出発点としては十分な理解です。",
+      "translation": "這裡要認識的，是大小調成為主流之前，歐洲教會音樂使用的**教會調式（Church Mode）**。如果不熟悉「調式」這個詞，先把它理解為昔日教會音樂使用的特殊音階，能產生不同於現代大小調的聲響，就足以起步。",
+      "source_sha256": "7b58e622a26e819edfd66568145e239fcea2df1b5ba696a07dbfbf1886267c6b",
+      "translation_sha256": "8fe8d2e4f7cc3fdaf30ee8aa3d7c3cecbad54f12ee787d94c52a9d72ee197440"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "教会音楽の音階なんていうと、ポピュラー音楽からはかけ離れた存在に聞こえてしまいますが、この音階たちはポピュラー音楽で大いに活用されています。少し、そのサウンドを聴いてみましょう。",
+      "translation": "雖然聽起來和流行音樂很遠，這些材料其實也有許多現代應用。先聽幾種聲音。",
+      "source_sha256": "bd7ea71d6605a825e562c645589e5b936799e30d97210a98fb50735c3ebd9d19",
+      "translation_sha256": "a0a9a0ace886d04c42f8d2872c13ddecf752fdcf50bf285a47ad9b5ae4e30fd0"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "#### ドリア旋法",
+      "translation": "#### 多利安調式",
+      "source_sha256": "02b2a748262e4dbbe49854dfac99beddfef619c4b304513e272ac868fa6de2a5",
+      "translation_sha256": "6b6b86557690846c94b6b4437f65afd7f5553d4112613f76248a247674b8f3e7"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "例えばこれから最初に紹介することとなる「ドリア旋法」は、**民族調のサウンド**を生み出すことでおなじみです。",
+      "translation": "首先會介紹的多利安調式，擅長帶出**民族風格的聲響**。",
+      "source_sha256": "8553a65723ec9e4b8d98b2667b861fb329f1b89d029ae203ac4e7dac014753d6",
+      "translation_sha256": "0445aab455b096a21ba4744ef423617568274698193e301fc6c609b561c224ba"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "この音階をマスターすれば、こういった風合いの曲が簡単に作れます。ゲーム音楽や映画音楽を作る人には必須の音階なんですよ。",
+      "translation": "熟悉它後，就比較容易寫出這種風味，是遊戲、電影配樂的重要音階。",
+      "source_sha256": "91fb075a982b54b941be62bf997b84f964d9d2a730f5eff361d2726b3f170dad",
+      "translation_sha256": "59e4354b6e24bea001740bfe003ec7ba6fe3e1271a26fea197ca1bedef7af659"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "#### ミクソリディア旋法",
+      "translation": "#### 混合利底安調式",
+      "source_sha256": "d1746e8acc21ef52e538b59e58de31b41f9d4cd8ae22066e32da757fb851c65f",
+      "translation_sha256": "8e64bc8c8ce2a8b886bd64a1d65f295a67f52307f4d203c9e8a3e7f2cd3cfccc"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "次に紹介する予定の「ミクソリディア旋法」は、うって変わってブルースやハードロック調といった**豪快で明朗なサウンド**を生み出す音階として知られています。",
+      "translation": "接著的混合利底安，則以**豪邁、明朗**著稱，常與藍調、硬式搖滾風格相連。",
+      "source_sha256": "c048e1d4f830966a4393bef81607d6e34b811a8ddd36dd97e713134bc016755d",
+      "translation_sha256": "b575c536c73698fc09cb80b2262c828e2b2113329c861330160dc14ad57e9410"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "この強烈な大胆さやパワフルさは、メジャースケールでは出せません。普通と違う音階あってこそのこのサウンドなのです。",
+      "translation": "這種大膽與力量，不是單靠一般大音階就能同樣呈現的；特殊音階正是關鍵。",
+      "source_sha256": "6626147d191a0e0dc29644fdf936c0027630797d40550c23fabe08df253ce547",
+      "translation_sha256": "4267be3b0c7622eb99bce29b768519f54cb9066e27cba3c00a55fbd635e40c5a"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "#### フリジア旋法",
+      "translation": "#### 弗里吉安調式",
+      "source_sha256": "60dabfa1f4baf05b5b96def5556a4507597f5a33f22b82b1907479ba93dbf673",
+      "translation_sha256": "e1e791eb6ddfd0bd5bf6dc8a4d67e86cbc53851d632d9528429520e60c4db8a0"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "その次に紹介予定の「フリジア旋法」は、マイナースケールよりもさらに程度の深い**薄暗さや重たさ**を演出するのに長けています。",
+      "translation": "之後的弗里吉安，能呈現比一般小音階更深的**陰暗與重量**。",
+      "source_sha256": "64553d4c40279235d3e44fc8445833812e1e3809c373927e902f91321d1f0137",
+      "translation_sha256": "e3262fd23a3bdfb86168ba0e3175d668ef8179f8822e1ab9ba973f383c975e91"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "source_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f",
+      "translation_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "こんな風に、シリアスな緊張感を出したりするのにも使えるし、モンスターのようなヘビーさを表現するのにも使える。この音階は、映画音楽やEDMで活用されています。",
+      "translation": "既可製造嚴肅的緊張，也能呈現怪獸般的沉重，常用於電影與 EDM。",
+      "source_sha256": "316eb2929f389d9929a0deddbc286f1ce4c718f1cd5a4dc9bc487bb056504d19",
+      "translation_sha256": "6cfeb50f99709f00b6866c55b065093e8312333062aaf3a8b74185d64d06dac3"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "メジャースケール/マイナースケールは、あくまでもクラシックが確立した二大音階であって、その外側にあるジャンルを表現するのには、それに特化した音階というのがたくさんあるわけですね。I章で学んだ「四七抜き」や「二六抜き」もその一種です。これから学ぶ「教会旋法」も、そんな風にクラシックに源流をもたない音楽表現にあたってはとても重要な存在になります。",
+      "translation": "大、小音階只是古典體系確立的兩種主要音階，並不涵蓋所有表達。第一章的省略第四、第七級音，以及省略第二、第六級音的五聲音階，也是不同選擇。接下來的教會調式，對古典大小調框架之外的表現同樣重要。",
+      "source_sha256": "3e99fa81a69ee6d484cb3c3b6ceb3e2f1043b0c3b5ce81f75d3955bf1873bf45",
+      "translation_sha256": "fc0aa1a90d415d426291ad6c6143d5516cd27a447086ab561345a69b67a8e2dd"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "#### スキップするのもあり",
+      "translation": "#### 也可以先跳過",
+      "source_sha256": "dd35cb379e096d3a21658cbe8dc60f0e72bd705415f7b5abff0005c78dfc93a5",
+      "translation_sha256": "69a6ce98ec14f4c553152b74343728e3e42b5ceaa2f43580f0ccad198a9394d6"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "聴いてお分かりのとおり、新しい音階は新しいサウンドを曲にもたらします。しかし逆に言うと、**普通のJ-Popやロックなどを作るぶんには、あまり必要のない知識である**ともいえます。ですから、あまり自分のジャンルにヒットしなさそうであれば、ここを飛ばして先にコード編のIV章へ進んだり、あるいはメロディ編のⅣ章へスキップしてしまうのもよいでしょう。",
+      "translation": "新音階帶來新聲響；反過來，**如果只是寫一般 J-Pop、搖滾，這些知識未必迫切需要**。若和你的目標曲風關聯較小，可以先讀和弦篇第四章，或跳到旋律篇第四章。",
+      "source_sha256": "fbc6189bf85835c3c601baa7a971955d83a87138e67895ccdfea671c74435f94",
+      "translation_sha256": "3fbf4ec98f3924bab1a2fad64fbee8db4910786a4ff7b0b98dd13c199ced6e04"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "では、本題に戻っていきます・・・。",
+      "translation": "現在回到主題。",
+      "source_sha256": "897a0dc3a6e8e954b5bfe015bc49e273df134f102e7b960eeca4dc831ec48e45",
+      "translation_sha256": "79deb708e3fd2581bf351964d7469777b6810c5b91e0a8a61eb63eb58fba65a8"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "さて、教会旋法は、全部で７つあります。何はともあれそれをご覧いただきましょう。",
+      "translation": "本教材介紹七種教會調式，先一起看看。",
+      "source_sha256": "b4e9affa8521addc3d87386926528cbf8e87ef97656c796bd1ec37195678f872",
+      "translation_sha256": "8f6f42b22856319b716b364d1bab36a42118b247627ca82bbb8e9f393d89bb37"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "#### 教会旋法たち",
+      "translation": "#### 七種教會調式",
+      "source_sha256": "d3e7833a3bca50bc4418732c87bf86b0f62160e415517f8edaee6d6c7dd761ce",
+      "translation_sha256": "8df27f4d47017446243a2c449e7a2b359e6a0db4b7de77d385776842f1a1e030"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜前四種教會調式\n> 由上至下：アイオニア旋法／Ionian Mode＝伊奧尼安調式；ドリア旋法／Dorian Mode＝多利安調式；フリジア旋法／Phrygian Mode＝弗里吉安調式；リディア旋法／Lydian Mode＝利底安調式。括號內另一種日文拼法與英文指同一調式。\n> <!-- sq-image-note: melody-27-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "e1b2bd210678797fc1209823aa0baccb905eb13964d7983275f0fafa39a4b2fa"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29,
+        30
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜後三種教會調式\n> 由上至下：ミクソリディア旋法／Mixolydian Mode＝混合利底安調式；エオリア旋法／Aeolian Mode＝愛奧利安調式；ロクリア旋法／Locrian Mode＝洛克里安調式。括號內另一種日文拼法與英文指同一調式。\n> <!-- sq-image-note: melody-27-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "e92c6a33f11407ac7adc54a9f00d3753e8a666e28af086b6e187cbe8cf04b510"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "この7つが、かつての教会音楽を彩った旋法というわけです。このそれぞれが古典派クラシックの理論世界にはないユニークなサウンドをもたらしてくれるのだと思うと、ちょっとワクワクしますね！",
+      "translation": "這些就是本篇要處理的七種調式。想到它們能帶來不同於古典大小調的聲響，是不是很令人期待？",
+      "source_sha256": "80664cae0f6254caa99a369b5e79c28a60311bfc9ee999fcbe5981979dd7e9ab",
+      "translation_sha256": "851cfe5c181d1cf956ffa95339dd5b98d7cea057eb5a8ce48e42803cdb397d8d"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 2. コンセプトの理解",
+      "translation": "## 2. 理解基本概念",
+      "source_sha256": "94480560f5a074717945278650c6443639900044c06f66d2135892a03b6e6f86",
+      "translation_sha256": "f78cbae7e36d26a47224d89a6a57c1d98c1ce663e499d52f50be34de03052688"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "しかし、先ほどの楽譜を見てこう思う人も多いはずです。「*えっ、いや全部同じ音階じゃない？ 全部白鍵しか使ってないじゃん*」と。当然の疑問です。",
+      "translation": "看過樂譜，也許你會問：「不都只用白鍵嗎？這不是同一組音？」這是很合理的疑問。",
+      "source_sha256": "68f8bb241f308f12dbf3e5db52b772b604a94d414012d8edb2f130f607f3aba8",
+      "translation_sha256": "b4ae53e1947b3848093fb0ce1fde656d83c02953f4bca2022eb0b1b425225318"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜音階相同嗎\n> 兩處「同じ音階では??」都表示「這不是同一個音階嗎？」用問號強調疑問。\n> <!-- sq-image-note: melody-27-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "d4c596526fdad03521cec774ee36a92807e436ba136921a261a3404c0db894ba"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "こちら、上は「ドリア旋法」で下は「アイオニア旋法」ですが、スケールの構成音は確かに完全に同一です。それでいて別の音階だとは、新手の詐欺かと。そう思うわけですね。でもやっぱりそんなことはありません。さきほど聴いたとおり「ドリア旋法」には民族情緒があるし、「ミクソリディア旋法」には大胆なパワフルさがある・・・*７つともちゃんと個性の異なった音階なのです*。ここのコンセプトを理解するのが少々ややこしく、旋法の話は音楽理論のつまずきどころのひとつです。そこで今回は、各旋法の具体的な紹介に入るより前に、この疑問をしっかり解消しようと思います。",
+      "translation": "上面是多利安，下面是伊奧尼安，構成音確實完全相同，為什麼卻算不同音階？不是在換名字而已嗎？但前面已聽到，多利安有民族情緒，混合利底安有豪邁力量，*七種確實有各自的性格*。\n\n這個概念稍微繞一點，也是學理論容易卡住的地方。因此，先不急著逐一介紹，而是把疑問釐清。",
+      "source_sha256": "032ea151359971acfab97091cd76d084d2f8647839093a9eb76f1c8d14bec4d9",
+      "translation_sha256": "5dbbf7b73ad3e9d81d24ae5e5aa9e0f98ea3f28425bc53547e68668bc619bfeb"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "### アイオニアンとエオリアン",
+      "translation": "### 伊奧尼安與艾奧利安",
+      "source_sha256": "0b4906f65520c4e17aca8e3d5b9536a560726164cdeb1f1eaab8bb9159661e91",
+      "translation_sha256": "cda75da7fda0c1b2c6b5a86d074f1f7245de66a6f1e4b021435e33e3a38c1797"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "まず先に言ってしまうと、「アイオニア旋法」は、確かに*メジャースケールと同じ*です。いつもの「ドレミファソラシド」ですから、これはもう言い逃れできません。",
+      "translation": "先說清楚，伊奧尼安的音程排列，確實*就是大音階*，也就是熟悉的 Do、Re、Mi、Fa、Sol、La、Si、Do。",
+      "source_sha256": "43b7cabcd2d0042273ec0f3fb240bf74afda362b1b285a8578f7ff1fc23366a5",
+      "translation_sha256": "f34cf6e1ab75fb6594372a103481de4867d95e7110462eab6dfa42668af4b610"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "それから、「エオリア旋法」も、マイナースケールと同じです。見慣れた「ラシドレミファソラ」ですもんね。",
+      "translation": "艾奧利安則與自然小音階相同，是 La、Si、Do、Re、Mi、Fa、Sol、La。",
+      "source_sha256": "0a84bb56db5dbaa94702393876a9ebfee50be49cab1a1a9a6579546b4cc6722a",
+      "translation_sha256": "4fd14285ba44c7c37ae33e35b25d0f284c553ad4e1785fd178e4a3c6929ec2e0"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "ただまあ歴史的に見ればこの「教会旋法」の方が先輩なわけですから、つまり、この「アイオニアン」と「エオリアン」の2つが生き残り、近代の世界ではそれぞれ「メジャースケール」「マイナースケール」と呼ばれるようになった。そういう話ですね。",
+      "translation": "從歷史來看，教會調式反而是前輩。依作者這裡的說法，就是伊奧尼安與艾奧利安這兩種形式留存下來，在近代分別被稱為「大音階」與「小音階」。",
+      "source_sha256": "21a00add0220b961d23ac6f7352be974f88fb07f14362b08c02eec2b276b9848",
+      "translation_sha256": "1100f58a26b0df12d487212ea9ca7158e1294138ff6143b94b89205992d3eaa3"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "- アイオニア旋法 = メジャースケールの昔の呼び名\n- エオリア旋法 = マイナースケールの昔の呼び名",
+      "translation": "- 伊奧尼安：大音階的舊稱。\n- 艾奧利安：小音階的舊稱。",
+      "source_sha256": "189dfcd0c7a205ff783fcf7c898b6c3ec197718e79d960134e7661c0deaf8566",
+      "translation_sha256": "ff155a17f7f358bf67bc47dfdb5d80e73864a8b92175031b8738348086a4a8eb"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46
+      ],
+      "source": "### 中心の認知",
+      "translation": "### 對中心的認知",
+      "source_sha256": "58da575e6d5d202f6aaebad15e5ba7c12ae9d884018e1f5589ebbfbedb0e1429",
+      "translation_sha256": "e084ec0bbb51a5fd881d74e5e515372bd6d4dc32a8d5ac2c11aa03c427619711"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        47
+      ],
+      "source": "それで、ここからが本題です。そもそもメジャースケールとマイナースケールは何をもって区別されていたのか？ それは*中心音*の位置です。そして中心音はいかにして定まるか？ これは遥か昔、準備編の「[中心音と調性](SQPROTECTED015TOKEN)」の記事で説明しました。調性を形づくるのは**音のパワーバランスの偏り、不均衡**でした。",
+      "translation": "真正的重點是：同樣一組音，大小調原本怎麼區別？答案是*中心音的位置*。中心又怎麼形成？準備篇[〈中心音與調性〉](SQPROTECTED015TOKEN)說過，是**各音力量分配的不均衡**。",
+      "source_sha256": "48ec2385a11f5d6f14e58d7aee3ecab408bd018f3f5109a933a5e9a1b115052f",
+      "translation_sha256": "ddeda3d6b60ad9a225f81d6f70513fd149fcfaaeea1b3c03013580967967f07b"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48
+      ],
+      "source": "SQPROTECTED009TOKEN\nSQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED009TOKEN\nSQPROTECTED010TOKEN",
+      "source_sha256": "5da8e549778ba630c64bc5da98e598cf1556cf5deff6f1954e99910d845ac50a",
+      "translation_sha256": "5da8e549778ba630c64bc5da98e598cf1556cf5deff6f1954e99910d845ac50a"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        49
+      ],
+      "source": "各カタマリが全てラで始まり、最低音も最高音もラで、終盤にラの連打があって、終わりもラ。そうした音の偏りによってこの楽曲でラは中心性を獲得しています。もし7音を等間隔の等頻度で並べたらセンターが定まらなくて無調性音楽になってしまうなんて実験もしました。",
+      "translation": "每個樂句都從 La 開始，最高、最低音也是 La，後段反覆 La，最後還停在 La。這些偏重讓 La 取得中心地位。我們也做過實驗：把七音等間距、等頻率排列，中心就無法確立，形成無調性音樂。",
+      "source_sha256": "28d0d6fad18c0e8a9f2286ea6eb1aa0f74cda0a35be0d653d953077c86216cd8",
+      "translation_sha256": "1b1c20deacfa62f5251b314d274e5b7ce9783e7329060e6ffd4168b5a66f03c3"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "音階の構成音が出揃っただけでは、そこに調性はまだ存在していない。有機的なフレーズが発せられる中で、音の偏った場所が次第に中心性を帯びていく。そのような原理を踏まえるとですね、7音のどの音だって中心になれるはずなのです。いやむしろ、**なれないはずがない**と考えるべきです。例えば次のようなフレージングにしたらばどうでしょう？",
+      "translation": "光列出音階成員，還沒有決定調性。樂句開始流動後，某些受到偏重的音才逐漸成為中心。依這個原理，七音中的任何一音都可能成為中心。試聽以下寫法。",
+      "source_sha256": "0a906b975e439b9d10f568c674a95f8b84b26754e8871890ec0e3735dbdb6bb6",
+      "translation_sha256": "eee2740f56ce92ed0fd39849784c717c7f364f5ec79ab0aea6d6686f79888de6"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "source_sha256": "e866aaf8ef120145e261a87d9a0d41b0a16ae922d46615956e5a60574e7c7458",
+      "translation_sha256": "e866aaf8ef120145e261a87d9a0d41b0a16ae922d46615956e5a60574e7c7458"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "メンバーは白鍵7音ですけども、各カタマリが全てミで始まり、最低音も最高音もミで、終盤にミの連打があって、終わりもミ。この音楽の“中心”がどこかと訊かれて、*ミじゃないと言ったらそんなのウソ*ですよね。  \nこの状況で、通過点にしかなっていないドやラが中心音だと主張するのはちっとも筋が通りません。実際に聴感覚でいっても、最後のミの連打のところで、さっきのラの連打と同じようにホームに帰ってきた、着地したという感覚はあるはずです。  \nミが中心となったこの音組織は、メジャーキーともマイナーキーとも微妙に違った独特な雰囲気を持っています。これこそが、「フリジア旋法」という調性なのです。",
+      "translation": "仍然是白鍵七音，但各句從 Mi 起，最高、最低音是 Mi，後段反覆 Mi，最後也停在 Mi。這時，很難否認 Mi 就是中心。Do、La 只是在途中經過，沒有理由一定要把它們當主音。\n\n實際聽到結尾的 Mi 反覆，也會像剛才 La 的反覆一樣，有回家、落地的感覺。這種以 Mi 為中心、又不同於一般大小調的組織，就是弗里吉安調式。",
+      "source_sha256": "99bbd510a75c76ef9b5225750bd4dd7886ac78ecf8aa7f73501c0f435021be57",
+      "translation_sha256": "bca15378311df3ab77c85b3b0995fefad384d6cf9e1b76af635be67a2e180c06"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55
+      ],
+      "source": "このように、V7→Iのようなコード進行の解決による力ではなく、旋法のフレージングによって生み出される中心音を指して、**モーダル・トニック<sub class=\"eng\">Modal Tonic</sub>**という用語もあります。メジャー/マイナーキーというクラシカルな制度の中では「トニック」になれるのはドかラだけ。でもその世界観を飛び出せば、どの音も「モーダル・トニック」になれる可能性を秘めているというわけです。",
+      "translation": "不依靠 V7→I 的和弦解決，而由調式樂句建立的中心，也稱為**調式主音（Modal Tonic）**。在本教材的傳統大小調框架裡，中心是 Do 或 La；走出這個框架，任何一音都有可能成為調式主音。",
+      "source_sha256": "73e6c66a80228c4eb36ae129f355b87cddfaad012776a60f57ec14ed05275e3d",
+      "translation_sha256": "6db8ff93a5b04e7c80ddc209439d0b625de054fad91c6bac6f1e6b7f787b4875"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56
+      ],
+      "source": "### コードの協力が不可欠",
+      "translation": "### 和弦也必須配合",
+      "source_sha256": "1a01c4aa73630341ff68ed41d8eec78f01acc4e5c395cbbd2eb217d88997e763",
+      "translation_sha256": "f87362408a5f5d6a9f5644d1f14f0a38b55be2936eaf42d8a164b959a93d0e22"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        57,
+        58
+      ],
+      "source": "上のようなプリミティブな構成の音楽であれば、わりかし簡単に任意の音を中心として機能させることができます。ただここに和音を乗せて、コード進行を作っていくとなると、ちょっと注意が必要になってきます。  \n例えばミを中心に聴かせようとしてEmのコードから始めたとしても、そこからE<sub class=\"symbol-quality\">m</sub>FGA<sub class=\"symbol-quality\">m</sub>なんていうふうに進んでいったら、まあメロディがどう頑張ったって、Amがトニックに感じられてしまうでしょう。ただのAマイナーキーの楽曲になってしまいます。",
+      "translation": "像上面這種單純構成，任意音要取得中心不算難；加入和弦進行，就得更小心。\n\n例如想強調 Mi，即使從 Em 開始，後面若接 F、G、Am，最後仍容易讓 Am 聽起來像主和弦，變成一般 A 小調。",
+      "source_sha256": "3d11286b0de7681f1624f9234e0e86107b005fd347fe9e63e80a3355141b7da1",
+      "translation_sha256": "270a04a69344a1b609e2c1693e65521793bc8b4aa56521c0c4fbbf495374f869"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "E <sub class=\"symbol-quality\">m</sub> F G <sub class=\"symbol-quality\">7</sub> A <sub class=\"symbol-quality\">m</sub>",
+      "translation": "Em → F → G7 → Am",
+      "source_sha256": "5db017667cbbf94489b90be0f30cc6472328717f4648f9f41563cd1621800dd4",
+      "translation_sha256": "41c2704c2fff976ccc2a4b7097c7e88c924e949f984e66a6652a167d64b621fa"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "こんなふうになると、すっかり普段のマイナーキー音楽となってしまいました。“センター”の座がラによって奪われてしまっています。教会旋法で音楽を作るときには、慣れ親しんだ*T**D**S*の機能和声的なコード使いだと上手くいかないことが多々あるのです。中心を中心として感じさせる工夫が必要になります。ですから次回以降で各旋法ごとの特徴、扱い方、実例などを詳しく紹介していきます。",
+      "translation": "這樣一來，中心又被 La 奪走了。寫調式音樂時，直接套用熟悉的主、屬、下屬功能進行，往往不能維持預期中心，需要其他安排。後面會逐一介紹各調式的特徵、用法與實例。",
+      "source_sha256": "407ac82e43ce7ef41f3de6ea14216e6bc413f7e8b76fb4f4e413d9feff505b3f",
+      "translation_sha256": "856d73ce3ed3469c7ec38e9d4cd867cdbf9a3c9178e19274ddbe14e996da7614"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "#### 補遺",
+      "translation": "#### 補充",
+      "source_sha256": "689c9e59fc6aa8c8c24ad9d9be855ac7e5d56f57ed4c9684ba0447bbe20aca51",
+      "translation_sha256": "21734efd41cabd1c05bd697863ba3a809057c1c1248c2b17184fb4e638385996"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63,
+        64
+      ],
+      "source": "ちなみに、今回紹介したモードという言葉、あるいは「ドリアン」「リディアン」といった名称は、ジャズ理論でも使用される言葉なのですが、しかしそこではこうした言葉の意味合いや使い方が大きく異なります。そちらについては、コード編のVI章「ジャズの世界」にて取り扱いますので、ここでは言及いたしません。もし「アドリブをレベルアップするには、7つのモードを覚えよう！」なんて話を見かけた時には、それはここで紹介する「教会旋法」とは異なるジャズ特有の使われ方をしていると思ってください。",
+      "translation": "Mode、多利安、利底安等詞，在爵士理論也會出現，但意義與操作方式不完全相同。那部分會在和弦篇第六章「爵士的世界」處理。\n\n如果看到「想提升即興，就背七種 mode」之類的說法，要留意那通常是爵士的和弦—音階用法，和本章以調式中心為重點的討論，不能直接混為一談。",
+      "source_sha256": "1a34224737d003dc35bbe010c54905c9fd4e898ac5e4d4c0f737a8ea40bfbb94",
+      "translation_sha256": "41dc6a6cb50efcda62e841eff881997e3635e48e87aebc1e1ec5da55365b3b62"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        65
+      ],
+      "source": "## 今回のまとめ",
+      "translation": "## 本回小結",
+      "source_sha256": "1de573b48627e1a5fd6f38e624e391b10d1570be75a5b7906d57cf8812c0e9e1",
+      "translation_sha256": "48a57ff95451b065d951ffb41d74541e2b5eac213eb798c41c7604b0b9ef13bf"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        66
+      ],
+      "source": "- 「長音階」「短音階」以外にも、しばしば使われる定番の音階があります。\n- そのうち、かつての教会音楽で使われていた音階たちを「教会旋法」といいます。\n- 「教会旋法」は全部で7つあり、うち2つは長音階、短音階と事実上同じものです。\n- 教会旋法を使うには、トーナル・センターの認知をうまくコントロールせねばなりません。",
+      "translation": "- 大、小音階之外，也有其他常用的音階材料。\n- 本章介紹的教會調式，源自早期教會音樂。\n- 本教材整理為七種，其中兩種的結構分別等同大音階與自然小音階。\n- 運用教會調式，必須妥善建立並維持聽眾對中心音的認知。",
+      "source_sha256": "f8177aa830d2c0485a3f9f0f786046ca9c4bb3840b145b716dff629e3da2f668",
+      "translation_sha256": "7747ab0456529825dc5bcced9ffde5367844397f5cebc0691100b01dc350ff6e"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        67
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

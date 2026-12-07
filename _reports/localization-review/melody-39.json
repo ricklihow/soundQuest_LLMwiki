@@ -1,0 +1,1431 @@
+{
+  "section": "melody",
+  "unit": 39,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/39-body.md": "8f98c750b7f7f76fafba13aa196f59b510b3804a04bb48af8071f965fe7fe1e2",
+    "_sources/melody/39-translation-template.md": "63cba2457657ff462f396fc9644be472a5a8da9f16c347cfa03e92eb795662dd",
+    "_sources/melody/39-zh-draft.md": "175ad243a6d5597c6eafc540517ceb4b91f3555706dda8a79ccdc7dfc5078406",
+    "03-旋律篇/04-Shell研究/zh-TW/39-變化音的傾向性與抵銷.md": "d9bfe492158b10191a9198181ced68827473bf219bd55a6e9c1ad87a9b9723f7"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.845454+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/39-body.md",
+      "sha256": "8f98c750b7f7f76fafba13aa196f59b510b3804a04bb48af8071f965fe7fe1e2"
+    },
+    "template": {
+      "path": "_sources/melody/39-translation-template.md",
+      "sha256": "63cba2457657ff462f396fc9644be472a5a8da9f16c347cfa03e92eb795662dd"
+    },
+    "draft": {
+      "path": "_sources/melody/39-zh-draft.md",
+      "sha256": "175ad243a6d5597c6eafc540517ceb4b91f3555706dda8a79ccdc7dfc5078406"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/39-變化音的傾向性與抵銷.md",
+      "sha256": "d9bfe492158b10191a9198181ced68827473bf219bd55a6e9c1ad87a9b9723f7"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. メロディと歌心",
+      "translation": "## 1. 旋律與歌唱性",
+      "source_sha256": "4e0463c82b8c0f8aeac767207f54208e455259166239ee8efdf8809fcba4de23",
+      "translation_sha256": "b860b5389fd707a075f96d1aa456040835c45090f87215db96ef866edbd82ed9"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "臨時記号を伴う「変位シェル」は重要な表現法ですが、効果的に使うにはいくらか注意が必要です。ちゃんと「歌心」を持って作曲しないと、おかしなメロディになってしまうリスクもあります。たいていはセンスでまかなえる部分だとは思うのですが、念のため理論的にも見ておこうと思います。",
+      "translation": "帶有臨時記號的變位 Shell 很重要，但需要細心運用。若只機械地拼音，不顧歌唱性，就可能寫出奇怪的線條。多數時候可以靠感覺掌握，這裡再從理論確認。",
+      "source_sha256": "64b738124daae5667852dab4388cbf3ec02df9024bf9e363bc0805d520bdd09f",
+      "translation_sha256": "fc69423865bb47021462639aa64ed8b274a764e39ec929db9e11f21d2107b6f3"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "普通のカノン進行+普通のメロディ",
+      "translation": "一般卡農進行與一般旋律：",
+      "source_sha256": "1c137bfa9990250095e43547c298b7c24a831d9e4e741b142aa327a867175846",
+      "translation_sha256": "bf57da0e2fb47eb87bae7375cf9464d2d4636dfd8f05b5f85057822d028e1688"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "まずスタートラインとして、こんな感じの普通の曲があったとします。このままでは面白みがないので、コード編II〜IV章で学んだワザを使って、伴奏を豪華にしていきます。",
+      "translation": "假設這是起點。覺得不夠有趣，就用和弦篇第二至四章的技巧，把伴奏改得豐富些。",
+      "source_sha256": "55ec2e72831e308b63aba1be54a44a093c8eccbac9e38b8427003f898708816d",
+      "translation_sha256": "d1878db7c69417df8e7e5f663167e78bed9b371af5bcc14bfb2929ce9add0435"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "おしゃれな進行(メロディなし)",
+      "translation": "較精緻的和弦進行，暫時不加旋律：",
+      "source_sha256": "b299a8ddf3b95dc7c067c9e8d63ca53aaf9b8570fed3b0aa854b455b76a1f9b6",
+      "translation_sha256": "ad06350478c7e7572daa1a8e19610634e533d55e187c7dc00e27f83d81cf09a4"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "これはおしゃれ! いい感じにまとまりそうだ。そしたらば、音が変位したので、それに合わせてメロにも臨時記号を付けていきます。",
+      "translation": "伴奏聽來不錯。既然和弦有變化，旋律也配合加上臨時記號。",
+      "source_sha256": "9dcf3b933b18e9784becd6b85c2e903b0e42c5ae1538cd8703696496b518602a",
+      "translation_sha256": "a4bfd62b0e0349250fefecddc415425f9e4ccb445f0b7576ffc8fe990a2896b3"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "おしゃれな進行+おしゃれなはずのメロディ",
+      "translation": "精緻的和弦，加上原本以為會很精緻的旋律：",
+      "source_sha256": "883ee5c87581dab86e503bb01b657b86ca46d37a20ba73d962c62a9d87ed4991",
+      "translation_sha256": "6c4e3d51a81b2eb9c09a9dfc5ce5b89a0d0ab18f546e7b2dafed0e3aed9a4aa6"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "*Oh….*これは、明らかにメロディが失敗していますね。全く口ずさみたいと思えない、ひどいメロディになってしまいました。極端な例ではありますが、変位音をうまくメロディラインの流れの中に取り込めなかった最悪な事例です。実際ここまで下手くそになることはないと思いますが、これに近いことは十分起きえますし、何より*コードトーンに合わせてメロディを弾いているにも関わらずこうなってしまった*ことが大問題なのです。",
+      "translation": "結果卻失敗了，完全不想跟著哼唱。這是刻意放大的反例，顯示變化音沒有自然融入線條。更關鍵的是，*明明每個音都配合和弦，仍然不好聽*。",
+      "source_sha256": "7ae57379854b279c510b3136c4e933570578b458222b4e4caa13a0bd50f7ec15",
+      "translation_sha256": "bd212ee4210c44a749d43e12dc473897b19b7563d7e1323981528c966de7c13c"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "**コード理論上の不整合なんてひとつもないのに、ラインとして聴くと気持ち悪い**。ここにコード理論とは別のメロディ理論の必要性があるわけです。一旦メロディを破棄して、もう一度作り直しましょう。",
+      "translation": "**和弦理論上沒有不相容，作為旋律卻不舒服。**這就是為什麼還需要獨立的旋律理論。先把旋律拿掉，重新寫。",
+      "source_sha256": "74a82fe610dd40be246bfb69c0bd0387d463c97896b917e36816222980590469",
+      "translation_sha256": "1fe36091e9ed49283fd0c745bebacf11a711d4075e382032988f91be040ace72"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "おしゃれな進行+ちゃんとしたメロディ",
+      "translation": "精緻進行，加上重新整理的旋律：",
+      "source_sha256": "77b6446d72f39196a54f81e2c9cc8d82f7656345a07cbf791d3fc1d94cf27794",
+      "translation_sha256": "5552421644114f71fad0d630e91d238768da9ea392b6d2f1bf1912d9c1aab873"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "例えばこんな感じでしょうか。変位音を取ったのは1小節目だけで、あとは全てメジャースケールの音をそのまま使うようなラインを構築しました。こちらの方がやはり歌のメロディとして自然で聴きやすい・歌いやすいものに仕上がっています。  \n頭でばっかり考えて機械的にメロディを構築してしまって、“歌心”を見失ってはいけない。ここからは、変位音を魅力的な形でラインに組み込むためのポイントを見ていきます。",
+      "translation": "這個版本只有第一小節唱變化音，其餘保留大音階內音，整體更自然、好聽、好唱。\n\n不能只靠頭腦機械構造，而失去歌唱性。接著看如何把變化音有魅力地融入線條。",
+      "source_sha256": "2b0490bbf34751ff4ae359bebe1df00c2d843167f060d0d3bbb4c73eb2bc1b57",
+      "translation_sha256": "59787551f7a4d490fc28a6327b9e2e2e4186f46a07ba83dab2f566632b7d6447"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "## 2. 傾性の変化",
+      "translation": "## 2. 傾向性的改變",
+      "source_sha256": "7adb80fab2fba4324f386f1831a376fd206dd86e00c71918a603667651de7811",
+      "translation_sha256": "5473cfa7a428e58841ac25271c7a437cefc11e0c25cfea1ba0346ec89da5e89f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "メロディラインの魅力というものを考えたときに欠かせないのは**カーネル的な目線**、つまり音がキーの中でどこに位置し、原則としてどこへ向かっているのかです[^sq-1]。",
+      "translation": "判斷旋律吸引力，不能少了 **Kernel 視角**：音在調裡的什麼位置，原則上又朝哪裡走[^sq-1]。",
+      "source_sha256": "07234a3416c952c484567f5bc30908b803f775b2b70ae082e3262088dfd0a4a6",
+      "translation_sha256": "0b66c2d279d8e8f49e431a199fce5efcd8428e2a0c5a8f26855fcda867fe0ac9"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "変位した音の傾性はどうなるのか？原則的には*シャープした音は上へ、フラットした音は下へ*と傾性が働くと考えられます。",
+      "translation": "變化後的傾向，通常是*升高音向上、降低音向下*。",
+      "source_sha256": "e8e0137bd04a41218878497ec43448cd245f1a5a5f582a0005aef03bcf66b12c",
+      "translation_sha256": "5226ba74647c8b12e8e52da808cdde4abe0e9bfe4af981dd34b513cba83a5838"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "シャープした音は上の音に近づき、一方フラットした音は下の音に近づく。ほとんどの場合は半音差で隣接することになるので、そこへ向かって解決するのが最もなめらかな解決のモーションになりますよね。  \n例えばII<sub class=\"symbol-quality\">7</sub>におけるファ<sup class=\"symbol-accidental\">♯</sup>は、せっかくシャープしたのだから、ミへ下がるよりは、綺麗に半音上行できるソの方が進みやすい。逆にIV<sub class=\"symbol-quality\">m</sub>のラ<sup class=\"symbol-accidental\">♭</sup>は、哀愁を帯びてフラットしています。シに上がるよりは、ソに下がる方が自然なメロディラインが作りやすい。そういった傾向がおおむねあります。",
+      "translation": "升高後更接近上方音，降低後更接近下方音；多數形成半音，因此朝那裡解決最順。例如 II7 的 Fa♯，比起退到 Mi，更容易走向半音上方 Sol；IVm 的 La♭，則比起升到 Si，更自然往 Sol 下行。",
+      "source_sha256": "a71ccf4a2f17d4aca043a3302f8b6f4149cc91f57672a4d025b42578f6f97031",
+      "translation_sha256": "dc57151719783b2e55c604dc9c92c70d6049bc61d8f5d90ed3a1a0b5f309ca91"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "周囲の半音関係が変わるということは、**変位前と後ではスムーズに聞こえるラインが変わる**ということになりますね。たとえばII7においては・・・",
+      "translation": "半音關係改變，也表示**原本順暢的旋律，變位後不一定仍順暢**。例如 II7：",
+      "source_sha256": "d8009d4f97359e3fca499f94c230edf7962894d15c4a0bda989d86f5242395cb",
+      "translation_sha256": "9cb1e1cefcf31e5fc9dc40ee581f1c1a1a41b4bf16c947d154b9d63b454d9ee7"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22,
+        23
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜變位改變了音之間的距離\n> 左上與右下：「平滑的半音移動」。右上：「有力的全音移動」。左下保留問號，表示原本的半音動作在變位後引發疑問。\n> <!-- sq-image-note: melody-39-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "5299b75184ae0d8a6f695a7b74a55decbd5c6ac5dfcf93c85abb75874c014f33"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "IIm上ではおなじみだった「ミ-ファ-ミ」の動きは、**「ミ-ファ<sup class=\"symbol-accidental\">♯</sup>-ミ」となるとずいぶん不自然**です。全音移動ですが、ファ<sup class=\"symbol-accidental\">♯</sup>の響きが特殊なためパワフルというわけでもなく、上行指向のあるファ<sup class=\"symbol-accidental\">♯</sup>を下へ“引き戻す”形になるため、なんだか決まりの悪いサウンド。歌モノではあまり聴いたことのないラインです。",
+      "translation": "IIm 上熟悉的 Mi、Fa、Mi，改成 **Mi、Fa♯、Mi 後，就可能不自然**。它是全音，卻不單純有力，還把本來想向上的 Fa♯ 拉回來，容易顯得不上不下。",
+      "source_sha256": "7f836040bf7eab8767b0b88e3ec4ee1029c8a9a2b43af38709929f7e606d167d",
+      "translation_sha256": "7eabd6e717eb2479a748a2cff08e8758bcf2c086135ef5008c64971eec42549b"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "先ほどの「おかしくなっちゃったメロディ」では、ラストのII<sub class=\"symbol-quality\">7</sub>→Vでこの「ミ-ファ<sup class=\"symbol-accidental\">♯</sup>-ミ」が使われていて、それが不自然さに繋がっていたのでした。",
+      "translation": "開頭的失敗例子，最後 II7→V 就用了這個動作。",
+      "source_sha256": "1536d4f96e08325a96e60b5addd4a418b672d9ec9094d7e024c2f991a09bb836",
+      "translation_sha256": "bc326ce1d832d7e725e33a69094f9bb32b772e59d35a85527fdeb28f70f004ec"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "「変位によって消失する半音関係がある」そして「**変位によって生まれた新たな半音関係を活かすとなめらかなラインが作れる**」という概念は頭に入れておくとよいでしょう。",
+      "translation": "值得記住：變位會使某些半音關係消失，也會**創造新的半音關係；善用新的關係，能寫出流暢線條**。",
+      "source_sha256": "79124f6ee8df24dc72bfbf59439a44b53882c0466e7681b202ac1bc57463bcc7",
+      "translation_sha256": "305de1f17dd8e5d3590187ac1c51a043eb5ec6eeb394289ab08d089396916e2e"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "###### しるし – Mr.Children",
+      "translation": "###### しるし – Mr.Children",
+      "source_sha256": "96e1117bcb4b68944bfe7019810eb670105b5894e7661ea952c495ef1462b49c",
+      "translation_sha256": "96e1117bcb4b68944bfe7019810eb670105b5894e7661ea952c495ef1462b49c"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "こちらはその良い活用例。Aメロの「*違うテンポで*」のところで、ファ<sup class=\"symbol-accidental\">♯</sup>の半音上行を上手く使っています。",
+      "translation": "這是正面例子，A 段「違うテンポで」（以不同的速度）巧妙使用 Fa♯ 半音上行。",
+      "source_sha256": "3156b73366ba434c91bf47a26da5ac41cf01ad7cd605c06b7fa7e5ab87b81ca3",
+      "translation_sha256": "d36497ec42aac6339980c06a1b0d0e8c34cab7eb702b1d2e4f94694a1b9209af"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30,
+        31
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜反例中的歌詞\n> 「ちがう」＝「不對／不一樣」，假名依三個音配置，位置保留。\n> <!-- sq-image-note: melody-39-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "cbc2d35bcea76057a69aa2aee002c7fcbb9bfdb7314c85da7c39ad818cbf7cbb"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "これ、もしもただのIImでただのファだったら、ファ-ソ-ラとすべて*全音上行*になりますから、けっこうパワフルな響きになってしまいますよね。II<sub class=\"symbol-quality\">7</sub>によって生まれたファ<sup class=\"symbol-accidental\">♯</sup>を利用することで、柔らかい印象のラインを構築できている。この辺りの感性がやっぱり、一流なのです。",
+      "translation": "如果只是 IIm、自然 Fa，Fa→Sol→La 都是全音，會更有力量。利用 II7 的 Fa♯，反而能做出柔和的線條。這種分寸很值得學習。",
+      "source_sha256": "b1810e0105423292f9a464f4b640324f9382c6587a5503608fa6573a42570058",
+      "translation_sha256": "b45d1c42a9f742b2a568ed97be6d674278bd82a248d8318937803f9ec1ba7e66"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 3. 変位のキャンセル(相殺)",
+      "translation": "## 3. 變位抵銷",
+      "source_sha256": "dcbcd58cf8578e508e84069e8311d392ae02828a42eb66f479bb0951b79888a1",
+      "translation_sha256": "a55aa44c428e524fa87d046a1280be0932b76dac7224da9dba23ca6579e42486"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "しかしながら、傾性に従えば自然に聴かせられるとはいっても、メロディライン全体の造形やモチーフの展開的にどうしても変位音がうまくラインにハマらないという場面もあります。そんな時はどうしたらいいでしょうか？",
+      "translation": "有時即使遵循傾向性，變化音仍不適合整條旋律的輪廓或動機。怎麼辦？",
+      "source_sha256": "4a8beb57fa5ece0fd6c3f8e49f3482fcac04e7a0d9472ab84d90960ff3f86c6f",
+      "translation_sha256": "f81ad32b048df3139070e9d1feefe313490b6a6cfc1bfea30cde686454c0cb7c"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "実際のところ、**コードの変位に対してメロディが必ずしも足並みを揃えなくてはいけないわけではありません**。そもそもコード編でも「クオリティ・チェンジ」を学んだときに、「IIIIIVIのメジャー三人衆は、シャープの音の上にナチュラルの音を重ねることも可能」という話をしました。",
+      "translation": "其實，**旋律不一定非得跟著和弦變位**。和弦性質改變單元就提過，II、III、VI 這些變成大三和弦的場合，也可能同時使用未升高的自然音。",
+      "source_sha256": "e12117a342b97210e4836b581ac53a748df35844a4dd4b2d51f626807b742b8a",
+      "translation_sha256": "e5e9cc7d065edb59ad3a9839328c49541df539ce00223db11a3ca1ad50898e8b"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "同様にしてメロディメイクにおいては、ダイアトニックなメロディラインを維持するために、**変位を打ち消してナチュラルの音を取りに行く**ことがあります。",
+      "translation": "旋律為了維持全音階線條，也可以**保留自然音，不跟著變位**。",
+      "source_sha256": "0dc495a83d9beacb8ffe691f31961532cc036372a93db47cd45bc979ce3140eb",
+      "translation_sha256": "38a1bde20497e5a1df911546e147da7a502f48056f83659a334495dcb6a1177a"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED008TOKEN\nSQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED008TOKEN\nSQPROTECTED009TOKEN",
+      "source_sha256": "421551a01e928ee835c42bef093bd5531126cab1f5701b46c5c828a32b482a21",
+      "translation_sha256": "421551a01e928ee835c42bef093bd5531126cab1f5701b46c5c828a32b482a21"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "こちらは打ち消しをしていない元々のバージョン。コードに沿ってシャープをつけたらば、まずIII7で「ファ-ソ<sup class=\"symbol-accidental\">♯</sup>-ファ」という形になり、ハーモニックマイナースケールを思わせる形になりました。独特な「中東っぽさ」が生まれて、この場面では不必要に感じられます。  \nII7の方も「ミ-ファ<sup class=\"symbol-accidental\">♯</sup>-ミ」という具合にメロディラインの「溝」が広がり、ともすると不自然に聞こえるメロディになってしまいました。",
+      "translation": "這是沒有抵銷的原版。III7 上唱 Fa、Sol♯、Fa，帶出和聲小音階的增二度，在這裡顯得多餘；II7 的 Mi、Fa♯、Mi，也使間距不自然地展開。",
+      "source_sha256": "fdf5826f3f5b7d6b44aebccbafd3a0665a3aef3b562c2454f523c7a0d0c863fc",
+      "translation_sha256": "d520df9fbbf4288747dcdecebe32f3051bec8e9e5198a8d4c39160f044bbfaac"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "こうしたラインが不適切で曲想に貢献していないと感じられるとき、伴奏の変位を無視してダイアトニックなメロディを構築する戦略が浮上してくるのです。",
+      "translation": "如果這種線條沒有幫助表達，就可以暫時忽略伴奏的變位。",
+      "source_sha256": "203a1a5defa2a141f9bbc5cb392117acf7418bb7df481b5a0000e7c4ac6ba061",
+      "translation_sha256": "eddd0ee5b40fdaddaaa846eeff19eb443f927ccb56028fc508af1a0f3d785183"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41,
+        42
+      ],
+      "source": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜旋律不跟隨升高\n> 兩處「シャープしない」＝「不升半音」。紫色箭頭指出旋律保留自然音的位置。\n> <!-- sq-image-note: melody-39-010 -->\nSQPROTECTED011TOKEN",
+      "source_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177",
+      "translation_sha256": "1f96e458345d503620c0f38f7ca018c3a53882abfe9b7baef2b5fd58f80a8ed6"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "“打ち消し”を発動したのがこちら。濁りはあるものの許容できないものではなく、むしろ曲に深みを与える結果にすらなっています。ただしこれを行う時には、前回の内容を踏まえて、変位音は目立たないようコード楽器がさりげなく弾くのが良いでしょうね。",
+      "translation": "這是抵銷後的版本。雖有摩擦，卻未必不能接受，甚至增加深度。不過，依上一回的原則，伴奏中的變化音宜低調處理。",
+      "source_sha256": "40a075514c30d19583289b3d418dfd5dfa53bff1d0fd51f7eb0bc38ae7bf77dd",
+      "translation_sha256": "64c18f7e926e7c5c092ae3aeb483618fd69afb370047114736ec0db1058971e8"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "この“打ち消し”、ポップスのメロディメイクを語るうえでは地味に重要なテクニックなのですが、一般的な音楽理論ではこれといった正式名称がありません。そこで自由派音楽理論では、このような変位音の打ち消しの技法を**変位のキャンセル(相殺)<sub class=\"eng\">Alteration Canceling</sub>**と呼ぶことにします。",
+      "translation": "這種技巧對流行旋律很重要，卻沒有統一名稱。自由派稱為**變位抵銷（Alteration Canceling）**。",
+      "source_sha256": "626e78f5f70635dc605bb8c2b242c811a67a738e58218226a075c5497eba8386",
+      "translation_sha256": "d47aff5d26099e0e3cf33d85a670e1af70d84d3210ee7b5719e0fa3574836ab4"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "変位のキャンセル(相殺) <sub>(Alteration Canceling)</sub>",
+      "translation": "**變位抵銷（Alteration Canceling）**",
+      "source_sha256": "6ee205a00c8df2a1efc81b8f1f58ca8c6c520d11a849f20aeeabd805fce9530b",
+      "translation_sha256": "abce9955399a1ee04da79928c748ea8108829315b6107e7c5d26c4c6d6767f83"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46
+      ],
+      "source": "その場のコードの構成音が変位しているときに、変位していないナチュラルの音を同時に鳴らすこと。",
+      "translation": "和弦某個成員已變位時，同時使用未變位的自然音。",
+      "source_sha256": "8ce2307977fa24fc74bf117177065aaa5029deabeb023bc1e11c05c799b3893f",
+      "translation_sha256": "9718e5062fd882461e606ac2a47086a5d1c172c4dcd0ae04cbbbaa5677fe84af"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        47
+      ],
+      "source": "打鍵や撥弦、発声など音の出るタイミングが完全に同時でなくても、その持続音やリリース音が重なっていれば変位の相殺の一種とみなせる。",
+      "translation": "即使打鍵、撥弦或發聲的起音時間不完全相同，只要持續音或釋音重疊，也可視為變位抵銷的一種。",
+      "source_sha256": "26bd0001679d9a11927c491f217a6fda0123cb7562d8f00c2668f9119b38cdff",
+      "translation_sha256": "104d79c14f8e78f7d3501cc99e13f872714ecc9941fdca0800d51e0f47af5892"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "ノイズキャンセリングが逆位相の音波によってノイズを相殺するように、変位音の効果をナチュラルの音が相殺キャンセルする現象が起きている…そんな風に捉えます。  \nコード編では「変化を抑えめにしつつも複雑な濁りを生む」という垂直的な音響効果に注目しましたが、このメロディ編においては「ナチュラル音をとることでナチュラルなメロディラインが保てる」という水平的な目線がポイントになります。",
+      "translation": "作者以降噪作比喻，表示自然音削弱變位的效果；這是表情上的比喻，並非聲波真的彼此消除。\n\n和弦篇著重垂直效果：減弱變化、增加複雜摩擦。旋律篇則著重水平效果：保留自然音，讓旋律線仍然自然。",
+      "source_sha256": "ee3f007ad9423a4abf8e70eb9e54699edb334a0a9b551b30d749fd8f9bfa41b3",
+      "translation_sha256": "3a469e3dcf3af63cb3d93abb740d88485b3effa36a3fc05187f3f99102d67e61"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "## 4. シャープ系のキャンセル",
+      "translation": "## 4. 升高音的抵銷",
+      "source_sha256": "7bfa1c26902fef312609d1c4533601036aa175ffa245764991c9736a8b7bc47f",
+      "translation_sha256": "7935835a9550ab685ab699b9e83f3fc2dd0cb33f3bf7c4d378af8f8c5884c9c7"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "まずはメジャー化したIIIVIIIの変位をメロディがキャンセルする実例を見ていきます。",
+      "translation": "先看 II、III、VI 等大三和弦的例子。",
+      "source_sha256": "ef4e89be658b64c2ff0042e72fe8f6b72a40037c229d6afb961a88893059bafd",
+      "translation_sha256": "0454c4688dc3bd800b6f62344cae1059e6c2fd947afd383597c2d9b4440dc599"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        52
+      ],
+      "source": "### ソ<sup class=\"symbol-accidental\">♯</sup>のキャンセル",
+      "translation": "### 抵銷 Sol♯",
+      "source_sha256": "1267b8ae12aa24e95aed89cab6f0e21c3868b41668fc867855482884173472ae",
+      "translation_sha256": "50c55b28ddb8b5a9a5c231fa2006bc4a4b30cb6ad274c80b5865a276aed3b3d4"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "東京事変の『落日』では、ソ<sup class=\"symbol-accidental\">♯</sup>のキャンセルが繰り返し登場します。0:40からの「記憶を辿る過程で」のところではコードがII<sub class=\"symbol-quality\">m7</sub>III<sub class=\"symbol-quality\">7</sub>VI<sub class=\"symbol-quality\">m7</sub>と進みます。III<sub class=\"symbol-quality\">7</sub>の登場によりコードにはソ<sup class=\"symbol-accidental\">♯</sup>の音が含まれますが、コードチェンジの瞬間、「辿る」の「ど」の箇所のメロディはナチュラルのソを歌っていることに気づきます。",
+      "translation": "東京事變〈落日〉多次抵銷 Sol♯。0:40 起的「記憶を辿る過程で」（在追溯記憶的過程中），和弦走 IIm7→III7→VIm7；III7 含 Sol♯，旋律卻在轉換瞬間、「辿る」的「ど」，唱自然 Sol。",
+      "source_sha256": "f46574d298f055bbfb9e698263e2df94b19f58c12af92bc63b30e25add4e829b",
+      "translation_sha256": "daca2e7ff7df929276a93106e1a1015c24ee7be2acc105088703951873bfb4cb"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜〈落日〉中的抵銷音\n> 調性為 D♭ 大調。上方唱名「ラ、ソ、ファ、ミ」＝La、Sol、Fa、Mi；下方歌詞片段「たどるか」意為「是否循著……」。出處：東京事変〈落日〉（原圖標示 2012）；作詞、作曲：椎名林檎。年份與截取片段按圖保留。\n> <!-- sq-image-note: melody-39-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "5a5e7e8a2a8f8c5c9471fe8bc73607d69795334d6ee36f2f9aca8121fc8ac5cb"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        57
+      ],
+      "source": "それ以降もたびたび同様の形で、III<sub class=\"symbol-quality\">7</sub>とソ♮の組み合わせが現れます。この場面でキャンセルを用いる意義としては、やはり「ソファミ」というラインの自然さを保つという面が大きいでしょう。もしソ<sup class=\"symbol-accidental\">♯</sup>にするとソ<sup class=\"symbol-accidental\">♯</sup>-ファ間に「増2度」、[3半音]の大きな溝が生まれてしまってずいぶんサウンドイメージが変わってしまいますからね。",
+      "translation": "後面也屢次出現相同組合。主要意義，是保留 Sol、Fa、Mi 的自然下行；若改 Sol♯，到 Fa 就跨增二度，整體印象會大變。",
+      "source_sha256": "64122a743b4a5f12918900cc39089791c6823a0b6f2e7f168be6f4ed86bf8186",
+      "translation_sha256": "fbe76eef5c2959b5fe7668b3c2f9ab676ff000b9761fc75830c7881a8d2ca6c2"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "とりわけ特徴的なのは終盤3:29のところで、ピアノが「ソファミレ」というフレーズを連続させる中でキャンセルが発生します。「コードと足並み揃える」という垂直志向のロジックよりも「メロディの反復」という水平志向のロジックを優先させていることがよく分かるワンシーンです。またその背後で鳴るギターも面白く、III<sub class=\"symbol-quality\">7</sub>に対し「ソラミ」というフレーズを乗せ、ソ♯なんていないかのような振る舞いをしています。",
+      "translation": "3:29 左右尤其明顯，鋼琴連續反覆 Sol、Fa、Mi、Re，選擇水平的重複，而不是跟著和弦改音。後方吉他在 III7 上也唱 Sol、La、Mi，彷彿沒有 Sol♯。",
+      "source_sha256": "c2fe8f68334de2e3b07e55aaa52aa7f7713a862226d37b90cac286d4938fcf24",
+      "translation_sha256": "b18e16343a7def1b253eca160d90a7ee5980b1013243472e5bd62b0c1a91a01c"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "日向坂46の『こんなに好きになっちゃっていいの？』では、サビの後半にソ<sup class=\"symbol-accidental\">♯</sup>のキャンセルが登場します。  \nサビは典型的な4-5-3-6進行から始まり、2周目には変化をつけてII<sub class=\"symbol-quality\">m7</sub>VIII<sub class=\"symbol-quality\">7</sub>VI<sub class=\"symbol-quality\">m</sub>と変わります。2周目で二次ドミナントのIII<sub class=\"symbol-quality\">7</sub>を持ち込むことでボルテージを一段階UPさせる定番技ですけども、その場面の「わがままな」というメロディは、レから跳躍したあとナチュラルのソを連打しています。",
+      "translation": "日向坂46〈こんなに好きになっちゃっていいの？〉副歌後半，也有 Sol♯ 抵銷。第一輪從典型 4–5–3–6 開始，第二輪改成 IIm7→V→III7→VIm，用次屬和弦提高熱度；但「わがままな」（任性的）這句旋律，從 Re 跳起後，反覆自然 Sol。",
+      "source_sha256": "0eb311ffc5c11c59f7a8c4c7938cbd8683bff545a73b7acaf29aac4087588809",
+      "translation_sha256": "2150278b9b07f10d9a097ba6feb7301b059d9b685825f6a4a2adcd71b551499d"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "先ほどの「自然な順次進行の形成」という目的とは異なりますが、ここも仮にソ<sup class=\"symbol-accidental\">♯</sup>にしたとするとレ-ソ<sup class=\"symbol-accidental\">♯</sup>間は「増4度」の跳躍となるので歌いづらく、また曲想としてもこの場面ではソ<sup class=\"symbol-accidental\">♮</sup>-ラが作る朴訥な印象のラインの方が相応しいでしょう。",
+      "translation": "這不是為了平順級進，而是避免 Re→Sol♯ 的增四度跳進，並保留 Sol→La 的樸實感。",
+      "source_sha256": "e262dab5c9496a8947f6e7b4abcf0325bee91ed7e471005dd71fc3de854aa5ff",
+      "translation_sha256": "c74a1098480f3c7772f435b48bbea2ed79a3647e2923e2c82dc23918f4e41cc0"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "このように現代のポップスにおいては、順次/跳躍といった形態を問わず、*水平的なラインとしての美観*や*変位音をアピールする意義の有無*といった観点から変位のキャンセルを発動させることが普通にあります。特にアイドルソングや大衆的なポップスなど歌いやすさ・聴きやすさが重要になるジャンルにおいては、変位音がなければないほど歌いやすい・覚えやすいことが期待できるので、そういった意味でも変位のキャンセルは効果的な選択となりうるのです。",
+      "translation": "不論級進或跳進，現代流行都可能為了線條本身的美感，以及是否需要凸顯變化，而使用抵銷。偶像歌曲、大眾流行尤其重視好唱、好記，減少旋律變化音也有實際好處。",
+      "source_sha256": "527d8fefd6614e91a15577020515c247491498db3641a5697df500ce70ade914",
+      "translation_sha256": "fd194661020c4c66c4e2ade05d3851daf4ba9141c4616ae0ea16e441d95c839b"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63
+      ],
+      "source": "### ド<sup class=\"symbol-accidental\">♯</sup>のキャンセル",
+      "translation": "### 抵銷 Do♯",
+      "source_sha256": "47a68873d6b48c2f295a57ef42b9972fb562e476509756970214ab224051db05",
+      "translation_sha256": "e7853bfb555b7317e23be29e3831691701f63157d9099776d86b54fbb5dff5da"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        64
+      ],
+      "source": "IIIのキャンセルほど頻繁ではないですが、VIのド<sup class=\"symbol-accidental\">♯</sup>も時により同様の考えからキャンセルが行われることがあります。",
+      "translation": "VI 的 Do♯ 雖不像 III 那麼常抵銷，也可能基於同樣理由使用。",
+      "source_sha256": "886d58baae0ed94ec6ce08736515878445aa60400b2a98ea6b6465e67eafcd64",
+      "translation_sha256": "6dd7db7f9aae8ea3022ea165dedbef79ba911f80c50036c38d31b6df3107e847"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "source_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f",
+      "translation_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66
+      ],
+      "source": "YOASOBIの『三原色』では、メロに変位のキャンセルが複数用いられています。まず0:33の「あれから幾つ」のところでIII<sub class=\"symbol-quality\">7</sub>のキャンセルが発生しています(が詳細は割愛)。その直後、「朝日を見たんだ」のところでは、コード進行はまさに朝日が差すかのようにVI<sub class=\"symbol-quality\">m</sub>からVIへとクオリティチェンジが行われます。しかしメインメロディはというと、そんなコードの演出は関係なしに、淡々とミ-ド♮と進んでいます。",
+      "translation": "YOASOBI〈三原色〉有多個例子。0:33「 あれから幾つ」（從那之後，多少……）先出現 III7 的抵銷，詳細分析在此省略；緊接著「朝日を見たんだ」（看見了朝陽），和弦從 VIm 轉為 VI，像晨光透入，但旋律仍平淡地唱 Mi、Do♮。",
+      "source_sha256": "88d4733536c4c1de8839264737a869cb29aa37eb8a573068956a3d9421662cf3",
+      "translation_sha256": "f37be37fad6cede0a7a463efb8771d89945a5d83ecd9fe62a2eb64a62b2666d6"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        67
+      ],
+      "source": "ここもやっぱり、実際に置き換えてみると分かりますが、メロディまでがド<sup class=\"symbol-accidental\">♯</sup>にしてしまうとちょっとAメロにしては大袈裟というか、「ここのVIはそこまでして押し出したいやつではない」という感じがします。コードだけ密かに変位するという、キーから半歩だけはみ出したようなバランスが絶妙です。",
+      "translation": "如果旋律也改 Do♯，對 A 段來說可能太誇張。和弦悄悄改變，旋律不強調，像只跨出原調半步，平衡很細緻。",
+      "source_sha256": "1e120c64eb3c4561737144a04782490f309f3923a07b4027cffc29906372b051",
+      "translation_sha256": "d5f69970584618260066d2ca65cd71204ea8e62cc75de296ed214dad0e17c973"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        68
+      ],
+      "source": "### ファ<sup class=\"symbol-accidental\">♯</sup>のキャンセル",
+      "translation": "### 抵銷 Fa♯",
+      "source_sha256": "75ff88b1fbaf7e3c431c26df72906796c8370258dba5bcfc9f2351f1abd2aee8",
+      "translation_sha256": "8622c5dbb88a9c2004f784c5a9bfafcdf32d47de6c242f5292d51f8658c161c6"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "そうなるとIIのファ<sup class=\"symbol-accidental\">♯</sup>のキャンセルは…? という話になりますが、こちらはファが強傾性音ということもあってか、他2つほど多くは見かけない印象です。ただ逆に言えばファには「ファ-ミの半音進行を作りたい」という傾性のロジックがあるので、それがキャンセルの引き金となるようなことはあります。",
+      "translation": "II 的 Fa♯ 抵銷，作者印象中較少，或許與 Fa 的強傾向有關。不過，保留 Fa→Mi 半音，也可能正是使用理由。",
+      "source_sha256": "72314508644d1bebdeee4a74e0d6c55b1be63bdc1b34cfb278d837dccf5643b6",
+      "translation_sha256": "00ce7f70aee85b5f30dea555025dd02e38cdb5b0e7ec95b901f0033bf1695ef2"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "source_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf",
+      "translation_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        71
+      ],
+      "source": "Lady Gagaの『The Edge Of Glory』では、Bメロにそれが現れます。Bメロ(“It’s hot to…”)はまず「ソファミ」というラインから始まり、コードはIVVVI<sub class=\"symbol-quality\">m</sub>II<sub class=\"symbol-quality\">7</sub>と進みます。4-5-6で順当に着地した後にクオリティチェンジでちょこっと華を添えるという定番のやり方ですね。  \nしかしこのII<sub class=\"symbol-quality\">7</sub>のところでもう一度Bメロ冒頭の「ソファミ」のフレーズをリピートしたいということで、II<sub class=\"symbol-quality\">7</sub>が含むファ<sup class=\"symbol-accidental\">♯</sup>はお構いなしで「ソファミ」を敢行した結果、ファ<sup class=\"symbol-accidental\">♯</sup>のキャンセルが発動するという形です。",
+      "translation": "Lady Gaga〈The Edge of Glory〉的 B 段「It’s hot to…」，先從 Sol、Fa、Mi 開始，和弦走 IV→V→VIm→II7。4–5–6 順利落地後，再以和弦性質改變添色，是常見的寫法。但到了 II7 又想重複 B 段開頭的 Sol、Fa、Mi，於是不理會和弦的 Fa♯，仍唱自然 Fa，造成抵銷。",
+      "source_sha256": "90961cbb74ccf325e157d20ca4992cc462abe37dbd2079172b3fcd055b858498",
+      "translation_sha256": "2e4d65096c68592135a74ccf0a8f518ef12cadcf28cda32db2ca3823bead2796"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        72,
+        73
+      ],
+      "source": "これもコードと調和するために「ソ-ファ<sup class=\"symbol-accidental\">♯</sup>-ミ」にしてしまうとメロの印象がガラッと変わってしまいますから、“水平”の論理を優先した結果と言えます。また、メロディのまとまりを見た時ココはもう次の小節と繋がる*アウフタクト*の部分になっているという点も、この箇所を比較的自然に聴かせることに寄与しているかと思います。  \nそれからファ<sup class=\"symbol-accidental\">♯</sup>を実際に鳴らしているシンセパッドのサウンドがあまり目立つ音ではなくボーカルの音を邪魔しないレベルで鳴っているという編曲上のバランスもまた良いですね。シャープ系のキャンセルを行う際には、**変位音よりも高い位置にキャンセル音を置く形が安心**で、基本になります。",
+      "translation": "若改 Sol、Fa♯、Mi，旋律印象就不同，因此這裡優先保留水平邏輯。這個片段也已像連向下一小節的弱起，有助於自然帶過。\n\n伴奏中負責 Fa♯ 的合成器鋪底不太突出，也讓它與人聲共存。升高音抵銷時，**把自然音放在變位音上方，通常比較安心**。",
+      "source_sha256": "1687cdb7a92a20bc89f70b1e89add7f286f6a53e0efcbf9e47a2638ad7d6d7e6",
+      "translation_sha256": "ef930a649dcb75c0912e97ad43f093a53ba95b74cea6d90944557e4ae2a2c952"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        74
+      ],
+      "source": "キャンセル自体は別にどんな時でも行えるし、コード楽器の中で変位音とナチュラル音を一緒に鳴らすこともありますが、こうしたメロディラインの論理によって生まれたキャンセルはより一層自然に聴こえます。",
+      "translation": "抵銷不一定只能由旋律造成，和弦樂器也能同時彈兩種音；但有明確旋律理由，通常更自然。",
+      "source_sha256": "14893678f8269eee785e0c2c4f61b3fdf5820b45747ddc4d2846ce55e70e0458",
+      "translation_sha256": "9b985e0adac4cb891eb77d77c0dbd1b6d14c93bc5a00a99e9b08647f3ded7108"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        75
+      ],
+      "source": "### その他のコードの場合",
+      "translation": "### 其他和弦",
+      "source_sha256": "61fb0b2467a39ce5d85e3f65d081f28e9ad3d7e6b2b8dec9637f9a50fe46ec03",
+      "translation_sha256": "d32dfab46427b4a763d75201a3e3c242b05f4af43f68bfb54d0199b1f3f611d9"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        76
+      ],
+      "source": "1章のクオリティ・チェンジではIIIIIVIのメジャー三人衆に限り変位のキャンセルが行えるという話でしたが、あれからシャープ系の変位を伴うコードの手持ちもずいぶん増えました。実はそうした他のコードでもキャンセルは同じように発生し得ます。",
+      "translation": "第一章先只講 II、III、VI；後來學到更多升高音和弦，同樣也能抵銷。",
+      "source_sha256": "fc56861986def4ba13b5d211f1450b2ba4eb2eccbc87b386185bf27ee296f88b",
+      "translation_sha256": "40b4b19e8ed1b3799de438f5929ea814a55ac5ecfdfb8ef7f3e4676a59beaa56"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        77
+      ],
+      "source": "例えばコード編IV章の後半では、二次ドミナントをさらに発展させた[パッシング・ディミニッシュ](SQPROTECTED027TOKEN)という技法を紹介しています。",
+      "translation": "例如和弦篇第四章的[經過減七和弦](SQPROTECTED027TOKEN)。",
+      "source_sha256": "07e16dd26e5cf02cb19a3464b8da82902290c2ecc3cee47962e47f6dda929399",
+      "translation_sha256": "a87808831895fdbbf29d66dd65a2806a94daedff0b66b1b485f58b7ecf1ad2e2"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜兩種調外和弦\n> 左側「二次ドミナント」＝次屬和弦；右側「パッシング・ディミニッシュ」＝經過減和弦。\n> <!-- sq-image-note: melody-39-013 -->",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "f0b30ea47c29049774097488a022c582762160f6c6a04c4d6e644b7b9e8cb106"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        80
+      ],
+      "source": "こうしたコードにおいても変位のキャンセルは可能です。パッシング・ディミニッシュでは曲を支えるベースが変位音をとることになり、ベース音のような大事な音とぶつかって大丈夫か？と心配になりますが、実際のところメインメロディから遠く離れた低い音の方が、近い音域でぶつかるよりもよっぽど共存しやすいところがあります。",
+      "translation": "這時連低音都可能是變化音。雖然看似與重要低音相撞，但相距很遠，反而比靠近的聲部容易共存。",
+      "source_sha256": "5ffbcea0ce920ad23c6daa62505f2176b06a6e11799f4442866cc19887e2f874",
+      "translation_sha256": "d994d6b0645af47e4bb079a4832752d4c117cb052c003d44669f6daeda4d610d"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        81
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "source_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4",
+      "translation_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        82
+      ],
+      "source": "岡崎律子の『For フルーツバスケット』はこのキャンセルが実際に見られる例です。Aメロの「君が笑**い**かけてた」「冷たいつ**ち**の中で」の部分で、<sup class=\"symbol-accidental\">SQPROTECTED014TOKEN</sup>V<sub class=\"symbol-quality\">dim7</sub>上のソ<sup class=\"symbol-accidental\">♮</sup>という構図が発生しています。  \n聴いて分かるとおり、とても素朴で穏やかなバラードです。もしソ<sup class=\"symbol-accidental\">♯</sup>にしようものなら、途端にハーモニックマイナーの妖艶なサウンドが生じて、雰囲気は台無しになってしまうでしょう。",
+      "translation": "岡崎律子〈For フルーツバスケット〉的 A 段，「君が笑**い**かけてた」（你曾對我微笑）與「冷たいつ**ち**の中で」（在冰冷的泥土中）標出的音節，有在 <sup>SQPROTECTED014TOKEN</sup>Vdim7 上唱自然 Sol 的例子。歌曲樸實、平靜；若唱 Sol♯，和聲小音階的妖異感反而可能破壞氣氛。",
+      "source_sha256": "3446a7b7eba0c8131971d63d0ae7e2dc9da55d610aeae386609083448420683a",
+      "translation_sha256": "551f842d3e025646079b64d9a716ab5662dd3e5147b9556b53f35d526baf7765"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        83
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        84
+      ],
+      "source": "つまり、「構成音にシャープがついてるからシャープにしよう」というレベルの考え方から卒業して、**ちゃんと旋律として意思のあるものになっているか**を考える段階に入ってきています。コードによっては「キャンセル」する方法もあるし、単に別の位置で自然シェルを取ることも考えられるし、コードを変えて衝突を避ける方法もあります。カーネル・シェルの両面から表現と向き合えば、メロディは必ず魅力的なものになります。",
+      "translation": "所以，不能只停在「和弦升高，旋律也跟著升高」，而要思考**旋律本身是否有明確意圖**。可以抵銷、改唱其他自然 Shell，也可以換和弦避開。從 Kernel 與 Shell 同時面對表達，就有更多方法。",
+      "source_sha256": "bf9f775b5e14e8a306033f1959ee3d517a34e4aa5ed4b265e8d20b65fb99a48d",
+      "translation_sha256": "1c01c04242fa94705704d20be4b9de40ba0df837f552d0dc6830a1432298f524"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        85
+      ],
+      "source": "ほか、紹介しきれなかったパターンとしてこんなのもありました：",
+      "translation": "其他例子還包括：",
+      "source_sha256": "219ca11973f6fcf6433cb74b618e58a895dca102a3797800999bb48665406384",
+      "translation_sha256": "92a6448ebd9ae5e248f8f0b783721fa6d2ba96132d8baab45399355db6ad75e0"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        86
+      ],
+      "source": "- Elton John『[Your Song](SQPROTECTED029TOKEN)』:III7/<sup class=\"symbol-accidental\">♯</sup>V上でメロがソ<sup class=\"symbol-accidental\">♮</sup>\n- 秦基博『[ひまわりの約束](SQPROTECTED030TOKEN)』:<sup class=\"symbol-accidental\">♯</sup>IVm<sup>(-5)</sup>上でメロがファ<sup class=\"symbol-accidental\">♮</sup>\n- 手塚翔太(田中圭)『[会いたいよ](SQPROTECTED031TOKEN)』:<sup class=\"symbol-accidental\">♯</sup>IVø7上でメロがファ<sup class=\"symbol-accidental\">♮</sup>\n- サンボマスター『[ヒューマニティ!](SQPROTECTED032TOKEN)』: I+/<sup class=\"symbol-accidental\">♯</sup>IV上でメロがソ<sup class=\"symbol-accidental\">♮</sup>\n- Roddy Ricch『[High Fashion](SQPROTECTED033TOKEN)』: VIΔ7上でメロがド<sup class=\"symbol-accidental\">♮</sup>・ソ<sup class=\"symbol-accidental\">♮</sup>",
+      "translation": "- Elton John [〈Your Song〉](SQPROTECTED029TOKEN)：III7/♯V 上唱 Sol♮。\n- 秦基博[〈ひまわりの約束〉](SQPROTECTED030TOKEN)：♯IVm(♭5) 上唱 Fa♮。\n- 手塚翔太（田中圭）[〈会いたいよ〉](SQPROTECTED031TOKEN)：♯IVø7 上唱 Fa♮。\n- サンボマスター[〈ヒューマニティ!〉](SQPROTECTED032TOKEN)：I+/♯IV 上唱 Sol♮。\n- Roddy Ricch [〈High Fashion〉](SQPROTECTED033TOKEN)：VIΔ7 上唱 Do♮、Sol♮。",
+      "source_sha256": "03d724b8bb3cbc07038a547334cbe9a637c6eb353615fb3f96b14df119cc5d04",
+      "translation_sha256": "380930bae0e545d331f1b3b7b1f5e758256e1de0ca6c6dd38f001ba0f9627a30"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        87
+      ],
+      "source": "## 5. フラット系のキャンセル",
+      "translation": "## 5. 降低音的抵銷",
+      "source_sha256": "3570efdc286c1d9aff7fa34d3e4d969f2a90b5f159c6348d479c70d9e980c027",
+      "translation_sha256": "b76fb83227775aed10ab5fa296d2188e30ee8e1cab346632b23b08f940196c76"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        88
+      ],
+      "source": "シャープ系のキャンセルと比べて、フラット系の変位のキャンセルは成立させる難易度がかなり上がってしまいます。というのも、上がる(♯)か下がる(♭)かで*ナチュラル音との度数関係*が全く異なってくるからです。",
+      "translation": "相較升高音，降低音的抵銷更難成立，因為*與自然音的音程位置不同*。",
+      "source_sha256": "53f01845614bf53d88349328c2a32460cc064c0e5f76ab0c6cd269a83667c001",
+      "translation_sha256": "7d6085dfc0c625a7895a0faf40817207c4ef1ac0f6eb91093e56aa95d86b57eb"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        89,
+        90
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜升系與降系的抵銷音\n> 左側：「升系：抵銷音位於變位音下方半音。」右側：「降系：抵銷音位於變位音上方半音。」\n> <!-- sq-image-note: melody-39-016 -->",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "0038768aa648bfd449442fed6de1d41e921c940fe78d990762e4be094aa9ff72"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        91
+      ],
+      "source": "「コードトーンの半音上にかぶさる音は危険」というのはコード編I章で説明しました。逆に半音下からの濁りには強い。III<sub class=\"symbol-quality\">7</sub>のキャンセルで言えば、「ソ<sup class=\"symbol-accidental\">♯</sup>-ソ<sup class=\"symbol-accidental\">♮</sup>」という2音の関係は、ソ<sup class=\"symbol-accidental\">♯</sup>というコードトーンに対し概念上半音“下”に位置するソ<sup class=\"symbol-accidental\">♮</sup>を添える形になっています。半音数で考えれば「ド-シ」や「ファ-ミ」と同じ[11半音]、メジャーセブンスコードでいつも聴いている距離です。その観点からして、この濁りに関しては若干経験値を積んでいると言えます。",
+      "translation": "和弦篇說過，和弦音上方半音容易強烈碰撞，下方則較能容納。III7 的 Sol♯ 搭自然 Sol，若把自然音放上方八度，是十一個半音，類似熟悉的大七度，因此耳朵已有一定經驗。",
+      "source_sha256": "ae1189e3dd5ed25cdaf423b21e4e1cacefc85ccb6fa80a549b018423e5b9713e",
+      "translation_sha256": "44ec3ad1d7a09a4b580fe44350731e412bb2b3d862cf1257b991615a1b9f3361"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        92
+      ],
+      "source": "一方でフラット系のキャンセルを実施しようとすると、上図からも分かるとおりコードトーンに対して半音“上”から覆いかぶさる形になりますから、極めて強烈な濁りを生むことになります。**その濁りを許容できないリスナーもそれなりの数いることが予期される**ため、シャープ系ほどお気軽・お手軽には導入できないのです。ただ実際には稀ながらフラット系のキャンセルが実行された実例はあるので、紹介はしておきたいと思います。",
+      "translation": "降低音抵銷時，自然音卻位在和弦音上方半音，摩擦格外強。**有些聽眾可能難以接受**，不能像升高音抵銷那樣輕鬆使用。但確實仍有實例。",
+      "source_sha256": "a4d5db90bbcd9c106f6c28c77b21fb29c140308e75620497e0f0698b7669b9b4",
+      "translation_sha256": "096dccb15ae903b47cff78031604483c0aeb4a8f2e7189f5e6e085f3d491f403"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        93
+      ],
+      "source": "### ラ<sup class=\"symbol-accidental\">♭</sup>のキャンセル",
+      "translation": "### 抵銷 La♭",
+      "source_sha256": "19e302b51371729c01876a5d49cd30b70395943902fd66b4552537ec8d2a0ff0",
+      "translation_sha256": "0573d10e7bbe6e657277409a8d051311dd9c3b94f2f59979f8b9457dc8ac402b"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        94
+      ],
+      "source": "まずはIV<sub class=\"symbol-quality\">m</sub>系から生まれるラ<sup class=\"symbol-accidental\">♭</sup>のキャンセル例を見てみます。",
+      "translation": "先看 IVm 類和弦。",
+      "source_sha256": "a4ab7a1a177c3fe35e60923bbb2285d347fcdf85f3d6d94a8ecdbfdc5cf888a4",
+      "translation_sha256": "56919299ab2c219f10969fd84a2cb19c866d62e9ff787877ee50a259a6d30448"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        95
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED034TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED034TOKEN)",
+      "source_sha256": "ea24b7f634c70895238f1a4d58c741990f88f8aaadace008263b9b10436415ba",
+      "translation_sha256": "ea24b7f634c70895238f1a4d58c741990f88f8aaadace008263b9b10436415ba"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        96
+      ],
+      "source": "Post Maloneの『Circles』は、I<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>からIVへ流れ、そこから哀愁のIV<sub class=\"symbol-quality\">m</sub>へと流れるコード進行が繰り返されます。しかし歌が入って最初のIV<sub class=\"symbol-quality\">m</sub>のタイミング、歌詞が“Til we were upside down”という箇所でメロディはナチュラルのラを連打します。シンセパッドが鳴らすラ<sup class=\"symbol-accidental\">♭</sup>の音と正面衝突していますが、表現としてはその毒気がアンニュイな雰囲気の演出に一役買っているようにも思えます。",
+      "translation": "Post Malone〈Circles〉反覆 IΔ7→IV→IVm；人聲第一次遇到 IVm，唱到「Til we were upside down」（直到我們天翻地覆）時，卻反覆自然 La，與合成器鋪底的 La♭ 正面相撞。作者認為，這股刺激也可能有助於慵懶、倦怠的表情。",
+      "source_sha256": "f7106979d551a27a1f5ea7c5b994713d0ce8756988644769ca4faa95da26c953",
+      "translation_sha256": "448cfc5706dbb057375c7aa3318d5bfe570b1529e95fa09908f213fd50ab57c7"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        97
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED035TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED035TOKEN)",
+      "source_sha256": "5039a154bbf80bd9f2458a1cf8565b54022944fffaef3e34d167fb8eaa92d1b4",
+      "translation_sha256": "5039a154bbf80bd9f2458a1cf8565b54022944fffaef3e34d167fb8eaa92d1b4"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        98,
+        99
+      ],
+      "source": "Da-iCEの『image』では、サビがIV<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>からIV<sub class=\"symbol-quality\">m6</sub>へと進む定番の切ない系コード進行から始まりますが、メロディの「このまま」の連呼は「ソラド」という四七抜き音階を思わせるパワフルなフレーズを繰り返していて、コードのラ<sup class=\"symbol-accidental\">♭</sup>を無視しています。  \nこれもやはり「サブドミナントマイナーで切なくしたい」というコード進行の論理と、「半音のない四七抜きの力強いメロディを何度もリピートしたい」というメロディ進行の論理がぶつかった結果、じゃあ両方やっちゃうかとなって、*やってみたら意外といけた*という具合でしょう。ラ<sup class=\"symbol-accidental\">♭</sup>はピアノの内側の指でさりげなく鳴らされており、ピアノは比較的音が減衰しやすい音色であるといった編曲上のバランスの良さも二者の共存を手助けしています。",
+      "translation": "Da-iCE〈image〉副歌從 IVΔ7→IVm6 開始，人聲卻反覆唱「このまま」（就這樣），以 Sol、La、Do 這個讓人聯想到四七省略音階的有力樂句，忽略 La♭。\n\n一方面想用小下屬和弦增加惆悵，一方面又想保留沒有半音的強勁旋律，於是同時採用。La♭ 藏在鋼琴內聲部，鋼琴又會較快衰減，也幫助兩者共存。",
+      "source_sha256": "23d45a965290549d6308139191b26fa941482a340b6a4b25204a3d924121ff8c",
+      "translation_sha256": "ff8d18f12d63f55c1c25503abbabada95e52b2e5389e7708bacdc2f16ce0dd94"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        100
+      ],
+      "source": "### ミ<sup class=\"symbol-accidental\">♭</sup>のキャンセル",
+      "translation": "### 抵銷 Mi♭",
+      "source_sha256": "1d9bb4a1bae4f41a8f371e9970705fe35f76f23f1f9b7d2cbbbab7e5f774e3d3",
+      "translation_sha256": "15ce68ee99cb94f9ce087cbaffd2910b4e39cf34387c87f4df1dc863d8d0617a"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        101
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED036TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED036TOKEN)",
+      "source_sha256": "b43980f0d6e1e76bebba85b95b5a7bf88144dc6c4e49ece895358f99df4f7c57",
+      "translation_sha256": "b43980f0d6e1e76bebba85b95b5a7bf88144dc6c4e49ece895358f99df4f7c57"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        102
+      ],
+      "source": "Official髭男dismの『イエスタデイ』では、サビの途中で2-3-4-5と順次上行するおなじみのコード進行が来ます。この「4」のところをIV<sub class=\"symbol-quality\">m7</sub>にしてラとミの2音のフラットでガラッと曲想を変える形は定番で、[パラレルマイナーの回](SQPROTECTED037TOKEN)でも紹介しました。ラ<sup class=\"symbol-accidental\">♭</sup>はソへ、ミ<sup class=\"symbol-accidental\">♭</sup>はレへとどちらも半音進行する滑らかさがポイントでしたね。",
+      "translation": "Official髭男dism〈イエスタデイ〉副歌有 2–3–4–5 的逐級上行，把其中第 4 級和弦改成 IVm7，同時降低 La、Mi，改變表情。[同主音小調借用和弦](SQPROTECTED037TOKEN)曾介紹過：La♭→Sol、Mi♭→Re 的半音很平順。",
+      "source_sha256": "4fca34cb0ac1d88ba5e1ce6b774ad537807df6233dcdbe456ef34524a0320dd1",
+      "translation_sha256": "12fddc34e9a0bd8ddc29cd9f9c1a4c7573878068cfb7424d9f1ab0398030a597"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        103
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        104
+      ],
+      "source": "この曲も御多分に洩れずそうなっていて、ストリングスがIV<sub class=\"symbol-quality\">m</sub>上で高らかにミ<sup class=\"symbol-accidental\">♭</sup>をとることでマイナーセブンスのサウンドを提示します。しかしその直後にボーカルは「今」というフレーズで「ミ<sup class=\"symbol-accidental\">♮</sup>-レ」と歌い、ストリングスがやろうとした半音の動きを拒絶します。  \nこれもやはりDa-iCEの『image』と同様で、変化をつけたいコード進行とストレートに行きたいメロディとがぶつかった結果、両方やってしまおうという結論に至ったのでしょう。今回は問題のミ<sup class=\"symbol-accidental\">♮</sup>の音がコードチェンジの直前で、短い音符で鳴っていることもあり、衝突が耳に障るよりも速く駆け抜けているような感じがします。",
+      "translation": "這首弦樂確實在 IVm 上高高唱出 Mi♭，呈現小七度聲響；但緊接著人聲在「今」（現在）唱 Mi♮→Re，拒絕了弦樂所鋪陳的半音動作。也是和弦想變化、旋律想直接，兩種想法同時保留。自然 Mi 出現在換和弦前、音值很短，碰撞還沒變得刺耳就帶過了。",
+      "source_sha256": "43e2254d102981d15d02f158878efe785c2e729910e778fbb652d2bd0a7c0e84",
+      "translation_sha256": "f24ff14173a79ad375d8cdb972036b9f4bc2f8faee26ff9450ad331975822d86"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        105
+      ],
+      "source": "ちなみにこの曲ではIII<sub class=\"symbol-quality\">7</sub>のキャンセルも多用されているので、ぜひ探してみてください。",
+      "translation": "這首也常抵銷 III7，可以再自行找找。",
+      "source_sha256": "103a47780418b517602c35266e177cc2d7a85e113fc2a86a29c91087b1215cab",
+      "translation_sha256": "4d2e0e9e9971d57abda97893f81dd42a428aeb6563ed991dc150ab7ac1778cbf"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        106
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "source_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7",
+      "translation_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        107
+      ],
+      "source": "arneの『epilogue』では、サビ1周目が定型の4-5-3-6系の進行で、2周目はひねって<sup class=\"symbol-accidental\">♯</sup>4-4-3-<sup class=\"symbol-accidental\">♭</sup>3と半音でスルスル下がっていくベースラインが用いられるという構成になっています。",
+      "translation": "arne〈epilogue〉副歌第一輪是典型 4–5–3–6 類進行，第二輪改用 ♯4–4–3–♭3 半音下降低音。",
+      "source_sha256": "4424972e2776cd73d161130d392fb11c0e4e2b4db3deb0593e0c9fcf7e727314",
+      "translation_sha256": "7bade7203de7e88e0a544fd25572968445ac70b4fcf86c9e8261460e6d81b920"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        108,
+        109
+      ],
+      "source": "歪んだエレキギターはどの音を弾いているのか識別が難しいですが、何にせよベースによって<sup class=\"symbol-accidental\">SQPROTECTED018TOKEN</sup>IIIのコード感が生じている状況です。しかしメインメロディはミ<sup class=\"symbol-accidental\">♭</sup>の音に加担することなく「レミファミレド」と進みます。  \n「ミファミ」のようにファとの連結を含む場合はなおさら、その半音関係を崩したくないですよね。歌からすると「おいベース、ミ<sup class=\"symbol-accidental\">♭</sup>で半音下行したいなら勝手にしたらええけど、こっちは上行してるんやから、ミファミの半音進行は絶対やめへんからな」という感じで、お互いがそれぞれ異なる理に従った結果でしょう[^sq-2]。",
+      "translation": "失真吉他的內部音不容易聽清，但低音已帶出 <sup>SQPROTECTED018TOKEN</sup>III。主旋律卻不跟 Mi♭，仍唱 Re、Mi、Fa、Mi、Re、Do。\n\n尤其 Mi、Fa、Mi，本來就有珍貴的半音，不想破壞。像是低音堅持半音下行，旋律也堅持自己的上行與轉折，各遵循自己的道理[^sq-2]。",
+      "source_sha256": "d44e9fc6e87dc2876770568dff28863ec9bbea0bc285cf5cf2521f7c84fe6acf",
+      "translation_sha256": "270c3e59896f1dcba15075817b3a33e2bd31883aa8133878f0c9defbaa119ecf"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        110
+      ],
+      "source": "これもやっぱりメロディのミをミ<sup class=\"symbol-accidental\">♭</sup>に直してしまうと、たとえハーモニーとして調和したとしてもメロディライン単体のキャッチーさ、説得力が大きく損なわれてしまいますから、この選択は確実にプラスに働いているでしょう。ここまでの例でもありましたが、ベースとメロディ間でのキャンセルというのは互いの音域や音色が大きく異なるので成立させやすいです。",
+      "translation": "若把 Mi 改低，即使和聲更一致，旋律獨立的記憶點與說服力也可能大減。低音與人聲的音域、音色差距，也幫助這種抵銷成立。",
+      "source_sha256": "d73841137574e93d1ae4dbc6f61153209ccf6bb55b7660ab8410a760fad0c3f7",
+      "translation_sha256": "b13fc6177a14403d2d8ad1b6272dd119c917e5e3760d5b3ea1d555c36e39468d"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        111
+      ],
+      "source": "### シ<sup class=\"symbol-accidental\">♭</sup>のキャンセル",
+      "translation": "### 抵銷 Si♭",
+      "source_sha256": "d27f24cb431499e23e7c4155dfd899f4128ecf95f03d7aa761f3efd58c3b5571",
+      "translation_sha256": "83304b561e6a53afc279a626c8979d8b55fb741d1dcbe16e4f6f8570686b274a"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        112
+      ],
+      "source": "最後にシ<sup class=\"symbol-accidental\">♭</sup>ですが、この音を含むコードとしてはまずもちろん<sup class=\"symbol-accidental\">SQPROTECTED019TOKEN</sup>VII、それから二次ドミナントのI<sub class=\"symbol-quality\">7</sub>やその手前に付随するV<sub class=\"symbol-quality\">m7</sub>などがあります。この音がキャンセルされる際たる理由はやはりメロディの論理で、シ-ドの半音関係を優先したいからという理由が多いのではないでしょうか。",
+      "translation": "Si♭ 可來自 <sup>SQPROTECTED019TOKEN</sup>VII、次屬和弦 I7，或其前方 Vm7。抵銷常是為了保留 Si→Do 的半音。",
+      "source_sha256": "149b4d3fcda4d1dfbfce6ceafa6707440ed012afef4e81236a9718bec80617b0",
+      "translation_sha256": "8658b4b9a04a47b07cc44c74f7f512ee61e3f235fc98d79dfe500f31bf32398c"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        113
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "source_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e",
+      "translation_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        114,
+        115
+      ],
+      "source": "miletの『Ordinary days』は、Aメロが3-4-5-<sup class=\"symbol-accidental\">♯</sup>5-6となだらかに上行するベースラインで始まります。0:44でVI<sub class=\"symbol-quality\">m</sub>に着地した後は<sup class=\"symbol-accidental\">SQPROTECTED020TOKEN</sup>VIIでフワッと浮かせるのですが、そこに乗る「奇跡のような」というメロディは「ドシラシド」と2度もシ<sup class=\"symbol-accidental\">♭</sup>を無視してドとラの間を往復します。  \n繰り返しになりますが、ベースはラから半音でスルッとシ<sup class=\"symbol-accidental\">♭</sup>へ進んでノンダイアトニックの雰囲気を出したい、でもメロディはシ-ドのラインを大事にしたい、その両取りの結果という感じです。",
+      "translation": "milet〈Ordinary days〉A 段以 3–4–5–♯5–6 上行。0:44 落到 VIm 後，改用 <sup>SQPROTECTED020TOKEN</sup>VII 讓氣氛浮起；「奇跡のような」（宛如奇蹟）的旋律卻唱 Do、Si、La、Si、Do，兩次忽略 Si♭。\n\n低音想從 La 半音到 Si♭，人聲想保留 Si、Do，這裡同樣兼顧兩者。",
+      "source_sha256": "54cb7cebd3b3c76de3a18e7dbf27c4db18cbfb0bf42a218a0046bef3f1ada72e",
+      "translation_sha256": "19bb6da687c8296d84d780b79437a007510b35b4eea3342c2b1b9e114c929aa3"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        116
+      ],
+      "source": "#### 特性音シ<sup class=\"symbol-accidental\">♭</sup>のキャンセル",
+      "translation": "#### 抵銷特性音 Si♭",
+      "source_sha256": "b478019f32372cb9ed750c4264fafcf8000c05afc47c17e3eb4b1a4f638d28d7",
+      "translation_sha256": "9c77895fa9820eba8941cc3db1e757125f9b041bdeff785f1cd68e199375c4a4"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        117
+      ],
+      "source": "「変位」とは微妙に異なりますが、例えば楽曲がミクソリディア旋法やフリジア旋法を使用した際にもシ<sup class=\"symbol-accidental\">♭</sup>が登場しますね。ですから通常のメジャー/マイナーキー環境の曲中で一部の楽器だけが独立して旋法を弾いた場合にも、キャンセルと似たような事態が発生することになります。",
+      "translation": "調式特性音與變位略有不同，但若只有部分樂器使用混合利底安或弗里吉安，也會出現類似現象。",
+      "source_sha256": "9dfe2a1ad42df90a8b62a2ecfcb0e35b5b20d4b58b589553a8fad9885d5d5362",
+      "translation_sha256": "3a06992814467d4e9025483ef10e34184858366690189f80014a04ff9987842d"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        118
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "source_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca",
+      "translation_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        119,
+        120
+      ],
+      "source": "Adoの『踊』はEDM調の楽曲で、いくつかの箇所でフリジア旋法がそのサウンドの重厚感に寄与しています。面白いのはAメロで、ここは早速ベースがフリジアンのフレーズを奏でているパートなのですが、しかしメロディは「なんだかな」の「だか」、および「つまんない」の「な」のところでナチュラルのシを取り、*フリジアンを否定して通常のマイナースケールを演出しています*。  \nフリジアンはベースミュージックのベースラインは得意ですが、歌モノのキャッチーなメロには向いていません。そこでベースはフリジアンだけど歌は普通にナチュラルマイナーという、やっぱりここも“欲張り”で両方を採用した結果と言えます。二者のピッチがかなり離れているし、ベースも短く切るタイプのフレーズなので、あからさまにぶつかっているはずなのに思いのほか共存できていますよね。",
+      "translation": "Ado〈踊〉的部分段落，用弗里吉安增加 EDM 的重量。A 段低音如此演奏，人聲卻在「なんだかな」（總覺得哪裡不對）的「だか」，以及「つまんない」（真無聊）的「な」，唱自然 Si，*否定弗里吉安，保留一般自然小音階的味道*。\n\n低音需要沉重調式，人聲需要好記的流行旋律，於是同時採用。兩者音域很遠，低音又短促，雖然音高不同，仍能共存。",
+      "source_sha256": "5140a8f8d18f4814a7f4442e3faa802bcbd4d4adad70b3aec04296fae7c6c743",
+      "translation_sha256": "228e92e893f167dcc8882aa33ef5710f1835b653046e5280bb5b6e267d70ee18"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        121
+      ],
+      "source": "ほか、紹介しきれなかったパターンとしてこんなのもありました：",
+      "translation": "其他例子：",
+      "source_sha256": "219ca11973f6fcf6433cb74b618e58a895dca102a3797800999bb48665406384",
+      "translation_sha256": "3916ee87b5a3035394a512f146f1f40ae090e2e8f7181b4783946d3211f8138c"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        122
+      ],
+      "source": "- NijiU『[Make You Happy](SQPROTECTED041TOKEN)』:IV7上でミ<sup class=\"symbol-accidental\">♮</sup>\n- MISIA『[Everything](SQPROTECTED042TOKEN)』:<sup class=\"symbol-accidental\">♭</sup>VIや<sup class=\"symbol-accidental\">♭</sup>VIo7上でラ<sup class=\"symbol-accidental\">♮</sup>",
+      "translation": "- NiziU [〈Make You Happy〉](SQPROTECTED041TOKEN)：IV7 上唱 Mi♮。\n- MISIA [〈Everything〉](SQPROTECTED042TOKEN)：♭VI 或 ♭VI°7 上唱 La♮。",
+      "source_sha256": "9854b64ef940d80f78c5c3ae01e0c24df3926cf0398ed773035f6f120ad3a99c",
+      "translation_sha256": "3d0cf9e4947cae40c46d9871aa154b06c27d044c6c81f7024fc2360bfe2d356a"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        123
+      ],
+      "source": "### フラット系キャンセルと理論的解釈",
+      "translation": "### 降低音抵銷的理論解讀",
+      "source_sha256": "0c20435309fe89d204adf02ea522399d086d037c6ce9eff28a78626e5a75cfe7",
+      "translation_sha256": "6c1fabc3b9eb3449cec38a6b90e4b0c1e63151a62b7fb38a4e4ba3819367861d"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        124
+      ],
+      "source": "こうして例をかき集めて聴くと全然“アリ”なようにも思えてしまいますが、実際には決して使用例は多くなく、少なくともシャープ系のキャンセルと比べればレアです。上に示した6曲は全て2019年以降リリースの楽曲であり、もちろん先例はもっとあるにせよ、こうしてポップなヒット曲の中に堂々と登場する姿が散見されるようになったのはかなり最近の出来事だと思います。",
+      "translation": "集中聽這些例子，可能覺得很自然；但實際上仍不常見，至少比升高音抵銷少。原文所列六個主要例子皆為 2019 年以後的作品；作者認為，它們大方出現在流行熱門歌曲，是相對較新的趨勢，並非聲稱更早沒有先例。",
+      "source_sha256": "0138d5bf62fa34271010f95ec228e2a5b7189c98b4f9953beef60dff84faa338",
+      "translation_sha256": "5896ce9fd3e0c95a8765f66ba68c153b4bad10bd934d77110a0082589a0273d7"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        125
+      ],
+      "source": "理論上の立ち位置も、シャープ系とフラット系で異なります。シャープ系キャンセルの方は従来の理論で見てもまだ「これは<sup class=\"symbol-accidental\">♯</sup>9thテンションとみなし、ドミナントセブンス上のオルタード系テンションの一種であり……」などと難しい言葉で理屈をこねれば一応筋を通すことができ、実際にジャズなどでその音響を普通に発見することができます。しかしフラット系はもう一般的な西洋コード理論ではお手上げで擁護のしようがなく、その枠組み内で音楽の正誤を語るのであれば完全に“*誤り*”と言われてしまう類のものです。",
+      "translation": "理論位置也不同。升高音抵銷，還能用升九度等變化張力音來解釋，在爵士也能找到；降低音抵銷，則較難納入一般西方和弦框架。若只以那套框架判對錯，可能直接被視為錯誤。",
+      "source_sha256": "4dfbb97ab02afc68e4815d366a8c579034c1ae00d915d80ea3d3ec830f120564",
+      "translation_sha256": "0b82461ffb1a0f2d3742e80420f68d833963d229e5cf03b2633c58f52ae27192"
+    },
+    {
+      "source_block": 113,
+      "target_blocks": [
+        126,
+        127
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜批評反例的戲劇化台詞\n> 人物：「這一頁放的音樂是錯的音樂，是胡來的音樂！！」講台標語 THEORY WE CAN BELIEVE IN＝「我們可以相信的理論」；MUSIC THEORY RULES THE WORLD＝「音樂理論支配世界」。這是原圖的戲劇化台詞。\n> <!-- sq-image-note: melody-39-021 -->",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "4ef0b89595589674de7a3ba1298e2bf060a848b66946b223039fc690f6285233"
+    },
+    {
+      "source_block": 114,
+      "target_blocks": [
+        128
+      ],
+      "source": "しかしながら[序論の歴史話](SQPROTECTED043TOKEN)で見てきたとおり、理論は常に現実の後追いです。400年前モンテヴェルディの頃がそうであったように、ただ単に理論が時代について来れていないのだという見方もできます。リスナーの聴覚も、次第にこうした新しいサウンドに順応していくでしょう。",
+      "translation": "但[序論的歷史](SQPROTECTED043TOKEN)說過，理論總是追在實作之後。如同四百年前蒙台威爾第的時代，也可以把這理解成理論單純還跟不上時代；聽眾的耳朵也會逐漸適應這些新聲響。",
+      "source_sha256": "9dd2a0f9a1158603d02b225520d3ad0eceb91a40a61e18fa459b910143911368",
+      "translation_sha256": "50fb5c2641f56a700eba9ba23d641dadd5720bc9abee679538e7c926cdbe094f"
+    },
+    {
+      "source_block": 115,
+      "target_blocks": [
+        129
+      ],
+      "source": "実際にこの「メロディと伴奏とで音階が離反している」という現象は、**メロディック-ハーモニック・ディヴォース<sub class=\"eng\">Melodic-Harmonic Divorce</sub>**といった題目で昨今盛んに研究されている真っ最中です[^sq-3]。 日本語にするなら「旋律-和声間分離」といった感じでしょうか。  \n「旋律-和声間分離」の議論においては2章でやった「水平志向のメロディ」や3章でやった[ブルーノート](SQPROTECTED044TOKEN)なども共に議論のテーブルに挙げられています。100年後にはこうしたトピックが体系的にまとめあげられ、普通に理論書に載っているかもしれません。",
+      "translation": "旋律與伴奏採用不同音階的現象，正以**旋律—和聲分離（Melodic-Harmonic Divorce）**等題目受到積極研究[^sq-3]。第二章的水平型旋律，以及第三章的[藍調音](SQPROTECTED044TOKEN)，也被放在相同議題下討論。一百年後，這些主題或許會整理成完整體系，成為理論書裡常見的內容。",
+      "source_sha256": "62986a4e2f205bd9672b43118019242e977431a98961822c861d8b967350f009",
+      "translation_sha256": "6b92b5b3e9e6bcc23603781895e5cf47603b487049645ebdd0f16ca1a992a254"
+    },
+    {
+      "source_block": 116,
+      "target_blocks": [
+        130
+      ],
+      "source": "確かに[準備編](SQPROTECTED045TOKEN)では「全パートが共通してひとつの音階を使って演奏するのが基本」という説明をしましたが、この基本から外れた音楽が“誤り”かどうかを決める権限はそもそも音楽理論にはありません。理論は現実に起きている現象をとりまとめ説明する体系にすぎないからです。",
+      "translation": "[準備篇](SQPROTECTED045TOKEN)雖然先以各聲部共用音階為基本，但偏離基本不等於錯。理論是整理、解釋音樂現象的體系，不是決定音樂有沒有存在資格的裁判。",
+      "source_sha256": "985efcb67db3788b7045affc8034dd417790b419779433b2493f31f080dff2cc",
+      "translation_sha256": "52d810ce298f646a1e6189631d8758cb00e59eb68064ec034e7c451e9ce14d77"
+    },
+    {
+      "source_block": 117,
+      "target_blocks": [
+        131
+      ],
+      "source": "とはいえ現状はその濁りが抱えるリスクを理解し、幅広いリスナーに安心して聴かせたいならこのような先鋭的な方法は封印するのが吉でしょう。逆に新規性を出したいなら積極的に使っていけばよい。そしてその際は上で見てきたような編曲上の工夫や“メロディの論理”があると受け入れられやすいはずです。",
+      "translation": "不過，仍要理解摩擦的風險。希望廣泛聽眾容易接受，可以先保守；追求新鮮感，則可以探索。若有清楚的旋律理由與細膩編曲，也更容易成立。",
+      "source_sha256": "641969ff69b58e8d359240600f427f6e2a83c147601b34ef036d4b47430bb68f",
+      "translation_sha256": "da466fa71c6ddf69f0710ff8262cae958a0f2151f82c79b29f86cff7139b41f8"
+    },
+    {
+      "source_block": 118,
+      "target_blocks": [
+        132
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 119,
+      "target_blocks": [
+        133
+      ],
+      "source": "少々細かい分析が続きましたが、まとめてしまうと「メロディにはメロディにとって優先すべき事柄があって、メロディ単体の論理に従うことも大事だ」という話に尽きます。それが大事であるあまり、コードの変化を無視することさえある。たとえコードとぶつかっていても、それぞれの論理があれば案外と自然に聴かせられるチャンスがある。旋律と和声の分離という、音楽の奥深さが見えるトピックでした。",
+      "translation": "這些細部分析，核心其實是：旋律也有自己的優先事項。有時它的重要性，足以讓旋律不跟著和弦改變；即使彼此碰撞，只要各有說服力，也可能自然。旋律與和聲的分離，正展現了音樂的深度。",
+      "source_sha256": "cef868358d9b6267e7e2dbfffa0615736898d5d2964d6b0dd25da0b6a3d8c3e3",
+      "translation_sha256": "582703d53a257db0dd16650c8664bb5d54acfdb419d62b1a9a3a5ccc2504fafd"
+    },
+    {
+      "source_block": 120,
+      "target_blocks": [
+        134
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 121,
+      "target_blocks": [
+        135
+      ],
+      "source": "- 変位和音では、変位した音の傾性を意識すると聴き馴染みのよいメロディが作りやすいです。\n- なめらかなメロディラインを保つために、「変位のキャンセル」を用いるという選択肢もあります。",
+      "translation": "- 留意變化音的傾向性，能幫助寫出自然線條。\n- 想保留順暢的旋律，也可以考慮變位抵銷。",
+      "source_sha256": "7f5624ecd08078064ce942b98a60125ffdea0ef30dabe39a331431a9fff68244",
+      "translation_sha256": "ee94c1ec974b182a4d156628615af96361511a485fe31342882c941870f5fc65"
+    },
+    {
+      "source_block": 122,
+      "target_blocks": [
+        136
+      ],
+      "source": "[^sq-1]: ちなみに「他調から借用されたコード」上でのメロディのカーネルについて考える場合には、「元の調」と「借り先の調」との環境が混ざり合っているため、ちょっと理論化が困難なところもあります。調性引力論は「中心音」ありきの理論ですが、一時的な転調は、その中心音が揺らいでいる(混ざり合っている)状態なわけですから、カーネルも同様にして混ざり合うと言えます。\n    \n    例えばCメジャーキーにおいてD7の和音は、シャープが1つ多いGメジャーキーからの借用と捉えられます。このD7上でF♯の音を鳴らしたとき、このF♯には、「Cメジャーキーにとって異物であるファ♯」という意味合いと、「Gメジャーキーにとっての導音であるシ」という意味合いが重なり合っています。\n    \n    ですから正確性を追求するのであれば、この「二重状態」を理論の一部に加える必要がありますが、その重なりの度合いは感覚でしか測れないため、あまり実践的ではありません。基本的には、臨時記号のついた音はあくまで「異物」として捉え、そのうえで、その音の傾性について考えるときには、借り先の調における振る舞いを参考にするというのが現実的でしょう。",
+      "translation": "[^sq-1]: 思考從其他調借來的和弦上，旋律的 Kernel 為何，有時不容易理論化，因為原調與來源調的環境混在一起。調性引力論以中心音為前提，暫時轉調卻會讓中心動搖、混合，因此 Kernel 也可說是混合的。\n    \n    例如 C 大調的 D7，可理解為從升記號多一個的 G 大調借來。D7 上的 F♯，既有「C 大調中的外來 Fa♯」，也有「G 大調導音、階名 Si」的意義。\n    \n    若追求精確，就必須把這個雙重狀態納入理論；但重疊程度只能靠感覺判斷，不太實用。較可行的方式，是先把臨時記號音視為外來音，再在思考其傾向性時，參考來源調中的行為。",
+      "source_sha256": "6038aec5476a37be13cbea5426e2d6251a184b475421b5231750c6b4e0b1080f",
+      "translation_sha256": "dda86a78004c627f3ebeb057acfa7e1fbdbebd99e619b15ac547ea9a80eda72e"
+    },
+    {
+      "source_block": 123,
+      "target_blocks": [
+        137
+      ],
+      "source": "[^sq-2]: なおこのサビでは3度上のハモリが乗っていますが、♯IVø7のところでメロディの「ミレレド」に沿った結果ラインが「ソファファミ」となり、コーラスがファ♯の変位をキャンセルするという現象も起きています。",
+      "translation": "[^sq-2]: 同一副歌還有高三度和聲；♯IVø7 上，主旋律 Mi、Re、Re、Do 對應到 Sol、Fa、Fa、Mi，因此副聲部也抵銷了 Fa♯。",
+      "source_sha256": "51e044073dd18e01fd522a2d8a0fa06bacc8b2272fabd181f16df84c98407926",
+      "translation_sha256": "fd9949b36adc2ba7e1cc55f447815f82f0160be2ba33db2d577a41f753d17f1b"
+    },
+    {
+      "source_block": 124,
+      "target_blocks": [
+        138
+      ],
+      "source": "[^sq-3]: Temperley, David. “[The melodic-harmonic ‘divorce’  \n    in rock](SQPROTECTED046TOKEN)“など。この単語で検索すると論文が色々ヒットします。ほかメロディとハーモニーのStratification(階層化)であるという表現もなされます。",
+      "translation": "[^sq-3]: 例如 David Temperley 的 [The Melodic-Harmonic “Divorce” in Rock](SQPROTECTED046TOKEN)。也有研究用旋律、和聲的階層分離（Stratification）等說法討論。",
+      "source_sha256": "60fa09076136ac8ffddce8dbebd7527cbb0d07e9cb9334887dd3d9ed87b8137a",
+      "translation_sha256": "39a58008e3806e0b7a50102ebf4e8bdb2cba29be8dfff055019bc6dbd8e7adab"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

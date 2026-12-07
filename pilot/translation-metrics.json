@@ -1,0 +1,37 @@
+{
+  "encoding": "o200k_base",
+  "measurement": "Exact tokenizer counts for saved strings; proxy for model usage, not API usage or billing.",
+  "translation_performed_in": "current Codex chat; no separate translation API call",
+  "rules_role": "Saved reproducible rules for a future standalone request; current chat also contains other instructions.",
+  "source_markdown": {
+    "characters": 7195,
+    "tokens": 4301
+  },
+  "translated_markdown": {
+    "characters": 6148,
+    "tokens": 3895
+  },
+  "rules": {
+    "characters": 302,
+    "tokens": 255
+  },
+  "standalone_input_tokens": 4556,
+  "standalone_output_tokens": 3895,
+  "checks": {
+    "same_local_embed_paths_and_counts": true,
+    "same_http_links_and_counts": true,
+    "same_heading_levels_and_counts": true,
+    "same_footnote_ids_and_counts": true,
+    "local_embeds_exist": true,
+    "no_untranslated_kana_in_target_body": true
+  },
+  "limitations": [
+    "No actual model usage telemetry available",
+    "Excludes chat protocol, prior conversation, tool calls, reasoning and retries",
+    "Image-internal text remains unchanged",
+    "No multi-page article tested",
+    "Structural checks do not prove semantic accuracy"
+  ],
+  "standalone_total_text_tokens": 8451,
+  "all_structural_checks_passed": true
+}

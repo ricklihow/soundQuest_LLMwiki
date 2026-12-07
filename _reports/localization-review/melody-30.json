@@ -1,0 +1,1059 @@
+{
+  "section": "melody",
+  "unit": 30,
+  "review_notes": [
+    "逐段確認下行導音、所有和弦進行、Trance 與 Trap、對稱音階及註腳；補回中東音階與標明原文摘要音級的表述差異。",
+    "2026-12-01：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/30-body.md": "8628a4661ea5e701e56c26279bf965cf0549fa6c1bdaf64b9780e9199b7f531a",
+    "_sources/melody/30-translation-template.md": "0cf2505730d873e9ba8c614faea74bdfaf617b112cebd46e85b80487767c2999",
+    "_sources/melody/30-zh-draft.md": "b8c6aa60ad1da88edf8b775298885ae0073b558118d943c85ff600f75cc9cb54",
+    "03-旋律篇/03-音階探索/zh-TW/30-弗里吉安調式.md": "87ff71b1dd08d0a511b13b2237dd463d7fe89d154c5565e1299bf5a471d91391"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.738827+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/30-body.md",
+      "sha256": "8628a4661ea5e701e56c26279bf965cf0549fa6c1bdaf64b9780e9199b7f531a"
+    },
+    "template": {
+      "path": "_sources/melody/30-translation-template.md",
+      "sha256": "0cf2505730d873e9ba8c614faea74bdfaf617b112cebd46e85b80487767c2999"
+    },
+    "draft": {
+      "path": "_sources/melody/30-zh-draft.md",
+      "sha256": "b8c6aa60ad1da88edf8b775298885ae0073b558118d943c85ff600f75cc9cb54"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/30-弗里吉安調式.md",
+      "sha256": "87ff71b1dd08d0a511b13b2237dd463d7fe89d154c5565e1299bf5a471d91391"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい音階を知る*」回です。",
+      "translation": "這一回要*認識新的音階*。",
+      "source_sha256": "2a08319b1c684c42d321497ce6eb9999de7c74e6e2a0b7c47b259b904c9ea551",
+      "translation_sha256": "08e8aef43e13342a9d20c435790241176ad5e7875ee538dd2ae4f86b46c274fb"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "ここでは3つめの教会旋法を紹介します。非常に独特な曲想で使いどきは限られますが、表現できる曲想の幅はさらに広がります。",
+      "translation": "這是第三種教會調式，性格非常鮮明，適合的場合雖有限，卻能進一步擴充表達範圍。",
+      "source_sha256": "6f73e132838f669d8d070200805e45e517961066954334c71b81c2b1ac038113",
+      "translation_sha256": "edd46d1f2b40905716ffc5b69a20004f542af515d03b7448fc47259eeaff2c8c"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”0,50,20,80,60,10,20″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 0、爵士 50、古典 20、影視配樂 80、電子 60、流行 10、搖滾 20。",
+      "source_sha256": "49d285df189b933b53eca17d6a459615c170679c2a53396bb3e7117cb454da97",
+      "translation_sha256": "48f6367e7fceff2e386023723a216767a992db798782f60cc7895fb9f8fdfa63"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. フリジア旋法とは",
+      "translation": "## 1. 什麼是弗里吉安調式？",
+      "source_sha256": "7f4728aa6cb74ec0d791ffe320fecb2276cfcd0953e3c38675d7b98a52637a8a",
+      "translation_sha256": "88536a40a193327c61e7e7030f509790fce6e7f1099ddb1a15ab2d616ddcd68a"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "メジャースケールの「ド」「ラ」以外をリーダーにすることで新しいスケールが得られる。「ドリア」はレを、「ミクソリディア」はソをリーダーにして並べ直した音階でしたが、今回やる「フリジア」の場合は、ミです。",
+      "translation": "把大音階中 Do、La 以外的音當中心，就能得到其他排列。多利安以 Re、混合利底安以 Sol 為中心；這次的弗里吉安，則以 Mi 為中心。",
+      "source_sha256": "8d0915f75e88a308dd46c73aedab0f8a4f0925e5734d259e9be7da0f3144a59c",
+      "translation_sha256": "9eafed17a5a95b2d13c019dca1d01569268c0ca85efa2afbbc15e1e2e9e8f295"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "綴りは「Phrygia」で、言語によっては「フリギア」とも読まれます。主音であるミから和音を作るとミ-ソ-シでマイナーコードとなるので、これはマイナー系の旋法です。もし第ii音にシャープがついていれば、おなじみのEマイナースケールになりますね。",
+      "translation": "原文拼作 Phrygia，也提到日語會依語言讀作「フリギア」；英文調式名稱為 Phrygian。從中心 Mi 疊出 Mi、Sol、Si，得到小三和弦，因此屬於偏小調的調式。若把第二音升高，就會變成熟悉的 E 自然小音階。",
+      "source_sha256": "670aca278886fbbb862b24b6d31f15798ae3910e9ddf900fcb703c5ba852670d",
+      "translation_sha256": "1ee0eda39a108fbab55744eba6ace2ad5e47343ddeeaf5311b21f02608935057"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜E 弗里吉安與 E 小調\n> 上方 E Phrygian＝E 弗里吉安調式；下方 E minor＝E 小調。雙向箭頭連結兩者不同的第二音 F 與 F♯。\n> <!-- sq-image-note: melody-30-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "94df56bf18f7ef18469f6f011bbe3585273ce921c0745a59a7d684ace4f7e87c"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "この「下がった第ii音」が、フリジア旋法の特性音です。",
+      "translation": "這個降低的第二音，就是特性音。",
+      "source_sha256": "9b163bc51ce7adcaea6907f499d13905191f55e02111c6ea0513276de86b8b9b",
+      "translation_sha256": "fbedb6e96143d1aa3c917300b982462bce4d5f566b4d0ace23bde84d95dde110"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "#### Aフリジア旋法",
+      "translation": "#### A 弗里吉安",
+      "source_sha256": "3b312c4ba5977d49546adc46d94f2c41bc04ef3cb2a3866280e64e7e392afb74",
+      "translation_sha256": "625a4177be604c3c3befa1b431543d8574f53a0eac87449ba0ae8e79708904c7"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "マイナー系列の旋法ということで、Aを中心音にして再確認します。",
+      "translation": "既然屬於小調類型，再改成以 A 為中心來看。",
+      "source_sha256": "1c47397ae53de4e6fb9cac3109aecfa603e53db81d1112a63470ea98c10725ae",
+      "translation_sha256": "82c6701e75a25f067e26f234b8fc490528de25344b557e0d25931175330532a3"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "第ii音にフラットということは、つまりは*中心音とその上の音との関係がなめらかな半音差*になっているということです。このシ<sup class=\"symbol-accidental\">♭</sup>は主音へと傾く強傾性音となります。それゆえこの音は、短調の主音であるラへと導かれていく音ということで、ときに**下行導音<sub class=\"eng\">Upper Leading-tone</sub>**と呼ばれます[^sq-1]。",
+      "translation": "第二音降低，表示*中心音與上方相鄰音，變成半音*。在本教材以 La 為中心的階名中，就是 Si♭；它強烈傾向主音，有時稱為**上方導音／下行導音（Upper Leading-tone）**[^sq-1]。",
+      "source_sha256": "70f5d8b9a280d715c0ed3e72a040283b1898de96ec217053ca7f04f80d1cb263",
+      "translation_sha256": "aac88db9c63c6e8a5989b705681d51e0ebf24bcfe263c5d3d68463ee3b8b742d"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "我々が普段聴いている「ラとシの全音関係」が崩れて半音差になったことにより、引力の働き方が変わります。通常の短音階であれば、シはドと半音差です。そのため、すぐ下に中心音があるけれども、比較的上行を行いやすい状況にありました。",
+      "translation": "平常 La、Si 的全音關係改變後，引力方向也不同。自然小音階中，Si 與 Do 相距半音，因此雖然下方有中心 La，仍比較容易往上走。",
+      "source_sha256": "d93f1cbb4b9d75816b263ab97b7acdb3215d4a3d7c2d60e9da2a0fbdc3e9f9d9",
+      "translation_sha256": "054f5d9f502b1b9bb0b0ce57222869d619fe2688b4929647b7c009c197c4ec24"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜一般小音階\n> 「通常の短音階」＝一般小音階。橘色箭頭由圖中 B 指向 C。\n> <!-- sq-image-note: melody-30-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "c1b40731d97fdeb7e67c43cea8882cdd4ab6fffa3c65a871723ddb9ba4182109"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "対してフリジア旋法の場合、一転して下方と半音差になりますから、当然*下への傾性を強めます*。",
+      "translation": "弗里吉安卻和下方主音相距半音，於是*向下傾向增強*。",
+      "source_sha256": "83f1e8c90a3f55e2eb222e585285bd0f15d4f5a20dc4daca4d5709f63d0caf6d",
+      "translation_sha256": "b083979a2449e6808a7716bb94e18cbae50e36ded12dd758a87ffc8b419c1961"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜弗里吉安調式\n> 「フリジア旋法」＝弗里吉安調式。藍色箭頭從圖中 B♭ 指向 A。\n> <!-- sq-image-note: melody-30-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "a3b589ce361df7e40c3f77a073f0fc1ddf4519c5ed38cdbe9258152822aa853d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "そのため、理論的には中心音であるラの中心性がより高められることが期待できます。この下向きの重力のためか、フリジア先方には独特の”重さ”があって、文字どおりどこか”浮かない”感じがします。",
+      "translation": "理論上，這能加強 La 的中心性。也許正因這股向下重力，它帶有獨特重量，不太容易上浮。",
+      "source_sha256": "183b8d1bcb7d3a4d4a3e48a0d1ee6544cf7356d8a0947ce61bbedd4ab633ac0d",
+      "translation_sha256": "fedccbb6e10a77f595ad20c054c97150422174dd051fda997f77b80db288744b"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "#### 比較実験",
+      "translation": "#### 比較實驗",
+      "source_sha256": "91df61de910e72e230bc2a9cd237a05a0cb28a56a286b349cf017ec0f1d37b9c",
+      "translation_sha256": "f1123cf6ae566b16b95e10ab9f48cb51bd1ac321a70428c14e18a23faba1cf83"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "今回も、普通のマイナーキー楽曲とフリジア旋法楽曲を比べてみましょう。",
+      "translation": "再比較一般小調與弗里吉安。",
+      "source_sha256": "301c34aaa13ce0b55ee0a1f1bf16733ae572b9fd0ddec69293667e92357fc174",
+      "translation_sha256": "67ebd5a57bd6407c48ab19acc46d7e41725562fa891cbedf7f6f69a0b09aa953"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "こちらがフリジア旋法の場合。コードはシンプルに、VI<sub class=\"symbol-quality\">m</sub>と<sup class=\"symbol-accidental\">SQPROTECTED006TOKEN</sup>VIIを繰り返しています。やっぱりこの重苦しい感じが、フリジア旋法の基本。これをもし普通のマイナースケールにしてしまうと・・・",
+      "translation": "這是弗里吉安，和弦只反覆 VIm 與 <sup>SQPROTECTED006TOKEN</sup>VII，沉重感很明顯。若改回一般小音階：",
+      "source_sha256": "85687ee8684ab8efb653867da752dfaa078d6d3a6a0b28c6cc6d6863ed71b291",
+      "translation_sha256": "a8a0156be1190cdcaaa1710d94af7e909a883a4046663a2dd5ee1060d9fbea10"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "こんな感じ。<sup class=\"symbol-accidental\">SQPROTECTED008TOKEN</sup>VIIは基調外和音になってしまうので避けて、コード進行はVI<sub class=\"symbol-quality\">m</sub>IVVI<sub class=\"symbol-quality\">m</sub>II<sub class=\"symbol-quality\">m</sub>としました。フリジア旋法特有の「へばりつくような重さ」はなくなり、マイナースケール本来の「浮力」が戻ってきた感じがしますね。",
+      "translation": "由於 <sup>SQPROTECTED008TOKEN</sup>VII 已不屬於一般小調的基本和弦，這裡改成 VIm→IV→VIm→IIm。黏著不放的重量減少，自然小音階原本的浮力回來了。",
+      "source_sha256": "afc507d5a53b4fe51f0866359976b342611e3e420bea32abb119d7c6f313442d",
+      "translation_sha256": "84a5f806b3268b719f8885dc497f84029234fbb209355bc987a45cd2fbfbb54a"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "## 2. フリジア旋法の用法",
+      "translation": "## 2. 弗里吉安的用法",
+      "source_sha256": "79092d486674a19906e43123d12c20826cf9cce7c43d3b4bd98931aa06ffd097",
+      "translation_sha256": "d1d20e67f8bc89d8131ef306dc683b4c2dc7f9d1cd5bd14c4ef2fa14691b359e"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "フリジア旋法でトーナル・センターを正しく認識させるのはなかなか大変です。フリジア旋法を正しく聴かせるには、*コードをかなり制限する*必要があります。",
+      "translation": "要讓聽眾正確認出弗里吉安中心，不太容易，需要*大幅限制和弦*。",
+      "source_sha256": "d816631dcbfe01ad08f85d3d3f8c1424d8d008e0bf648cf98c28371bb9b405b4",
+      "translation_sha256": "53e06edd7d5a38243476302920df684fc99b5a4e02eca7981d581f54032cb582"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "基本的にはもう、この*２コードのみで回す*のが基本です。リーダーのVI<sub class=\"symbol-quality\">m</sub>と、フラットがついたことで基本のコードとなった<sup class=\"symbol-accidental\">SQPROTECTED010TOKEN</sup>VII。これ以外の和音だと、フリジアの音階が持つ響きがきちんと活かされなくなってしまい、やりたいことがよく分からなくなってしまうのです。シに♭がついていますから、下手するとDマイナーキーやFメジャーキーに聴こえてしまいがち。",
+      "translation": "基本上，先用*這兩個和弦反覆*最穩妥：中心 VIm，以及第二音降低後形成的 <sup>SQPROTECTED010TOKEN</sup>VII。其他和弦容易使特色模糊，甚至因 Si♭ 而被聽成 D 小調或 F 大調。",
+      "source_sha256": "3949d2297f1d1dc80535332caee58127256b6e721fd64c9514e995ba83709e32",
+      "translation_sha256": "fdae60aa2c289d7c938c9a6c27c8003b3717883d1b646402439f6ad768c63986"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "#### 失敗例",
+      "translation": "#### 失敗例子",
+      "source_sha256": "12c801f61c51168051af966acabbd6bc8c6f7bb5eef9a8e59be431e83a5df84e",
+      "translation_sha256": "15851815afac4ea538fbb03d66a4a4340f40f6c66fceced724a26b189696be6f"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "主和音を多めに使うというのはドリア・ミクソリディアでもそうでしたが、フリジアは特にそこが大事です。これまでの旋法でも懸念事項であった「他の調に聴こえてしまう」という現象が、フリジア旋法は特に起こりやすい。",
+      "translation": "前兩種調式也需要多用主和弦，弗里吉安尤其如此，因為被聽成別的調的情況更容易發生。",
+      "source_sha256": "6e4a93a43aba073b03af5aaaecd4a78b7758fe25504e2470c08f212cd9e9001e",
+      "translation_sha256": "cb6cf5c5763602b5b9008ce4d5f0a62d2f40de7b237523ed052b62ed32c6c95e"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "こちら、Aフリジア旋法のつもりでメロディを作りました。A音を「モーダル・トニック」に仕立てあげようと、メロディが頑張ります。  \nしかしコード進行はA<sub class=\"symbol-quality\">m</sub>G<sub class=\"symbol-quality\">m</sub>F<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>で、これだと最後のFのところで、*なんだかトニックに落ち着いたような雰囲気*が出ちゃっています。たったこれだけの進行でアッサリと、F音がキー・トニックになってしまったのです。恐れていた「モーダル・トニックの敗北」です。",
+      "translation": "這裡本想寫 A 弗里吉安，旋律努力把 A 建立成調式主音；和弦卻是 Am→Gm→FΔ7，最後 F 一出現，就有主和弦落地的感覺。僅僅如此，F 已取得和聲中心，預期的 A 敗下陣來。",
+      "source_sha256": "3b71e6f8b76036a3644c8f6b9b6d9c1a06d4108792f169170b9665893b8d7f12",
+      "translation_sha256": "d785d2d1a073dcac8367788bdf91f8d0cc2fed6c4da8d6afee24055672f30201"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "本当にフリジア旋法のメロディラインが作る「モーダル・トニック」が、コード進行の「キー・トニック」によってかき消されるのはあっという間です。油断することなく流れやバランスに注意しながら、音を組み立てていく必要があるのです。",
+      "translation": "旋律努力建立的中心，很快就可能被和弦蓋過，因此必須留意流動與比例。",
+      "source_sha256": "c765bad6203bd42025a2d70d60663fadae04e74419351361f3b1feeb4b1d2c14",
+      "translation_sha256": "caa5da9d99a7aacc54e571a35f1911425c1d5c9989b04eeed713ab85abdb648b"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "こちらはベースが徹底してモーダル・トニックを弾くことで、キー・トニックとモーダル・トニックを一致させることに成功した例です。フリジア旋法は、これくらいやらないと、すぐに調性がぐらつきます。",
+      "translation": "這次讓低音徹底維持調式主音，成功讓兩個中心一致。弗里吉安若沒有如此強化，調性很容易動搖。",
+      "source_sha256": "5743e0ee700e96bd9681f657f7b8e8e0bdf0b221abfb8eaaaed2043efd5cfbe6",
+      "translation_sha256": "fb9219afb7ca4c53e113f8f098480ab69ea8640b3df4eb83674452b048f96ad9"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "曲によっては色々なコードをうまく織り交ぜているものもありますが、フリジアが持つ本来の感じをきちんと聴かせたいのであれば、コードはシンプルなものに留めた方がよいでしょう。",
+      "translation": "當然，有作品能混合更多和弦；但若想清楚呈現本來的風味，先保持簡單比較好。",
+      "source_sha256": "472e2ceaeedaec5266c8e744759384030601ca8ed9951694da2371c65c23f0b5",
+      "translation_sha256": "432046a14ad6ac8fbb890d89561cedd52afd4b1fb2371670f2d928a254e394e6"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "source_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4",
+      "translation_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "こちらはフリジア旋法を利用したジャズ曲ですが、コードはVImと♭VIIをひたすら繰り返しています。こうした即興演奏のジャズや、ループ中心の電子音楽、BGMなど、コード進行による歌曲的な展開を必要としない分野で特にフリジア旋法は活用しやすいです。",
+      "translation": "這首爵士作品，便持續反覆 VIm、♭VII。即興爵士、循環電子音樂與背景配樂等，不必靠歌曲式和弦進行發展的領域，特別適合使用。",
+      "source_sha256": "508e61fb6953d081de883b6e2b3c703f4369f34d78143e11f355551652f4ef7c",
+      "translation_sha256": "4d311c190f1381d1a21cce034630072114a8f78907ce61923451cbb7fb2d21cc"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "## 3. フリジア旋法の理論",
+      "translation": "## 3. 弗里吉安的理論",
+      "source_sha256": "759d308408cb866abfcfc2f15758104b5ce02b7613fc2de73f5f6489bf6e0eef",
+      "translation_sha256": "cb2d0c961eb6ee0653cb6acfc212007dc0d99bea78ad0d6cd5872d5c0c967b9a"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "そんなわけで、VImと<sup class=\"symbol-accidental\">♭</sup>VIIで回していくのがとにかく基本なのですが、一応これまで同様のコード分類はしておきましょう。",
+      "translation": "雖然基本就是 VIm、♭VII，仍用先前的四類整理。",
+      "source_sha256": "fcaa53d1531fd2294d465f538031ab44d7f10d3e210d07d4b8ed2106c5a16c5d",
+      "translation_sha256": "b24e325027a41a66b8642ba5c82e2fda1cf3e44a95b7286ae15f153a0d270560"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "### 共通コード",
+      "translation": "### 共通和弦",
+      "source_sha256": "a815e3994e163f4fb55039ea376fc912227d096d866a46ec79b86a7133c5b1df",
+      "translation_sha256": "e7b497629ff9020b76ce003109d9da642655d2b13a9480572a58bf028a810689"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "この4つが「共通コード」ですね。ただIはセブンスまで乗せると特性音の♭が付きますから、その場合はやや扱いづらくなります。またIImとIVは中心を奪おうと虎視眈々なわけですから、やはり危険度は高い。共通コードが全然味方してくれないところに、フリジア旋法の難しさがあるわけですね。",
+      "translation": "這四個是共通和弦。不過，I 加七音後，會碰到降低的特性音，較難處理；IIm、IV 又容易搶走中心。共通和弦不一定幫得上忙，正是這個調式的難處。",
+      "source_sha256": "a5c66f8fcac0a29cc505388260cf439d28478fff2a5343e3e149666905608044",
+      "translation_sha256": "2cd5f3888b235da097b82135073e7faad84486e342664e2846ad42581bed5709"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> I II <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub>",
+      "translation": "VIm → I → IIm → VIm",
+      "source_sha256": "5757d822e10f2da51e25405930286a6d746d99daad56203f5d7a2c7fe8431a60",
+      "translation_sha256": "9a72a0a3b00297b023f677e08457ffb32a726acd5bfcbf6ac36a51eb8d6da5fe"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49
+      ],
+      "source": "こちら、共通コードで動かしながらフリジア旋法を乗せてみた例です。キー・トニックは一致させられていますが、いまいちフリジア旋法の雰囲気が活きていません。中途半端ですよね。やっぱり<sup class=\"symbol-accidental\">♭</sup>VIIなしには成り立たないのがフリジア旋法という印象。",
+      "translation": "這是只用共通和弦搭配的例子。中心雖一致，弗里吉安的味道卻不鮮明，有些不上不下。作者認為，♭VII 幾乎不可或缺。",
+      "source_sha256": "baa59d940e6a0398929781cc7f65a1b20222b4db788b67b2432afa29cfdd6308",
+      "translation_sha256": "f67b9a84628d56ffa8bd311a0b54e2dde47169f2923385bfa728214e489d5a8c"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        50
+      ],
+      "source": "### 特性コード",
+      "translation": "### 特性和弦",
+      "source_sha256": "67dc01f7e3c8688fed49f6ae5fa4fbc64e4c178481e08419499a43206ccf185a",
+      "translation_sha256": "db21b86f0b6eb0efd10480e39661ed6a38bc90bde335ef6ff6341446acc1bb70"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        51
+      ],
+      "source": "シに♭がつくわけですから、特性コードはミクソリディアンと同じになります。",
+      "translation": "同樣降低 Si，因此特性和弦與混合利底安相同。",
+      "source_sha256": "6c639af5217bbbdfcaa184c1977918cafbd792c244e425099a9b79d3fca6fe2e",
+      "translation_sha256": "ce9277c452f76a98f11b72cc90e61fd27af79dded6f4c9ec6b3021fb7b6d1fb8"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        53
+      ],
+      "source": "<sup class=\"symbol-accidental\">♭</sup>VIIが、フリジアの頼みの綱ですね。Vmの方は中心が揺らぎがちなので、そんなには使われないですが、<sup class=\"symbol-accidental\">♭</sup>VII以外を使ってフリジア旋法のキャラクターを出したいなら、これを使うしかありませんね。",
+      "translation": "♭VII 是最可靠的支柱。Vm 比較容易讓中心動搖，較少使用；但若要在 ♭VII 以外表現特性，它仍是選項。",
+      "source_sha256": "6d566ffdf5f7ed044e8b3aeef4fd430105f923a72bd91f19db3483c213a25a36",
+      "translation_sha256": "021a5a6818fab9590df0a002b58621bbbde434ce7e7a2611f5cc124e679f4221"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        54
+      ],
+      "source": "### 変性コード",
+      "translation": "### 變性和弦",
+      "source_sha256": "5dc0cad851ba03b17526780a2d34c2f9ea981132336a660feb73d39b122c3405",
+      "translation_sha256": "0f1ea8874e42f65402b149c6dbcb294966d325d028f04660315bd061e8da8ec4"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        55
+      ],
+      "source": "変性コードもミクソリディアンと同じですね。",
+      "translation": "變性和弦也與混合利底安相同。",
+      "source_sha256": "f01fd72d64f975d6acf3ff209085a1303542a8e59fad437e8b5863ccf2c608ae",
+      "translation_sha256": "a46733bda7806c2e659bcda9229f6f921b8940ebb54baf6434d8813d54e500a3"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        56
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        57
+      ],
+      "source": "III<sub class=\"symbol-quality\">m</sub>が変質してしまったことのダメージは大きく、これにより**III<sub class=\"symbol-quality\">m</sub>→VI<sub class=\"symbol-quality\">m</sub>というナチュラルマイナー調での最も基礎的な*D*–*T*の解決を構築することができません**。  \n5度下行でトニックに至るというコード進行の最重要とも言えるモーションが封じられてしまうところに、フリジア旋法でのコード進行づくりの難しさがあるでしょう。",
+      "translation": "IIIm 變質的影響很大，因為**無法直接組成自然小調裡基本的 IIIm→VIm 屬到主解決**。五度下行到主和弦這個重要動作受到限制，也就增加了寫進行的難度。",
+      "source_sha256": "a5d501bb7c3584bdb46c7f25292201eb2bf6e25210ff97a8297a18c3fc2ce903",
+      "translation_sha256": "d65a8630e339b7dca0e48d1071713d5dc73e42218a56958c768ca8f8f4ee9012"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        58
+      ],
+      "source": "### 補助コード",
+      "translation": "### 輔助和弦",
+      "source_sha256": "9fa545160f8b6ab6d2eed3e8c1144a135b0f6252c83970f0145df9e879bcbbc2",
+      "translation_sha256": "caa967d437e1d28c85dbcaf166d9543fe89d8b9abac2eb854cd4d3f148dc0a78"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        59
+      ],
+      "source": "ただでさえ不安定なフリジア旋法で臨時記号を使ってまで彩りを出すというのはかなりクレイジーですが、強いていうならやはりミクソリディアンと同じこの2つになるでしょう。",
+      "translation": "本來就不容易維持中心，再加臨時記號，是更大膽的做法；勉強列出來，仍是和混合利底安相同的兩個。",
+      "source_sha256": "e34717642ba78ae9109e807ec7acc255c9531889add6dc5a132bbd170ef30efb",
+      "translation_sha256": "3c77bfcbe78a646608e3a7b09abd51817d43af28664bc739e97bcaa77a7b95f7"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        61
+      ],
+      "source": "一応どちらもフレーズ演奏のときシにフラットを付けられるので、フリジア旋法の特性音を押し出すことは出来ます。",
+      "translation": "演奏樂句時，兩者都還能保留 Si♭，因此可以繼續呈現特性音。",
+      "source_sha256": "142805f86903ab98e03e460eb1b9f5e2e00e4df28926fc75748f1e8ac511e359",
+      "translation_sha256": "02556addb630c83457e8b198243df8df78cecb764887ca39b72de19e0a48a49a"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        62
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> <sup class=\"symbol-accidental\">SQPROTECTED018TOKEN</sup> VII VI <sub class=\"symbol-quality\">m</sub> <sup class=\"symbol-accidental\">SQPROTECTED019TOKEN</sup> III II <sub class=\"symbol-quality\">m</sub> V <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub>",
+      "translation": "VIm → <sup>SQPROTECTED018TOKEN</sup>VII → VIm → <sup>SQPROTECTED019TOKEN</sup>III → IIm → Vm → VIm",
+      "source_sha256": "2ea7701f372a9cbbdeae82209fe094ae0fae3265465fab97f5e2ea477bb7babf",
+      "translation_sha256": "8bdc50b749d8f2a5acbb0b91471e247a94ed7e96cb06993c82fb427e11286a3d"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        63
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        64
+      ],
+      "source": "こちらは補助コードを交えて複雑な進行を作ってみました。なかなかアグレッシブなやり方で、ずいぶん不安定(キー・トニックを奪われ気味)ですが、まあ形にはなっています。",
+      "translation": "這是混入輔助和弦的複雜版本。做法積極，中心也頗不穩、容易被奪走，但仍勉強成立。",
+      "source_sha256": "a2dd1c5376028d2aa3761a9628ed1b11a5d25b1ba7256ba464d36d6b4c425566",
+      "translation_sha256": "e24af60f98173100ae655952c9e310e150960f131f2f7515596667f3aef1665f"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        65
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> <sup class=\"symbol-accidental\">SQPROTECTED021TOKEN</sup> VII VI <sub class=\"symbol-quality\">m</sub> <sup class=\"symbol-accidental\">SQPROTECTED022TOKEN</sup> VI II <sub class=\"symbol-quality\">m</sub> V <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub>",
+      "translation": "VIm → <sup>SQPROTECTED021TOKEN</sup>VII → VIm → <sup>SQPROTECTED022TOKEN</sup>VI → IIm → Vm → VIm",
+      "source_sha256": "0c787b3e005d9c7dac47c65ad9c9bafa697ecf9fa26c9fb387ab6855a6c6fcf8",
+      "translation_sha256": "ed230d791aab6f687e8ea06f56e81b54c7c22a7d38af8ad5bcf149da4c0ea8e5"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED023TOKEN",
+      "source_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e",
+      "translation_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        67
+      ],
+      "source": "こちらは先ほどの<sup class=\"symbol-accidental\">SQPROTECTED024TOKEN</sup>IIIのところを<sup class=\"symbol-accidental\">SQPROTECTED025TOKEN</sup>VIに変えたパターンです。こちらもまあ、似たようなところです。",
+      "translation": "這是把剛才的 <sup>SQPROTECTED024TOKEN</sup>III 換成 <sup>SQPROTECTED025TOKEN</sup>VI，效果大致類似。",
+      "source_sha256": "14b6f7b90e29a482eee3f105e938c0854816db0338b4f3a87aaebb0bbafeedb1",
+      "translation_sha256": "02baeb662b359649d675b79b59a399371f3da62addd75ff92541968e7e22fd7f"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        68
+      ],
+      "source": "紹介こそしましたが、フリジア旋法の魅力が生きるのはやっぱりVImと<sup class=\"symbol-accidental\">♭</sup>VIIだけを使った潔いコード進行でしょう。フリジア旋法というだけでもう十分ユニークなので、それ以上ムリをする必要はありません。",
+      "translation": "雖然介紹了這些選擇，最能發揮特色的，通常還是乾脆只用 VIm、♭VII。音階本身已經夠特殊，不必再勉強增加複雜度。",
+      "source_sha256": "9f1a06799926225c165414cf1aff6e49612b5ab134d4a9956f7ab41b65932f05",
+      "translation_sha256": "9ef3ecb762280d569c7dd8cdf4198f07a01e9678c1d15d333aff68a6a77a19a1"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        69
+      ],
+      "source": "## 4. ベースミュージックとフリジア旋法",
+      "translation": "## 4. 低音音樂與弗里吉安",
+      "source_sha256": "c4085837f4f7657a35529b7daf5195c62597462b85748bc1d522f529989b2928",
+      "translation_sha256": "2577bbbb1a9441c90f95733d54b6c4a72acd79449a11330a12762d290894f6af"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        70
+      ],
+      "source": "そんなわけで、基本である*D*–*T*の5度下行が簡単に使えないといった事情からコード進行を構築しにくいフリジア旋法は、クラシックはもちろんのこと20世紀のポップスでも陽の目を見ることはあまりありませんでした。",
+      "translation": "因為不容易直接使用屬到主的五度下行，弗里吉安較難寫一般和弦進行，在古典與二十世紀流行歌曲中，相對不是主流。",
+      "source_sha256": "97ea05eba19cbd24ab90a4a8e4db1057f4a22926173b0770af42dd17586fb24c",
+      "translation_sha256": "c007642b231f15f401ee3c0e8fc73d8f3c3975a0860eafad208a574f2b25be8b"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        71
+      ],
+      "source": "しかし転機が訪れたのは1990年代以降で、**シンセサイザーによるシンプルなベースラインのループによる音楽が一般化した**ことで活路が見えはじめました。ベースミュージックの世界ではコード進行がなくてもサウンドの変化だけで曲を展開していける。そこではフリジア旋法にも活躍のチャンスが十分にあったのです。",
+      "translation": "但九〇年代以後，**以合成器低音線循環為基礎的音樂普及**，情況改變。這些作品能靠音色發展，不一定需要和弦進行，弗里吉安也因此有了很大的空間。",
+      "source_sha256": "eb19702d143318022fe5c613925adb77cadcbf4b58a55613ba37823172a7fdb0",
+      "translation_sha256": "103ed0f5975ca03bc5057dc62625d1ae42dec50db460cf8706ae5fca5d9058a5"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        72
+      ],
+      "source": "### トランスとフリジア旋法",
+      "translation": "### Trance 與弗里吉安",
+      "source_sha256": "a9f8a19027fd44d2268528b87ece8b79be86788e41ecd03390cb52f22274123f",
+      "translation_sha256": "9acc90284ae02c45ce9b6b69a813b42f261c924aa0323573d47b4051f560b120"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        73
+      ],
+      "source": "特にフリジア旋法の使用が顕著に見られるのが、*ゴア・トランス*や*サイケデリック・トランス*といった、一部のトランスのサブジャンルです。",
+      "translation": "特別明顯的例子，是 Goa trance、psychedelic trance 等子類型。",
+      "source_sha256": "dc456008acdfffaf75a9888c28ab15d97b9a38f743b869c71cf77e625320eb78",
+      "translation_sha256": "c84699dbf9054a797ca5232c2700802c74cf54e21ffa6ee9fc1f7417afa70223"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        74
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED029TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED029TOKEN)",
+      "source_sha256": "ce3f2f2733c728e0b0056c711813d84c1a71b7c68240d9f2666071cb0a972a9a",
+      "translation_sha256": "ce3f2f2733c728e0b0056c711813d84c1a71b7c68240d9f2666071cb0a972a9a"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        75
+      ],
+      "source": "ゴア・トランスはインドで生まれたジャンルで、中東にはフリジア旋法によく似た「フラットした第ii音」を有する音階が色々とあるので、そういった民族的な嗜好からフリジア旋法が適応したのかもしれません。もちろんトランスに限らず、ベースのループ音楽全般でフリジアの活躍する姿を見つけることができます。",
+      "translation": "Goa trance 發源於印度；中東有各種與弗里吉安相似、包含降低第二音的音階。作者推測，這些民族音樂偏好，可能讓弗里吉安特別容易融入。當然，不只 trance，其他低音循環音樂也能找到它的應用。",
+      "source_sha256": "d47c84d477416fa0c7e5ecd56da4f2ef35e86eafbfa1344cec8874145702963a",
+      "translation_sha256": "bb2fc6ff6609174d066720f54dc597f04d68957f57b6dea8459cd23275ad7640"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        76
+      ],
+      "source": "こうしたジャンルではベースがずっと主音を強調し続けることが普通なので、トーナルセンターが乱れることもなく、実に自然に当たり前のようにフリジア旋法が使われています。普通のメジャー/マイナーキー楽曲と比べて中心性が弱いかもしれないにせよ、それもこうしたジャンルでは良い“トリップ感”として機能している感じがします。",
+      "translation": "這些曲風的低音經常持續強調主音，因此中心不易動搖，使用起來很自然。即使中心性比典型大小調稍淡，也可能反而形成合適的迷幻感。",
+      "source_sha256": "1de0199a7eefe68e90888012bb2908bb875d4666f49f2452e6e0ab350e345b56",
+      "translation_sha256": "c8773db145dbce85700c3a6ca12f6ef84c50924e6bc46d8198bd2172cd504b8d"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        77
+      ],
+      "source": "### トラップとフリジア旋法",
+      "translation": "### Trap 與弗里吉安",
+      "source_sha256": "79a7b3c90c4abefe30e9786e6056db2f99781de82a237b723fd9f2079249b05b",
+      "translation_sha256": "7bef523a604f6a8577320abb687f555f49e07a254b711a373f02e37358056743"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        78
+      ],
+      "source": "さらに2000年代以降もベースミュージックの勢いは衰えず、特にヒップホップやEDMが*トラップビート*を流行させたことは、フリジア旋法にとっても相当な追い風になりました。  \nトラップも曲の展開をコード進行に依存しないどころか、そもそも和音楽器が全く登場しないような楽曲も普通ですから、フリジア旋法を取り込むことは容易でした。",
+      "translation": "二〇〇〇年以後，嘻哈與 EDM 帶動 trap 節拍，更替弗里吉安帶來發展空間。Trap 不只不依賴和弦進行，甚至常沒有和弦樂器，因此容易採用。",
+      "source_sha256": "59c1178a233a74a5b4aa2b9380eda4b111bbe78df971d6480534cc591114d0a0",
+      "translation_sha256": "605195beb6d76b14ede0c8f241abcf44967406bace0a34b7e99341ffb49df04d"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        79
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "source_sha256": "514f8ed71a61895996cca28a76a1836c92354c4f95d7d638688bf4cebb3e5b4a",
+      "translation_sha256": "514f8ed71a61895996cca28a76a1836c92354c4f95d7d638688bf4cebb3e5b4a"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        80
+      ],
+      "source": "単純にトランスでのフリジア様式がEDMと流れ、さらにトラップ音楽へと受け継がれていったという側面もあるでしょう。主音に対して半音上からへばりつく「下行導音」は重厚感があり、物怖じしないギャング的な“ワルさ”を演出するのにピッタリだと思います。",
+      "translation": "作者認為，也可能有從 trance 經 EDM，再傳入 trap 的脈絡。從主音上方半音緊貼下來的導音，重量很強，也適合營造無所畏懼、帶有威嚇的氣質。",
+      "source_sha256": "d212be10ef1c8905fcdbb0aa6855fcdac110a002efe17b806a8b943c72c084e0",
+      "translation_sha256": "92c621b1b7563f93dfe1b78b475435ac98d41cd98adde578a5329753d4a0bfa9"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        81
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "source_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821",
+      "translation_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        82
+      ],
+      "source": "Adoの『踊』は脱J-Pop的なEDMサウンドが魅力ですが、メロのベースラインや1番サビ後の間奏部分(1:28-)でフリジア旋法が使われています。ボーカルのメロディ自体は完全に通常のメジャー/マイナーキー様式に則っており、ポップスとベースミュージックのハイブリッドな融合がなされています。",
+      "translation": "Ado〈踊〉的魅力之一，是超出典型 J-Pop 的 EDM 聲響。主歌低音與第一次副歌後約 1:28 起的間奏，使用弗里吉安；人聲旋律本身則遵循一般大小調形式，形成流行歌曲與低音音樂的混合。",
+      "source_sha256": "6c65e1690f27e47e3f5d52aefe8d6bf0a85d5e253cadbcf790da3537ed6d26cf",
+      "translation_sha256": "5321c28cd44fd9f3d5d054896917eafcf7c8b8f5a6e1f814a20afa880c1ec325"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        83
+      ],
+      "source": "こうしたベースミュージック以外のジャンルでは、メタルでもダークな雰囲気の演出として使われることがあるかなという印象です。",
+      "translation": "低音音樂之外，金屬也可能用它營造黑暗。",
+      "source_sha256": "ac393e3d7d1821a8a5c7003c268f6331864c45df8bd019fa35a27eee28b05308",
+      "translation_sha256": "4eb84b1cfb03b40465921e33fdba5df1c9545d22af989b764355ee8546130fa6"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        84
+      ],
+      "source": "5度下行のコード進行を基本とするクラシックの型には全然ハマらなかったけど、型が全く違う場所ならこんなにも輝ける。そういう音楽の面白さや奥深さを、フリジア旋法を通じて見ることができます。",
+      "translation": "它不容易放進以五度下行為基本的古典框架，卻能在另一種結構裡發光，也展現了音樂的多樣與深度。",
+      "source_sha256": "53cda8d0aee123df5c74685c480201d2bcd3564f3d2570f4250781a473932e3a",
+      "translation_sha256": "996326c4c755c450bfb1488836f6e369d17c2473235ab02958321eafac6fec60"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        85
+      ],
+      "source": "#### フリジアとメジャーの対称性",
+      "translation": "#### 弗里吉安與大音階的對稱",
+      "source_sha256": "48eea382a7649618b500fc212d7692092ccaa5d4f7d69954a380e3317282e650",
+      "translation_sha256": "37e9416e904051715291ef012e74c1759953ab22fe357c19eade97c1b6b69b7b"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        86,
+        87
+      ],
+      "source": "さて、最後にひとつおまけの話をさせてください。主音の“上”に半音関係があるフリジアは、主音の“下”に半音関係があるメジャースケールとは対照的です。  \n実はメジャースケールとフリジア旋法は本当に完全な上下対称の関係にあって、主音から「全全半全全全半」で上がっていったものがメジャースケールですが、逆に主音から「全全半全全全半」で*下がっていく*とフリジア旋法になります。",
+      "translation": "最後補充一個有趣觀察。弗里吉安在主音上方有半音，大音階則在下方有半音，兩者正好相對。\n\n更精確地說，從主音按「全、全、半、全、全、全、半」上行，是大音階；同樣間距改往下走，就得到弗里吉安。",
+      "source_sha256": "df0bb755b26ca80730dd1fc1501447ea9bc193c9cd40703994e7b5a68e536492",
+      "translation_sha256": "92a2d407583926e4d93b1f568f607a98f32be85c8afbd48cade670a90f6c51ad"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        88,
+        89,
+        90
+      ],
+      "source": "SQPROTECTED026TOKEN  \nSQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED026TOKEN\n\n> [!note] 圖內文字譯註｜上行時的全半音排列\n> 「全」＝全音；「半」＝半音。由低到高，E 大音階的排列為：全、全、半、全、全、全、半。字母音名與箭頭保留。\n> <!-- sq-image-note: melody-30-026 -->\nSQPROTECTED027TOKEN\n\n> [!note] 圖內文字譯註｜下行時的全半音排列\n> 「全」＝全音；「半」＝半音。圖中由高 E 往低 E，下行排列為：全、全、半、全、全、全、半；音列為 E、D、C、B、A、G、F、E。\n> <!-- sq-image-note: melody-30-027 -->",
+      "source_sha256": "480325643c013689d9271c414dcefedda1ceb034a263cec6172b4125951324d8",
+      "translation_sha256": "65d822187791b63aea52825401fe3f0483000e559f569682a6a4b82ebf17cdd3"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        91
+      ],
+      "source": "この点から、フリジア旋法は鏡に映ったメジャースケールだと主張することができます。今までメジャースケールの逆といったらそれはマイナースケールでしたが、真の意味で“逆さま”なのはフリジアなのである。……だから何だというと何でもないのですが、ここから何かしら創造的な音楽理論を考案してみたり、あるいはメジャースケールで作ったあるメロディを上下反転させてフリジア旋法にするといった実践でのアイデアに使ったりなど、この対称性にはひとつのロマンがあるのです。",
+      "translation": "因此，它像是鏡中的大音階。平常說大調相反，常想到小調；從音程方向倒置來看，真正的鏡像卻是弗里吉安。這未必直接帶來結論，但可以啟發理論與創作，例如把大音階旋律上下反轉，改寫成弗里吉安。",
+      "source_sha256": "623819afdf45917681ff3f4d9e0f5cbed6af3e08b783532dcb30bf37dcb8f974",
+      "translation_sha256": "30b9debd9e158c63a2797f93864495074026dc1a91c5df4b9e1ece5a165fa001"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        92
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        93
+      ],
+      "source": "さて、上下の“対称ロマン”の話はさておいても、フリジア旋法は昨今のベースミュージックにおいては絶対に無視できない存在です。カードとして持っておくとそうしたジャンルの作曲では必ず武器になるでしょう。",
+      "translation": "不論這個對稱觀察，弗里吉安都是低音音樂值得掌握的材料，能成為相關創作的有力工具。",
+      "source_sha256": "54d8f976fa674c1b785b2b98ba67e2db1fef09ef87da543473526119b762cadd",
+      "translation_sha256": "94b28ed4a9310c80e6de3fbc4203c0a1dd0ee305e696341e9b69e9423a0ae422"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        94
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        95
+      ],
+      "source": "- 短音階の２番目の音を半音下げたものが、フリジア旋法です。\n- トニック感が薄くなるため、調性を保つのが難しく、使いどころが限られます。使う場合は思いきってシンプルなコード進行で使うのがよいでしょう。\n- 導音と主音の半音関係が失われ、第vii音の下方向への傾性が強まり、重たい雰囲気が生まれます。",
+      "translation": "- 弗里吉安等同自然小音階降低第二音。\n- 主音感較淡，整體中心較難維持，適合的場合有限；使用時不妨乾脆採簡單的和弦進行。\n- 原有導音與主音的半音關係消失，降低音的向下傾向增強，能帶來沉重感。（原文此處寫「第 vii 音」，前文則以小音階第二音、階名 Si♭ 說明這個特性音。）",
+      "source_sha256": "672826ce2c7cea1de9899b1a9e17ca783ed6fa590ef3d88198fe69c92830744b",
+      "translation_sha256": "9263c4ba0b44044f997302bfc2c0b0e0d511cb2d6c3306637f5191e5b69cfb9a"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        96
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        97
+      ],
+      "source": "[^sq-1]: \\*日本語では「下へ向かう」ことから「下行」の名をとり、一方英語では「主音より上に位置している」ことから「Upper」の名をとります。  \n    \\*より広義には、強傾性音のファもまた半音下への傾性を持つことから、これも「下行導音」の一種に含めるという立場に立つ人もいます。  \n    \\*さらに広義には、メジャースケールにおけるレの音も、全音差だけども主音へ向かうという点では同じなのでこれも「下行導音」に含めるだとか、色々あります。  \n    \\*語義にブレがあるため自由派ではあまりこの「下行導音」の語は用いませんが、もし用いるとすればこのフリジア旋法の特性音を指すものとします。",
+      "translation": "[^sq-1]: 原文日語稱「下行導音」，強調向下移動；英文 Upper Leading-tone 則強調它位於主音上方。也有人把半音下行的 Fa，甚至全音下行到主音的 Re，都納入更廣義的用法。因定義不一，自由派較少使用此詞；若使用，主要指弗里吉安的降低第二音。",
+      "source_sha256": "7397e9c4c97639fa422013b1021ea3d28b95fd30fd5e87ece2fbb27c25ca52d0",
+      "translation_sha256": "20daa6271d9e330c6a208f2a9685f5a1f8ba13ae9ea0583e0a35c5885c6fb512"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

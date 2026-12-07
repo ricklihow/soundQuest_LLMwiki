@@ -1,0 +1,544 @@
+{
+  "section": "intro",
+  "unit": 5,
+  "review_notes": [
+    "沒有禁則、流派持替、不學／學其他派／並行／學自由派等選擇及書目全部保留。",
+    "恢復作者「一般教材內容應不抵觸」的原主張，移除先前弱化為可在架構下理解的改寫。",
+    "2026-11-29：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/05-body.md": "3a61274c878e2d7690120a1d789cca33949108d03c11c556247b3ad1c9ea92c0",
+    "_sources/intro/05-translation-template.md": "1ff42ad5495ee25cfcb91a993c9c094feeae069d5d4fcc7abcf5818385009f49",
+    "_sources/intro/05-zh-draft.md": "264ed9f430292362ddad32278d427100c51125fdc381f7490988c9a55f428380",
+    "01-序論/zh-TW/05-決定是否學習音樂理論.md": "98479b25c10d01f5e4de76296cd607830bf715e433d4ade968be1226ff04b4be"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.372634+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/05-body.md",
+      "sha256": "3a61274c878e2d7690120a1d789cca33949108d03c11c556247b3ad1c9ea92c0"
+    },
+    "template": {
+      "path": "_sources/intro/05-translation-template.md",
+      "sha256": "1ff42ad5495ee25cfcb91a993c9c094feeae069d5d4fcc7abcf5818385009f49"
+    },
+    "draft": {
+      "path": "_sources/intro/05-zh-draft.md",
+      "sha256": "264ed9f430292362ddad32278d427100c51125fdc381f7490988c9a55f428380"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/05-決定是否學習音樂理論.md",
+      "sha256": "98479b25c10d01f5e4de76296cd607830bf715e433d4ade968be1226ff04b4be"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 9. 自由派音楽理論",
+      "translation": "## 9. 自由派音樂理論",
+      "source_sha256": "2408ec2a325966b54052a61b6ac7a71d64516ae2e0a19024b19116731d0da79f",
+      "translation_sha256": "c57a596f420d4587daf9f602a272f0180bd2b85a60d4f3693731b889e9fda965"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さてさて、序論もこれでいよいよ最終回です。[前回](SQPROTECTED008TOKEN)の記事で、音楽理論のメリットについては十分理解できたかと思います。目に見えない音というものを、記録・記憶しやすいデータに変換してくれる存在であり、また既に発見された数々の技法が保管されたデータベースでもある。",
+      "translation": "序論終於來到最後的決策階段。[上一單元](SQPROTECTED008TOKEN)應該已讓大家理解樂理的好處：把看不見的聲音轉成便於記錄、記憶的資料，同時也是儲存各種已被發現之技法的資料庫。",
+      "source_sha256": "352e6935340918ab0c35998fe385e71a367e0b07ed33538002d7a3f63c17abd9",
+      "translation_sha256": "983aacfb5b3033593306df6cd4318bcc83d9cbcaec1b86af7bef739610fb269b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ただ、それより前に紹介したマイナス面を無視することはできません。そこをどうにかしてから先へ進みましょう。",
+      "translation": "不過，前面提到的缺點也不能忽略。先想辦法處理，再繼續往前走。",
+      "source_sha256": "5ef24b02c28818cf4e0d4f5d5a0df8111713cb7a99cfd48572e0319c89170260",
+      "translation_sha256": "2503def45616376796f7f0ee9be198358e0e312b129647856408872f5f5150e9"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "### 問題点のおさらい",
+      "translation": "### 複習一下問題所在",
+      "source_sha256": "65aa37c18548f9a4a29e67cdade67e00cfb2aaca765a3c91e9be2dbea5fca28e",
+      "translation_sha256": "aab2352746a4a2b05d9f2e48640a69be7e40397b672d53fe25350a8ce3f120c5"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "問題は、20世紀後半から現在に至るまで音楽の世界では大変革の時代を通ってきたにもかかわらず、音楽理論の方では(ジャズ時代に成したような)大きなリノベーションがさほど達成できていないという点にあります。ハッキリ言ってしまえば、様式も時代も異なる音楽理論の“お下がり”でやり過ごしています。",
+      "translation": "問題是，從 20 世紀後半到現在，音樂經歷巨大變革，樂理卻沒有像爵士時代那樣完成大規模翻新。說直接一點，就是沿用風格、年代都不同的音樂留下的「舊衣服」。",
+      "source_sha256": "af291db79a367100d3b34be5384cb556647a846814ab1630c105bbace9f9dec9",
+      "translation_sha256": "4feb678991fded06b9f4d8ff12d5a4539ce0fed0f8552db2a4fdf298f9cc7c02"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜把既有理論重新包裝\n> 左邊：「這樣應該就行了吧？」右邊：「嗯，行得通、行得通。」書堆上的 CLA 指古典理論，JAZZ 指爵士理論，重新貼上的 POPS 則指流行音樂。",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "e8c2a1b61ae1c0a5d89296d4a316e9d2962c1750fe0215c28f6b48768dfc3597"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "これを長い間続けてきたため、各所に「ずれ」が発生します。「[ポピュラー音楽理論の流派](SQPROTECTED009TOKEN)」では、それを音源も交えて紹介しました。ですが問題点が分かっているのならば、それはきちんと向き合って解決すればいいことです。そうして作られたのが「自由派音楽理論」です。最後は、そのことについて説明させてください。",
+      "translation": "長期如此，各處就出現落差。[〈流行音樂理論的流派〉](SQPROTECTED009TOKEN)已搭配音源介紹過。但既然知道問題在哪，就應當認真面對、設法解決。「自由派音樂理論」就是因此建立的。最後，請讓我介紹它。",
+      "source_sha256": "4b100aa07d96cdf53803250acbece076f39632f0c58d804a0b08eae3c4455e4c",
+      "translation_sha256": "e1ab6db3e6bc16735119ee2f5d650a46803914f3ed511fe3a69f2ad18763d33d"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "### 禁則のない理論",
+      "translation": "### 沒有禁則的理論",
+      "source_sha256": "6405896d696da8e1f19b471680627c10fd8cd22c4ff1f7b668668e0d2e253051",
+      "translation_sha256": "3f9fdc82025bf7d8ed50bb808e1828c18ccf62754c14601d7356cd6395b17dc8"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "自由派音楽理論は、クラシック理論・ジャズ理論を参考にしつつも、あくまでポピュラー音楽を中心、ポピュラー音楽を最優先ジャンルに据えて再構築された理論体系です。",
+      "translation": "自由派參考古典與爵士理論，但以流行音樂為中心、作為最優先的對象，重新建立一套理論體系。",
+      "source_sha256": "920f3ec9fc1b217f46c61ecefd6d062c6a5982dd40b41af6d82c5e73ddff59bf",
+      "translation_sha256": "f8a0d34a260206ca9d6eb7ee7bcab42b4e087a565f5721b325d03129bc8b870e"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "自由派ではポピュラー音楽の新しい手法を「例外」や「誤り」ではなく、むしろ**「現代の音楽を特徴づける新しい手法」**であると考えました。「音楽理論なんか知らないぜ、無視して作ってやる！」というアーティストたちも理論の敵ではなく、むしろ重要な研究対象です。",
+      "translation": "自由派不把流行音樂的新方法當成例外或錯誤，而視為**塑造現代音樂特色的新技法**。那些說「我不懂樂理，也不管它，照樣創作！」的音樂人，也不是理論的敵人，反而是重要的研究對象。",
+      "source_sha256": "c49ca74c5cc63c4f4c767a068e72ab12c6202ded032341f8884bdc12797b4500",
+      "translation_sha256": "1ae2d34d9e1f6a975853faf0414017bb1120fa6d1ca30f20a69c63b387468b8a"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11,
+        12
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜理論成為創作者的夥伴\n> 右邊：「你們的音樂並不是『脫離模式的音樂』，反而是『最新型的音樂』。請讓我把它納入理論的一部分，還請多多指教。」\n> 左邊：「嗯，要是這麼說，感覺倒也不壞。」",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "4d1d702d8c1cf617abdb325738a50daccec6852887b48bd291c903bca4ef643d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "だから自由派には、*禁則がありません*。代わりに「伝統的な技法」と「新興の技法」という、平等な見方があります。こうして新しいスタイルを理論に取り入れるのは、[歴史と流派](SQPROTECTED010TOKEN)の回で見てきたように、何百年も前から音楽理論が繰り返してきたことです。",
+      "translation": "因此，自由派*沒有禁則*；取而代之的，是平等看待「傳統技法」與「新興技法」。正如[歷史與流派](SQPROTECTED010TOKEN)那個單元所見，把新風格納入理論，是樂理幾百年來一直在做的事。",
+      "source_sha256": "bd2ee4b85024570350dccf55471159e5fa9255f5673cfd05741e61afa14bbafa",
+      "translation_sha256": "3573ebe193702a555e4794bce36b91af1845610175469169461882fb375a5acc"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "### 流派を繋ぐ理論",
+      "translation": "### 連結不同流派的理論",
+      "source_sha256": "1a7fa478f2a73421cfac0f00f0aba58153144ad33e2b0967d16a979de74f76ca",
+      "translation_sha256": "aade9d99bccd0461d2f42234e74654234f05445e487805e4d9f975d51ad52912"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "流派ごとの理論の食い違いは、ときに論争の火種にもなります。自由派は、どれかひとつだけが正しいという考え方をしません。それぞれに歴史と哲学があって、**体系の違いを理解することは音楽の違いを理解することに繋がる**と考えます。",
+      "translation": "各流派的分歧，有時會引起爭論。自由派不認為只有一套才正確：每個流派都有歷史與哲學，**理解體系的差異，也有助於理解音樂的差異**。",
+      "source_sha256": "664f908296d244f8e0ec14a5638ae93ec1f734ef2e6fafa5e4edde07a4bb1aab",
+      "translation_sha256": "67360a899a60710e7835a238c81302a31d88ef971cb4c06f52202547473cede9"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜容納不同流派的觀點\n> 古典流派：「是 A。」爵士流派：「是 B。」自由派：「……存在這樣的差異，而這是來自接下來要說明的理念差異……」",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "185935c76dfe946a15b3f7de3c03b0f4ad2f4e6321365392b761ba643ea9e08a"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "きちんとそれぞれの流派に耳を傾ければ、違いが生じた理由も納得できます。例えば「緻密な作曲」と「即興演奏」という前提の違いが理論のシステムに影響しているといった、一歩俯瞰したメタ視点からの解説を自由派は積極的に行っていきます。",
+      "translation": "認真聽取各派的說法，就能理解差異為什麼產生。例如，「精密作曲」與「即興演奏」這兩種前提，會如何影響理論系統？自由派會積極採取這種拉高一層、比較不同體系的視角來說明。",
+      "source_sha256": "6f3224f18403e87209a90932b04b46e5d545de87cbec46073e43e25274d08f14",
+      "translation_sha256": "d3003aa6bc83e705ef158331526b4b05e5f57c3b86b72ddd0a3865be4042e08d"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### 理論の“持ち替え”",
+      "translation": "#### 切換使用不同理論",
+      "source_sha256": "d89764bac2275f1c7ec88b69bb759fedec43f6c9c627cd1293f51bbaa32c3280",
+      "translation_sha256": "59a277f3fa7122ce4e4e0d9cfd7ab344b9e87dccd42e70599bff4042285bc14d"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "また自由派は決して、伝統的な理論を否定する存在ではありません。自由派を学んだのちに伝統理論を学びたいという人のために、VI章にはモダンジャズ理論、VII章には古典派理論の入門編が用意されています。",
+      "translation": "自由派也絕不否定傳統理論。為了讓學完後想繼續深入的人有路可走，和弦篇第六章準備了現代爵士理論入門，第七章則有古典樂派理論入門。",
+      "source_sha256": "0026b27af020e8d790487959b88e9da8192cc38112b8289f25f8822476101edd",
+      "translation_sha256": "77df0adad8c323d6d55b8c19fbde3220c1a12760c9c5a99047ef526eb8b5b356"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜自由派涵蓋的範圍\n> 圖中由近代往歷史回溯的學習路徑：\n> - 第 I～V 章「流行音樂理論」：「首先，當然要從容易親近的流行音樂理論開始。」\n> - 第 VI 章「爵士的世界」：「只學流行音樂理論還不滿足的人，就來學爵士吧。」\n> - 第 VII 章「古典的世界」：「了解正統古典音樂的理念，打造更進階的聲響。」\n> 時間標示為 2020、1950、1900、1800；領域標籤為「流行音樂」「現代爵士」「古典派」。",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "c6bc151c80e5016af7c25ce752d018e1d6cac3e04640441af6667a5bb773c9de"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "こうやって歴史を遡行するかたちで本格的な伝統理論を学ぶのを後にするのには、*より挫折しにくく、より深く伝統理論を理解できる*というメリットもあります。流派間の哲学の違いを対比させながら学ぶことで、ジャズ・クラシックそれぞれの相違点や特色がよりクッキリと浮かび上がるような構成になっています。",
+      "translation": "以回溯歷史的方式，把正式的傳統理論放在後面學，也有*較不容易受挫、能理解得更深入*的好處。透過比較各派哲學，爵士與古典各自的特色、差異會更加鮮明。",
+      "source_sha256": "25af411f2d4fb23e550b39577127fc83681ce7d68f3cb8661b9e6ada9e9d11cb",
+      "translation_sha256": "369a8316e00f1ced0a61caa22719bbc28433d47a5b7286974cbf68baf266d90a"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24,
+        25
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜適材適所\n> 「適材適所」：依用途選擇適合的工具，讓各種工具各得其所。",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "e61c44a6ea98a150b56087de57d479f50cd26945c607de77ba043b73d635831c"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        26
+      ],
+      "source": "## 10. 結論を下そう",
+      "translation": "## 10. 做出決定吧",
+      "source_sha256": "300d9bae8e20912195f95128e35765073ed76da4edfdcffffe8c6543170e2467",
+      "translation_sha256": "28e2e9d148b22df4952dec19a0fbd36dc0f9a13774479d82fc5f4a9d3dcc8d55"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "さて、果てしなく思われた序論も、これで終わりです。音楽理論という言葉の幅広さを知り、理論の歴史と発展を知り、現状を知り、メリットを知り、デメリットも知りました。そろそろ決断を下すときです。",
+      "translation": "看似漫長的序論，終於走到這裡。我們已經認識樂理的廣度、歷史、發展、現況，以及優缺點，差不多可以做決定了。",
+      "source_sha256": "16c1e9142352e16bb8b71c7d8f6de6b48d5145c80b040d805be5e7214ab76361",
+      "translation_sha256": "feea647b376758af038e11098bfdbbb036f52f504ce024eb3bf07fce76831ab9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "### 学ばない",
+      "translation": "### 選擇不學",
+      "source_sha256": "60be24f442013c5447483427aeb71aa25a7eb8afac923821b14877e727e20107",
+      "translation_sha256": "def0f44c0ed94adf29a8e6f9330d05b1752a430fe8f11935ef2c777d7559dc4e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "ここまでの話を全部ふまえたうえで、「*学ばない*」という選択肢だってありえます。これを読んでいる人の中には、こんな方もいるはずです。",
+      "translation": "了解以上內容後，當然也可以選擇「*不學*」。讀者中，想必有這樣的人：",
+      "source_sha256": "199120eed5af6b30b5e676c7e17d962f6e1506df1a6e52f1be05a9ac7d4fca85",
+      "translation_sha256": "2d1b7c60c2910c8d06af6ccf1a7f13a341ac7e8a1421c76228569f1f596492a0"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "別に作曲で悩んではいないし、理論にそんなに興味はないけど、何か音楽理論をやってないやつの音楽はダメだという声が気になってここに来ました…。",
+      "translation": "「我作曲並沒有遇到什麼困難，對理論也沒那麼有興趣。只是有人說，不學樂理的人做的音樂不行，讓我很在意，才來這裡……」",
+      "source_sha256": "dcf3d4e3375415589c959b2b5f34b75c94922fabedc7dd31676fb8b6b1e23e11",
+      "translation_sha256": "05b0392eea8ac2edd5b14da7ccabec859d921e40cd296266c034ba7c131ee6f0"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "もしそうであれば、「歴史と流派」の話を思い出し、**安心して「学ばない」という決断をしてもらって構いません**。音楽理論は「千年を超える偉人たちの叡智の結晶」なんかではない。どこまでいっても単なる“情報ツール”にすぎず、学習コストに見合った実利が得られるかは、人それぞれの状況次第です。",
+      "translation": "如果是這樣，想想歷史與流派那個單元，**你完全可以安心決定不學**。樂理並不是什麼「跨越千年、偉人智慧的結晶」，說到底只是資訊工具。能不能得到值得投入學習成本的實益，因人、因情況而異。",
+      "source_sha256": "ae20e78ee524177dc190bb21caa4a7b8181f617941fe038da8bfa411f9ee37f8",
+      "translation_sha256": "7559fdbf145e104b87030a968659099187592eaa9ea72128598a53f6db2b8c62"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "もしあなたが今の自分の楽曲に迷いがなく、良いものが作れているという実感があるのなら、きっとまだ理論の出番ではありません。音楽理論を学ぶのは、作曲する中で「何かが足りない」「自分ひとりの発想の限界を超えたい」といったマンネリズムを感じたときに、また検討すればよいのです。",
+      "translation": "如果你對自己的作品沒有疑惑，也覺得能做出好音樂，或許還沒輪到理論登場。等到作曲時感覺「少了什麼」「想突破自己一個人想法的極限」，或遇到瓶頸，再考慮就好。",
+      "source_sha256": "65b0714d387591c529738dde3cee2f3ba111238074064e9dea4759196eb1c457",
+      "translation_sha256": "c147e451b2e0c22d1926b05220fe78cd212920a60e28d28b8f2a3a78152c7882"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "#### まずは作曲から",
+      "translation": "#### 先從作曲開始",
+      "source_sha256": "572d26e3c949ee46b00c604f88f126dc608539eb09cd75e3e627dcc3040d4708",
+      "translation_sha256": "213d48318c5fab9f485cae611cc330bb906f970bd75d416053f040445ec33202"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "また、まだ一曲も作ったことがないという人は、本当に簡単なものでいいので、まずは「曲を作ってみる」という経験を積むべきです。それは歌モノならメロディだけのアカペラでいいし、インスト曲ならスマホアプリの簡易的な作曲で構いません。  \n[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "如果還沒寫過任何一首曲子，應該先累積「試著完成作品」的經驗，簡單也沒關係。歌曲可以只有清唱旋律，器樂曲則可以用手機 App 簡單創作。  \n[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "f21dddb31485962c2302e63404601b51987af75e9602bef34a5afd8f544d1788",
+      "translation_sha256": "b0d10089caf01162a4b592383aa872b36e9f3d6dc0f020c2d1893a15c6cd8d93"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36
+      ],
+      "source": "最近のアプリはなかなか優れもので、理論を知らなくても大枠の「型」から外れないように調整されているようなモノがあります。たとえ作る楽曲がまだ人に聴かせたくないくらいの小さな曲でも、**「作品を作る」という行為自体がすごく貴重な経験値になります**。あるいは結果的に挫折したとしても、理論なしで自分がどこまで出来るか、そして何が出来なくてつまずいてしまったのかが分かれば、理論を学び進める中で「自分に足りなかったのはコレか!コレでもう曲が作れるはずだ」というのが判りやすくなるはずです。",
+      "translation": "近年的 App 頗有巧思，有些會幫你維持基本模式，即使不懂理論也能創作。就算作品很小、還不想讓別人聽，**「完成作品」這件事本身，就是珍貴的經驗**。即使最後沒完成，只要知道不靠理論能做到哪裡、在哪個環節卡住，之後學習時，就更容易發現：「原來我缺的是這個！學會後應該就能寫了。」",
+      "source_sha256": "382cc563fae385b6fc4b1d4a1ca59e7e5d015e5c4f92cf99026c9139f9bd3423",
+      "translation_sha256": "5f0c6c81b309794b88efcff90146eed3127ff3e35f640514a90751484f9f9cb7"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "### 他流派を学ぶ",
+      "translation": "### 學其他流派",
+      "source_sha256": "eb560c2e651abb377e390061a0dd36be52798a0b45a6bf1a949833599b3924ea",
+      "translation_sha256": "740666b39e88061dca346f9833df706a65df24b45df93d9759a51e526532876e"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "自由派ではない他流派の理論を学ぶ選択肢も当然あります。*ジャズやクラシック*に初めからどっぷり染まりたいのであれば、最初からその専門理論に進む方がきっと良い選択でしょう。そういう人にとっては、ポピュラー音楽の様式を優先する自由派音楽理論は逆に遠回りなコースになります。専門書を買ってみるのもいいですし……",
+      "translation": "當然，也可以選擇自由派以外的理論。如果一開始就想深入*爵士或古典*，直接學專門理論，應該更適合。對這樣的人，以流行風格為優先的自由派反而是繞遠路。你可以買專書，例如……",
+      "source_sha256": "747d1c7f736aa6374542a63fa5c5348682ba6484ed6c0b5b71d5f3c6013b2f2f",
+      "translation_sha256": "a75170bc080e45cac71d7b90a71976e21f1815128a444542fab9a80aea4afdc9"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39,
+        40
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜和聲法書籍封面\n> 封面書名可譯為《明解和聲法〔上卷〕——為了音樂與音樂人》；「作曲講座系列 XI」。英文 HARMONY 意為「和聲」。書名翻譯供理解，查找書籍仍請用原名《明解 和声法［上巻］音楽を志す人々のために》。\n> 封面日本姓名保留原圖，出版社為音楽之友社。原圖中的部分人名及小字職銜不夠清晰，此處不猜補。",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "c18db608de6405451b7ba744a0df69e0bbd240492a6829f4a24912489430e5d8"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "- 明解 和声法〈上巻〉\n- 植野 正敏 (著), 鈴木 英明 (著), 水谷 一郎 (著), 久保 洋子 (著), 永田 孝信 (著)\n- [Amazonで見る](SQPROTECTED012TOKEN)",
+      "translation": "- 《明解 和声法〈上巻〉》\n- 作者：植野正敏、鈴木英明、水谷一郎、久保洋子、永田孝信\n- [在 Amazon 查看](SQPROTECTED012TOKEN)",
+      "source_sha256": "87865ab550b01853a8c40646ab52e65d4aaf9a7c26dbc3d181df516a1c7697c5",
+      "translation_sha256": "8d5008fb15616a4a0bb0b2674bad331aee1253e01767ba96a270510599f79922"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜爵士理論書籍封面\n> 「ザ・ジャズ・セオリー／THE JAZZ THEORY BOOK」：可譯為《爵士理論》。作者 Mark Levine；出版社 ATN。此為書名理解譯註，查找時可使用封面原名。",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "a21642e96ffd81f017b5cdd17d3a36991f50a2715685d685b96fd27cfd629d20"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        44
+      ],
+      "source": "- マークレヴィン ザ・ジャズ・セオリー\n- Mark Levine (著), 愛川 篤人 (翻訳)\n- [Amazonで見る](SQPROTECTED013TOKEN)",
+      "translation": "- 《マークレヴィン ザ・ジャズ・セオリー》（The Jazz Theory Book）\n- 作者：Mark Levine；日文譯者：愛川篤人\n- [在 Amazon 查看](SQPROTECTED013TOKEN)",
+      "source_sha256": "7c9783ff0c93c2fa5726d65037b44d7fb78d1d34dfb889b1836318285c0b04d9",
+      "translation_sha256": "19c02482f836d37c070866a68f4616c5910e0875b897c66e77ab5d4b433aac34"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "ただ専門書だと内容はどうしても難解になりがちなので、噛み砕いて紹介してくれるインターネットコンテンツから始めるのもよいと思います。",
+      "translation": "不過，專書難免較艱深，也可以先從把內容講得容易理解的網路教材開始。",
+      "source_sha256": "b8de7f86c8ec8ff0ca3c0cae03b4dfc0d2a55d5b390a81d7735f2aa27ed457e1",
+      "translation_sha256": "027561350c0d0ee084911ba7c33034b74759728bc2a2215e088d30c16a60111e"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "### 並行して学ぶ",
+      "translation": "### 搭配不同教材學習",
+      "source_sha256": "879ac94b50cab12bc5625598bd6db44766102d663f58baa232f0bfcff5304949",
+      "translation_sha256": "ad80d09913089d6307f66e95dd088d27dde6e4d006c364eb41bce6b1f6969a8e"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "そもそも自由派と一般的な書籍を並行するのもいいでしょうし、今ならYouTubeの動画で音を聴きながら学ぶのもオススメです。というかむしろ、そういう複合的な学習法をとってもらった方が、流派を横断する自由派の意義をより明快に理解できると思います。どのようなやり方もウェルカムです。自由派は複数流派を包含しているので、一般的な音楽理論コンテンツであれば、その内容と食い違うことはないはずです。",
+      "translation": "你也可以把自由派與一般書籍一起讀，或搭配 YouTube 邊聽邊學。甚至，這種多來源的學習方式，更有助於理解自由派跨越流派的意義。各種方式都歡迎。自由派涵蓋多個流派，因此，只要是一般的音樂理論教材，內容應該就不會與自由派互相抵觸。",
+      "source_sha256": "6c2605a0c697ded4340be4b2e0231e3f4ecb5606f866cbbf12a5b5a73c67bb22",
+      "translation_sha256": "3dc3f7624a97d4df42bf4a1a37390572ebcddc0820ca18b81d2be376db8c7dfc"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        49
+      ],
+      "source": "### 自由派音楽理論を学ぶ",
+      "translation": "### 學習自由派音樂理論",
+      "source_sha256": "96499713e6874576b5532e1ad8165b987b39640f133c2ce8edb29f8c3e71861a",
+      "translation_sha256": "d6e86d83747e4e459c5dba48bcaf8c4009e5466ee6b0544cdf2680b75f94abba"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        50
+      ],
+      "source": "もしこれから自由派音楽理論を学ぶと決めたのであれば、膨大なコンテンツのうちどの分野をどこからどこまで学んでいくべきなのか、その*プランを一緒に考えていきましょう*。目次にあった大量の記事たちを、すべて読破する必要はありません。次の記事でその話をいたします。",
+      "translation": "如果決定接下來學自由派，就一起*規劃要從哪個領域、哪裡開始，學到哪裡*。目錄裡那麼多文章，不必全部讀完。下一單元會談這件事。",
+      "source_sha256": "619e8bc49ff47d7f9a119219a2540706d9cd5b39507d99c3b8b73b4e46568a9a",
+      "translation_sha256": "e494c4753ecb9e55b4c9d0c8dd0a2b04ae4376d8d2e7b0cd28269f1814e0ff8c"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        51
+      ],
+      "source": "音楽を理論的に見るようになっても、作曲のよろこびがなくなることはありません。むしろ、今までは見えていなかった音楽の深淵が、ちょっとずつ見えてきます。音の探求が、終わることはないのです。",
+      "translation": "即使開始以理論看音樂，作曲的喜悅也不會消失。反而，過去看不見的音樂深處，會一點一點展開。對聲音的探索，永遠不會結束。",
+      "source_sha256": "290e6907b7b0e72703e3b5fe2264f3609b3ec80dabd8bddf162d964777e2fe9a",
+      "translation_sha256": "ddbdf64a881b5eea5a048c5ac99e1172dcc049d35350c54a1f05d6232bfb9ffc"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

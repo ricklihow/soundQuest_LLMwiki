@@ -1,0 +1,40 @@
+{
+  "unit": 29,
+  "passed": true,
+  "source_sha256": "c189fb4d11fa10fd40c3065dd59144a4fd0aaafc9bcebe3d2870c9772ed6c5fb",
+  "draft_sha256": "d0eaa8c0a9e9329895af52757c75b8156aa43a6969977b48cd724c5de79d32fc",
+  "zh_sha256": "8be8af72e48486deb43f2d3d89c1c03faa7a08d59ab18bd88c8e4bd0d9c60636",
+  "ja_sha256": "c289ebcc60a7a70155b0d00cc5d08a0f8fbd61fc8304d2e7facc649505edd624",
+  "capture": {
+    "pages": 2,
+    "counts": {
+      "img": 20,
+      "audio": 8,
+      "iframe": 4,
+      "video": 0
+    },
+    "footnotes": 0,
+    "assets": 22
+  },
+  "checks": [
+    "protected elements",
+    "heading levels",
+    "media paths and counts",
+    "footnotes",
+    "URLs before rewriting",
+    "source text fragments",
+    "asset SHA-256",
+    "local paths and heading fragments"
+  ],
+  "limitations": [
+    "No Obsidian UI or playback check",
+    "No independent translation review",
+    "Image lettering unchanged"
+  ],
+  "local_references_checked": 76,
+  "local_path_errors": [],
+  "localization_review": "_reports/localization-review/melody-29.json",
+  "agent_full_text_reviewed": true,
+  "independent_human_reviewed": false,
+  "revalidated_utc": "2026-11-20T01:30:40.742748+00:00"
+}

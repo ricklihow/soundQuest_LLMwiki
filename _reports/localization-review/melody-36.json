@@ -1,0 +1,1026 @@
+{
+  "section": "melody",
+  "unit": 36,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 11 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/36-body.md": "07a3b0bfda2fa9030dd0340f2bb3f4d67f393d5331d6fb84ba8237db8832b16b",
+    "_sources/melody/36-translation-template.md": "bc0fb31f234a68c8426c952e5d962be01b0d5f893f880b07a926293b823db1b3",
+    "_sources/melody/36-zh-draft.md": "3a1212faf085b7e3c770abb3e52dda28c8138d6fef828b896039d68b918c7f65",
+    "03-旋律篇/04-Shell研究/zh-TW/36-4th Shell的用法.md": "5a7f4da0f0624a129b97d239e612b18adafc4a5d884fd96d43690227016480aa"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.809613+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/36-body.md",
+      "sha256": "07a3b0bfda2fa9030dd0340f2bb3f4d67f393d5331d6fb84ba8237db8832b16b"
+    },
+    "template": {
+      "path": "_sources/melody/36-translation-template.md",
+      "sha256": "bc0fb31f234a68c8426c952e5d962be01b0d5f893f880b07a926293b823db1b3"
+    },
+    "draft": {
+      "path": "_sources/melody/36-zh-draft.md",
+      "sha256": "3a1212faf085b7e3c770abb3e52dda28c8138d6fef828b896039d68b918c7f65"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/36-4th Shell的用法.md",
+      "sha256": "5a7f4da0f0624a129b97d239e612b18adafc4a5d884fd96d43690227016480aa"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、[前回](SQPROTECTED014TOKEN)でシェルの取り扱い方はだんだん見えてきたと思うので、サクサク次へ進みましょう。今回は、**4th Shell**です。",
+      "translation": "[上一回](SQPROTECTED014TOKEN)應該已逐漸看清 Shell 的處理方式，接著往前。這次是 **4th Shell**。",
+      "source_sha256": "98062fc21e43a2ba8b847607958553c700a29440dbbdea9b10d23051e32149d6",
+      "translation_sha256": "b19c01eeb3c39a803bfc7f863e50db84fad13d46a8c20470784322c2f317608a"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 詳細度数を確認する",
+      "translation": "## 1. 確認完整音程",
+      "source_sha256": "7752a2d94f954ab15338a6d3aaba2dedcd70b9f03e92c806e7d401494e6ac875",
+      "translation_sha256": "6a084c6051f5965c0dd6292af3d4f112458b9e367feafca55d440dda031998b2"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "やっぱり今回も、まずはここから。詳細度数の確認です。",
+      "translation": "先確認音程品質。",
+      "source_sha256": "e46fc898b2aa2493aaf6840baab38060982047bccc6f24ee171cef6dc288761a",
+      "translation_sha256": "1c8eb3620e5688930cdb201c419c6835bac346f20f9dd5d5a3ae420c96caa031"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3,
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "86afcaa61b4d245f068a41cfe9840c973eb9864bd9ade1618fa9efbbf0529479"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "「P4」は完全4度、「+4」は増4度のことでしたね。今回はIVのコードだけが特別で、増4度になっていることが分かります。ですからまずは、これを除いた他の5つのコードから見ていくことにします。",
+      "translation": "P4 是完全四度，+4 是增四度。只有 IV 會形成增四度；先看其餘五種完全四度。",
+      "source_sha256": "25c383d3ab5c04958c0b629ead6e2960f77212cd9cc3491c67c14f0b0372eb2b",
+      "translation_sha256": "9a88fc5a14e50a5ae6acae15bc47e751fa47fb144dcec3d5166beff10fd83ce5"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 2. P4 Shellとsus4",
+      "translation": "## 2. P4 Shell 與 sus4",
+      "source_sha256": "9ab28553be229adb03dab5d2baaf096362227822263e3c7c364527a49ac8dc74",
+      "translation_sha256": "d33fc93af736abd9579dbf00f7704fbc0c859d3f0a850abc639e3fd88f877b76"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "コードにP4が混じると、それは総体的なサウンドとしては*sus4のコードに近くなります*。P4 Shellはsus4と同じ「**吊り上げて浮かせている感覚**」を本質的に我々に想起させるわけです。ですからP4をメロディとして打ったあとは、*順次下行で解決するのが一番の基本形*です。順次上行だと、*けっこうパワフルさを感じさせるサウンド*になりますね。",
+      "translation": "和弦中混入 P4，整體會*接近 sus4*，讓人聯想到**被懸起、浮在上面**的狀態。因此，*逐級下行解決*是基本；若往上級進，則較有力量。",
+      "source_sha256": "0f3aff06dbabefaeb0c5eb2f0791accb666bec93c500515f8b2ef88441fe3bac",
+      "translation_sha256": "bed56fefd68d66831e03e270ee9b340d8ff2cb31b5953aac516aea3d427e0ce3"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "c516f326034b1450a1a7466c139d743e6d9c21fcee797ac1ae63aede3f72b256"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10
+      ],
+      "source": "それは上下の方向の違いだけでなく、下にあるのは彩り豊かな3rd、上にあるのは無色透明の5thという、度数の違いも関係しています。",
+      "translation": "這不只是上下方向不同，也因下方是多彩的三音，上方則是無色透明的五音。",
+      "source_sha256": "2287759edf81729dfe7f372502bd5b004defad20707ba67dcc5a502cf796f868",
+      "translation_sha256": "3061835b37771d78363e556a87fd581b64018adf48415ce042f08159d252a2b5"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "## 3. メジャーコードとP4 Shell",
+      "translation": "## 3. 大三和弦與 P4 Shell",
+      "source_sha256": "02af4070ae9f425da490dd0a71b3a197980c33647af48b81a05414a16f19c4b3",
+      "translation_sha256": "4e674663609b2bdddfbf81e1caca997d1b5bc0ef7748f77a712e8b1d838d9755"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "今回は、完全4度のシェルを持つ5つのパターンのうち、さらに2つを抽出して先に確認します。それが、メジャーコードであるIとVのパターンです。なぜこの2つが別かというと、この2つの時には「**コードの構成音に半音上で乗っかる**」という、「要注意のパターン」になっているからです。",
+      "translation": "五種情況中，先挑 I、V 兩個大三和弦。因為它們的 P4，都會**位在和弦三音上方半音**，是需要特別留意的碰撞。",
+      "source_sha256": "4ccbb765e7728764bd2c03d4e4b3e06cc24099fc4a1a75d81f2599ca98a3c81b",
+      "translation_sha256": "d724dee624a09b08fd8cfe8c61ae021e79d00d1d31f5635bf72ac8c3f4023081"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜與和弦音相距半音\n> 兩處「半音上」＝「高半音」。圖中曲線連結和弦音與其上方、跨八度配置的旋律音。\n> <!-- sq-image-note: melody-36-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "5fcf2f0d3923e9b2c89b869b970845055801275cae8c7434118b4498724c876c"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        15
+      ],
+      "source": "これは非常に強い濁りを生むため、コード優先型の理論ではファはアヴォイド・ノート、「ハーモニーの中で長く伸ばすと許容できない音」とされます。実際のところ、ミとファを思いっきりぶつけたらどれくらいの不協和が生じるのでしょうか？ 実験してみます。",
+      "translation": "摩擦很強，所以和弦優先的理論會把這種四音視為避免音，不宜在和聲中長久延伸。Mi、Fa 若明顯撞在一起，究竟有多不協和？試聽。",
+      "source_sha256": "49fdf6434ceca302a27d02fc578f4d1b6fa4d1a521b6afdca999fa4bf5f974a0",
+      "translation_sha256": "8ef03587794edc7daa826d4b28d05119101022bfe5237128ac3e1dd137d1e399"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        16
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "メロディはファとミの繰り返し。対して伴奏のストリングスやオルガンは、ずっとミの音をトップノートに取っています。確かにこれでは音楽として、**どちらの響きを押し出したいかが不明です**。不協和が気持ち悪いですね。",
+      "translation": "旋律反覆 Fa、Mi，伴奏弦樂與風琴卻始終以 Mi 為頂音。結果**不清楚到底要凸顯哪個聲響**，碰撞也不舒服。",
+      "source_sha256": "97efbc48cdfaef057bd41f4198bca28be8d2ffa4ab38a73df6ec48b89e48b959",
+      "translation_sha256": "3800673816af01d5206af540c1bcb76db12b95087c016263916693df029bb7fc"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "#### 現実はもっとグレー",
+      "translation": "#### 實際情況有更多灰色地帶",
+      "source_sha256": "c6d5856100e91be8b6a0aab36fe90730d79e80de9d349d6398ece39bc830246f",
+      "translation_sha256": "8bb790aeda95c00e7786ccec5fe68266dd19841dbad9f1589a8df67d12804e3b"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "ただし、ポピュラー音楽の世界では、*普通にIやVのコード上でP4を伸ばしてしまうことはよくあるというのが現実です。*",
+      "translation": "不過，流行音樂*確實經常在 I、V 上延長 P4*。",
+      "source_sha256": "54a19b578dee84b600d4818dab08124598ff9cb4e3ad6098e1701b277393f082",
+      "translation_sha256": "696bd65b6629b6255365e3db1e46c2b3ff7b0fe238fbc0c9b2fef10f970a4a02"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "こちらの場合、伴奏のアコースティックギターが普通にCのコードを弾いているのですが、なにせギターは弦が6本もありますから、さっきの音源と比べるとミの音がそんなに目立たず紛れています。また、エレキギターも全く別のフレーズを弾いているので、音響自体が複雑になっていて、*ファとミがぶつかっていることがそこまで気にならない*んですね。",
+      "translation": "這裡木吉他正常彈 C，但音分散在六條弦，Mi 不像上例那麼突出；電吉他又演奏另一條樂句，使整體聲響更複雜，於是*Mi、Fa 的碰撞不那麼顯眼*。",
+      "source_sha256": "09666348f5b9681975f7866a8705ca90b7470db22a0e29ea53b3644ce75d23db",
+      "translation_sha256": "eff61ab427584d50f6388717051cb6c47a17facc7eea9d8aaa1caa23ed26b07e"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "理論はあくまでも音を形式的にモデル化したものであって、**楽器のエンヴェロープや周波数の特徴、ミキシングといったところまでは考慮されていない**ということは気に留めておくべきです。",
+      "translation": "理論是形式化的聲音模型，**並沒有完整包含樂器包絡、頻率分布與混音**，這點要記得。",
+      "source_sha256": "59cd8f852ac9163a17beaebf5d2f0602519e74f111df8068d06671c2e8faf23f",
+      "translation_sha256": "fcbce549f55fecc246da1d7cea04a203e947a964572d29321480a5b98da63f53"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "### メロディ優先型で考える",
+      "translation": "### 從旋律優先思考",
+      "source_sha256": "6627de12a0a8da2991623d03c5e4106d78168e83dd570dbb19ff8800d129db47",
+      "translation_sha256": "ccde008334c34d7076a942ab64a33d0043e44f44f9567d0701fd371acafb6d86"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "目立たないとはいえ、奥底で濁っているのは事実。それが良くないと感じられる場合には、コードを少しアレンジしてあげればよい。それが「メロディ優先型」の発想法です。この場合は、3rdの音を使わない*「sus4」「sus2」「パワーコード」などに変えてあげる*とよいです。",
+      "translation": "即使不明顯，摩擦仍存在。如果覺得不合適，就調整和弦：換成不含三音的 *sus4、sus2 或強力和弦*。",
+      "source_sha256": "6b50e895defd7cc32d186b2b8080cacd4eb59a0fbf9cbb9999a4003bf55b2d74",
+      "translation_sha256": "61d1ddd3a2302a167bc53cffb44fe5a56fe68f5fa62630e9bc355f95dfa90e84"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜譜例中的 ICD\n> ICD＝和弦內音級。數字表示旋律相對當下和弦根音的音程度數。\n> <!-- sq-image-note: melody-36-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "98e558ae3812be13560ea1a3084887202196635fa593bf234518fd5d4d5e3019"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "こんな風に、M3を無くしてしまえば、P4のメロディはずっと使いやすくなります。ですからパワーコードが基本のロック音楽であれば、IやV上でP4を伸ばす行為はとってもカジュアルに行えます。",
+      "translation": "拿掉大三音，P4 旋律就容易運用得多。所以以強力和弦為主的搖滾，在 I、V 上延長四音，可以是很自然的選擇。",
+      "source_sha256": "1ee94e9006d8a5a37c776e4a4296edf8e5daa106bd043b3819f0b813cfa7c6da",
+      "translation_sha256": "b9f14c406fdad4996088657c79be28278d2d167e29251a7811efec558fbd4353"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "こちら、3:18〜の間奏の歌い出しがまさに「ファ→ミ」の流れになっていますが、伴奏がパワーコードなので、不協和を一切感じません。つまり、こうした不協和の処遇については、**サウンドや編曲がとても重要になってくる**ということですね。",
+      "translation": "3:18 起的間奏人聲，正好是 Fa→Mi，但伴奏用強力和弦，因此沒有前述半音碰撞。可見，**音色與編曲非常重要**。",
+      "source_sha256": "e38af8dcd5ef077682ef2b4e760ae55af1157076e9aa4a683134ce5c984b27ab",
+      "translation_sha256": "c394434fe1d2a2d124a41736bcdf5d27b6dd1f28aee40183e7e6faf0df3bd2b0"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 檢查重點",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "de7d39a15bbf6f0d60801d20357a19e0d86b9dbe678c3115ec8c32df33dd207f"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "メジャーコード上でのメロディが完全4度を取ると、コードトーンの半音上にメロが乗ることになる。",
+      "translation": "大三和弦上的完全四度旋律，會位於和弦三音上方半音。",
+      "source_sha256": "497cd6420b80dce824f34c8f31fe2c72a30cee8358aab7d0cc9991d0ec6cb5e5",
+      "translation_sha256": "6b059ca4fc2547093a9a4fe1c60a78cb894875458cd01c408905500c3196874f"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "その際には、伴奏は3rdの音が目立たないような演奏をするか、そもそもコードをsus4にするなどして、過度な不協和を避けることが望ましい。ただし、その濁りの感じられ方は、サウンドと編曲によって大きく左右されるため、常に耳で判断する必要がある。",
+      "translation": "可以讓伴奏三音不那麼突出，或改成 sus4 等配置，減少過度摩擦。不過，實際效果高度取決於音色與編曲，仍要用耳朵判斷。",
+      "source_sha256": "165503637f2b6e110978d20959870c63254803a4a085b7a0bf03ed43e1afc535",
+      "translation_sha256": "67eb1bbdd8ef1dbe79d8b0a767692c1aba3b903efdd12c622dd78d330589526a"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "「アヴォイド・ノート」はすごく重要な知識として捉えられているような風潮がありますが、作曲においてはあまり効果的なアイデアではありません。今回のように「メロディ優先型」で考えてあげた方が、より自由に、より自分の思い描いた音楽が作れるはずです。ではここからは、IとVで個別に用法を見ていきますね。",
+      "translation": "避免音常被視為重要知識，但作者認為，作曲時不必只把它當成禁止清單。以旋律優先思考，更容易保留想要的線條。接著分開看 I 與 V。",
+      "source_sha256": "87c4de8064cac510200743545f14bd2ce90147a61b72f9c0ee23e93223636c5f",
+      "translation_sha256": "b4fb897a1da32bf2772c66ab87f6c01b4e1a6cce5a712af74de442f3d87ad6d3"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "### IとP4 Shell",
+      "translation": "### I 搭配 P4 Shell",
+      "source_sha256": "d2049e8444d67e4700ca100ee8f420a8de68874f5a6258b550210ccd7c0fdcab",
+      "translation_sha256": "0b86e30481e8121338970c49495f34e591ffc1ee3fd6396806b4ae5d72afe822"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "694dc3d19224b57f3e3e582dd83da5bea1c43733a16ae5740b711b1217b8e78f"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37,
+        38,
+        39
+      ],
+      "source": "もうここまでの話で分かっていると思いますが、IのP4は「ファ」の音、強傾性音になりますから、**そもそも鳴らすだけで強い不安を煽ります**。あまり極端に長く伸ばすことは一般的でなく、また順次進行で大人しく解決してあげるのが良いです。  \nこれをあえて解決しないというのは、相当なチャレンジですが、せっかくなので紹介しますね。実例としては、東京事変の「新しい文明開化」が最も極端な例として挙げられます。  \n[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "I 上的 P4 是強傾向音 Fa，**一出現就會帶來明顯不安**。通常不會極端延長，而是以級進解決。\n\n刻意不解決是很大膽的選擇。東京事變〈新しい文明開化〉就是極端例子。\n\n[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "08506fa8a59b43b101b4837ae8dd63a586915d39c1ec555ee2ec58eb7cea368d",
+      "translation_sha256": "6c6d37fb187bfe94f9541b975011e9cbf8927cabcf0ef30cfcc625b1d30e9c96"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        40,
+        41
+      ],
+      "source": "こちらは頭サビの終わりで「ファ」を思いっきり伸ばしています。この曲はファニーな雰囲気を演出しているがゆえ、おかしなメロディラインが逆に活きているのです。また編曲面でもやはりパワーコードを使用することで、音響の濁りを避けているところがとてもよく練られています。  \n[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "開頭副歌尾端，把 Fa 大幅延長。歌曲本來就在營造俏皮古怪的氛圍，所以特殊旋律反而有效。編曲也用強力和弦避開碰撞，安排得很周全。\n\n[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "2d5539ec459639caaddf3c742513af3f9a481b535c45d92dfe4895a547b5a22a",
+      "translation_sha256": "7073106570cc60fd271fc65022a248f39169dbf3b8401d96059cf4b5c4e9feb8"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        42
+      ],
+      "source": "こちらもサビに注目。「はやく名前を呼んで 呼ん**で**」のところで、コードがIに至るとともにメロディのICDはP4で伸ばしたまま解決しません。これも本当に絶妙で、コードはトニックに落ち着いたけども、まだ感情の昂りが収まりきっていないような状態を見事にサウンドで形にしています。",
+      "translation": "這首副歌「はやく名前を呼んで 呼ん**で**」（快點呼喚我的名字，呼喚吧）最後標出的「で」，和弦已到 I，旋律卻在 P4 延長、不解決。和弦安定，情緒仍未平息，聲響把這種狀態表現得很好。",
+      "source_sha256": "e3099abc0b171e27c8e38e5de483a861e205e8dd5ec2051da210b3faba35fa52",
+      "translation_sha256": "2c02f2cfac9ea71146e01818ca6626b1c085c6575f215980147829c557325900"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        43
+      ],
+      "source": "編曲に着目すると、やはり濁ったギターの音が中心となっていて、大元のコードトーンとの不協和が気にならないように配慮されているのがひとつ。もうひとつすごいのは、*ストリングスが「ラ」の音を鳴らして、3度上からメロディをサポートしている*のです。よく聴かないと分からないところに編曲の妙があります。",
+      "translation": "伴奏以失真吉他為主，降低碰撞的顯著度；更細膩的是，*弦樂唱 La，從高三度支撐 Fa*。這些都是仔細聽才會發現的編曲設計。",
+      "source_sha256": "86b7c634de83a84c03f98de3953ffb262dd15f4472bfce9377d44a07a13ce3af",
+      "translation_sha256": "8ea0101b81f2b5a24ec21123ea70077cc8cb19fdec950addee388e20ba56ce34"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        44
+      ],
+      "source": "こんな風に独特な曲想を表現するような、特殊な場面でない限りは、IにおけるP4 Shellは解決を必要としているのだと思ってください。",
+      "translation": "除了這類特殊表達，I 上的 P4 基本仍需要解決。",
+      "source_sha256": "09462dbf5e2a570ba96ad32a7c4857e2f5b69f98d5b2bf8408308124eb73880a",
+      "translation_sha256": "4de85eff3691c2c12a470bca95a738c2e1cf0af012feb892bcd378386a9c740f"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        45
+      ],
+      "source": "### VとP4 Shell",
+      "translation": "### V 搭配 P4 Shell",
+      "source_sha256": "87552e3569d88f537078588b8667fe8a3956bd9c46e4a957aa82b215488333b5",
+      "translation_sha256": "43b104b5e41d902d7292bda4f9f8e767961e1f5b9d4333a479a713fb8438cbc6"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "0dd89827f06b297efa5ff7bd717ff0e487cf5a92039a32a939652f7514312ea4"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        48
+      ],
+      "source": "一方で、一見すると同じメジャーコードであるVの場合には、ずいぶん話が変わってきます。P4 Shellとなるのはド、主音ですから、たとえ不協和であっても受容される傾向にあるのです。シェルではなくカーネルとしての安定性が、ここへ来て差異を生み出してくるわけですね[^sq-1]。",
+      "translation": "同樣是大三和弦，V 卻不同：P4 是主音 Do。即使垂直有摩擦，仍比較容易接受，因為 Kernel 本身穩定[^sq-1]。",
+      "source_sha256": "185ce58cc2e51973c660615e52dddb332bcbd81fd311bfc95d848f5aa0a2e21c",
+      "translation_sha256": "5f006a7c9d23ea90ed21246a2d0734a4768a1b2ed2f7ffeab2dc5901df96650e"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        49
+      ],
+      "source": "もちろん、高揚を煽るドミナントとしての役割を全うするのであれば解決させるべきですけど、そうでない形、つまり主音を伸ばすことでドッシリ落ち着くという形も十分にありえます。",
+      "translation": "若要充分發揮屬功能，當然可以解決；但也能讓主音延長，先自行穩住。",
+      "source_sha256": "9edd67a56769d70b6249ed0244202a6a7ced90bf57c8875d2bc6e282f589b3b7",
+      "translation_sha256": "3049864fabb99780af9e8f38fb5bd84412f6eeb8e199cc4712bb32ddbc87cc73"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        50
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        51
+      ],
+      "source": "美メロとしておなじみ、「You’re Beautiful」のサビでは、歌い出しの「You’re Beautif**ul**」のところで、コードがVになった瞬間にメロが主音に行くという、まさにドミナント感ぶち壊しのメロディを作っています。でもそれが、鬱々とした雰囲気を演出していて良いですよね。",
+      "translation": "〈You’re Beautiful〉副歌開頭「You’re Beautif**ul**」（你真美）最後的音節，和弦一到 V，旋律便落主音，打破預期的屬和弦高昂。這反而很適合低迴的情緒。",
+      "source_sha256": "b924f4caef58323d603226397ce846dabb94e2922f4a6abb29a93dd226b3aa8c",
+      "translation_sha256": "b74cbe245b42766f2e9ed84b9ec4075fe73903473c12cd528300d4f78966da96"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        52
+      ],
+      "source": "この場面ではストリングスが普通にM3rdを位置取っていて、メロとはぶつかっています。しかしメロはすぐに消えちゃうし、ストリングスはアタックが遅いので、十分に共存できています。",
+      "translation": "弦樂仍有大三音，與旋律相撞；但人聲很快收掉，弦樂起音又慢，所以能共存。",
+      "source_sha256": "b67b30ca5516ccf6389d6eb64a4303f845aa5f8c905b08d5f0d0c5b027bfca46",
+      "translation_sha256": "6ab530c621427d9e65f821c401ff2b23fc9a339fb1535f9ef205694b72d80e79"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        53
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        54
+      ],
+      "source": "こちら、サビの最後に「Holiday Holiday Holiday」と3回繰り返しますが、その2回目がVとP4の組み合わせになっていますね。ドミナントのパワーを強化せず、勝手に解決してしまっていることで、あてもなく彷徨っている浮遊感がよく出ています。",
+      "translation": "副歌結尾三次重複「Holiday」（假期），第二次便是 V 搭 P4。旋律沒有加強屬功能，反而自行落地，帶出無目的漫遊般的漂浮感。",
+      "source_sha256": "e59c1109619f03e382ebdbcb3f3de586702c9d8bb19edb318b825a12d0520f97",
+      "translation_sha256": "391ec44e33b35d67140a9ed248a422bc20d02abc83244aaf0584e6dc02eef16c"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        55
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        56
+      ],
+      "source": "こちらはサビが4-5-1の進行になっていて、「2人ぼっちに慣れよう**か**」でコードがIVからVへ動いた瞬間がまずP4、その後も表拍で思いっきりP4を二発当てています。  \nこれもやっぱり伴奏がエレキギターのパワーコードですから、不協和は全く感じません。コードに関係なく主音をガンガン歌うことで、キッパリした強さのようなものがよく演出されていますね。",
+      "translation": "這首副歌是 4–5–1；在「2人ぼっちに慣れよう**か**」（要不要習慣只有我們兩人？）最後的「か」，和弦從 IV 換到 V 的瞬間，旋律先唱 P4，後面又在正拍明確唱兩次。伴奏是電吉他強力和弦，因此不會有三、四音的碰撞。無論和弦怎麼走，都有力唱主音，呈現很乾脆的強度。",
+      "source_sha256": "52069fcb2e8d857195ef641bd441d7b480a62d2ae6beabe9daf330ad46bd79ae",
+      "translation_sha256": "2f7bfcaf88a9e0ebdbd4103f820095f27533f5de27946df78a41d6fc1cda1fbf"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57
+      ],
+      "source": "ですからVの基本的な立ち位置というのは、メロに導音を使ったりして、次のトニックへの解決まで盛り上げて行くというのがふつうですが、このVとP4 Shellの組み合わせというのは、そのセオリーを破って勝手にドシンと落ち着いてしまうということで、**自分勝手・自由気ままな感じ**がどことなく生じるわけですね。",
+      "translation": "V 通常會用導音增加熱度、等下一個主和弦才解決；但 P4 卻打破規矩，自己先穩穩落下，於是帶點**任性、自由**的感覺。",
+      "source_sha256": "88fd1c792cc339f9b4c9a75b131103f4dca1af3e6481cd009066fc1cf5db81e0",
+      "translation_sha256": "8b21eee4f1fcd103d4be0144b9c753c5e2814bcabbe4cac8c88f30f057bf170c"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        58
+      ],
+      "source": "ですから特に、こういうポップスやロックでは普通にこの組み合わせが登場します。当然編曲の際には、M3とP4がぶつかり合わないように調整をすることが望ましいです。",
+      "translation": "流行、搖滾常見這種配置，編曲時仍應留意大三音與完全四度的摩擦。",
+      "source_sha256": "73c43f44a4cfa90532095db7b7be6998a759400ba079fe4da5dd6be74ccde6d7",
+      "translation_sha256": "03df20c061be5b8d3b3d87e41e1f28801ce9417d84639be82a5943cec5a7fb6b"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 4. マイナーコードとP4 Shell",
+      "translation": "## 4. 小三和弦與 P4 Shell",
+      "source_sha256": "16483599982b7451fec0c0acdba490653aedcbee5453bbc5c3aaaddc07f9b616",
+      "translation_sha256": "d3a3545944e5f159efcdd8933a415432e07651cb7524c728f6f4f82f3ac772fa"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        60
+      ],
+      "source": "さて、メジャーコードはかなり繊細な解説が必要でしたが、マイナーコードは全然難しくありません。短3度と完全4度は半音差ではありませんから、濁りはほとんど気にならないレベル。解決するもよし、しないもよしで好きに使えばオッケーです。",
+      "translation": "小三和弦簡單得多。小三音與完全四度相距全音，摩擦通常不那麼突出，解決或不解決都可以。",
+      "source_sha256": "68e12753519594368d01c8cb8d3ecd0bcfefe1f045eed39a9f788284a10ff450",
+      "translation_sha256": "66422a6e8f9cef2cb288761dc0674ff96db2946fb5461a38c567b6a5f3090350"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        61
+      ],
+      "source": "ただし完全4度というのは、「彩り」というよりは「硬さ」のある度数なので、柔らかい曲調や優しい曲調ではあまり歓迎されません。どちらかというとロックやダンスミュージックで歓迎される類のシェルです。それぞれが生み出す曲想をチェックしましょう。",
+      "translation": "但四度比較硬朗，不像三度柔和多彩，因此溫柔曲風未必偏好，搖滾、舞曲則容易使用。分別看它們的表情。",
+      "source_sha256": "4484df04185daa9b71a14de141a179f932a0c1a49119b0931ce3d1ffd838edde",
+      "translation_sha256": "17acdd175dbf2cd7adc66bf99a142b8e3a45a4293f12b6a058a58d5aff4ae405"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        62
+      ],
+      "source": "#### VI<sub class=\"symbol-quality\">m</sub>とP4の組み合わせ",
+      "translation": "#### VIm 搭配 P4",
+      "source_sha256": "cbbab835edddd5b5d4e1f3c123a340f5b2338f248a552fa314f1d0ac5bc0d945",
+      "translation_sha256": "e684998435d830f8974fd17c25f8784e91a013ee24064436ea28d543fe8913b0"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        63,
+        64,
+        65
+      ],
+      "source": "VI<sub class=\"symbol-quality\">m</sub>上のP4は、やはり音が吊り上がって浮いているような、浮遊感を曲にもたらします。どこか落ち着かない感じを表現したい時にはぴったりです。  \n[外部媒體（需連線）](SQPROTECTED021TOKEN)  \n冒頭で「Don’t let it stop」を連呼するところが、VI<sub class=\"symbol-quality\">m</sub>上のP4になっています。この場合、一応最後の「make it to the day**light**」のところで順次上行して解決するので、浮いて浮いて浮いて最後に着地するという構造になっているわけですね。いい浮遊感です。",
+      "translation": "VIm 的 P4 帶來懸起、漂浮的感覺，很適合某種無法安定的情緒。\n\n[外部媒體（需連線）](SQPROTECTED021TOKEN)\n\n開頭反覆唱「Don’t let it stop」（別讓它停下來）的片段，是 VIm 上的 P4；最後「make it to the day**light**」（撐到天亮）標出的「light」，才逐級上行解決，形成一路懸浮、末尾落地的結構。",
+      "source_sha256": "297ee892ee3e711326d5745d749a153e829536a8c5e3a733647950d0b0a23627",
+      "translation_sha256": "85fb5bc63d56533d9778c7849c75e9c259dd3a9f540a14d75b11293110a2c3ea"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        66
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        67
+      ],
+      "source": "イントロのギターリフが、ひたすらレを連打することで「解決しない偶数シェル」を貫いています。まずIとM2、その後がVI<sub class=\"symbol-quality\">m</sub>とP4です。やっぱり浮遊感、落ち着かなさがあって、それがダークな雰囲気をうまく作り出していますね。また、IとVI<sub class=\"symbol-quality\">m</sub>で全くフレーズが同じであることもポイント。そのおかげで、「解決しなくても当たり前」という調子が生まれているわけです。",
+      "translation": "前奏吉他 riff 不斷重複 Re，先是 I 上的 M2，後是 VIm 上的 P4，始終不解決，帶出漂浮、不安與黑暗。兩個和弦上完全重複同一句，也讓不解決顯得理所當然。",
+      "source_sha256": "33e74745b2385602e0191a0595de152e490c4ae68bb65c38701885c4acfe66f4",
+      "translation_sha256": "dcfdf47820c9fcb44a3f777b3976ba984f55dd84ad66673e7b5765cf7bf10fc5"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        68
+      ],
+      "source": "#### II<sub class=\"symbol-quality\">m</sub>とP4の組み合わせ",
+      "translation": "#### IIm 搭配 P4",
+      "source_sha256": "57eb0229e2934e2dfcf0b330bf6f5815331f6de3cd0d4633baa81dbf01d586bf",
+      "translation_sha256": "3ad67b0b2e9ef1cd81c47f79f2781cf4c5cc3ab9fa9aaab4ad848279e98ee65a"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        69
+      ],
+      "source": "II<sub class=\"symbol-quality\">m</sub>とP4は、前回やった「IVとM2の組み合わせ」に類似するところがあります。",
+      "translation": "這與上一回 IV 搭 M2 有相似之處。",
+      "source_sha256": "844ddb9ffe72af45c89ca4af08c4086ed20c9a8d4fe34289c5a1f607059f2e3b",
+      "translation_sha256": "54a102a2d584fccda128da310f14617ede3fdb7128422709081fc13a0caecd0b"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        70,
+        71
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "6ffcbc29896f9d155da127644777613b023dadf03150b49243553565c8b9dc32"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        72
+      ],
+      "source": "コードの機能も同じだし、メロディのカーネルも同じ「属音」ですから。ですので、「IVとM2」よりもさらに鋭いサウンドを求めた時に、これが候補に挙がってきます。",
+      "translation": "和弦功能相近，旋律 Kernel 也同為屬音 Sol。因此，想比 IV、M2 更銳利時，可以考慮 IIm、P4。",
+      "source_sha256": "59720280a196fae7e42fd2f0d7912f5b3bbde8f80740284bcbd3c9613f0503a0",
+      "translation_sha256": "303d5b2e11cb4524fd5031a5486bf58237e9ec9dd1e54d4a8bbe9acbdb53ce8d"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        73
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        74
+      ],
+      "source": "前回も紹介しました。サビ頭「いつまでも」の「も」がIV上のM2という話でしたね。しかしその後2周目は、バリエーションを出すためにコードをIVからII<sub class=\"symbol-quality\">m</sub>に代えています。その結果、「あなたそのま**ま**」のところで「II<sub class=\"symbol-quality\">m</sub>とP4」が生じています。この1周目と2周目の微妙なサウンドの差というのは、すごく大事です。単に「コードをマイナーに代えたから暗くなった」だけではなく、メロディのシェルも変化し、より硬くなっているのです。",
+      "translation": "上一回提過，第一輪副歌「いつまでも」（無論到何時）的「も」，是 IV 上的 M2；第二輪為了變化，把 IV 改成 IIm，於是「あなたそのま**ま**」（你就保持原樣）標出的「ま」，成為 IIm 搭 P4。這個差別不只是和弦變小三和弦、較暗而已，旋律的 Shell 也改變，質地更硬。",
+      "source_sha256": "1e399b61c86ae4d9b1bfed39e39c17e727ac58b6099b05f8b71152d1602dcc58",
+      "translation_sha256": "3a43d18107cccc28257fef198b39f4392875add2068c9bbe5699cb454998dd0a"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        75
+      ],
+      "source": "#### III<sub class=\"symbol-quality\">m</sub>とP4の組み合わせ",
+      "translation": "#### IIIm 搭配 P4",
+      "source_sha256": "fb978b361c71dfc0ca3aeb4ab6ee38bce03b31ed5afb27de55f5d45f9ccf5fec",
+      "translation_sha256": "c2ed4dc2c1cae9065e517ba8dc023871966875204dd2d39194b13009e24e6824"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        76
+      ],
+      "source": "これはさっきのVの話と似ています。コード自体は暗く深いドミナントなのですが、そこでP4の位置をとると、それは「ラ」の音になりますから。すでに**短調のボスへ着地してしまっている形**になります。",
+      "translation": "這有點像前面的 V：和弦是深暗的屬功能，P4 卻是 La，等於**先抵達小調中心**。",
+      "source_sha256": "8be25bf93580444e9ee11661243abfdf6a1a843698bbf2b17b410c7c8f8284a5",
+      "translation_sha256": "4ffb17f32414990063738518e9d5405d5eba4e6ae1adeab5be5b3257326b8e01"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        77,
+        78
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜旋律已經落地\n> 「メロは着地済み」＝「旋律已經落地了」。P4＝完全四度。\n> <!-- sq-image-note: melody-36-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "b138837a7fc85a07c418e1ed32ff7646544909d1d08ef1430a2d59ad0fdf9e9b"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        79
+      ],
+      "source": "ですからIII<sub class=\"symbol-quality\">m</sub>のコードの魅力を引き出すとは言えず、大々的に使うことは稀です。垂直指向の曲よりも、水平指向の曲でよく見かける印象です。",
+      "translation": "它不會凸顯 IIIm 本來的氣質，因此較少大幅使用；作者較常在水平取向的作品裡看到。",
+      "source_sha256": "d0ded35f8918af93a294ae0c2fe6c1f0ff389099259ec13c76396beedd4522e3",
+      "translation_sha256": "8df8a06436ed6bafce1c2720e7f343501370044ee9d425a913177c612d0435b4"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        80,
+        81
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜譜例中的 ICD\n> ICD＝和弦內音級。數字表示旋律相對當下和弦根音的音程度數。\n> <!-- sq-image-note: melody-36-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "5732bd54f1f3382c8bc19610c083096456f40496a2e8e6044517e6f1f98d6ee9"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        82
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        83
+      ],
+      "source": "こんな感じ。「ミソラ」という力強いメロディのフレーズをとにかく前面に押し出している形ですね。III<sub class=\"symbol-quality\">m</sub>の切なさを無視してメロのカーネルだけが解決するので、横柄で乱暴な感じ。それだからこそ、このハードなロック調によく似合っているとも言えます。",
+      "translation": "這裡就是把 Mi、Sol、La 的有力樂句放在前面，不理會 IIIm 的惆悵，只讓 Kernel 解決，顯得強硬粗獷，也正好適合硬式搖滾。",
+      "source_sha256": "5729e73f316a79a77648332307b856958b53e9c1ebd6f2509b48dd0cc7a02f3d",
+      "translation_sha256": "6fa44f19f841fd9b517e86a45bfa3aba228a17ad55bd90b895875ff67cf733a3"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        84
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        85
+      ],
+      "source": "こちらは、MONKEY MAJIKとお笑い芸人のサンドウィッチマンがコラボしたおもしろ系ファンクチューンです。  \n冒頭のサビ、「ウマーベラス」を二回唱えるところ、コードはII<sub class=\"symbol-quality\">m</sub>III<sub class=\"symbol-quality\">m</sub>と動いていますね。その結果、IIIm上に4thシェルが形成されます。",
+      "translation": "MONKEY MAJIK 與搞笑組合三明治人合作的趣味放克曲，開頭副歌兩次唱「ウマーベラス」（結合「好吃」與 marvelous 的趣味用語），和弦走 IIm→IIIm，因此在 IIIm 上形成 4th Shell。",
+      "source_sha256": "d984612eb74583b3c33ee98a0c19e4c37d0ce842013f3c3a14061e186065df96",
+      "translation_sha256": "b6da65cd02839137a932f92570d52e516ab31632278cdd698d7cf141366fee84"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        86,
+        87
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜歌曲譜例的出處\n> MONKEY MAJIK × サンドウィッチマン〈ウマーベラス〉（2018）；作曲：Maynard、Blaise。團名及歌名保留原文供查找；ICD＝和弦內音級。\n> <!-- sq-image-note: melody-36-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "40ec9ef0239b8e808070cded2ab5adfda2a67c67de873de50ba5d54f97a7cae8"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        88
+      ],
+      "source": "曲想としても、ここでIII<sub class=\"symbol-quality\">m</sub>のコード感を奇数シェルで強化してしまうと、ドミナントとしての抑揚が出すぎてしまいます。コード感を打ち消す4th Shellのおかげで、そこまで暗さやドラマを感じさせない平坦で聴きやすい音楽に仕上がっています。",
+      "translation": "如果用奇數 Shell 強調 IIIm，屬功能的戲劇性可能太強；P4 抵銷部分和弦感，反而讓歌曲較平坦、輕鬆、不過暗。",
+      "source_sha256": "9f70fae00fd4e6983bd1b391c6a465ca41dff4bb919910fb4e1446dbaf7a340a",
+      "translation_sha256": "3e3664be6aa36392c3d5f632480303bdd4ccbcc51b4e58a0fb607376df80dd94"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        89
+      ],
+      "source": "II章の「垂直と水平」の時にも言いましたが、ロックやダンス系音楽においては、丁寧に毎回のコード感を引き立てるより、いくらか無視した方がそのカジュアルさがかっこよく聞こえたりするんですよね。",
+      "translation": "如第二章所說，搖滾、舞曲有時不必每次都仔細凸顯和弦，稍微忽略，反而更俐落。",
+      "source_sha256": "b48067d1aaa014ae56b929ecaf8f6295a4efeb4d309714ddc87c217528259333",
+      "translation_sha256": "6a1a399ec338fc9cdbd6f00e6025251904df59494e497a6ce9e8aa7c621a7e0d"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        90
+      ],
+      "source": "ここまでで分かったかと思いますが、P4 Shellは基本的に使い道が特殊で、**いずれも本来のコード感を乱す働きがあります**。ですから、お行儀の良い垂直的なジャンルよりも、奔放で水平的なジャンルにおいて活きるシェルですね。ですから、「意図してP4 Shellを構築する」というよりも、「カーネル重視で水平的な作曲をしていたら、偶然P4が生まれた」というパターンの方が現実的かと思います。",
+      "translation": "因此，P4 常會**擾動原本和弦的表情**，較適合奔放、水平取向的曲風。實作上，與其刻意「我要做 P4」，更可能是重視 Kernel 的旋律自然產生這個結果。",
+      "source_sha256": "0fd6f70c57a8fddaec32ff1faf307622a51d623b0f6e952efb01046d5069d68a",
+      "translation_sha256": "5fd99e075c9d100b9f4ab70c950f4dc00e45c6adad51a708d28858b83d1f2a1d"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        91
+      ],
+      "source": "## 5. +4 Shellの用法",
+      "translation": "## 5. +4 Shell 的用法",
+      "source_sha256": "229b6b917d16be563da9a157d7247d6b61046885bf79eda2dce958ee59d035f4",
+      "translation_sha256": "746772a85ab8e27fd19e8ac81857b2a1d5c5717b84498e8099ccb4cdae681a19"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        92
+      ],
+      "source": "それでは、唯一「増4度」の関係になっていたIVのコードを見ましょう。増4度が強い濁りであることは今さら言うまでもない話。ですから基本的には解決が望まれます。伸ばしっぱなしというのは珍しいです。",
+      "translation": "最後看唯一形成增四度的 IV。增四度摩擦強，通常期待解決，長時間不動較少見。",
+      "source_sha256": "435fa6808a912e3451b07c82a8b9bf82e5b0070bd581967ff43fb3a53e4be22b",
+      "translation_sha256": "aa06710ccd78775777b7fbf625a49fe698f00370617ec44d34821a88059f8d7e"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        93,
+        94
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜四度相關音程標記\n> P4＝完全四度；+4＝增四度；M2＝大二度；M3＝大三度；P5＝完全五度；3rd／5th＝三度／五度。圖中只採用其中對應的標記。\n> <!-- sq-image-note: melody-36-013 -->",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "cacfc9b4a688a909e4cb0f35ecbce924876ae3203d78a7ad0cd1ac1ef0814d14"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        95
+      ],
+      "source": "解決の方向としては、当然「上行」の方がスッキリします。半音差で、中心への引力がありますからね。全音下降して解決するパターンは、自然な盛り上がりとは逆を行くことになりますね。",
+      "translation": "向上半音到主音，當然更俐落；若往下全音，則抵抗了自然往上解決的方向。",
+      "source_sha256": "cbf5bbe31ef1cd8390b3514630f64f38086f6d3437e64c459bda407cecc3f3fd",
+      "translation_sha256": "d9112a4035afcea4b97af51774cebcb4b001007acd762dedd32cf1f0c8705690"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        96
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "source_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f",
+      "translation_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        97
+      ],
+      "source": "こちらサビ冒頭、「Dancing queen, **young & sweet**」のところで、IV上で増4度の上行解決をしています。最も模範的な導入法です。",
+      "translation": "〈Dancing Queen〉副歌開頭「Dancing queen, **young & sweet**」（舞后，年輕又甜美）標出的部分，在 IV 上把增四度向上解決，是最典型的用法。",
+      "source_sha256": "6adf61cfb93d82ede1abf4453f2e0b423612065e5bc55e25c8f8e85041cd5b22",
+      "translation_sha256": "d2dd567496436abb0bf771c6c2cb463f5f00708e8a3916db5d908bf2ce4e84f2"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        98
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "source_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf",
+      "translation_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        99
+      ],
+      "source": "こちらはアラジンでおなじみの曲ですが、「No one to **Tell** us no, or **where** to go」の部分が、1回目は下降、2回目は上昇で解決するというドラマチックな作りになっているので、違いが聞きくらべやすいです。",
+      "translation": "《阿拉丁》的這首歌曲，在「No one to **Tell** us no, or **where** to go」（沒有人能對我們說不，或告訴我們該往哪裡走）標出的兩處，第一次往下、第二次往上解決，形成戲劇性的安排，也容易比較差別。",
+      "source_sha256": "196c8d00ba3d0a02ebae33a201b6a66e8de695060c0235a75bae22cec7f18fd7",
+      "translation_sha256": "8ef3306c49fe5ee6d86753c6fb91bde5d69f2e01288b671a6e20d5d354980851"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        100
+      ],
+      "source": "やっぱり上に解決した時の方が気持ちよさが強いですが、1回目は逆に「タメ」としていい味を出していますね。そもそも増4度というのは歌いづらい部類の度数なので、手グセだとなかなか出てきづらいところ。こういう変わった選択肢を持っていると、強いです。",
+      "translation": "上行更有滿足感，下行則先蓄勢，也有自己的味道。增四度不容易唱，慣性寫法較少自然帶出；掌握這種不同選項，很有價值。",
+      "source_sha256": "2b6554b12fe4bb0c24a9b47e63ce14ab9761e26b8e3fcdd80493ed37578fbd80",
+      "translation_sha256": "34d8dc5c91fe57ad2ae8a72a5c9d4b4e2191b1e9e39ad959b32d3ebbac627e1d"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        101
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        102
+      ],
+      "source": "- P4 Shellは、吊り上がり浮上したサウンドをもたらします。\n- やや硬い響きがあるため、ロックやダンス音楽といったジャンルで持ち込みやすいです。\n- メジャーコード上でP4を使うときは、3rdとぶつかるので、編曲やサウンドに配慮が必要です。\n- +4 Shellは強い不協和を生むので、順次進行で解決することが望ましいです。",
+      "translation": "- P4 Shell 帶來懸起、上浮的聲響。\n- 質地較硬，容易放進搖滾、舞曲。\n- 大三和弦上使用 P4，須留意與三音的碰撞，依音色與編曲調整。\n- +4 Shell 摩擦強，通常適合以級進解決。",
+      "source_sha256": "acfb4d4496678a592600f0a2852dd8d0d832b17396dee6adef72e1186a577c91",
+      "translation_sha256": "75f25e90df9a017ce3614fe3486a4842ace4b416fb795fa40a9b618255dcfd59"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        103
+      ],
+      "source": "[^sq-1]: Perricone, Jack. Great Songwriting Techniques (p.150)",
+      "translation": "[^sq-1]: Jack Perricone《Great Songwriting Techniques》，第 150 頁。",
+      "source_sha256": "428091b292a4a4ea7ab9c9b96dfc744a135edcfdb771ace098c1b9dad500cdde",
+      "translation_sha256": "8b4c6bc4d1c0898fbd903f4f09a84e2751333479acd8e104e6e464eda7eabc24"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

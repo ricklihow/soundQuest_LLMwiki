@@ -1,0 +1,1387 @@
+{
+  "section": "prerequisite",
+  "unit": 10,
+  "review_notes": [
+    "兩分頁及八則註腳逐段核對：頻率／EQ／頻譜／調音器、五種波形、番茄醬比喻、55 Hz 整數倍、基音／諧波／上音、五個站內影片、打擊樂調音的兩面性、低音設備、諧波列及偽科學論述。",
+    "原文 Harmonics 統一為諧波、Overtones 為上音；用明確譯註說明台灣泛音用法，修正原先把第二／第三泛音編號混同諧波的敘述。",
+    "恢復 EQ 提高中頻、波形與頻率成分相互可知、引文中的直接關係及文化論述的風險語意。",
+    "2026-11-29：目視核對原圖，新增 9 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/10-body.md": "7cb4d56e437833cc8a3fc6f2041485c3b6ec489a8598a66f7160cb4bb53ec9d7",
+    "_sources/prerequisite/10-translation-template.md": "de2992291390d2ed1d70bc03ae3b1174a610285e2379360ea83ec8ebfbf97a33",
+    "_sources/prerequisite/10-zh-draft.md": "da3ec586e15f942ab963353fde58f6459c4b33ad29300a95488eee243274eb8d",
+    "02-準備篇/zh-TW/10-音色①頻率與泛音.md": "9fe7fe48f86550a85df8f52eb1a1b3df3488b4901410ae41956d375eb400eeb7"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.449746+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/10-body.md",
+      "sha256": "7cb4d56e437833cc8a3fc6f2041485c3b6ec489a8598a66f7160cb4bb53ec9d7"
+    },
+    "template": {
+      "path": "_sources/prerequisite/10-translation-template.md",
+      "sha256": "de2992291390d2ed1d70bc03ae3b1174a610285e2379360ea83ec8ebfbf97a33"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/10-zh-draft.md",
+      "sha256": "da3ec586e15f942ab963353fde58f6459c4b33ad29300a95488eee243274eb8d"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/10-音色①頻率與泛音.md",
+      "sha256": "9fe7fe48f86550a85df8f52eb1a1b3df3488b4901410ae41956d375eb400eeb7"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、ここまでで「音階」と「調」について理解しました。ここからメロディ、コード、リズムの各論に進んでいきたいところですが、実はそれよりも前に知っておくべきもっと根本的な内容があって、それは**音色**についてです。",
+      "translation": "到這裡，我們已認識音階與調。接下來本來可以進入旋律、和弦、節奏各篇，但還有一個更根本、值得先知道的主題：**音色**。",
+      "source_sha256": "c5a7a8d168dd970a2b6a7bb3b51d9cf93cf1785a693a940c63a1c66c69af9206",
+      "translation_sha256": "41f13d8f8e03e0057b20b8aedfa17c85dafe190f4c30d65746f2a41345dae15c"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ピアノとギターの音色が異なることは誰にでも分かります。でももっと具体的に、音響学的に言うと一体何が異なっているのでしょうか？ これは音楽制作におけるかなり根本的な知識となるので、各チャプターに進んでいくよりも前にこの話をしておきたいと思います。",
+      "translation": "鋼琴、吉他的音色不同，人人都聽得出來。但從聲學角度看，究竟哪裡不同？這是音樂製作的重要基礎，所以在進入各篇之前，先談談它。",
+      "source_sha256": "a1e5fe39f9e6df5b6ae7ae5a5aa16c00a656ad7686fed2dacec296ad4b3e5176",
+      "translation_sha256": "a83e259eb8d9030d32a92c156dc8c13d61d308fa4b58271e1cb0f49a59148106"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 1. 周波数",
+      "translation": "## 1. 頻率",
+      "source_sha256": "80f84df3c0977fb138eda93806ec92285ca2b33b06df144f72fe7194446e9566",
+      "translation_sha256": "ab809a76028c6b5bbb119f22bf9318165c89e60ee5a1c45d701ec4eae3f0bb97"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "まず音色を論じるうえでの前提となる、**周波数<sub class=\"eng\">Frequency</sub>**について、中学理科で勉強したような内容を軽くふりかえらせてください。",
+      "translation": "先簡單複習自然課可能學過的**頻率（Frequency）**。",
+      "source_sha256": "993897848e6302c86b334a183e55eb82d481d6d1adb644a8b739891d16621d0e",
+      "translation_sha256": "194bbcd194e70edda1202d91ab104c0c310e7c0182236570a0255b984f99cf7a"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "音とは、元を辿れば*空気のふるえ*。空気の振動の波が耳の鼓膜へ、さらにその奥へと伝わって知覚されたものが音です。周波数は、その音波が1秒に何周ぶん波うつかを測ったもので、ヘルツ(Hz)という単位で表します。",
+      "translation": "聲音的根源是*空氣振動*。聲波傳到鼓膜，再傳入耳內深處，最後被感知為聲音。頻率表示每秒振動幾個完整週期，單位是赫茲 Hz。",
+      "source_sha256": "6ee96b7eb7caab39ec4c3b7cfbb4c712e037f69f22bcbe4c30b76c4fd2fc6550",
+      "translation_sha256": "9d3dc6a5521e0f0666c70726e8d69eaf0c1f0893d44cb78718f858bbb850eedd"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6,
+        7,
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN音波で空気がふるえる様子をグラフに直したもの[^sq-1]",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜波形圖的座標與週期\n> 縱軸「圧」＝壓力；橫軸「時間（秒）」＝時間（秒）。「1周期」＝一個週期。\n\n把空氣隨聲波振動的情況畫成圖[^sq-1]",
+      "source_sha256": "a14cbb05f5fae68b4e1b5a99c1669853138bbfb75d3cf027d85471d7ca0ead3d",
+      "translation_sha256": "cc8e2eb529cce51ba3b3c1f8b3c51012effd0b552d232b0e89409638ad0588a4"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        9
+      ],
+      "source": "上の図なら、1秒に8サイクルしているから、8Hzです。音楽的に言うと周波数は「*ピッチ*」に直結していて、周波数が高いほど“高い音”として聞こえて、逆もまた然り。例えばある音よりも1オクターブ高いピッチの音を鳴らしたら、周波数は2倍になるという関係式があります。",
+      "translation": "圖中一秒八個週期，就是 8 Hz。在音樂上，頻率直接關係到*音高*：越高，聽起來越高，反之亦然。音高上升一個八度，頻率就變為兩倍。",
+      "source_sha256": "551a44a9169a5d6e987524470f9ba653c2c486ef1c382919f47b431036fc4309",
+      "translation_sha256": "039f00c40cc5f04ab842bea397bb7d0d17b38c3b216465f744aa3e70912d0656"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "人間が聴くことのできる周波数はおよそ20~20000Hzと言われていて[^sq-2]、雷鳴のような“重低音”は低周波数の音、鳥のさえずりのような甲高い音は高周波数寄りの音が多く出ています。",
+      "translation": "人的可聽範圍常概括為約 20～20,000 Hz[^sq-2]。雷聲之類的低沉聲音，低頻成分較多；鳥鳴那種尖細聲響，則偏向高頻。",
+      "source_sha256": "e03ef0b970f6404db2bc896c3c68596b958e37bc278ad334574c718573d6bbd5",
+      "translation_sha256": "deb5e61560c3c89a759945a2149a954830709632d2a1bbf445aa21c361c242bf"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "雷の音は低周波数が多め",
+      "translation": "雷聲：低頻較多",
+      "source_sha256": "12d69e0e10980cf1abf3b03c2f9824d32f16511845a84ecd4675aafa8ed6bbb9",
+      "translation_sha256": "5f36907dfbc1fc66a3bf2c419db2207bd206cbfd46fd55249a365897f7b51318"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "鳥の声は高周波数が多め",
+      "translation": "鳥鳴：高頻較多",
+      "source_sha256": "60c1b48f1dd438867103d5a5e734f758296c2280e0b9603ff52157682a418ea1",
+      "translation_sha256": "00792ae745a1c42039910ec4cab08b2ca32be7731ab475ea0f014a2d2593824e"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "周波数が高いほど、音は高く聞こえる。それから音の波の振れ幅（*振幅*）が大きいほど、音は大きく感じられる。これは中学理科で習うことですね。",
+      "translation": "頻率越高，音越高；聲波的*振幅*越大，通常感覺越大聲。這就是自然課常教的內容。",
+      "source_sha256": "24113072f04dc8dc288dc29e0bc2ed8c4f103fbf39c30546bdb60f6a9fa5b137",
+      "translation_sha256": "66ca0edadc8e21be14bbc3dbf5cc940ad673e0c73b76392ea1028ec4ba873874"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "### イコライザー",
+      "translation": "### 等化器",
+      "source_sha256": "a8b807d6cf1b4a4c7f4b800329ae22ff7107134aee3c0141702d57f2d9c03479",
+      "translation_sha256": "f1d4f0da03c1d8f3351acd60609f9553ea2540b2192f1e592f3ed9c2a7e6b1d1"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "音楽においては、たとえばベースやバスドラムは低音をメインで担当し、ボーカルなどは中くらいの音域、シンバルのようなシャンシャンした音は高音域…といった感じで、たいていはローからハイまで全ての周波数帯を活用します。",
+      "translation": "音樂通常涵蓋低到高的頻帶，例如低音樂器、大鼓負責低頻，人聲主要落在中間，鈸聲則包含大量高頻。",
+      "source_sha256": "2df7952381ee71f47e7c786b904664f309541096315dcd4e8ad69a1c1a35d41b",
+      "translation_sha256": "f325e5c5389b0d15731872436e804252946debe3e5a68e5a0fe7e03df47ed861"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "そして楽器ごとに周波数帯域が分かれているという性質を利用して、Spotifyなどの音楽再生アプリでは*イコライザー(EQ)*という装置で楽曲の聴こえ方を微調整することもできますね。",
+      "translation": "利用不同樂器偏重不同頻帶的特性，Spotify 等播放器可透過*等化器（EQ）*微調聽感。",
+      "source_sha256": "4ee4789361e2380df0fe3326fc2abc9aa5320849753860a07efc65cd3112c937",
+      "translation_sha256": "ca54093d561320bf400abd517163d5df83011632b3c0efaeddec71f5bd56c895"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21,
+        22,
+        23
+      ],
+      "source": "SQPROTECTED005TOKENSpotifyで「ボーカルブースター」を選択した場合",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜Spotify 等化器畫面\n> 「イコライザ」＝等化器；「プリセット」＝預設；「ボーカルブースター」＝人聲增強；「リセット」＝重設。\n\n原文圖例：Spotify 選用人聲增強設定",
+      "source_sha256": "7e4eecc54ab18e0fbbdfb594bdc191f9de151196eb52ee739bc8d4e0f038795e",
+      "translation_sha256": "2fff98f06515dece439947c9cafbfe60fb8bbb2d0b4f14bb8b5ff726c4605acd"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "ヨコ軸が周波数(右にいくほど高い)、タテ軸が音量(上にするほど大きい)という見方になっています。",
+      "translation": "橫軸是頻率，往右越高；縱軸是音量，往上越強。",
+      "source_sha256": "d41e2b1065e838401b6b4b1b6a55d035b966831a8c5fd52c4665767cb4f3e93a",
+      "translation_sha256": "1b0347cb8c3fff3231610c35bcb017c0632e95b460b331d7595c653b7065353b"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "ベースを強調したければ低音域を上げるし、ボーカルをよく聴きたかったら中音域を上げる……といった具合です。「低音域、中音域、高音域」という言葉は、もはや専門用語というより日常的な語彙になっているかと思います。",
+      "translation": "想加強低音，就提高低頻；想讓人聲清楚一點，就提高中頻。低頻、中頻、高頻，已經很接近日常用語。",
+      "source_sha256": "23e981e66f71e653d17e59521e4e4caad890ef070f662bb1ff854c6f66583527",
+      "translation_sha256": "06e45e2cb28728b544b7cc3b0a1b1219f76faad907dc569e82e89fa30b90979c"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "### スペクトラム・アナライザー",
+      "translation": "### 頻譜分析儀",
+      "source_sha256": "e861ba80c2b40da6bbae203ee5dc31d346bddc23ea6880c2b33789573ccfcc27",
+      "translation_sha256": "ec691823e5a218246eed5664a04cfbd35582e48cb2c8a3fa3267da77c37f0439"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "そして、楽曲の中で具体的にどんな周波数帯が鳴っているかについては、**スペクトラム・アナライザー<sub class=\"eng\">Spectrum Analyzer</sub>**、略して「スペアナ」という機器を使って計測が可能です。スペアナは、*①どの周波数帯*が *②どれくらいの強さ*で 鳴っているかをEQのようにヨコ軸・タテ軸のグラフにして表示してくれるものです。",
+      "translation": "要知道曲子實際有哪些頻率，可以用**頻譜分析儀（Spectrum analyzer）**。它像 EQ 圖那樣，用橫軸、縱軸顯示：*哪個頻帶*，有*多強*的能量。",
+      "source_sha256": "a7cdd42c64d82fa7be4777e06ffe02eaef316fd8c84c3db264879918fe5634bb",
+      "translation_sha256": "518a7b3549faed8c6e3814a5c2c3486b5f111022bf9ddf47c204937f91251a8e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "こちらは実際にミニマルな電子音楽を分析しているようす。この曲の分析結果としては、低音域は60Hzあたりに、高音域は10k(=10000)Hzにピーク(尖った山)が来ていることが分かります。中音域は弱めで、「ｶｰﾝ」という音が鳴った時だけピークが現れます。こうして音楽に含まれている周波数を視覚的にチェックできるんですね。",
+      "translation": "這是分析一首極簡電子音樂的實例。低頻在約 60 Hz、高頻在約 10 kHz，也就是 10,000 Hz，有明顯峰值。中頻較弱，只有某個敲擊聲出現時，才冒出峰值。這樣就能用眼睛觀察聲音的頻率。",
+      "source_sha256": "1c5b0f7b963173cd5142d5b9b3c83fc7208bb4c6b00031ac30ac834405dfedec",
+      "translation_sha256": "9b85773a5093bd5a3fe060eb37ecf5f5374f877cae495295fd8264afdb93de60"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "このような周波数の分布図のことを、音響の**スペクトラム<sub class=\"eng\">Spectrum</sub>**と呼びます[^sq-3]。私たちは、幅広く分布した周波数を摂取して音楽を楽しんでいる。これがまず今回のお話のスタート地点です。",
+      "translation": "這類頻率分布，稱為聲音的**頻譜（Spectrum）**[^sq-3]。我們其實同時接收分布很廣的頻率，從中享受音樂，這就是這次的起點。",
+      "source_sha256": "36ca695084d0b1ab82652e66d0601550b8f508f7787eaf890e227f9aa1a2131b",
+      "translation_sha256": "e961ac54ea5e23f4e36f9762dfea416bce4bae000496ba136a54f533e43603f5"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "### チューナー",
+      "translation": "### 調音器",
+      "source_sha256": "fede517ad7b7d0fe896204deb4ad36110f2ce98e683c5b7359df1d5ca9b8e510",
+      "translation_sha256": "e7212859443a9001fc4f7ebcb639151456a6b4c334b46619e66457469b4a66de"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "とはいえ、周波数はあくまでピッチであって、音色とは違います。その証拠に、同じ高さの音を鳴らしたって、楽器が異なれば音色はもちろん異なります。",
+      "translation": "但頻率和音高的關係，還不能直接解釋音色。同一音高，不同樂器仍然聽起來不同。",
+      "source_sha256": "528db8fe32be7675ad78a45be343ab2f185694fde7b331c9c04738413d754fda",
+      "translation_sha256": "e169b799be151805f0eaa8b25b3a9820546aefcd672776731f3a99246e264b21"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "こちらはいくつかの楽器のピッチをチューナーで検出している動画。周波数はみんな揃って220Hzですが、その音色はそれぞれ異なります。じゃあ音色を決定しているものは何なのでしょうか……？",
+      "translation": "影片以調音器檢測幾種樂器，都是 220 Hz，音色卻各有特色。到底是什麼決定音色？",
+      "source_sha256": "b870844655ef9b93efcfac7903f76f92ce35edcf8cb8beb0e3109ee7ccd0748b",
+      "translation_sha256": "6740d8cabca56af2a7b7f4d0a14ca5412a87dd261010c8fbb7698c8a5420b7f0"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "## 2. 音の三要素",
+      "translation": "## 2. 聲音的三要素",
+      "source_sha256": "b8a9f3f603e41f5cba4fabe69d90a676eaca6b87661204db070b43abaa9c726d",
+      "translation_sha256": "80c0743524356e15208223a77d2e505651e075ea379888c16695dc0ccbfe09e3"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36
+      ],
+      "source": "その答えとなるのが、**波形<sub class=\"eng\">Waveform</sub>**です。さっきはウネウネした形の波(SQPROTECTED008TOKEN)を例にとりましたが、この波の形というのが無数に考えられるわけです。「波形が、音色を決める」。このことが分かりやすいのが、人工的に音色を加工して作る電子楽器、*シンセサイザー*です。",
+      "translation": "答案是**波形（Waveform）**。剛才用彎曲的波（SQPROTECTED008TOKEN）當例子，但波的形狀其實有無數種。「波形決定音色」這件事，在人工生成、加工聲音的電子樂器——*合成器*——上最容易理解。",
+      "source_sha256": "1f7cbc43470a3200f77468f80a2278195455e7e484aa0353a0f44a215da058ad",
+      "translation_sha256": "6fbdb3b6c6fa3e1c0d5fffceb020299a798fd7e615999eb36ffd0a67f233c0d1"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        38
+      ],
+      "source": "古典的なシンセサイザーでは、スイッチやノブなどで音波の形を選んで、それを元に色々な音色を生み出していきます。特に代表的な波形が5つあるので、実際に波形を見比べながら聴いてみましょうｯ",
+      "translation": "傳統合成器用開關、旋鈕選擇波形，再進一步做出各種音色。先看五種代表波形，邊比較形狀、邊聽聲音。",
+      "source_sha256": "a7fc46ab27645b1bde7e921b180db6b93fa8e5a99c8b4dbc65755d2a22c47e01",
+      "translation_sha256": "54eddd9f2e8a24090f0f67f57b83814275f76e68142fe73c21968a4d68923c0a"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39,
+        40
+      ],
+      "source": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜基本波形的聽感\n> 由左至右：\n> | 波形 | 圖中文字描述的聽感 |\n> | --- | --- |\n> | Sine／正弦波 | 安靜、清澈透明 |\n> | Triangle／三角波 | 稍微有些悶 |\n> | Square／矩形波 | 明亮，也帶有穿透感 |\n> | Sawtooth／鋸齒波 | 閃亮而豐富飽滿 |\n> | White Noise／白噪音 | 隨機；沙沙作響，感覺吵雜 |\n> 原圖附註：「以上是個人的感想。」\nSQPROTECTED011TOKEN",
+      "source_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177",
+      "translation_sha256": "895d8b7615def2097bd64b2295f696fae5d8b5a45fab552a61c3b5dc9e2549af"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "左の正弦波(サイン波)から右のホワイトノイズまで、順に鳴らしました。なんとなくですが、波の形がトゲトゲギザギザしてくると、サウンドとしてもギラギラと開放的な音色になっていきますね。波の形が異なれば、あなたの鼓膜の揺れ方が変わる。それが、脳の中では“音色の違い”として認識されるわけです。",
+      "translation": "從左邊的正弦波，到右邊的白噪音，依序播放。感覺上，波形越尖銳、鋸齒越多，聲音也越明亮、奔放。波形不同，鼓膜振動的方式不同，大腦就感受到音色差異。",
+      "source_sha256": "80ab4202eaba0f0e50272f1ad4795469209a27ccb6f71cac029e5d0c425c9f56",
+      "translation_sha256": "b5506b44349346e4d779e6285baa382553eafd255802ee53ba8b72a1b57abb76"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "というわけで、周波数は*ピッチ*となり、振幅は*音の大きさ*となり、波形は*音色*となる。これがいわば、物理の世界と音楽の世界を繋ぐ関係図です。",
+      "translation": "因此，頻率對應*音高*，振幅對應*音量*，波形對應*音色*。這像是連接物理與音樂的關係圖。",
+      "source_sha256": "54ba417f740693f86812a19ba32d0559c290a9faf15d2ea8fc2f5b3210f9e131",
+      "translation_sha256": "e8894f282270eaf19c35b5f7523ec59ffc76ed0111a6db135034bcbef2b1cfbb"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43,
+        44
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜聲音的三個要素\n> 橫軸是「時間（秒）」。依原圖的簡化對應：「振幅＝音量」「頻率（周波数）＝音高（ピッチ）」「波形＝音色」。",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "40e8d67bc091bdcdabd2e841fbb003e1e8e9f99c910a0d8220c075905bd12092"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45
+      ],
+      "source": "音の大きさ、高さ、音色。この3つは、「**音の三要素**」とも呼ばれています。理科の授業では周波数と振幅は教えても、音色だけは音楽的な話だからすっ飛ばしちゃうんですね。それをここで補う形になりました。",
+      "translation": "音量、音高、音色，合稱**聲音的三要素**。自然課常講頻率、振幅，音色較偏音樂，容易被跳過，這裡就把它補上。",
+      "source_sha256": "808caa4aeba987b3effc88cdedc8bdb98c64ca4f0e3ea4f6956345bfeee924c8",
+      "translation_sha256": "94004bb9706f26fa7922ff9827ece2e99a750059e0b87e4bd6a4ace56cb8b140"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46
+      ],
+      "source": "## 3. 周波数成分",
+      "translation": "## 3. 頻率成分",
+      "source_sha256": "7195714de0309249c43d1da402581794887bd17d2abba91cb81979306f452724",
+      "translation_sha256": "15738cc089499189e5a3b5cc499cdd376893ea42a100f26a03bbf00eb78c867a"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        47
+      ],
+      "source": "さて、さっき「波の形がトゲトゲしたら音もギラギラしがち」なんて話がありましたが、しかしちょっと説明がザックリすぎますよね。もう少しきちんと、音色の特性を数値的に把握したいという気持ちが当然わいてきます。",
+      "translation": "不過，「波形尖，所以聲音亮」仍太粗略。我們當然會想更精確、甚至用數值描述音色。",
+      "source_sha256": "e10c4650c79f541ecc8c38041bb5bbd34cd7ee08bc35da9e665dc9a2c0460c2f",
+      "translation_sha256": "6daab915e1985560df7655a9693a7ae30659945d74ab08efcf3c006e1db56f22"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48
+      ],
+      "source": "そこで登場するのが、先ほどの*スペアナ*です。スペアナは楽曲全体の分析だけでなく、たった1音だけでも、そのサウンドの周波数の分布を調べることができます。たとえばベースギターの弦をはじいて鳴らした重低音を、アナライザーに通してみます。すると……",
+      "translation": "這時就再用*頻譜分析儀*。除了整首曲子，也能分析單獨一個音。例如，撥一下低音吉他的弦，看看它的頻率分布。",
+      "source_sha256": "e62db1ca2bbf30a8fc38d58ea9d36ce22f0b24f01bc4e610806bdbd21f9c387d",
+      "translation_sha256": "e37b27009b6c101b98e704bd3a665c2cc08f7bfb74ffc8f73dbbc3f63c44e449"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        49
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "こんな感じになりました。と、ここでさっそく重要な発見があります。確かに“重低音”を司る200Hz以下あたりの周波数帯が強く反応している一方で、*それよりも明らかに高い周波数*までの鳴りが検知されているのです!! 弦を弾いた瞬間は10k(=10000)Hz以上まで検出されているし、その後も2k~3kHzくらいまでが反応し続けています。",
+      "translation": "結果如下。馬上就有重要發現：除了約 200 Hz 以下的低頻強烈反應，*明顯更高的頻率也出現了*！撥弦瞬間甚至超過 10 kHz，之後也仍有 2～3 kHz 的成分。",
+      "source_sha256": "ac2fdc5a335f86f68f2ce3870591b007fd605cffaf37c9aedc2002cb9f7407ee",
+      "translation_sha256": "7d9c759b7a4cd6fc06ddc9cb2d5d2bca937ef6204239b8408e2a3e9e1b5b6242"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "これはつまり、こういうことです。**一見“重低音”と言われるベースの音でも、実はその中には鳥のさえずりと同じような高音域のサウンドも微弱に含まれている**。それをこのスペアナは教えてくれているのです。",
+      "translation": "這表示：**即使被稱為低音的貝斯聲，裡面也含有微弱、像鳥鳴那樣位於高頻的成分。** 頻譜分析讓我們看見了這點。",
+      "source_sha256": "d8c00188cc645d5cf6e464f8d661c519a60e77303b9169eaed384ab259d96208",
+      "translation_sha256": "a91246c7741ad824d6e4ef1bdfd888f2f7399d232c400e4f4c15b193c882b40e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "実はチューナーが検出するのはあくまでもこのうち*一番低い周波数のピーク<sub>(尖った山のところ)</sub>*だけで、今回だと55Hz辺りになります。",
+      "translation": "以這個示範來說，調音器主要抓到的是*最低的頻率峰值*，約 55 Hz。",
+      "source_sha256": "5ff50915990b2d084b935d7a7153546808d58155328fbaca582e314d4b528be7",
+      "translation_sha256": "8766fa94a20ff0c58dbe80759385caa79891d7b01f90f679aa56893b6ca7d68c"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜調音器判讀的頻率\n> 黃色箭頭：「調音器所偵測的頻率」。座標：Frequency（Hz）＝頻率（赫茲）；Volume（dB）＝音量（分貝）。",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "bbc654d814a52920b2de5071e01110ba94c4ec3f32d5a230316dc50ea914ea1e"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        55
+      ],
+      "source": "私たちが音を聴くとき、このメインのピーク周波数を“ピッチ”として認識します。一方で楽器の音にはそれ以外の周波数もたくさん含まれていて、それが「こもった音色」や「ギラギラした音色」といった音色の印象を決定づけているのです！このように、音が含んでいるさまざまな周波数群を、**周波数成分<sub class=\"eng\">Frequency Components</sub>**といいます[^sq-4]。",
+      "translation": "聽聲音時，我們把主要的基礎頻率認成音高；其他許多頻率，則共同決定悶、亮等音色印象。這些聲音裡的各種頻率，稱為**頻率成分（Frequency components）**[^sq-4]。",
+      "source_sha256": "7dcf0d400d2a3dabda644762acaa8069dc1ce1141cc3c7284218ca94c1189fa5",
+      "translation_sha256": "837c42a95fe681e08218c9ca0207d350e160b33ed14297e5155905e2d159ae9f"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        56
+      ],
+      "source": "少しフランクに言うと、これは食品の原材料に似たようなところがあります。ケチャップを食べたときに我々が主として検知するのはトマトの味ですが、実は塩やお酢やタマネギなども含まれていて、そういうのが全部合わさって「ケチャップの味」が構築されている。ケチャップにタマネギが入っているなんて、普段はあまり意識しないですよね。楽器の音も同様で、我々は主の周波数をピッチとして認識する一方で、周波数成分の混ざり合ったものを音色として味わっているのです。",
+      "translation": "可以拿食品原料比喻。吃番茄醬，主要感受到番茄，但其實還有鹽、醋、洋蔥，全部合起來才是番茄醬的味道。平常不會特別想它有洋蔥吧？樂器聲也一樣：把主要頻率認成音高，同時把混合的成分當成音色來感受。",
+      "source_sha256": "caf37cba8f0e51c69976cda163a414ab096a7d398c2688774fb9d71fbdb5a709",
+      "translation_sha256": "31e8bba9693152458b8cd17e9b1dcc228ed08cee9bca83409a14e108c41f9992"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        58
+      ],
+      "source": "というわけで、音色が異なるとはどういうことか。ある視点から答えると、それは*波形*が異なっているということ。別の視点から答えると、それは*周波数成分*が異なっているということ。これは同じ現象を異なる視点で見たものであって、「波形」と「周波数成分」はペア関係にあり、片方が分かればもう片方も分かる関係になっています。",
+      "translation": "所以，音色不同，可以從一個角度說是*波形不同*，從另一角度說是*頻率成分不同*。這是觀察同一現象的不同方式，波形與頻率成分彼此對應；知道其中一方，也就能得知另一方。",
+      "source_sha256": "cd1f0448ef1bfd1cc1569b16822004f103f8da5b2c799c0e301e8fae8c5210e7",
+      "translation_sha256": "2e9d8ce444040a97f6db8c827a3e7bcb65af3c97e5c875d370443e0a3576eb05"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 4. 倍音と上音",
+      "translation": "## 4. 諧波與上音",
+      "source_sha256": "762c724744b3e13f062b167442eb93ed8f6d139ee39787672828bd6453311e61",
+      "translation_sha256": "cb740f6cdce1f75040eaa897cc92dbe9efd31bef665393dd103e73e535205418"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        60
+      ],
+      "source": "スペクトラム・アナライザーによって、楽器の音色をかなり数値的に捉えることが可能になりました！それではさらにもう一歩踏み込んで、具体的にその数値に何か法則がないのか、それを調べてみます。",
+      "translation": "既然頻譜分析能把音色數值化，再進一步看看這些數值是否有規律。",
+      "source_sha256": "cc066e485c95362cf269289aff6a5e82fca612faeff8d4a964dc6db0b7984393",
+      "translation_sha256": "a3e0ca9a2a5460ca57c9cfccc86ff8f6a133fd57083cfc7514b11a7c5439bf91"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        61
+      ],
+      "source": "注目するのは、特に検出音量が大きくなっている周波数の「ピーク」の部分です。先ほどのベース音のピークの周波数を辿っていくと、実は面白いことが浮かび上がってきます。まず一番低いのが55Hz。その次は110Hz、次は165Hz…というふうになっていて……",
+      "translation": "注意那些特別強的峰值。剛才低音的第一個峰值在 55 Hz，下一個 110 Hz，再來 165 Hz……",
+      "source_sha256": "3f7c9b16aae940375d90afc40caa32a627ffd3eac3be94e4c2e2909f5c382889",
+      "translation_sha256": "3d56128fe0c8272477103d0259f933fceee0725fd286aa66f22e0dc7c9018278"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        62,
+        63
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜低音聲音中的泛音\n> 圖上標示 55、110、165、220、275 Hz。橫軸 Frequency（Hz）＝頻率（赫茲）；縱軸 Volume（dB）＝音量（分貝）。",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "157db7858b33813e981c45a4ccdb6041ae6f487878ee286135d2fc7bb3cdf0a2"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        64
+      ],
+      "source": "法則がわかりますか? 初めの周波数をちょうど*2倍,3倍…*と倍数にしていったところがピークになっているのです!(・□・´)",
+      "translation": "看出規則了嗎？正好是最初頻率的*兩倍、三倍……*！(・□・´)",
+      "source_sha256": "c047639372a6c68d573d0a98a4b73a1768b5126737f52797347b701db08bf761",
+      "translation_sha256": "5c9b0fbf5ad5dd1a3cdf679a86e5e07a910810d6eb1e12e5a03fc3105d304b9c"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        65
+      ],
+      "source": "これはベースギターだけに限った話ではなく、ピッチ感の明確な楽器の音色にはみな共通した特徴です。このとき、最も低い周波数のピークを**基音<sub class=\"eng\">Fundamental</sub>**、対して基音を整数倍した周波数群のことを**倍音<sub class=\"eng\">Harmonics</sub>**といいます。",
+      "translation": "這不限於貝斯，而是音高感明確的樂器音色所共有的特徵。這裡把最低的基礎峰值稱為**基音（Fundamental）**，其整數倍頻率的成分稱為**諧波（Harmonics；日文作「倍音」）**。",
+      "source_sha256": "02ee3323b651e6e1a0ffe513d2951b6e2a3b9e531bec7fa60b36908073432bd1",
+      "translation_sha256": "8b7b3e208d501ba65fd324a91831d15c38994a3b0049417c59ea0f119de243f1"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        66
+      ],
+      "source": "それからこの音色にはキッカリ整数倍した音だけではなく他の周波数も含まれていて、それが豊かな音色に繋がっています。そういった非整数倍の音も全部ひっくるめて、基音よりも高い周波数成分を**上音<sub class=\"eng\">Overtones/オーバートーン</sub>**といいます。",
+      "translation": "實際聲音也包含不完全符合整數倍的頻率，讓音色更豐富。把這些也納入，所有高於基音的成分統稱為**上音（Overtones）**。〔譯註：原文「倍音／Harmonics」在本單元譯為「諧波」，指基音的整數倍；「上音／Overtones」也常稱泛音，則包括高於基音的整數倍與非整數倍成分。兩者的範圍與編號方式不能混用。〕",
+      "source_sha256": "4b3910e6b164ab03b37d667413807bc1e4ee1069047075d0ba1e82f1fa058936",
+      "translation_sha256": "3df905b7399566e525ffbc0b70c5be6b6c1faa2327e8e62f5401e438ca0e7d1e"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "基音 <sub>(Fundamental)</sub>",
+      "translation": "基音（Fundamental）",
+      "source_sha256": "710a20dc32b45114b1b74dcdc863899f8e1cb405a2f3256e3e6bb70b9240c685",
+      "translation_sha256": "7da253d4623ad62ef6772a143c958e83c4ad562394bc5dae64a07d8668168570"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "ある音の周波数成分のピークのうち、最も周波数の低いもの。人間がその音の音高として知覚する周波数の音。",
+      "translation": "在一個音的各個頻率峰值中，頻率最低的那一個；人耳把這個頻率的音知覺為該音的音高。〔這是此處原文採用的入門定義。〕",
+      "source_sha256": "797c773454086529fdc40452c553c0260539a53733c756c0028c9a2b0220bbf7",
+      "translation_sha256": "1eac034614032b6978ff6ac24224356a4602d81313f6c188fba4fbbc2849fdc1"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69
+      ],
+      "source": "倍音 <sub>(Harmonics)</sub>",
+      "translation": "諧波（Harmonics）",
+      "source_sha256": "0b96b923c42e4abb04c7517a37fdc76149831c025a6e1b5d73708e3e0188ba4d",
+      "translation_sha256": "3516254e5f66c257fac2155d6da08051fafbbf575ed72f69392bc100720cb5bc"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        70
+      ],
+      "source": "ある音の周波数成分のうち、基音を整数倍した周波数に一致する部分のこと。もしくは単に、ある基本の周波数を整数倍した周波数の音のこと [^sq-5] 。",
+      "translation": "頻率等於基音整數倍的成分；也可泛指相對某個基礎頻率，呈整數倍的音[^sq-5]。",
+      "source_sha256": "f338cef7f6f8b1043a0b9158da8e02b21c0e598036393d8ec4a93d3a47426f18",
+      "translation_sha256": "b6e467ec7873103ccab53c6fc4e9a345c21f3270b822a92e3942aad00d4a2b23"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        71
+      ],
+      "source": "「倍音」という言葉の語義には若干のブレがある [^sq-6] 。",
+      "translation": "這個詞的使用範圍，有些差異[^sq-6]。",
+      "source_sha256": "2c1ab137ae2fbdd8c64514e9d4cb3a6eb8e5adbe1cc24db3fd08df0dd2ced419",
+      "translation_sha256": "b171379266c0d17bfb1d5d455a1fb9b9268167ef0e599a7f7da2105c2c76287b"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        72
+      ],
+      "source": "上音 <sub>(Overtones)</sub>",
+      "translation": "上音（Overtones）",
+      "source_sha256": "180010c651af20ab5dfc2712a665bf70dc48ed976d3079da7187b4bb0ecd3dab",
+      "translation_sha256": "8084d4abeb107b1bb33aeca1eaf92e7121b17ea94c251079b0ef3064de0ffd95"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        73
+      ],
+      "source": "ある音の周波数成分のうち、基音よりも高周波数の部分のこと。",
+      "translation": "聲音中，高於基音的頻率成分。",
+      "source_sha256": "7c3c96d8498aef02990cb503634d213d63ecb1a5eaba2b6b6c34e3571535d0ba",
+      "translation_sha256": "fb51d2c0abe49cd5f226078f2d67816eeef2d2546d2e94a483538f42886213cb"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        74
+      ],
+      "source": "倍音のうちひとつだけを指したい場合は、周波数が2倍の音なら「第2倍音」、3倍なら「第3倍音」というふうに呼ばれます。",
+      "translation": "要指定其中某一個，兩倍頻率叫第二諧波，三倍叫第三諧波，依此類推；編號以基音為第一諧波計算，這是原文「第 n 倍音」採用的編號方式。",
+      "source_sha256": "9ba25df2a9e74e95822c1147b8776e98aae67b068ba7cdfe26d69aed89348409",
+      "translation_sha256": "9e4fd0942c88d3d999b935eae4ff97455b000f5ef85ce7a00e504737b985610d"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75
+      ],
+      "source": "改めまして、基音はチューナーが検出するピッチを決定する存在で、対して上音は音色の大部分を決定する存在となります。このことは実験で簡単に確かめられて、試しにイコライザーを使って上音を全て削ってしまうと、途端に音色の区別がつかなくなってしまいます。",
+      "translation": "簡單重述：基音與調音器偵測的音高有關，上音則決定很大一部分音色。試著用 EQ 刪掉上音，就能做個實驗。",
+      "source_sha256": "848756adf0a6330cfe1063b2692043ed1663febc29cc778e8fb4a934133d9768",
+      "translation_sha256": "c50861905da70f6d30f2b04f0cffbc59fb7ccc1034bdf52dbacde9146fbc294d"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        76,
+        77
+      ],
+      "source": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED017TOKEN\n\n> [!note] 圖內文字譯註｜濾除基音以上的成分\n> 綠字：「保留基音」。黃字：「把上方泛音全部切除」。\nSQPROTECTED018TOKEN",
+      "source_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605",
+      "translation_sha256": "03765f610d10f15c19d17e06e7ee9fbdbe67f29f45513120b459e64eb99d0642"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        78
+      ],
+      "source": "これは記事の冒頭に聴いた色々な楽器の音ですが、でもどれがどの音だったか、全く分からないはずです。ピッチの揺れや音の伸びに若干の違いはあるものの、音色としての個性を感じることはほとんどできません。",
+      "translation": "這些是開頭聽過的樂器，卻幾乎認不出誰是誰。音高晃動、持續時間略有差異，但原本的音色特色幾乎消失。",
+      "source_sha256": "13ec3024fb221a580130844fe283799fa6da2878fd017f22a0a6520c695860fc",
+      "translation_sha256": "9ea991ea046e04b62fc6ca0d535d7c953a23f91efc6d6fdf33b72bcc04062b10"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        79
+      ],
+      "source": "元々の音色はこうでした",
+      "translation": "原來的音色如下",
+      "source_sha256": "ddcd6a3191d5a26a8d01d217f3bacbea0f14ee0368f14cae0fe9f369a4582ac1",
+      "translation_sha256": "4686d5ffa6a0e048e38b966464523548ee7835470cd795d4ea17291ac5710afd"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        80
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        81
+      ],
+      "source": "上音を取り除いたら、全ての音が味気ない音に変わってしまった。これは言わば、いろんな飲み物から成分を分離させていったら結局ぜんぶ水になったみたいな話です。私たちは上音の周波数成分を音色として味わい楽しんでいるのです。",
+      "translation": "拿掉上音，各種聲音都變得平淡，就像把不同飲料的其他成分分離，最後都只剩水。我們正是在品味上音的頻率成分。",
+      "source_sha256": "5066249593fefc3facac413a9a3e8d185d89029f1751cc497c539bb53d6c9a07",
+      "translation_sha256": "3aa2471f5c71d64763d8ab4cd1b4d048914886e18dd3c10cc6c14d6def859f0b"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        82
+      ],
+      "source": "> いろいろな倍音は，決して一様に含まれるわけではなく，楽器，音高，発法，その他によって，ある倍音は強く，ある倍音は弱く，というようなさまざまな場合を生ずる。それら各倍音の発生状況は，機械で分析することができるが，人間の耳は，それらの混合したものを直観的に総合して，基音の持つ音質として感じ，識別するのである。  \n>  石桁 真礼生, 末吉 保雄, 丸田 昭三, 飯田 隆, 金光 威和雄, 飯沼 信義. 楽典―理論と実習(pp.12-13).",
+      "translation": "> 各諧波的含量並不一致，會依樂器、音高、發聲方式等而有強有弱。儀器可以分析這些成分，人耳則把混合的結果直覺地整合，感受並辨識為這個音的音質。  \n> 石桁真禮生、末吉保雄、丸田昭三、飯田隆、金光威和雄、飯沼信義，《楽典―理論と実習》，第 12–13 頁。〔依原文引用翻譯〕",
+      "source_sha256": "58dd8a73f2be33b05a7031e2ffe55644bd8d889ec70b662055e48d0fcee23f7e",
+      "translation_sha256": "9c82b4c605cbb47efec52109406eb11f93c06f2f200423e0da9438604c0f39b4"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        83
+      ],
+      "source": "「直感的に総合して、識別する」って……なんか私たちの脳、けっこうすごいことをしてるんですよね。",
+      "translation": "「直覺地整合、辨識」……我們的大腦，其實做了很厲害的事呢。",
+      "source_sha256": "3f6703d4cea5d40e347fb5dfd4affe8cb23f49ffd47e568b6d834c3a80211c56",
+      "translation_sha256": "9d9e321a21ec9d6b0165577a79f07cf25dad57e8499586c1845496544ccdf1d0"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        84
+      ],
+      "source": "## 5. 楽音とノイズ",
+      "translation": "## 5. 樂音與噪音",
+      "source_sha256": "5b9e728a3aa5bf62e5a7001998bcaa4a41e4c7cfd96f66f8104d785bf9ea4182",
+      "translation_sha256": "d24e72f00004bd1f3c9292ceb5d0cf22c3f0259eb0f9864e6e997dcd99365683"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        85
+      ],
+      "source": "アコースティック楽器の音色の周波数成分は複雑で、揺れや鳴らしている間の変化、演奏に伴うノイズなども全部含めてそれぞれの楽器の“味”となります。一方、*シンセサイザー*では、自然界には存在しえないような、シンプルで揺れや変化のない一定な波形を生成することができます。",
+      "translation": "原聲樂器的頻率成分很複雜，包含波動、持續發聲時的變化、演奏噪音，全部形成它的味道。*合成器*則能生成自然界不容易出現、簡單且持續不變的波形。",
+      "source_sha256": "823090b9ee10802dc29577aa67968978e52b0f4c99d3c5e7b8c4017fbe3521b9",
+      "translation_sha256": "00cd25d2f8dfa4f5c1c2b1b509401a3dd85515e3d5db187f8d653614ceccf1a1"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        86
+      ],
+      "source": "さっき紹介したシンセの基本波形5つの周波数成分には、実は5つとも面白い*数学的な特徴*があります。せっかくなのでそれも紹介させてください。",
+      "translation": "剛才五種基本波形，各有有趣的*數學特徵*，也來看看。",
+      "source_sha256": "a0a8e4d6c11046ef7cc94763e2136a039d579577297871f3d9b18f3606068d51",
+      "translation_sha256": "e004a744739ec1ad537cd1d66133fcfeb7062a97d2128c709bd0f3ea5185f9b5"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        87,
+        88
+      ],
+      "source": "SQPROTECTED020TOKEN\nSQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED020TOKEN\n\n> [!note] 圖內文字譯註｜基本波形的頻率成分\n> 由左至右：\n> | 波形 | 圖中文字描述的聽感 |\n> | --- | --- |\n> | Sine／正弦波 | 安靜、清澈透明 |\n> | Triangle／三角波 | 稍微有些悶 |\n> | Square／矩形波 | 明亮，也帶有穿透感 |\n> | Sawtooth／鋸齒波 | 閃亮而豐富飽滿 |\n> | White Noise／白噪音 | 隨機；沙沙作響，感覺吵雜 |\n> 原圖附註：「以上是個人的感想。」\n> 頻譜圖中「基音」為基頻成分，「倍音」指諧波成分；整數 1、2、3……表示基頻的倍數，省略號表示還有更高頻的成分。各波形下方的說明如下：\n> | 波形 | 原圖的成分說明 |\n> | --- | --- |\n> | 正弦波 | 完全沒有上方泛音，只有基音 |\n> | 三角波 | 只有奇數次諧波；第 n 次成分的振幅為基音的 1/n² |\n> | 矩形波 | 只有奇數次諧波；第 n 次成分的振幅為基音的 1/n |\n> | 鋸齒波 | 包含所有整數次諧波；第 n 次成分的振幅為基音的 1/n |\n> | 白噪音 | 包含所有頻率範圍；隨機起伏 |\nSQPROTECTED021TOKEN",
+      "source_sha256": "4431ee606bd41c0881e0b74d56cf78cf58556810348a9ad18f5f2de43425bf4f",
+      "translation_sha256": "bbf45a89a132dd8903835d3989bc68a601441dfc0dd1f04cec7ce198b1cc0f2d"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        89
+      ],
+      "source": "サイン波(正弦波)は上音が一切ありません！音波の世界で唯一「その周波数だけを純粋にお届けする波形」なのです。そのため、サイン波は**純音<sub class=\"eng\">Pure Tone / Simple Tone</sub>**とも呼ばれます。  \n三角波・矩形波は奇数倍の倍音だけが含まれている、そしてノコギリ波は全ての整数倍音が整った比率で含まれている……。「こもっている」「ギラギラしている」といった音色の感じられ方が、倍音の含有量と直結していることがよくわかりますね。  \nまた三角波・矩形波・ノコギリ波のどれを見ても、**倍音の倍数が増えていくにつれて含まれる成分量が減っていく**のもひとつ重要なポイントで、これはシンセサイザー以外の楽器の音色でも一般に見られる傾向です。",
+      "translation": "正弦波完全沒有上音，只包含單一頻率，因此稱為**純音（Pure tone／Simple tone）**。  \n三角波、方波只含奇數次諧波；鋸齒波則以規律比例包含各整數次諧波。這就能理解，悶或明亮的感受，與諧波含量息息相關。  \n另一個重要特點是：這三種波形都隨著**諧波次數增加，成分強度逐漸降低**。許多其他樂器也常有類似趨勢。",
+      "source_sha256": "32edd70d4e7ac263f06be0949ff01acea84e154fa437471f9e446b7918d07897",
+      "translation_sha256": "7fbe3e7ebe436890655aa75bdf3281be424a1f1a546fb9db97132b663485e623"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        90
+      ],
+      "source": "### 周波数成分とピッチ感",
+      "translation": "### 頻率成分與音高感",
+      "source_sha256": "29061e94574bf14eccb0305e663c65588c908b2a9589fe658e77ca5eed87b230",
+      "translation_sha256": "338bb94301bc16e2542da3784d83c970018674c3326b7a322d1312cf1f3d4adb"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        91
+      ],
+      "source": "その一方、最後のホワイトノイズは極めて特徴的で、整数/非整数に関係なくあらゆるHzの成分がほぼ均等に含まれています。チューナーは周波数成分の“山”を検知するわけですけども、こうも均一に成分がバラけていたら、ピッチは検出できません。それは人間の耳でも同じことで、このような成分分布だとピッチ感を感じることはできない。だからこのｻｰｰｰｰというホワイトノイズの音には、高いとか低いという概念がありません。ピッチというものが存在しないのです。",
+      "translation": "白噪音則很特別，不論整數、非整數倍，各頻率的成分大致平均，沒有明顯的音高峰值可抓。調音器難以偵測，人耳也感覺不到固定音高，因此「沙——」的白噪音沒有單一明確音高。",
+      "source_sha256": "30f550f5b0a10409ff82ba98726eb5e142da5a89591b18a979ee748b91d77610",
+      "translation_sha256": "ddbf68c0da946534735dc695ceb2a2530740e7b44f0be4bc9a236b33b99a1a13"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        92
+      ],
+      "source": "他にはシンバルの「ｼｬｰﾝ」という音やシェイカーの「ｼｬｯｼｬｶ」といった音もこれに似た周波数成分になっていて、ピッチ感はかなり希薄です。だからこの手のパーカッションの音をチューナーにかけても、何も反応してくれません。",
+      "translation": "鈸的「鏘」、沙鈴的「沙沙」也有類似分布，音高感很弱，調音器往往沒有反應。",
+      "source_sha256": "aa9f0f475e4ea7259d92b8d05019e499bd958d756f40070e6081fa19cec640f9",
+      "translation_sha256": "b88ad4753ea0607e3a14dc301608ee232b2b53193b0f22f66ac731bd370cb35b"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        93
+      ],
+      "source": "SQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED022TOKEN",
+      "source_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294",
+      "translation_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        94
+      ],
+      "source": "ガン無視です。だからこそ私たちはこれらの音を使うとき、「キーに合わせた音の高さに調整しなきゃ」とか考えることはないですよね。ただしホワイトノイズほど完全に均一ではないため、希薄ながらもピッチ感が存在はしていて、だからこそパーカッションの音はピッチの上げ下げが可能です。",
+      "translation": "完全不理它。因此，使用這些聲音時，通常不會先想「得調到這首歌的調內」。但它們又不像理想白噪音那麼均勻，仍可能帶有微弱音高感，也能在製作時升降音高。",
+      "source_sha256": "f5c4a3603485cbfd0af3dfe7646e5755c89babdfc435f14cbfb55b5ef54b10df",
+      "translation_sha256": "c0e51d44e1983126553a3ccb3fdce1acbe41c97147f975c0afe7f6b2b61921cf"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        95
+      ],
+      "source": "SQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED023TOKEN",
+      "source_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e",
+      "translation_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        96
+      ],
+      "source": "そしてモノによっては、チューナーが検出できるくらいピッチを伴ったパーカッション音も当然あります。",
+      "translation": "有些打擊聲，音高甚至明確到調音器也能辨識。",
+      "source_sha256": "3460f11ef6f046cc07d8edbed8b30b2be065e13dc483a956a40cd1d6454d7008",
+      "translation_sha256": "8b41c3751377f8a26f2b64306156d634cbc4fe2e48fccbc4bb1bbb81ba627568"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        97
+      ],
+      "source": "SQPROTECTED024TOKEN",
+      "translation": "SQPROTECTED024TOKEN",
+      "source_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e",
+      "translation_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        98
+      ],
+      "source": "こちらのスネアはかなりピッチがはっきり聴こえる部類で、スペアナで分析すると370Hzあたりに分かりやすくピークがあり、これはちょうどF♯(=ファ♯)の音です。面白いのはチューナーの反応で、最初の1打はスルーしたものの、2打目からは「F♯？F？」と、戸惑いながらも結果をお知らせしたり、また無反応になったりを繰り返しています。ちょうどこの辺りが、ピッチ感がある/ないの境目くらいのようです。",
+      "translation": "這個小鼓就屬於比較明顯的例子。頻譜在約 370 Hz 有清楚峰值，接近 F♯。有趣的是，調音器第一次沒反應，第二下開始在 F♯、F 之間遲疑，有時又不反應，大概正好落在容易與不容易感覺音高的邊界。",
+      "source_sha256": "a2838e174f154317729bc25f2ff9cb45528bda8a51982566db1454b0b57c6357",
+      "translation_sha256": "748c1c3e41278fc4b02464e558410395e281540e3599c2f491763735f202e0b3"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        99
+      ],
+      "source": "これは人間のリスナーでも同じことが言えて、これくらいのスネアなら人によってはピッチがあるものとして聴こえてきますから、**パーカッションのピッチ取りがハーモニーのアンサンブルに僅かながら影響を与える可能性があります**。  \nこの問題はけっこう繊細で、キー外のピッチに合わせるとハーモニーから独立して目立つようになりますが、キーからの外れが気になる可能性も。逆にキーの音階のピッチのどれかに合わせると調和はしますが、ハーモニーの一員としての役割を否応なしに担うことになるため、今度はそれがかえって邪魔になる危険もあります。パーカッションのピッチは、単体としての響きで見ることも大事ですが、実はキーに対してどうアプローチするかという隠れた観点があるのです。",
+      "translation": "人耳也類似，有些人會聽出這種小鼓的音高，因此**打擊聲的調音，也可能稍微影響整體和聲**。  \n這很微妙：調外音較獨立、突出，但可能不協調；調內音能融合，卻也被納入和聲角色，反而可能干擾。因此，除了單獨好不好聽，也有「它如何面對整首歌的調」這個隱藏面向。",
+      "source_sha256": "a036f21376c996ee83d54ce9cabcd9166c12b569c357a0dcb39010c7312f76e1",
+      "translation_sha256": "ddb27b6b2b58b7a48189cca2f5448c79e6f3d132e79dbbd1124ba7cde11fb45f"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        100
+      ],
+      "source": "## 6. 周波数成分とサウンドメイク",
+      "translation": "## 6. 頻率成分與音色製作",
+      "source_sha256": "5fd4b1b488a6b7eae0eb681bc5f20a3fc9ad38a1250ec387ea46751d3d439d33",
+      "translation_sha256": "eca514f71fbd2092cc089ed56bde8b444b68167c57e50c0d01c18ea7b65b3c7e"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        101
+      ],
+      "source": "周波数成分や上音という概念を理解することは、音作りやミキシングにおいて重要です。",
+      "translation": "理解頻率成分、上音，對聲音設計與混音很重要。",
+      "source_sha256": "7851da9c2ce81604fd9d2dbd488b4f228976579bcdfab2c8fc20e3659624fd08",
+      "translation_sha256": "8ce9fec960e3dc73d524b9818860aeddcf3eaf5767e93d62c1216fad3ddfbdd2"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        102
+      ],
+      "source": "例えば激安イヤホンやスマホのスピーカーでは低域があまり鳴りませんが、それでも多くのベース楽器の音が認識できるのは、上音のおかげです。いちばん低い成分がほとんど聞こえていなくても、スペクトラムの上の方の成分のおかげで楽器の存在を認知できているのです。ところがそのベースを担当する音色がサイン波主体のサブベースなどとなると話が変わってきます。",
+      "translation": "例如，便宜耳機、手機喇叭低頻不強，仍常能聽出低音樂器，是因為還有上音。最低成分幾乎沒聽到，較高成分仍讓我們知道它存在。但如果是以正弦波為主的超低音（sub-bass），就不一樣。",
+      "source_sha256": "1270db71b64f6d349d0de828e8cd6e7f38d540b5b90a104bc3de2d283671b112",
+      "translation_sha256": "22802d4d1a94df167a8d447997a56e8f73763c40621cde74ff271bad8d515655"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        103
+      ],
+      "source": "SQPROTECTED025TOKEN",
+      "translation": "SQPROTECTED025TOKEN",
+      "source_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc",
+      "translation_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        104
+      ],
+      "source": "ベース音が聞こえましたか？　先述のとおりサイン波には上音がありませんから、こういった音は環境によっては本当に丸っきり聴こえないこともあり、曲の印象がだいぶ変わってしまうリスクがあります。それを防ぐために波形を少し変えたり、オクターブ上の音を足したり、ディストーションで波形を歪ませて周波数成分を変えたりといった対処をすることも考えられるわけです。",
+      "translation": "聽到低音了嗎？正弦波沒有上音，有些播放設備可能幾乎完全聽不到，讓歌曲印象改變。為了避免，可以稍改波形、加上高八度的音，或透過失真改變頻率成分。",
+      "source_sha256": "0315d1ac653e87beb9a00dd012e9e72ba073a81fcc5f0ed5308bc86fdd961219",
+      "translation_sha256": "589191f67b4863c4c454433dff37e4fe906c8481ae9a8736889ec9344f6baa82"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        105
+      ],
+      "source": "あるいは逆の目線で、ベース楽器も案外と高域が鳴っていることに着目し、「不要と感じた部分をEQで削ることで他の楽器を聴こえやすくする」といったこともできます。",
+      "translation": "反過來，既然低音樂器也有高頻，便能用 EQ 刪掉不需要的部分，讓其他樂器更清楚。",
+      "source_sha256": "a645561e6917376c0c29c4048de531cdb00ae6fb2e243170d3b32317ea82bb05",
+      "translation_sha256": "a254466109aa7cdfab9159bba35ec31c78a9dab1adbf203f4da520dc350ac3eb"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        106,
+        107
+      ],
+      "source": "SQPROTECTED026TOKENEQで周波数成分を調整!",
+      "translation": "SQPROTECTED026TOKEN\n\n用 EQ 調整頻率成分！",
+      "source_sha256": "ee08cfbad6a046b7e7234b326d42ac63d60a662174116911edc9896c0933c4c2",
+      "translation_sha256": "27e52efa8fb14b119ebe86d00e386ae0f179e61f131b183411e4c04b7dd12b2e"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        108
+      ],
+      "source": "音色を原理から理解していれば、様々な場面で応用を利かせることができるわけです。",
+      "translation": "理解原理後，就能在各種場合靈活運用。",
+      "source_sha256": "533c259a549a3f7a5703b036d927b4b0a0fa165d752bef6f8966fa717af35d95",
+      "translation_sha256": "7fd84ca644fc4c80218482e6e4308866b69b82326faae34be0679f6601792fd4"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        109
+      ],
+      "source": "## 7. ハーモニー理論との関係",
+      "translation": "## 7. 與和聲理論的關係",
+      "source_sha256": "01eb50e788fd00a9d19b7dfd3e1ae8b9c8271a83e4a42f60288ce28bb9b3352b",
+      "translation_sha256": "f6004266e639d1ed14825a7e0c1406b41f55acf5f5750eaee3c8bffa0af1f244"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        110
+      ],
+      "source": "今回の内容はずいぶん物理学チック、あるいはミキシングエンジニア向けのような話でしたが、実は*ハーモニーの理論*とも無縁ではありません。というか、ハーモニーと関係があるからこそ倍音は英語で“Harmonics”と呼ぶわけです。そのため理論書ではしばしば音階や調の話よりも先に、最初の最初にこの倍音の話が登場します。",
+      "translation": "這次很像物理或混音工程的內容，但也與*和聲理論*有關。Harmonics 這個名稱就與 harmony 相連，所以有些理論書甚至在音階、調之前，先介紹諧波。",
+      "source_sha256": "c361ab420ba829ada63628e4988b897f84880f29e31f8536c5bd191f494ee6fe",
+      "translation_sha256": "72dd7f96b78d6aaf242362082412da2898be01049c44b38c5639219bef341fcc"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        111
+      ],
+      "source": "その場合はスペクトラム・アナライザーのグラフではなく、*五線譜*で分布を表したものが一般に使われます。",
+      "translation": "那時常不用頻譜圖，而改用*五線譜*呈現。",
+      "source_sha256": "25e58b79e04e150b63aca9241df5bd145f9e5ef9952832491331149ed9e6c122",
+      "translation_sha256": "c95596e0524049e7a9ffd96c0a50396ef6fb4080f817871ee3869292a44ce32b"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        112,
+        113
+      ],
+      "source": "SQPROTECTED027TOKENC音を基音として第21倍音までを並べた楽譜(周波数誤差の大きいものは黒塗り音符で表示)",
+      "translation": "SQPROTECTED027TOKEN\n\n以 C 為基音，列到第 21 諧波；與平均律差距較大的音，用塗黑音符標示",
+      "source_sha256": "7f60a863cd8a8465b77a5bdc4741e578896079eca4d0c52ad6fd962889f0f842",
+      "translation_sha256": "a5e06346013a597b8518dcf10f138c5449f4f8a0f421bd91bb6f97b97843b2ca"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        114
+      ],
+      "source": "実際には基音を2倍,3倍…していった周波数がピアノの鍵盤のピッチとぴったり一致するわけではなくって誤差がある[^sq-7]のですが、まあ楽譜で表すとおおよそこんな具合になります。このように列挙されていった倍音の配列のことを、**倍音列<sub class=\"eng\">Harmonic Series</sub>**といいます。",
+      "translation": "實際上，基音的兩倍、三倍等頻率，不會每次都與鋼琴琴鍵完全一致[^sq-7]，但大致可這樣記譜。依序排列的這組音，稱為**諧波列（Harmonic series）**。",
+      "source_sha256": "bc5a99108bcc7062c7375e672105f5c8859390c47481f2bde119c55c88952c7d",
+      "translation_sha256": "731a41d97ab1ce4380fc95d01e6fe3999c8fbcc17316d3a8f8000097509fe43b"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        115
+      ],
+      "source": "#### 疑似科学にご注意を",
+      "translation": "#### 留意偽科學",
+      "source_sha256": "f945e86ee372b55f0a36338952e65f08a451446b216af1014cc374f295ca5731",
+      "translation_sha256": "fc39975f534d099e9f04d0141e21136c057fdd11b2ee1ef4aa169847e5047d60"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        116
+      ],
+      "source": "倍音列には、神秘的なロマンと魅力があります。ある単音の中にさえたくさんの周波数が含まれているなら、もはや「単音も実は和音なのである」とも言えますよね。たった1音の中に隠された和音があって、そこには強く鳴っている音とほとんど聴こえない音とで序列がある……。そこからハーモニーの調和の秘密だったり、果ては和音の明るい/暗いといった印象の理由さえも解き明かせるのではないかと、そう思った理論家がたくさんいます。そして「ハーモニーの原理を解き明かしたぞ!」という主張は過去に何度もなされてきました。特に18-19世紀のクラシック界では、倍音と調和の関係性について熱心に研究がされてきた歴史があります。",
+      "translation": "諧波列很迷人。如果單音裡就有很多頻率，好像也能說「單音其實是和弦」。一個音裡藏著其他音，又有強弱秩序，是否就能解釋和聲協調的祕密，甚至明暗感受？很多理論家有過這種想法，也多次宣稱揭開了和聲原理。尤其 18、19 世紀，古典界積極研究諧波與協和的關係。",
+      "source_sha256": "d3713a06dfd6f2f858c0e2bf54273825c9bf76b5157b3a23b80ba993975a3d3c",
+      "translation_sha256": "b8324a61eeca8313e9ef89422b825c6e61b1a2cc5e95e9105ad53c7fa23762c7"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        117,
+        118
+      ],
+      "source": "SQPROTECTED028TOKEN",
+      "translation": "SQPROTECTED028TOKEN\n\n> [!note] 圖內文字譯註｜泛音理論的發表場景\n> 螢幕：「現在揭曉泛音的真相！！」「和音之謎全部解開了。」講台的英文標語：「我們可以相信的理論」（THEORY WE CAN BELIEVE IN）、「泛音支配世界」（HARMONICS RULE THE WORLD）。",
+      "source_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e",
+      "translation_sha256": "9c365f5e5bbb37597196078229052f249a3c68bcdd0495e10eb31f78ff0c8a1c"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        119
+      ],
+      "source": "なんなら21世紀に出版された本でも時折そうした記述は見られます。ある音が不安定に聴こえるのはその音が倍音列の手前の方にいないからだとか、ある和音が悲しげに聴こえるのは倍音どうしがぶつかり合って濁るからだとか、ある和音からある和音への進みやすさは倍音の関係性をもとに順位付けが出来るのだとか。",
+      "translation": "即使 21 世紀的書，也偶爾看得到這類說法：某音不安定，因為不在諧波列前段；某和弦悲傷，因為諧波衝突；和弦進行的順暢程度，可依諧波關係排序。",
+      "source_sha256": "86bcbc200c38fd0cd877f4c29edb123006436192f5a4fed13f5afc33cf02c002",
+      "translation_sha256": "6acbb957e9039b23730f10f9e66390c2a9e5a8b9a20b16e39f20999eb03f8ef6"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        120
+      ],
+      "source": "確かにそうした主張の中には、モノによっては有力そうな説もあります。ただいずれにしても、**これらの仮説が単なる“仮説”であって立証された“事実”ではない**ということには留意してください。そういった仮説を立証するには当然脳科学・神経科学・生理学といった分野からの検証が最終的に必要となりますが、音楽理論はまだその壁を超えていません。それどころか、音楽の多様化や世界各地の民族の音感覚の研究が進む中で、どうもこれまで西洋音楽界の中で常識と思われていたことが通用しないかもしれないという疑念が強まっているのが現状です[^sq-8]。",
+      "translation": "有些假說確實看來有力，但要留意：**假說終究是假說，不等於已證實的事實**。要證實，最終仍需腦科學、神經科學、生理學等驗證，樂理還沒跨過這道門檻。反而隨著音樂多樣化、各文化聽覺研究增加，人們越來越懷疑，西方音樂界原以為的常識，是否真的普遍適用[^sq-8]。",
+      "source_sha256": "fb4af82e2da6594c7dc6e288a873851e0a931bd7c2f2fdd67b4dfc298b57706d",
+      "translation_sha256": "0e10f00e47b70ac836fb1bcbd89949b7e89f59d9fc4ea692ff304c700b7ea1c9"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        121
+      ],
+      "source": "仮説を信じるのは自由だし、仮説を人に話すのも自由ですが、それが科学的に立証されているかのような語り口をしてしまったら、それは疑似科学の入り口です。そこだけは気をつけてもらえたらと思います。",
+      "translation": "相信、討論假說都可以，但如果講得像已被科學證實，就踏入偽科學的入口了，這點請留意。",
+      "source_sha256": "295bec1ca65de7ae9552d395d9dbbca046daf37f526fb3e72f3550cc3d0a905b",
+      "translation_sha256": "1386c77eeca43a4e2dc49f9d9755ca79145c7f0f1510431254ba844fc6a735b1"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        122
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        123
+      ],
+      "source": "ちょっと話はそれましたけども、そういうわけで、周波数成分が音色を決めているということ。これが今回持ち帰ってもらいたい一番の内容です。ただ音色を決定する重大な要素がもうひとつあって、それを次回紹介することになります。",
+      "translation": "稍微岔開了。總之，這次最重要的是：頻率成分會影響音色。還有另一項重大因素，下一單元再介紹。",
+      "source_sha256": "a453cad0f40647a6f6652cfda819b4f01460f72ec5f3d391dff6aad3645ae25f",
+      "translation_sha256": "46c1d29810a127075c5648b1478a2b45bbfda7f766bc846f88ee313f84ba748e"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        124
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        125
+      ],
+      "source": "- 音色はその音が持つ周波数成分によって定まり、スペクトラム・アナライザーによって分析することができます。\n- 楽器の音色は、**基音**とそれを整数倍した**倍音**をたくさん含んでいます。基音や倍音の構造が明確でない音は、ピッチ感が希薄になります。\n- 非整数倍の周波数成分はノイジーな音色を生み、全ての成分が均等なレベルになると、ホワイトノイズとなります。",
+      "translation": "- 音色與頻率成分密切相關，可用頻譜分析儀觀察。\n- 樂器聲常包含**基音**與其整數倍的**諧波**。這種結構越不明確，音高感通常越弱。\n- 非整數倍成分常增加噪音感；各頻率成分大致均勻，則形成白噪音。",
+      "source_sha256": "19af93d70ae50b19d7a066bd6c63cde6791c4d6c5ac944183d97332754fdd150",
+      "translation_sha256": "5a0888f5953224a350b9abbd61444cb60c48f2287ec3213de8ed134a92a78849"
+    },
+    {
+      "source_block": 113,
+      "target_blocks": [
+        126
+      ],
+      "source": "[^sq-1]: ###### 物理学に興味がある人向けの補足\n    \n    これも中学理科で扱う内容ですが、実際には音波がこのように空気中を蛇行して進むわけではありません。音波はバネが伸び縮みするように、進行方向と同じ向きで空気を揺らす、縦波と呼ばれる波です(→[参考動画](SQPROTECTED029TOKEN))。しかしこの縦波の様子は視覚的に捉えにくいため、Y軸を設けてXYグラフの形式で描きなおしたのが、一般的なオーディオソフトでみる「波形」です。  \n    なお高校物理ではこのような「縦波を横波のかたちで表す手法」も学びますが、実はこのときのY軸を何にするかが、オーディオソフトとは異なっています。一般的な波形分析では「音圧(sound pressureのこと,ラウドネスとは異なる)」をY軸にとりますが、高校物理では「媒質（空気分子など）の位置の変位」をY軸にとります。これは“縦波をどうグラフ化するか”の方式の違いであって、どちらも間違っていません。",
+      "translation": "[^sq-1]: **對物理有興趣的補充**\n\n    聲波不是像圖上那樣，在空氣裡蛇行前進，而是像彈簧壓縮、伸展，讓空氣沿傳播方向振動的縱波，見[參考影片](SQPROTECTED029TOKEN)。因為不容易直接看清，人們把它重新畫成 XY 圖，也就是音訊軟體常見的波形。  \n    高中物理也會用橫波形式表示縱波，但縱軸可能不同：音訊分析通常畫聲壓，sound pressure 並不等於響度；物理課則可能畫介質粒子的位移。這只是表示方式不同，並非哪個錯了。",
+      "source_sha256": "8b6673996071835e7e5872ebd86eb8e20510b5c7b7d4c471abe80936c1de0077",
+      "translation_sha256": "755bd9aa19c881947c6c7d8b1914ff9b54248429ab309099cea29f195805b128"
+    },
+    {
+      "source_block": 114,
+      "target_blocks": [
+        127
+      ],
+      "source": "[^sq-2]: ただしこれは理想的な若年層の話であり、実際には加齢に伴い高周波の方からだんだん聴こえづらくなっていきます。",
+      "translation": "[^sq-2]: 這是理想年輕聽者的大致範圍，實際上隨年齡增加，高頻通常會逐漸較難聽見。",
+      "source_sha256": "b249cf6531bcd07afe837d4320a322dc7eefeefa28d651054f435f512f001512",
+      "translation_sha256": "1f8311b1abb9b1f4520681c45186876791c6466af3547284cf81fa12936fba55"
+    },
+    {
+      "source_block": 115,
+      "target_blocks": [
+        128
+      ],
+      "source": "[^sq-3]: ###### スペクトラム？スペクトル？\n    \n    「スペクトラム」は「スペクトル」とも呼ばれ、意味はどちらも同じです。この言葉はもともと、*光*の波長分布（虹やプリズムの色分解）のように“連続的な量の分布を可視化したもの”を指す語です。音響学は、光学から用語を拝借してきたわけです。  \n    「スペクトル」表記はフランス語の”spectre”に由来する説が濃厚で、国立国会図書館デジタルコレクションで調べた範囲では 山口鋭之助 (1888)『物理学にもちいる語の和英仏独対訳辞書』にて仏語から拝借した様子が確認でき、以降物理系の教科書などで採用されて広まった過程が伺えます。一方「スペクトラム」表記は英語のspectrum由来で、茂木春太(1876)『羅斯珂氏化学』など、英国人の化学書を翻訳した際に生じたようで、それゆえ化学系ではこちらの表記をとることもあるようです。全体的にみると学術界では「スペクトル」が優勢ですが、DTM界隈では英語の影響力が強いので「スペクトラム」が主流だと思います。\n    \n    なお英語のSpectrumは不規則変化する名詞で、複数形だとSpectraとなります。",
+      "translation": "[^sq-3]: **日文的 Spectrum 譯名**\n\n    日文有「スペクトラム」「スペクトル」兩種叫法，意思相同。這個詞原本描述光的波長分布，例如彩虹、稜鏡分光，是將連續量分布視覺化的用語，聲學借自光學。  \n    依原作者查閱國立國會圖書館數位資料的結果，「スペクトル」較可能來自法文 spectre，可在山口銳之助 1888 年《物理学にもちいる語の和英仏独対訳辞書》看出線索，後來經物理教材普及。「スペクトラム」則來自英文 spectrum，如茂木春太 1876 年《羅斯珂氏化学》等英國化學著作譯本可能是早期來源，因此化學領域也使用。學界整體偏向前者，電腦音樂領域因英文影響，後者較普遍。\n\n    英文 spectrum 的不規則複數是 spectra。本譯文統一使用「頻譜」。",
+      "source_sha256": "7be26184da8131981fbfca91bc5fe6ea35ed6d0fcef6942e8b23b2d9944a9a33",
+      "translation_sha256": "b8e90326449c85943513877d33a7b881b378199d82086f9dd95057cd58a314d6"
+    },
+    {
+      "source_block": 116,
+      "target_blocks": [
+        129
+      ],
+      "source": "[^sq-4]: ###### 「含んでいる」ってなに？\n    \n    ひとつの音波が周波数を“含む”とは具体的にどういうこと？と疑問に思った方もいると思います。ただそこまで踏み込むとかなり物理学・生理学方面の話になってしまうので、ここでは詳細には取りあげません。しかし、以下のようなキーワードから調べてみてください。\n    \n    * 音のふるえとは、正確には「*疎密波*」という、気圧の変化を伴う現象である。\n    * 空気の圧が鼓膜を揺らし、その振動は耳小骨を経由して「*蝸牛*」という部位に届く。蝸牛には「*基底膜*」という器官があり、周波数に応じて異なる部位が振動する。\n    * またスペクトラム・アナライザーでは、音波を周波数ごとの成分に分解するために「*高速フーリエ変換(FFT)*」という手法を用いる。",
+      "translation": "[^sq-4]: **「包含頻率」是什麼意思？**\n\n    一個聲波怎麼會包含多種頻率？再深入就涉及物理、生理學，這裡不詳述，可以從下列關鍵詞研究：\n\n    - 聲音的振動，更精確地說是伴隨氣壓變化的*疏密波*。\n    - 空氣壓力帶動鼓膜，振動經聽小骨傳到*耳蝸*。其中的*基底膜*，不同位置對不同頻率有不同反應。\n    - 頻譜分析儀透過*快速傅立葉轉換（FFT）*等方法，把訊號分析成各頻率成分。",
+      "source_sha256": "535e4a8758b8cfb1acf7f3ba511610cd85020a12d3b07c77d240a7798f4a494b",
+      "translation_sha256": "2fc841e8d83852223383078ad2486727015c6a904a23d1a914147e319fa598f5"
+    },
+    {
+      "source_block": 117,
+      "target_blocks": [
+        130
+      ],
+      "source": "[^sq-5]: ###### 参考引用\n    \n    島岡譲. 総合和声(p.410).”一番低い純音が基本の音で基音と呼ばれ、他の音はそれぞれの振動数が基音の振動数の倍数となっているので倍音と呼ばれる。”  \n    フランソワ・デュボワ. 作曲の科学　美しい音楽を生み出す「理論」と「法則」.”倍音は、この基音の周波数の整数倍の値の周波数をもつ音の成分で、倍音が豊かであるということは、その楽器の音色が豊かであることに直結するのです。”",
+      "translation": "[^sq-5]: **參考引文**\n\n    島岡讓，《総合和声》，第 410 頁：「最低的純音是基礎，稱為基音；其他音的振動頻率是基音的倍數，因此稱為倍音。」François Du Bois，《作曲の科学 美しい音楽を生み出す「理論」と「法則」》：「諧波是頻率為基音整數倍的成分，諧波豐富，直接關係到樂器音色的豐富程度。」",
+      "source_sha256": "c4435f08de2743b681fa2e20354beaec3531d7bdbf7e73b447ab06746e7958c4",
+      "translation_sha256": "4815d2dbad6c420685846d3575cadeb625e96cc1cfbcf3add39c2a273d0d215d"
+    },
+    {
+      "source_block": 118,
+      "target_blocks": [
+        131
+      ],
+      "source": "[^sq-6]: ###### どんなブレ?\n    \n    人によっては、「倍音」を「上音」の意味で使っています。つまり、整数倍でなくても「倍音」と呼んでいるのです。そしてその場合、整数倍の音は「整数次倍音」、それ以外は「非整数次倍音」と呼び分けられます。英語圏でも、”Harmonics”と”Overtones”の意味が若干グチャッとしているところはあります。  \n    また原義的には倍音は基音の周波数を“1倍”した音も含まれますが、日常会話で倍音と言った場合は暗に第2倍音以降を指すこともよくあります。そしてそれを受けてか、理論書でも第1倍音を「倍音」の指す範囲から除外する見解もあります(→石桁 真礼生ら『楽典』)。ただこの定義はマイナーでしょう。\n    \n    なお、基音と上音を含めた全成分のひとつひとつを指す“パーシャル”という語もあるのですが(→Helmholtz. (1863) On the Sensations of Tone.)、これもその訳語にあたる「部分音」となると、基音を含まないという解釈のずれが発生していて、本来の語義から遠ざかってしまっています。本来の語義をまとめると、以下のようになります。\n    \n    | 用語 | 英語 | 1倍の音 | 整数倍の音 | 非整数倍の音 |\n    | --- | --- | --- | --- | --- |\n    | 基音 | Fundamental | ✓ |  |  |\n    | 倍音 | Harmonics | ✓ | ✓ |  |\n    | 上音 | Overtone |  | ✓ | ✓ |\n    | 部分音 | Partial (tone) | ✓ | ✓ | ✓ |",
+      "translation": "[^sq-6]: **用語有哪些差異？**\n\n    有人把日文「倍音」當成上音使用，不要求整數倍；此時會另分整數次與非整數次。英文 harmonics、overtones 的日常用法也偶有混用。  \n    原義上，harmonics 包括一倍，也就是基音，但日常談諧波時，常暗指第二個以後。有些理論書也排除第一個，例如石桁等人的《楽典》，不過這應該是較少數的定義。\n\n    另外，partial 指包括基音在內的各個分音，見 Helmholtz，1863，《On the Sensations of Tone》。日文譯作「部分音」後，也有人排除基音，產生偏差。依本文採用的原義整理如下：\n\n    | 用語 | 英文 | 基音（一倍） | 更高整數倍 | 非整數倍 |\n    | --- | --- | --- | --- | --- |\n    | 基音 | Fundamental | ✓ |  |  |\n    | 諧波 | Harmonics | ✓ | ✓ |  |\n    | 上音 | Overtone |  | ✓ | ✓ |\n    | 分音 | Partial（tone） | ✓ | ✓ | ✓ |",
+      "source_sha256": "2518d2789afdec21f95224f621298f79509b17eddc020d9c34c05cbcb589ae54",
+      "translation_sha256": "621b13aa15c67f61a21245e4579fefcb9fc7056d06c1e6d3be91f32e6c7ee469"
+    },
+    {
+      "source_block": 119,
+      "target_blocks": [
+        132
+      ],
+      "source": "[^sq-7]: ただし誤差が生じるというのは、ピアノを現在一般的なチューニングである「12平均律」という調律法でチューニングした場合においての話です。逆に、「この鍵の音がこの鍵のちょうど5倍の周波数になるように調律しよう！」など、この倍音・周波数比に基づいてチューニングを行うやり方も存在します。",
+      "translation": "[^sq-7]: 這裡的差異，是以鋼琴採現代常見十二平均律為前提。也有直接依諧波、頻率比調律的方法，例如讓某個音正好是另一音的五倍頻率。",
+      "source_sha256": "5e00942f8f0083a174492227b6be67d5b9c7d63adc236a330ecf38d39bb4119d",
+      "translation_sha256": "98f5ff0cb9fce93de156934399539781689ab4c69451f3f5736cb8c97fc6ef97"
+    },
+    {
+      "source_block": 120,
+      "target_blocks": [
+        133
+      ],
+      "source": "[^sq-8]: 例えば、音階の回の注釈でも紹介した[こちらの論文](SQPROTECTED030TOKEN)なんかが参考になります。パキスタンやパプアニューギニアの民族のところへ赴いて実験をし、「ここまでは普遍的な反応かもしれない」「これについては文化依存的かもしれない」と個別に検証を進めているのが音楽理論と科学の現在地です。\n    \n    倍音とハーモニー絡みの仮説の大概は西洋音楽の形式の妥当性ないし優位性を支持するものですから、これが普遍的であるという主張は、“西洋音楽が最も美しい”、“正しい音楽の形を西洋が発見した”というような、言わばヨーロッパ中心主義と隣り合わせの主張であり、この意味で非常にセンシティブでリスキーな主張であるのです。したがって現在の学術界では軽々しく「物理学的根拠があります」などと言うことはせず、むしろ批判的にこの問題と向き合っています。",
+      "translation": "[^sq-8]: 例如前面音階單元提過的[這篇論文](SQPROTECTED030TOKEN)。研究者到巴基斯坦、巴布亞紐幾內亞等文化中實驗，逐項確認哪些反應可能普遍、哪些依賴文化，這才是樂理與科學目前面對的工作。\n\n    諧波與和聲的許多假說，往往支持西方音樂形式的合理性或優勢。如果進一步宣稱普世適用，就很接近「西方音樂最美」「西方發現了正確音樂形式」的歐洲中心觀點，因此是非常敏感、也帶有風險的主張。現代學術研究不會輕率以「有物理根據」帶過，而會批判性地面對這些問題。",
+      "source_sha256": "0c08ca7f581188adb3898bdd6a136f7b2310dc57347fbcf9b31b5f21aa6b6fe7",
+      "translation_sha256": "a11b461e60ec9c97f6a6b34715d305fc1bb43c45e8f7692ce5c72dadd889134b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

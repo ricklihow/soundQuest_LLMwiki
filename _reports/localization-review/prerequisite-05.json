@@ -1,0 +1,549 @@
+{
+  "section": "prerequisite",
+  "unit": 5,
+  "review_notes": [
+    "白鍵螺旋樓梯比喻、全音／半音全部定義與例子、兩套排列、五線譜局限、C 大／A 小命名、等比頻率與微分音註腳全文逐段核對。",
+    "2026-11-29：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/05-body.md": "09101693fb5f4de030cea92783401a43d92cb9c86d238835e4372b4ef96c0a01",
+    "_sources/prerequisite/05-translation-template.md": "7ef7539198d900cfeaf00c3a8f866a345e2c119634079ed21ec458a61ca0bdd4",
+    "_sources/prerequisite/05-zh-draft.md": "df8289e936025d5223a32c307fa6300d9fa64614f7476ba40c90adde0d52d755",
+    "02-準備篇/zh-TW/05-音階的構造①全音與半音.md": "e51da2680ae35f8962339f4cb6a8b753e4a973f9459a74c929d67d3d232132c4"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.417128+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/05-body.md",
+      "sha256": "09101693fb5f4de030cea92783401a43d92cb9c86d238835e4372b4ef96c0a01"
+    },
+    "template": {
+      "path": "_sources/prerequisite/05-translation-template.md",
+      "sha256": "7ef7539198d900cfeaf00c3a8f866a345e2c119634079ed21ec458a61ca0bdd4"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/05-zh-draft.md",
+      "sha256": "df8289e936025d5223a32c307fa6300d9fa64614f7476ba40c90adde0d52d755"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/05-音階的構造①全音與半音.md",
+      "sha256": "e51da2680ae35f8962339f4cb6a8b753e4a973f9459a74c929d67d3d232132c4"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 音階のひみつ",
+      "translation": "## 1. 音階的祕密",
+      "source_sha256": "31e5aaf680660cda583f9def8b5eec0b7ee2a1726327c30a93988e3d54dad157",
+      "translation_sha256": "02e44e00f4d0dd7e4946aa61dcfa58aa37c0b58967d662ad86650b1bff7820a7"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "前回までの話はこうでした。特定の音を選抜して集めたものが音階であり、その中には中心音が存在する。ドを中心にして作った「メジャースケール」は、明るい表現に向いている。",
+      "translation": "前面談到，音階是挑選出來的一組音，其中有中心音。以 Do 為中心的大音階，適合明亮的表現。",
+      "source_sha256": "c7678aba36308ecad71324fef3ae4f1c9740303599f5278d7119d07265cf5306",
+      "translation_sha256": "660b8c6975c391b55df15dbcf4e45b585adb91aeb2648b5cdf757b53f8387ca3"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN  ",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "e3e0b90e8621a2bf82882153033170a74999b09d940b041a06f73e6706547861",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "対してラを中心にして作った「マイナースケール」は一転して、暗い表現の方が得意なのでした。",
+      "translation": "以 La 為中心的小音階，則較擅長陰暗的表現。",
+      "source_sha256": "ef32cea77239e84f3cb5eaa1e63ff5bbaf1bb1b5556a1d543be0793b00800cb9",
+      "translation_sha256": "ff0e4922ef51d69b28150c4f67c2c06b15800d8cf21502a71b3a02491c614616"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED002TOKEN  \nSQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED002TOKEN\nSQPROTECTED003TOKEN",
+      "source_sha256": "b4e925c58a35770ef174211984329367a5e29fefb8641dfb476a7a95da7148d9",
+      "translation_sha256": "1f577d61bcd30185855a04db46d62973cb49a0a7faacf0cb74bb29260c83b95f"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "しかし、これはちょっと不思議なことではないでしょうか? だって、白鍵だけを使ってるんだったら、どこが中心だろうと同じことでは? 音符は規則正しく並んでループしているのだから。それは螺旋階段のように、どこから見たって同じはずなのです。",
+      "translation": "但這不是很奇怪嗎？同樣只用白鍵，中心放在哪裡，應該都一樣吧？音符規律排列、循環，像螺旋樓梯，不管從哪裡看都相同才對。",
+      "source_sha256": "9c9f3f5018ecca2ac4079f95c37fbb791d4c046eef4b433cbd00a48bf4442507",
+      "translation_sha256": "4b4ebe1ebd8dc6f4eb41a7c1a2585e0c723f7286d5229c4cdcb2b85c703cc4d1"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "黒鍵を使ったりしたら雰囲気が変わるのは分かります。でも*同じ白鍵の7音を使っているのに、場所をずらしたら印象が変わる*。何故なのでしょう。ここからさらに、音を理論的に分析する試みがはじまります。",
+      "translation": "加入黑鍵，氣氛改變很好理解；但*同樣七個白鍵，移動中心就改變印象*，究竟為什麼？這裡開始，我們要更深入地用理論分析聲音。",
+      "source_sha256": "66e2fe138b1d910901568f9f784d664bc00a2ec1645a1ad610148f063b4a6315",
+      "translation_sha256": "20c6d8a4f3e3926ac1605ff0e6a687de47a317f72a075b1d86ba74a06d53d465"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "### 鍵盤をじっくり見る",
+      "translation": "### 仔細看看鍵盤",
+      "source_sha256": "9503a77b4ec65566972a3f9f1413f4d960b82aacd6adabbf43fbd837cc2bc9f2",
+      "translation_sha256": "714c05000d62d70f5fe8293047e331964bdd337b56a69576814c4b06518139d8"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "改めて、音楽を分析する基本となる「鍵盤」をきちんと眺めてみます。",
+      "translation": "重新觀察分析音樂最基本的工具：鍵盤。",
+      "source_sha256": "1b7161d65a6f490e1f13d82ac0b9a2148cafd777075282a60f9a9f77c2cfc6d2",
+      "translation_sha256": "19a6c4ea447a9083458ff4d71741bbd6e7a73191464d0d1ab4cd1fdb8d10deee"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "source_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b",
+      "translation_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "ピアノの鍵盤を順番に進んでいくと、音の高さは均等に上がっていきます。ドからド<sup class=\"symbol-accidental\">♯</sup>、ド<sup class=\"symbol-accidental\">♯</sup>からレ・・・。これはみな同じ段差の階段、等距離であると思ってください[^sq-1]。",
+      "translation": "沿著鋼琴所有琴鍵依序前進，音高會以均勻的間隔上升。Do 到 Do♯、Do♯ 到 Re……可以把它們想成每階一樣高、距離相等的樓梯[^sq-1]。",
+      "source_sha256": "f4fc9de5d37f7f07746bbcdce01bb3e950cccc9c8464ef6385f73472aadf8ddc",
+      "translation_sha256": "0a7d283d8cc5458826d3443dcd89f8208f51390bd46c65837936256ef8285a43"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "さて、そうすると私たちが何気なく使ってきたメジャースケールは、けっこう変わった段差構成になっていることに気づきます。「ドレミ」の部分は、さりげなく**段差を2つ登っている**のです。",
+      "translation": "這時就會發現，我們一直自然使用的大音階，其實排列得很特別。Do、Re、Mi 之間，每次都不知不覺**跨了兩階**。",
+      "source_sha256": "c13dcddf3a6eee57220fea3742aa1a2a35fa9054cf94db61e338ad7d8c5f6305",
+      "translation_sha256": "c8166c8fda731296d467502e7f53d5b66c66a6b61c6fe236ed719015ae5984a7"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "source_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89",
+      "translation_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "何の気なしに、1段飛ばしのジャンプをしていたということ。また逆に言えば、**「ミとファ」「シとド」の間は、他の半分しか進んでいなかった**ということ。これが、めちゃくちゃ大事なことです。もう一度、改めて横向きのピアノの鍵盤でも見てみますね。",
+      "translation": "也就是說，我們一直在隔階跳。反過來，**Mi–Fa、Si–Do 的距離，只有其他相鄰唱名的一半**。這點非常重要，再用橫向鍵盤確認一次。",
+      "source_sha256": "a4c6a9495941aa1fdde39490d618bbdbec7639c1c1a8f320f4626b6f86e12b9b",
+      "translation_sha256": "eae7d20fe5bdca6ece64b8e0eafb8a8be8a2723ec91d1202ba9a51afca40bc51"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "**ミとファ、シとドの間には黒鍵がありません**。距離が半分しかない、というわけです。だからピアノの白鍵の並びというのは全くもって均一な螺旋階段などではなく、すごくデコボコした形をしているのです。",
+      "translation": "**Mi 與 Fa、Si 與 Do 之間沒有黑鍵**，因此距離只有一半。白鍵根本不是每階都一樣的螺旋樓梯，而是高低不均的排列。",
+      "source_sha256": "2d40e859983193d84cc2b7a76ab445ac46a37dc67ccd5cfbf9cdf15fe955b96a",
+      "translation_sha256": "5e9d56ce3983754b7087ec4757d0fe9e05114496d04f7cfd3c07e8b5d9b9f41d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "この「黒鍵を挟まない、半分しかない段差」のことを**半音<sub class=\"eng\">Semitone</sub>**、そうでない「2鍵ぶんの段差」のことを**全音<sub class=\"eng\">Tone/Whole tone</sub>**と言います。",
+      "translation": "這種「中間沒有其他琴鍵、距離只有一半」的間隔，叫作**半音（Semitone）**；兩個半音的間隔，則叫**全音（Tone／Whole tone）**。",
+      "source_sha256": "cfa02631d61196d72d9708101bbd7992c53ff6e711e8bc2620dfc9c87b212f97",
+      "translation_sha256": "e2e1678dbe44580481f1e1e5d32c92f595bd74ffa69125334bb767e4a6c773b7"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "半音 <sub>(Semitone)</sub>",
+      "translation": "半音（Semitone）",
+      "source_sha256": "1192cadae68bb353c4d210ece87efffd0e037ef70560e07d010988a753319820",
+      "translation_sha256": "a2bfe389dc3c5f157e658ef12e1c5c708505369b0ef8448475ce6033ef50c818"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "音の距離を測る尺度となる基本単位。「ドとド <sup class=\"symbol-accidental\">♯</sup> 」「ミとファ」のように、すぐ隣り合った鍵盤ひとつぶん、またはギターの1フレットぶんの、音の高さの隔たり。",
+      "translation": "衡量音高距離的基本單位。例如 Do–Do♯、Mi–Fa，是兩個緊鄰琴鍵，或吉他相鄰一格的音高差。",
+      "source_sha256": "d1414efdd50d1c6061f584997122ba03e38127a007891c7efaa1328a91728822",
+      "translation_sha256": "22047f306dcba7d78b4bf41eab710ee3ac0694f708adfbd7f83f836e5f237f8d"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "半音よりも細かい刻みももちろんありうるし、ときに活用されている [^sq-2] 。",
+      "translation": "當然，也可以有比半音更細的間隔，並且確實有人使用[^sq-2]。",
+      "source_sha256": "811bfa684449cee429bfc6e98c3765cde76cf12ed3e8dcfbca4e08d3415c199e",
+      "translation_sha256": "46580fe26867bc0122f496450d233b9d1aaaeb7fbfbe2206b85ab36559242ed5"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "全音 <sub>(Tone/Whole tone)</sub>",
+      "translation": "全音（Tone／Whole tone）",
+      "source_sha256": "48b1272ebfd8ff89ea6762f6222af522af979972cad05052192f7091a4319211",
+      "translation_sha256": "bc8d9e2838bc3e91fad56a66cf465f8a982c139c62c6965e757d3ccfaf505a44"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "「ドとレ」「ミとファ <sup class=\"symbol-accidental\">♯</sup> 」「ド <sup class=\"symbol-accidental\">♯</sup> とレ <sup class=\"symbol-accidental\">♯</sup> 」のような、鍵盤2つぶんの距離を指す。半音のちょうど2倍の、音の高さの隔たり。",
+      "translation": "例如 Do–Re、Mi–Fa♯、Do♯–Re♯，相隔兩個琴鍵間距，音程是半音的兩倍。",
+      "source_sha256": "1a21f71bea127b6d9e45e8cd90ef0ebae71b37aee39226ae066339a73055dacf",
+      "translation_sha256": "9e06b3e64b5897d047490aafa587767efd1695e7b22acd2ea12ed6306402525e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "この「全」「半」という言葉を使って、もう一度ここまでの話を整理してみましょう。",
+      "translation": "現在用「全」「半」重新整理。",
+      "source_sha256": "aa915c7f65cad6f76689ed9bba7cb61afe2da828f62fd674dbfa29bfaafe8188",
+      "translation_sha256": "549ce7e4b327c55c6c5950cf4234194e23a7029e7d69981f2edfb07fff0e3ba0"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "### 段差の配列とサウンドイメージ",
+      "translation": "### 間隔的排列與聲音印象",
+      "source_sha256": "a77178631eae8ffc4077f905b462030d8d8e9ba493c5c03aab25a6876fc0c49c",
+      "translation_sha256": "2f3ae1f48e9e144c61caaa8a7049c2783b6023977b325602dadcd795a632f3cb"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "メジャースケールとマイナースケールでなぜ印象が違って感じられたか？ それは、「全」「半」の並べ方が違っているからです。つまり、**全音と半音の組み合わせによって、音階のキャラクターが決まる**のです。",
+      "translation": "為什麼大、小音階聽起來不同？因為全音、半音的順序不同。也就是說，**全音與半音的組合，決定音階的性格**。",
+      "source_sha256": "0318d21972178a2d54c70ff9ab21426013ba83decaba764319e6644f72acd198",
+      "translation_sha256": "a1467cb8553b83f544f47dd60035d276515d87dd8a2bd13ad8d7a0797fb0b5d0"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜大調音階的全半音排列\n> 「全」＝全音；「半」＝半音。由左至右：全音、全音、半音、全音、全音、全音、半音。",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "85339ea980a56892a6ada7d7e2811d10409ac01a0c66269d1fd44bccf223df9d"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "メジャースケールは、このような全音と半音の並びになっています。「全・全・半・全・全・全・半」です。この不均等でまばらな全・半の並びが、音階に固有のサウンドをもたらしているのです。",
+      "translation": "大音階的排列是「全、全、半、全、全、全、半」。這種不均勻的分布，形成它獨有的聲音。",
+      "source_sha256": "1d5fcdde98939b578fec767e6c62c8fb43095da427d51ce46ed59c485b7522e1",
+      "translation_sha256": "311f36522f789c212bb586d1bcc499ce0061fa6a77b94cfe24bae1b6b1fe1a22"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "一方で暗い響きだったマイナースケールは、次のようになっています。",
+      "translation": "比較陰暗的小音階，則如下。",
+      "source_sha256": "b8852e7b22640e764e3f3c2d463e50498bedecc1ee77292b71845d1fbe783047",
+      "translation_sha256": "7f691773fcc8525a2677bd1a58f4c088112e0967cbe2f42eda49a131c0b6ea36"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜小調音階的全半音排列\n> 「ラ」＝La；「全」＝全音；「半」＝半音。從 La 往上依序為：全音、半音、全音、全音、半音、全音、全音。",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "fcfbd37dac02ac0a76eb3c61a34a57653226022299cf256494f0ab01b3eb068c"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "「全・半・全・全・半・全・全」です。並びが変われば、そこから生み出される音楽のサウンドイメージも変わります。中心音からの段差の配列が、その音階のもつ根源的なサウンドイメージを決めるのです。",
+      "translation": "「全、半、全、全、半、全、全」。順序變了，形成的音樂印象也改變。從中心音出發的間隔排列，決定這個音階最根本的聲音特性。",
+      "source_sha256": "cbade8b78c9028a871d78aee51092f7d284e082e55b308b461551071f8429992",
+      "translation_sha256": "db5eb3751a61236a9d9277704b185355f6aeff3f0608247b31665af8d17370c1"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 重點確認",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "c5535292d2ac723332695e19abc7a2516c9c9988252f04e882e490fe6fe4dc34"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "ピアノの白鍵は、「全音」と「半音」が不均一に並んでいる。だから「白鍵だけの音階」といっても、どこを中心に据えるかによってデコボコの配列が変わり、結果としてサウンドイメージも変わる。",
+      "translation": "鋼琴白鍵是全音、半音不均勻的排列。因此，同樣是「只用白鍵的音階」，中心放在哪裡，就會改變間隔順序，進而改變聲音印象。",
+      "source_sha256": "55016ac55f3fb79f493ed18bc5bd2f03dcb35d8c2dd7707cec11767086272b27",
+      "translation_sha256": "4836309e9032593429d79d7f962d5ef9ac51b9ffc53d22a240466b3ba6e5e03d"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "そうすると、五線譜というのは音の真の段差が分かりにくい、**全/半の段差の真実をあえて隠すようなデザインになっている**ということですね。ミとファ、シとドの間だけ半音差になっているという事実は、五線譜を眺めても見えてきません。  \nこれは前に軽くお話ししたとおり五線譜自体がドレミファソラシの音階に最適化していった結果であって、これはこれで合理的なデザインではあります。でも音階の構造をキッチリ観察したい時には、鍵盤とかギターのフレットとかDTMのピアノロールとかで考えてあげた方が、起きていることがよく見えますね。",
+      "translation": "這也表示，五線譜不容易呈現真實的音高間隔，**它的設計把全音、半音的差別隱藏起來了**。只看譜，不會直接看出只有 Mi–Fa、Si–Do 相隔半音。  \n如前面提到，這是記譜法逐步配合 Do、Re、Mi、Fa、Sol、La、Si 而形成的結果，本身也很合理。不過，要精確觀察音階構造，用鍵盤、吉他指板或 DAW 鋼琴捲軸，往往更清楚。",
+      "source_sha256": "6f610c018cc025ae7c8493bee2602295e6ceea88675547ec223c9b42e676ae3e",
+      "translation_sha256": "22c0ffb42e45df89ebc34748ec03ae048bc8e93c860b40952556198f7fe7936d"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37
+      ],
+      "source": "## 2. CメジャーとAマイナー",
+      "translation": "## 2. C 大音階與 A 小音階",
+      "source_sha256": "6a7336773accc452d0e90b5c4e74fc2224c425c2019f57a1e1d528e768c92e49",
+      "translation_sha256": "9aaab20dd678f58167c4c921a56bd61c1040a24d97220af78781fc2bfc833a3f"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        38
+      ],
+      "source": "これまでメジャースケール・マイナースケールと呼んできた音階ですが、実は正式名称はもうちょっとだけ長くて、*音階の中心となっている音名*を頭につける決まりになっています。",
+      "translation": "之前只說大、小音階，但完整名稱其實稍長：前面要加上*中心音的音名*。",
+      "source_sha256": "e748847d035a868c3c56d3ef91634a97ec27debd333d5c85188a83a6a03425bd",
+      "translation_sha256": "04af464f7a75b3e86d9720c89c1a884e840147b9cbdbefc359d02dd86213cf1b"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        39
+      ],
+      "source": "「ドレミファソラシ」ならこれはドの音が中心音で、ドは英語で「C」なので、「**Cメジャースケール**」と呼ぶのが正式です。同様にして「ラシドレミファソ」の方は、「**Aマイナースケール**」と呼びます。",
+      "translation": "Do、Re、Mi、Fa、Sol、La、Si 以 Do 為中心，Do 的字母音名是 C，所以正式稱作 **C 大音階**。La、Si、Do、Re、Mi、Fa、Sol，則稱作 **A 小音階**。",
+      "source_sha256": "b9b0cacd3254f62468bc0765b27ac75f8ee1cd3535e7b4c8362c5a80d1cd4090",
+      "translation_sha256": "fe8a04257d7cea272f9b4bd1f9bc2ba35ef361dafc52b64780d673755f17beb7"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        40
+      ],
+      "source": "*“C major scale”*SQPROTECTED012TOKEN",
+      "translation": "*C major scale* SQPROTECTED012TOKEN",
+      "source_sha256": "0e78a2d3e60d1980a568bd69d6a0b4e617b60275775f8add8296bff3d374f89c",
+      "translation_sha256": "ca444f44691a84cdc5f825cf0baf9131a8250b716bae30c5171f8233cdd1c15a"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        41
+      ],
+      "source": "*“A minor scale”*SQPROTECTED013TOKEN",
+      "translation": "*A minor scale* SQPROTECTED013TOKEN",
+      "source_sha256": "d0f7a6b090f0b8bec325b1f511ed87c0b8aa69a0a22622b6edcf5c0ec6b91510",
+      "translation_sha256": "6e126dbc5548fc176b10506fb04a161dfa36de349fe3a31654897e451976252d"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        42
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        43
+      ],
+      "source": "そしてこれらはそれぞれメジャー/マイナースケールのうちのひとつです。そうです、この世界には「Gメジャースケール」とか「F♯マイナースケール」とか、他のアルファベットを冠したメジャー/マイナースケールもあるのです。  \nそれらの作り方を見ていくのが、次回の内容になります。",
+      "translation": "它們都只是大、小音階的其中一種。沒錯，還有 G 大音階、F♯ 小音階等其他中心音的版本。  \n下一單元就來看看怎麼建立它們。",
+      "source_sha256": "73be0a356d5b83ab62f2142b73fb01fef7a88c6c8a531f028271d27bcf1a51ad",
+      "translation_sha256": "b10f7eed31d8df40bf42a82df01dea5abb58ad0935e0c9dc75689a2326273cf9"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        44
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        45
+      ],
+      "source": "- 12音の鍵盤やギターのフレットにおける最小の音幅の単位が「半音」で、その2倍が「全音」です。\n- 音階の根本的なサウンドイメージは、「中心音からの全・半の配列」によって確定します。",
+      "translation": "- 十二音鍵盤或吉他指板的基本最小間距稱為半音，兩個半音等於全音。\n- 音階的基本聲音印象，取決於從中心音出發的全、半音排列。",
+      "source_sha256": "b205bbfcc0fba05bd6fa5594f118e657954c46e150b3b01b3b4c35bd87164c46",
+      "translation_sha256": "9317979b84d6edb7b5965a881f8d18c6da76003a9077364d381be086ea76540c"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        46
+      ],
+      "source": "[^sq-1]: ###### より数学的に理解したい人のために\n    \n    音の高さは振動の周波数で決まる。そして周波数が*2倍*になると、音高は*1オクターブ*上がる。加算ではなく乗算で関連づいているので、ここでいう「等距離」とは「周波数が等比数列状である」ということだ。すなわち、隣り合う2つの音の、周波数の「比」は常に等しい。\n    \n    1オクターブ、つまり階段を「12段」登って周波数が「2倍」になるのだから、1段ぶんの段差は、2の12乗根 ≈ **1.0595** となる。ピアノの鍵盤は公比1.0595の等比数列であり、音の階段を1段登るという行為は、周波数を1.0595倍することを意味する。\n    \n    ※ただしこれは数あるチューニングの方法のうちのひとつに過ぎない。これは「平均律」と呼ばれる、音を等比で並べることを優先した調律である。現代のポピュラー音楽においてはこの「平均律」が最も一般的であるが、他の調律法も存在する。",
+      "translation": "[^sq-1]: **想用數學理解的人，可以看這裡**\n\n    音高由振動頻率決定。頻率變成*兩倍*，音高就上升*一個八度*。因為這是乘法而非加法關係，這裡的「等距」，指頻率形成等比數列，也就是相鄰兩音的頻率比相同。\n\n    一個八度走十二階，頻率加倍，所以每一階的倍率是 2 的十二次方根，約 **1.0595**。琴鍵的頻率形成公比約 1.0595 的等比數列；上升一個半音，就是把頻率乘以這個倍率。\n\n    ※ 這只是一種調律方式，稱為十二平均律，優先讓各音以相同比例排列。現代流行音樂最常用這種方式，但也存在其他律制。",
+      "source_sha256": "842e0d7101f179d70648565414edc8a3bb7744fef9dc185a2c3a9adec65402d0",
+      "translation_sha256": "20b764a599bccfc851a385aee77a5e9c6eede9d09c13a57500559b21c51e9dd6"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        47
+      ],
+      "source": "[^sq-2]: たとえば中東の音楽では半音の半音、「四分音」が一般に用いられるほか、1オクターブを17個や31個に分割して音階を作る試みもなされています(→「微分音」と呼ばれる)。",
+      "translation": "[^sq-2]: 例如，中東音樂常使用半音的一半，也就是四分音；也有人把八度分為 17 或 31 份來建立音階，這些涉及「微分音」。",
+      "source_sha256": "a9aef870c16d84631a83306e2c946c2a4a88242aa6035de40594c8e06c174ff4",
+      "translation_sha256": "b077c0fa6f718cdab4d48a729d97059897df655b68eedfd2524695f27c1b85cd"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

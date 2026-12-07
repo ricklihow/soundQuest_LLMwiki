@@ -1,0 +1,1285 @@
+{
+  "section": "melody",
+  "unit": 23,
+  "review_notes": [
+    "完整比對三種小音階的形成、上下行條件、各歌曲、所有和弦與音列及增二度註腳；補回 Yesterday 及 LOVE LOVE LOVE 的歌詞定位。",
+    "2026-12-01：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/23-body.md": "19f9d91525a6287578b55fc46e452dd751ec5898bf8baae6ed6ad86071dad4df",
+    "_sources/melody/23-translation-template.md": "a7394b67411183e805e1b181aab9f389e5b865801c8f47470e75f72eaae39a99",
+    "_sources/melody/23-zh-draft.md": "de489df4d6b249f2c648406a9a04eb13978abf87d4084b94c6f79c53ee4cf3b4",
+    "03-旋律篇/03-音階探索/zh-TW/23-三種小音階.md": "d3fd8ae68624639a56d191eb84c2c839af3cc464dcaee05fda7077aadb4fc779"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.686393+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/23-body.md",
+      "sha256": "19f9d91525a6287578b55fc46e452dd751ec5898bf8baae6ed6ad86071dad4df"
+    },
+    "template": {
+      "path": "_sources/melody/23-translation-template.md",
+      "sha256": "a7394b67411183e805e1b181aab9f389e5b865801c8f47470e75f72eaae39a99"
+    },
+    "draft": {
+      "path": "_sources/melody/23-zh-draft.md",
+      "sha256": "de489df4d6b249f2c648406a9a04eb13978abf87d4084b94c6f79c53ee4cf3b4"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/23-三種小音階.md",
+      "sha256": "d3fd8ae68624639a56d191eb84c2c839af3cc464dcaee05fda7077aadb4fc779"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい音階を知る*」回です。",
+      "translation": "這一回要*認識新的音階*。",
+      "source_sha256": "2a08319b1c684c42d321497ce6eb9999de7c74e6e2a0b7c47b259b904c9ea551",
+      "translation_sha256": "08e8aef43e13342a9d20c435790241176ad5e7875ee538dd2ae4f86b46c274fb"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "「マイナースケール」の派生形を学びます。特にクラシック音楽では大前提となる知識であり、これを用いることで「いかにもクラシック風」なサウンドを得ることができます。もちろん、他のジャンルにおいてもこの知識は役立ちます。",
+      "translation": "我們要學小音階的幾種變形。這是古典音樂的重要基礎，使用它們，很容易得到鮮明的古典風格；其他曲風也同樣用得上。",
+      "source_sha256": "49f1b5788ba19bd235f94909cd0681eb04a8b668832608ea77dbe6baf6e9841f",
+      "translation_sha256": "530fca455d4251eb1ebaf15b75ee1cea6661fc7f9b185ceea99d87917d71f6a6"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”100,100,100,50,40,70,70″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 100、爵士 100、古典 100、影視配樂 50、電子 40、流行 70、搖滾 70。",
+      "source_sha256": "d369ce9f3949306994f693436332cef04d384626485ee004e47261575c4d5156",
+      "translation_sha256": "ff959de972c508c01e906878b5967b1c904103520bde50aa9dff401fd75bcce7"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "I章、II章はずっとメジャースケール一本に絞って、メロディメイクについて学んできました。III章では、いよいよメジャースケール以外の音階について学んでいきます。手始めに取り扱うのは、マイナースケールについてです。",
+      "translation": "前兩章主要以大音階為材料學習旋律創作。第三章開始，要認識其他音階，首先就是小音階。",
+      "source_sha256": "cef4f34a69d12bba2d5452ae7f74cdda77b3eea145744e4cf73f1e35d16bc4db",
+      "translation_sha256": "3487985b7bd08b7aaf8d2a2de7a8ee3448f153ac90e49e0ae436575fc13b650f"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "準備編以来ずっと、この音階のことを「マイナースケール」と呼んできました。しかし、実は*マイナースケールには何種類か派生形が存在する*のです。それを今回確認していきます。",
+      "translation": "從準備篇以來，我們一直直接稱它為小音階；其實，*小音階還有幾種重要的變形*，這次就來確認。",
+      "source_sha256": "856f6e7734370b1b8ab1d305a177d09367878e4ed5f4f6614157b00a443ae675",
+      "translation_sha256": "543a097733b83c883f49b5a0efda581cd2326e6fb50513697b6ef01bf1a0de9e"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "## 1. ナチュラル・マイナー",
+      "translation": "## 1. 自然小音階",
+      "source_sha256": "83dce0f78a299f98d3a56404b3efda9b5f35d1a0594b14170428d150a753c6b3",
+      "translation_sha256": "c85e820e17ba0f1c327b3a2b283b68a726ec28d30b444e342324fd5878fc636a"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "まず、これまでの通常のマイナースケールは、より正確な名前を**自然的短音階<sub class=\"eng\">Natural Minor Scale/ナチュラル・マイナースケール</sub>**といいます。何も施していない自然状態の音階だからですね。",
+      "translation": "先前使用的一般小音階，更精確的名稱是**自然小音階（Natural Minor Scale）**，也就是尚未經過變化的自然形式。",
+      "source_sha256": "ae18b8670fd85e45a94c49c4f4e82482d44c17588db746ad89bd99ddd3ee66cf",
+      "translation_sha256": "fe5257b5b046f58f9e5af06a079313f37b5fc99cbf1dfcae56accd0b1d1689a8"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "もうすでに聴きなれた音階なので、何も言うことはありません。",
+      "translation": "這已是熟悉的聲響，就不再多作說明。",
+      "source_sha256": "a257fa6069cc9fa5e1f2bd5087915fd8c774a035ed48f7320dc1e3d614132cdb",
+      "translation_sha256": "932da977f938068ea69961a8eaadd9110e3a70244f866951fcbcb6323c97f0f6"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "### 求心力が足りない",
+      "translation": "### 向中心的吸引力不足",
+      "source_sha256": "b41810a05ef5f20c08b877572dcfb182c3fe78734c844fa5e858574ec772736d",
+      "translation_sha256": "27e97a4a0c029580d678a76cb22a6bfa82d682fccb8c6fa666129488e5917558"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "しかし、Ⅰ章で音階の「引力」と「傾性」について学んできた我々は、ひとつのことに気づきます。長調においては、トーナル・センターのすぐ半音下に、「*導音*」がいました。",
+      "translation": "學過引力與傾向性後，我們會注意到一件事：大調中心下方半音的位置，有一個*導音*。",
+      "source_sha256": "882da2e3e89ab5bc1dd4e37a4552406f558c29be534a5c438297d2d072d776f2",
+      "translation_sha256": "d212982aa1ecf3fcd1ec1a2978abaf3141833a33c7e39b51f143eeb2abb40eeb"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "傾性の強い導音が半音上行して中心音に終止する。そこに強い「スッキリ感」があって、それを生かすのがメロディ作りの基本でした。一方で、短音階というのは、「ド」じゃなくて「ラ」の方がリーダーとなって動く世界です。",
+      "translation": "強烈的導音上行半音，終止在中心，形成清楚的解決感。善用它，是旋律創作的基本方式。小音階卻不是由 Do，而是由 La 擔任領導者。",
+      "source_sha256": "97b97af88fe48e9d93b236756b2525001f9757c102b7e6caa2ac6c4fa00c514d",
+      "translation_sha256": "74d13c52d8df3a9ff84a15eee7754e1742bd0d24b28ef0d337595d9542e07869"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "ですから比喩的に言うと、“短調帝国”をしっかり築き上げるには、ラにリーダーとしての求心力が欠かせないわけです。しかし、改めてメンバーの並びを見直すと、ちょっと不安がよぎります。というのも、さっきの主音・導音のような、*半音のペア関係が存在しない*のです。",
+      "translation": "若要建立穩固的「小調帝國」，La 就得有足夠的向心力。但重新檢查成員排列，會發現它*沒有像大調主音與導音那樣的半音組合*。",
+      "source_sha256": "987aebf19fb0ab100d0a67c35df24f2f4048044581e183a840f06ce57c9842b1",
+      "translation_sha256": "f8ad129da7dfd0198c1e55c7216b34bbee139dff5747e112600c6fd1aee0c89d"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "ラの下は、全音差のソです。だからこのままでは、**「半音進行の美しさ」を使った「スッキリ解決」が出来なくなってしまいます**。",
+      "translation": "La 下方是相距全音的 Sol，因此，**無法直接利用半音進行，做出同樣俐落的解決**。",
+      "source_sha256": "58e4e5feb0a39997bf74fe9e4b22e1986d67c327e9d553d4700d9e1367352d93",
+      "translation_sha256": "f6619b87aa904f1f2dc2e0e644f9c1f21cc011bd6143c4ef12d8b09bf5a4c795"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜解決感的比較\n> 左側「解決感強し」＝解決感很強；右側「解決感そうでもない」＝解決感沒那麼強。\n> <!-- sq-image-note: melody-23-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "984c75aec151d9d32fbf1cd4fcc384b73a2c94579fd48625d1714f1d2c9d75ab"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "そこで古典クラシックの世界では、このメジャーキーとマイナーキーの不均衡を解消するために、マイナースケールの改造が行われたのです。",
+      "translation": "為了彌補這個差異，古典音樂發展出了小音階的變化形式。",
+      "source_sha256": "49108e76e9a7f7967c606a247922cdc8ee60fa94401f615101ec105d8857efbf",
+      "translation_sha256": "e3d37a2adc1f33e06b74b07b7a17c9a962ca98d61e043d9cef2f381a83e808a8"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "## 2. ハーモニック・マイナー",
+      "translation": "## 2. 和聲小音階",
+      "source_sha256": "e1e46d310a97fe5f0c875021402705b98beae512fe8930134dfffb7bd222c355",
+      "translation_sha256": "99e07fdf723246d4296c271e6834b2f677bfa71e8781a7d6447caf1d4359ebbe"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "その解決策とは簡単で、*ソに♯をつけること*。それによって、短調でも長調と同じように、中心への引力を強めることを考えたのです。",
+      "translation": "做法很簡單：*把 Sol 升高半音*，讓小調也擁有更強的中心引力。",
+      "source_sha256": "5f414d9fc7c5ad530fc7643ce1c806b2f86f32329575c4ef4cf66197e56fb085",
+      "translation_sha256": "5605d97c0cdec4c50e455669cd4c64ed479c667d268362540a2b0b5007d2b061"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24,
+        25
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜導音帶來的解決感\n> 兩例都標示「解決感很強」，右例另外加上驚嘆號強調。\n> <!-- sq-image-note: melody-23-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "6e792f49bc3d8e0b1520e6cbe3cc37954daaee221093a12d9494384a4e5284b1"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "元々仲間であったソを捨ててでも、自分にとって半音下の音を家臣に引き入れる。これが、ラが短調帝国を築くために選んだ道です。音楽理論で「短調の導音」という言い方をする場合、それはこの半音上げられたソ<sup class=\"symbol-accidental\">♯</sup>のことを指します。",
+      "translation": "比喻來說，La 寧可換掉原本的 Sol，也要招入位在自己下方半音的成員。理論上說到小調導音時，指的就是升高後的 Sol♯。",
+      "source_sha256": "36a62f830bbd2d12c5b5cb0904f8fd4932277b761711a72df406e7a678a65060",
+      "translation_sha256": "da1156535c581eb6a1931d8d3846b5bcea8ae1385ed79f461ff5244af31a69df"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "そしてこうやってソに♯をつけた音階のことを**和声的短音階<sub class=\"eng\">Harmonic Minor Scale/ハーモニック・マイナースケール</sub>**といいます。  \nたった半音ずらしただけでどれくらいの効果があるのでしょうか？ 百見は一聞に如かず。音源を聴いて比べましょう。",
+      "translation": "這種把 Sol 加上升記號的音階，稱為**和聲小音階（Harmonic Minor Scale）**。只移動半音，效果有多大？直接聽聽比較。",
+      "source_sha256": "4a53a6cbf2f1546d7843a0ee58347668d9971643f6e2ecf11cdfa1d1edf61609",
+      "translation_sha256": "ed8b5f165421d3f47b183465af442f1ab2d426e08fd74669d51003b1899e43d2"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "こちらがナチュラル・マイナー。やはり中心への引力が弱い感じがしなくもない。この「ソ」の音にシャープをつけて、エネルギーを高めます！",
+      "translation": "這是自然小音階，中心引力相對較弱。現在把 Sol 升高，增加它的能量。",
+      "source_sha256": "35ebfdce023c093e6bde4f4874d5e41fde30127666bcbd967968a5beadf3a785",
+      "translation_sha256": "7836d44daef57e034f729a79640018647ec058b40114a3fe7ea14a17547489d9"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "これがハーモニック・マイナー！ かなり「解決感」が高まっています。",
+      "translation": "這就是和聲小音階，解決感明顯提高了。",
+      "source_sha256": "ff4aed2b39b8b5bd82e401a674ee9f08e21d0fd918ce8631971ac14fb385e31e",
+      "translation_sha256": "8625c43ac6d279834cf0b13cfd970fdd8e544f7e6a5b5689e9b7b5315c7db207"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 3. メロディック・マイナー",
+      "translation": "## 3. 旋律小音階",
+      "source_sha256": "08964bc484d779b8a7696585efb0b3aff5b337ac895199ef445003ef3bd85c7b",
+      "translation_sha256": "3473e633770046779b734e494359918f1b30e990f1969fcec8cb75efa5888c2b"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "しかし、ハーモニックマイナーにも問題があります。ソをシャープにした結果、*ファとの間がちょっと開きすぎている*のです。",
+      "translation": "不過，和聲小音階也產生一個問題：Sol 升高後，*它與 Fa 之間的距離變得太大*。",
+      "source_sha256": "bc49bfec1aecf4fff156e54062f2bde7c7f705c7e88bd4abb273bdaad08e8bf3",
+      "translation_sha256": "bd3436688f9703e0e73249a48f48f2f51723380952431a6cab2467a7f2a180f2"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "だからさっきのハーモニック・マイナーの音源、ちょっとアラビア風、ペルシア風というか、けっこう変わった響きがしています。ファ〜ソ<sup class=\"symbol-accidental\">♯</sup>という距離は、詳細度数でいうと「*増2度*」と呼ばれるものになります[^sq-1]。",
+      "translation": "因此，剛才的例子帶有特殊的聲響，作者聯想到阿拉伯、波斯音樂。Fa～Sol♯ 這個音程，精確名稱是*增二度*[^sq-1]。",
+      "source_sha256": "a3d24672e5dfd531ed71363600bf3f6225eb8d98798111c2a4c259e1fb7dd955",
+      "translation_sha256": "37818dd93ef319ee6e5f48d20e55236006731dec0eb188c9e13c75d996fbf3a3"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜增二度\n> 「増2度」＝增二度，箭頭標出圖中 F 到 G♯ 的音程。\n> <!-- sq-image-note: melody-23-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "6fe0b21679e1c86435b69358dec47508090cc9d94e99e38c27921ee433456d67"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "増2度は、距離だけをみれば「短3度」と同じで、半音3つぶんも離れています。そうすると、**ここだけ距離が開きすぎで、音階を上がっていく際のなめらかさに欠けている**。これがハーモニックマイナーの弱点です。",
+      "translation": "增二度與小三度同樣寬，足足跨三個半音。**音階裡只有這一格特別大，逐級上行時就少了平順感。**這是和聲小音階在旋律上的限制。",
+      "source_sha256": "1ec993988983a921ee8f2c86e428554f15819d800498b733ac15c9386ca8659f",
+      "translation_sha256": "70bb1820dead191e7601c2e669e5c071209e3412dacab6f241c8020e9059419b"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "このままだとこの響きをうまく扱うのが大変なので、*バランスをとるためにファもシャープにする*ことを思いつきました。",
+      "translation": "於是，再*把 Fa 也升高半音，讓間距更平均*。",
+      "source_sha256": "5eb483d06ad84b0607689ceeec5f5669d4d6257093a0cd4a314363f74f0f0323",
+      "translation_sha256": "4c06166e78a4892d21c826df72ff228222fef31df446f2b5596888fec0079f38"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "このようにしてメロディラインの均衡を保った音階を、**旋律的短音階<sub class=\"eng\">Melodic Minor Scale/メロディック・マイナースケール</sub>**その名のとおり、旋律としての美しさが重視されているのです。「増2度」が消え、中東っぽさが無くなり、使いやすいサウンドになりました!",
+      "translation": "這種為了平衡旋律線而調整的形式，稱為**旋律小音階（Melodic Minor Scale）**。顧名思義，它重視旋律的流暢。增二度消失後，前述特殊地域聯想也減弱，變得更容易使用。",
+      "source_sha256": "5218e416138b430a30980a4f8a3264625434467ab9ad6e070dadab9a6e2e8958",
+      "translation_sha256": "c38aa9130db56d9a21c5b6e6b8fea3c15e8bc20fecfb6242ce943804c3edf481"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "### 使用時の配慮と工夫",
+      "translation": "### 使用時的考量",
+      "source_sha256": "5a8093d043d67c50c78fefe0996b72f4cff6f56134b3c68c7bd8165d13e45842",
+      "translation_sha256": "a41ff1f218e56f6d884a75dc640a8bac871ee18066f8a19d1ef780ae828199d9"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "改めて3つのマイナースケールと、それからメジャースケールを見比べてみましょう。",
+      "translation": "再把三種小音階與大音階放在一起比較。",
+      "source_sha256": "c75d37a49170eb0edcb4add00af1b615e9e906724c4a7d0279b55a0303029254",
+      "translation_sha256": "c8734b6ab3fb029d5dd11beac5422f8bc33f435ac6829b2f1d8f71dfefa84619"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜四種 A 音階的比較\n> 由上至下：A Natural Minor＝A 自然小音階；A Harmonic Minor＝A 和聲小音階；A Melodic Minor＝A 旋律小音階；A Major＝A 大音階。\n> <!-- sq-image-note: melody-23-014 -->",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "c6fea7851a4f982d98e5a7455d290a554db39ccf0a3582e8d185e4621d79d7bf"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48
+      ],
+      "source": "ご覧のとおり、なんやかんや理由をつけて音を上に移動させたので、メロディック・マイナーは構造的にはもはやメジャースケールの方に近くなっています。まあそもそもがメジャースケールが持つ半音関係に憧れて改造を始めたのだから当然といえば当然なのですが……。ナチュラルマイナースケールからメジャースケールまでがそれぞれ1音差の関係で繋がっているという認識は重要です。",
+      "translation": "為了各種理由逐步升高音後，旋律小音階的結構，已經更接近同主音大音階。畢竟一開始就是想取得大調的導音半音關係。值得記住的是，從自然小音階到大音階，可以用每次改變一個音的方式連接起來。",
+      "source_sha256": "bd96b27371b36870382a202a647acbccc77145b32079ee390fb647003a9033d9",
+      "translation_sha256": "a8e2573188131cb66af01507bc515d76dd993bd63912222df420daf686ce8ff7"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        49
+      ],
+      "source": "そしてメロディックマイナーがメジャースケールと近似していることは、ある種のリスクを伴います。 この2つのスケールを区別する識別子がドにシャープが付くか否かの一点しかないため、*フレーズ次第ではもはや本来のマイナーキーの感じがうまく出せなくなってしまう*のです。",
+      "translation": "不過，過於接近也有風險。旋律小音階與同主音大音階，只剩 Do 是否升高這一個差異；*樂句寫法稍有不同，就可能不容易維持原本的小調感*。",
+      "source_sha256": "702642e0f65a0398e3bcc553285637a0254c962090447f9743cc3a1703f2a6e4",
+      "translation_sha256": "7d72a8b15b0d66214c5d9dd0b45efd3c2832c16fb3e5c4fe7308629751d4fe7c"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "こちらは特に何も考えずにAメロディックマイナーを使って作ったフレーズですが、やっぱりAメジャーに近いフレージングが激増してしまって、どこか曲想が中途半端です。何かを手に入れようと音階を捻じ曲げれば何かがおかしくなるという、悲しい現実を目の当たりにしています……。特に損をしているのが、ソ♯やファ♯が*下行*している時です。",
+      "translation": "這個例子只是直接用 A 旋律小音階寫樂句，結果出現許多近似 A 大調的走法，表情有點不上不下。為了得到某種效果而調整音階，也會牽動其他面向；尤其 Sol♯、Fa♯ *下行*時更明顯。",
+      "source_sha256": "b97d02b9bf725ca2499e03c120cd90a2e5459a601d2d1582bd42ba0b33cfec7b",
+      "translation_sha256": "2f45ddbdc34239b89735c8ed6b570e1f79212f36ae4d786d67cf3f6fd75f00eb"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "もともとラの中心性を高めるために生み出したソ♯なのだから、ソ♯→ラという形で用いて中心音としての威厳を示したいところなのに、ソ♯→ファ♯→ミのような動きをされてしまうのは本来の意図と違います。ファ♯だって、ソ♯への距離を縮めるために引き入れたメンバーなのに、ファ♯→ミ→ファ♯のような動きをするくらいならいない方がマシです。これではもうただメジャースケールの連中を好きに遊ばせているだけ。短調帝国の建立どころか長調の“実効支配”が進んでしまっているのです。",
+      "translation": "Sol♯ 原本是為了強化 La 的中心性，希望它走 Sol♯→La；若卻唱成 Sol♯→Fa♯→Mi，就偏離初衷。Fa♯ 原本是為了縮短到 Sol♯ 的距離；若唱成 Fa♯→Mi→Fa♯，也沒發揮原本功能。比喻來說，這像是在任由大調成員活動，反而讓大調逐步掌控了小調領土。",
+      "source_sha256": "7d25720de362cb0ca0509c19c3d974ac74ffbe52f6b24b574df68c13ae06e4ac",
+      "translation_sha256": "26905df383e872de934c8954ef4cbb06306f004059658bac30ddf9db6e28a4c4"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "そこでこれを解消するために、メロディックマイナーでは下行時にはナチュラルマイナーにする、もしくはハーモニックマイナーにするという対処がとられます。逆の言い方をすれば、**メロディックマイナーは上行するラインの時にしか使わない**ということです。",
+      "translation": "因此，在這裡介紹的古典用法中，下行會改回自然小音階，或視情況使用和聲小音階。換個說法，**旋律小音階的升高形式，主要用在上行旋律**。",
+      "source_sha256": "e28e7dd01eccbb7e94eb3f8c2d036da386de1d911da48fec6f9e55a7b0800a9f",
+      "translation_sha256": "a66d316e29ae3cf7d7f170d9b1a0509b2747a8a069f3e1eb06aa5b8b6cc3ccb9"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "下行時もメロディックマイナー",
+      "translation": "下行也維持旋律小音階：",
+      "source_sha256": "440179be33da13d5143ae91a390335c11fe61964afffdf0442f996166b9492d5",
+      "translation_sha256": "b215f82eb1756280d81e48c5a53b79e1fb481a9338774d6b0eae3346e62df89f"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "下行時はナチュラルマイナー",
+      "translation": "下行改用自然小音階：",
+      "source_sha256": "048f9c49d3ff67416c9036650a455f287a3862ff34c4189bf29174887f345948",
+      "translation_sha256": "bae7ad3bcdf28ced48f3ffdc406472fc338da27ea0210f0942400ec20357323e"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "SQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED018TOKEN",
+      "source_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40",
+      "translation_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "下行時はハーモニックマイナー",
+      "translation": "下行改用和聲小音階：",
+      "source_sha256": "95dfc2d88800462ad1fc7e96036d0eebcb37cfb11e6ab9f17768e0d262521217",
+      "translation_sha256": "446c9efd1194d82195d25e06ff3ef76862152d6410d62f2dfcbbf46c6f715ee5"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61,
+        62
+      ],
+      "source": "下2つの方が、メジャーキーと適切な距離が取れて、きちんと短調としてのアイデンティティを保てています。ソ♯・ファ♯は然るべき時にだけ、ラに都合の良い形でだけ呼ぶ。これでようやく、ラにとって理想的な環境を築きあげることができました! クラシック理論書では基本的に下行時にはナチュラルマイナーを使用することが推奨されていますが、この辺りは具体的なフレーズの形や鳴っているコードの環境によっても変わるところです。  \nですのでメロディック・マイナースケールというのは少し特殊な存在で、メジャースケールやナチュラル・マイナースケールのようにそれを使って自由に作曲をするというよりかは、特定のフレーズの時だけ呼んできて仕事をしてもらう“派遣社員”のような働き方をしてもらうことになります。",
+      "translation": "下面兩個版本，和大調保持了適當距離，更能維持小調身分。Sol♯、Fa♯ 只在對 La 有幫助的時候出場，才比較容易建立理想的小調環境。\n\n古典理論書通常建議下行回到自然小音階，但實際仍要看樂句形狀與和弦。因此，這裡的旋律小音階，不像大音階、自然小音階那樣任意從頭用到尾，而比較像因應特定樂句才請來協助的臨時成員。",
+      "source_sha256": "cbbb93ae04f1372aee1b01b6495eb196476df3eeb6f6a5326776ade90869ecd7",
+      "translation_sha256": "b951cf11b0b700612f20960c3b5d5f829633e6aa9520d3d8bfa1ca349d9dcb9a"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        63
+      ],
+      "source": "## 4. 音階の選択",
+      "translation": "## 4. 音階的選擇",
+      "source_sha256": "d024ef5bda161851049803b1fa093c814864f89d2f3622f27b9b33fc28509b1d",
+      "translation_sha256": "28fadd5320ddb28b896803ec8e19e5fb51c7a7731f637a9be45108380f6c2de0"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        64
+      ],
+      "source": "さて、身近な実践の場で今回の知識が鍵になってくるのは、「クオリティ・チェンジ」でメジャー化したIIIや、「二次ドミナント」の原理で持ち込んだIII<sub class=\"symbol-quality\">7</sub>のコード、またはそれに類する諸々のコードを使用する際です。既にソにシャープが付いている状態ですが、そのまま演奏すればハーモニック・マイナーを演奏することになり、さらにファにもシャープをつければメロディック・マイナーを演奏することになります。",
+      "translation": "實作中，這些知識尤其會用在：把 IIIm 改成大三和弦 III，或利用次屬和弦引入 III7 等情況。此時 Sol 已經升高；其他音維持原狀，就是和聲小音階；再把 Fa 升高，就成為旋律小音階。",
+      "source_sha256": "9ca14a09ff0bf4f7d05316dd6c7ff21f8ea656e35470aa8346ad0298df75f3ea",
+      "translation_sha256": "37dafbd84b236551a7ff3464f0693e272429f180bb22789f39d6bfd09d51b603"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        65
+      ],
+      "source": "SQPROTECTED020TOKENファにシャープを付けるか否か",
+      "translation": "SQPROTECTED020TOKEN是否把 Fa 升高半音",
+      "source_sha256": "c4cecf7ac9691b209f92d523d8abd8839f99bf4563546d9276a2b69b7bd9b2fc",
+      "translation_sha256": "8580192bc713033ca1763da861bd19a78bdcf1bb619f5bc885ca063b91522154"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        66
+      ],
+      "source": "シャープを付けるのも付けないのも、どちらも現実的な選択肢としてあり得るもので、本来のファが持つ強傾性音としての特徴を活かしたいか、あるいは段差を滑らかにしたいか。作りたいメロディラインや曲想に応じて決めていくことになります。それぞれの実例で、サウンドの違いを見てみましょう。",
+      "translation": "兩種選擇都合理。你想保留 Fa 原本的強傾向性，還是讓音階階梯更平順？要依旋律線與表情決定。接著比較實例。",
+      "source_sha256": "af5cd0de1e253df20bcecd8d95cc92daea448ce456a85f7a312d6ea567b5ecab",
+      "translation_sha256": "5fc7f4bce72a6a11c900b0dd55aba39329060fb3eea3a68518fe89badc9d89fe"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        67
+      ],
+      "source": "### メロディック・マイナーの採用例",
+      "translation": "### 採用旋律小音階的例子",
+      "source_sha256": "49fd6a616e33b4b3f89237a1f8fea1520ca37f8c7ec74ec9a0d1e65d729904c9",
+      "translation_sha256": "7689f0f9f6df8c573bfcf1f08e3d4cb5f4e752e7f73b1902f4c79b0727fbd55a"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68,
+        69
+      ],
+      "source": "メロディック・マイナーの魅力は、**なめらかさ**です。*ソ<sup class=\"symbol-accidental\">♯</sup>の音を自然にメロディラインに盛り込みたい*場合の選択肢と言えます。  \n[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "translation": "它的魅力在於**平順**。想*自然地把 Sol♯ 放進旋律*時，就可以考慮。\n\n[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "source_sha256": "293311ff8be6d7f2db84bf67d2b1b8e98c69b3a5f96e383d43cca7a5e20ae524",
+      "translation_sha256": "e1f964d9797db72192c5ccd7397f37d732978717a27c89ab9a46ce31f0b6c703"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70,
+        71
+      ],
+      "source": "スピッツの『夢追い虫』はサビのド頭がいきなりIII<sub class=\"symbol-quality\">7</sub>で、「ミ-ミ-ファ<sup class=\"symbol-accidental\">♯</sup>-ソ<sup class=\"symbol-accidental\">♯</sup>-ラ」と来るショッキングなパターン。メロディック・マイナーにすることでその変化を和らげ、ロック音楽の中にうまくソ<sup class=\"symbol-accidental\">♯</sup>を持ち込んでいます。  \n実際に歌い比べてみると分かりやすいのですが、もしこれをハーモニック・マイナーにしてしまうと大きく開いた段差が中東っぽい雰囲気を出してしまって、このシーンで出すべき曲想とは全く合致しません。完全にメロディック・マイナーが功を奏している場面です。",
+      "translation": "Spitz〈夢追い虫〉的副歌，一開始立刻出現 III7，旋律走 Mi、Mi、Fa♯、Sol♯、La，效果很鮮明。旋律小音階柔化了變化，讓 Sol♯ 能順利融入搖滾歌曲。\n\n實際唱唱比較，就會發現：若改成和聲小音階，大幅開展的增二度會帶來不同的地域聯想，不符合這裡想呈現的情緒。旋律小音階在此發揮了作用。",
+      "source_sha256": "76688553e8ee54d0e854524d3faefa9c7934054d3561ba4293048eb6b272ddce",
+      "translation_sha256": "0c160429f65cfb5e49ea0e44840bfc957f8cb2d50d5740362e9e0a4b3647007a"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        72
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "source_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821",
+      "translation_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        73
+      ],
+      "source": "ビートルズの『イエスタデイ』は「メロディック・マイナーといえばコレ」という感じでたびたび参照される有名な一曲です。冒頭で「All my troubles seemed so」と駆け上がるところが「ミ-ファ<sup class=\"symbol-accidental\">♯</sup>-ソ<sup class=\"symbol-accidental\">♯</sup>-ラ-シ-ド」となっています。これもやっぱり、メロディック・マイナーでなければこの整った全音上行のラインは生まれませんね。",
+      "translation": "披頭四〈Yesterday〉是經常被引用的例子。開頭唱「All my troubles seemed so」（我所有的煩惱彷彿都如此……）時快速上行，是 Mi、Fa♯、Sol♯、La、Si、Do。正因採用旋律小音階，才有這段整齊的全音上行。",
+      "source_sha256": "8fb8f9e734283641bad4b7dd5ea8d20699325d46caedc9cfb42330c31c5bbf6c",
+      "translation_sha256": "c2759e7deabce42dea77f92644ee8194c177cf09e2b92157e0732138e6cf086e"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        74
+      ],
+      "source": "### ハーモニック・マイナーの採用例",
+      "translation": "### 採用和聲小音階的例子",
+      "source_sha256": "e77797759b57a8ad29e88e5320a6fbdcb48956b2ad8f251da5a4562b2d55c155",
+      "translation_sha256": "22b631612c4d6f2e6dc3b5750d79aac35a5129f067aa84615a2e8910ec3b9402"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        75,
+        76
+      ],
+      "source": "一方でハーモニック・マイナーの魅力は、ファ-ソ<sup class=\"symbol-accidental\">♯</sup>という「大きな溝」が生み出す**強い感情の揺らぎ**です。悲しさや切なさのあるバラードでは、こちらを取る選択も考えられます。  \n[外部媒體（需連線）](SQPROTECTED032TOKEN)",
+      "translation": "相對地，和聲小音階的魅力，在於 Fa～Sol♯ 的大間距所造成的**強烈情緒牽動**。悲傷、惆悵的抒情曲，就可能適合它。\n\n[外部媒體（需連線）](SQPROTECTED032TOKEN)",
+      "source_sha256": "4918929290f1d999d44db3be25cd937d99fa0d2f32e6e91003a22349bfb9e02b",
+      "translation_sha256": "b9d3726b01008a28268a8f10e9c608119c2445d502dd3b90392e1fe6a2c25a1f"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        77
+      ],
+      "source": "DREAMS COME TRUEの『LOVE LOVE LOVE』は冒頭のパート「伝え“た”いだけ」のところが、ハーモニックマイナースケールのファ-ソ<sup class=\"symbol-accidental\">♯</sup>という増2度の段差がもたらす独特な響きを活かしたフレーズになっています。",
+      "translation": "DREAMS COME TRUE〈LOVE LOVE LOVE〉開頭「伝え“た”いだけ」（只是想傳達）這一段，特別是標出的「た」，善用 Fa～Sol♯ 增二度的獨特聲響。",
+      "source_sha256": "6ea7bd26887e48bf2c3a6c4afd598169247eb33ef513ec38e8cfbd9b34b5813b",
+      "translation_sha256": "3e13ede3e9caf4090633c3479a1bd3d5d0659bebbf3dfbb506b0682be6a87b4d"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜〈LOVE LOVE LOVE〉的歌詞\n> 圖中「つたえたいだけ」意為「只是想告訴你」，前方另保留前句末的「だ」。出處：〈LOVE LOVE LOVE〉；作詞：吉田美和；作曲：中村正人。原圖音節位置保留。\n> <!-- sq-image-note: melody-23-021 -->",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "bce8f0036bb377b8f7afba8305420dedf48f663bb3e94a73ec0e995c33001bb3"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        80
+      ],
+      "source": "増2度はいわば“毒っ気”の強い音程ですが、それをうまく利用して“スパイス”として活用することもできるのです。",
+      "translation": "增二度像是刺激性較強的材料，但用得好，也能成為香料。",
+      "source_sha256": "b1068cfd47e0a177ff93cbbbb2f6bf1dae1a81b77ee692d2ce697ba2cd7657d9",
+      "translation_sha256": "f3cef21ed579dd83a6aff05bd6ed65ae533c8c0e22e34f20ae1f8a6717e4040d"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        81
+      ],
+      "source": "そもそもファ<sup class=\"symbol-accidental\">♮</sup>は強力な傾性音であり、「III7上のファ」はバラードにおける必殺技のひとつ。ファの魅力と、ソ<sup class=\"symbol-accidental\">♯</sup>の魅力、両方を使って曲を強固なものにしています。",
+      "translation": "Fa♮ 本來就是強傾向音，放在 III7 上，是抒情曲很有力的手法之一。讓 Fa 與 Sol♯ 各自的魅力同時發揮，也能強化歌曲。",
+      "source_sha256": "825c969c778340892da99bfde32b474f5dc4120dc927b5c342cd7d403a449c29",
+      "translation_sha256": "5ba594caa8705fc19dfab35a1a6e906b23b323756f7e52218c7ccec323257002"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        82
+      ],
+      "source": "そんなわけで、それぞれの短音階に魅力があり、それぞれの活きる場面が存在しています。適切に使い分けることが要求されるわけですね。",
+      "translation": "所以，每種小音階都有自己的長處與適用情境，需要靈活選用。",
+      "source_sha256": "8309cd9736e0d46fe70a1ffc1c8e638e5b334113a0ffda0c6b250c4a31962f6f",
+      "translation_sha256": "008a9c5814534bab31d3e1e3f18a33848c120cbdd2f648d16e733891ed241655"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        83
+      ],
+      "source": "## 5. VIm上での使用",
+      "translation": "## 5. 在 VIm 上使用",
+      "source_sha256": "c0d7b4f28ca3d791327f949971067af9ed69e6ba12c3069f4608a3db81454b4f",
+      "translation_sha256": "ae23c788d69eb581b25b54a3b395fd5abee370f03933d68b0794e4d3ced2680a"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        84
+      ],
+      "source": "クラシック音楽では、III系のコードの時だけでなく短調のボスであるVI<sub class=\"symbol-quality\">m</sub>の時にも、これらの音階を使います。ポップスではさほど一般的ではないことなので、これを実行すると簡単にクラシック風な雰囲気を作り出すことができます。",
+      "translation": "古典音樂不只在 III 類和弦上，也會在小調中心 VIm 上使用這些變形。流行歌曲較少這樣做，因此一用，就容易產生古典感。",
+      "source_sha256": "9088fd73568be844dbb28a1560e6b609c2c1b61d0ce334784a5f4d0825f8826b",
+      "translation_sha256": "483671712f3d3d13ac347b34a5242352bf88c17563e218d5490901e2e1fac15a"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        85
+      ],
+      "source": "SQPROTECTED022TOKEN",
+      "translation": "SQPROTECTED022TOKEN",
+      "source_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294",
+      "translation_sha256": "503542e2302044fe006758817d430cd9f2de76f50d692e90fad83dd6b8041294"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        86
+      ],
+      "source": "こちらはメロディック・マイナーを使用した場合で、冒頭のメロディがVI<sub class=\"symbol-quality\">m</sub>のコードに対して「ミ-ファ♯-ソ♯-ラ」となっています。平常時から2音も変位していることもあって、どこかファンタジックで闇へ引き込まれるような深みがあります。",
+      "translation": "這是旋律小音階的版本。開頭在 VIm 上唱 Mi、Fa♯、Sol♯、La，兩個音都偏離平常的自然形式，帶來奇幻、彷彿被拉進黑暗的深度。",
+      "source_sha256": "0b35caf0e1082bfd3bdaa03e76c90e6f34da6b61e5a42d46e21e87b1c3693df6",
+      "translation_sha256": "eb65a5783b2f886088fe8bda64d0479f335c904f8eda19791590ee52fb8c1f49"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        87
+      ],
+      "source": "SQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED023TOKEN",
+      "source_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e",
+      "translation_sha256": "3798205f7caaf05fd18bf91d3c833e6b7779740698e222e7371ebe21c2b71d2e"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        88,
+        89
+      ],
+      "source": "一方こちらはハーモニック・マイナー。冒頭のメロディと、それから終盤のベースラインにてファ♮が使われたことで先ほどと違いが現れています。やはり、コードが何であろうと「増2度」の溝が大きく、メロディの滑らかさには欠けます。とはいえ、これはこれで独特の不気味さがあるので、表現したい内容によってはこれも全然アリですね。いずれにせよ、ラドミの和音に対しソ♯が絡んでくることにより強い濁りが生じているのがポイントです。",
+      "translation": "這是和聲小音階。開頭旋律與後段低音改用 Fa♮，效果就不同。不論和弦為何，增二度的間距仍然很大，平順性較弱；不過，也多了獨特的詭異感，適合某些表達。\n\n兩者共同的重點，是 La、Do、Mi 和弦中加入 Sol♯，產生強烈摩擦。",
+      "source_sha256": "b64d67e23781a52cc316ad80706191d44922135f6fd4ce6c6196704b16c979b9",
+      "translation_sha256": "d1af6535d05e8b07530be1387b4058b9429d82268f78b3b47e34e6ad2a809abd"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        90
+      ],
+      "source": "SQPROTECTED024TOKEN",
+      "translation": "SQPROTECTED024TOKEN",
+      "source_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e",
+      "translation_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        91
+      ],
+      "source": "最後に参考までにナチュラル・マイナー。今回のようなクラシカルなピアノ曲においては、これだとちょっと野性味がありすぎて違和感を覚えます。格調高いマイナー調を演出するにあたって、この短音階のバリエーションを知ることは本当に重要なのです。",
+      "translation": "最後是自然小音階供比較。在這種古典風鋼琴曲裡，它反而可能顯得太有野性。想營造較莊重的小調氣質，認識這些變形非常重要。",
+      "source_sha256": "7eb01e7185ecf2aae1e6e702b2f705a092502cba2e36a67942b19baa06926ec7",
+      "translation_sha256": "012b4f9bde659b83f28b5ef89e574ae815267b2e2c532d6f924e30d4bbf33fa2"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        92
+      ],
+      "source": "## 6. スケールとコード",
+      "translation": "## 6. 音階與和弦",
+      "source_sha256": "06e2aac9e1e624d250cc32299678fd22dc6cc276b98439414e908de1ec24f87b",
+      "translation_sha256": "7280111fefbf6ddea0f6eaefdf0d97fe36f32d9540ac6b293a3fd03445990904"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        93,
+        94
+      ],
+      "source": "既に経験的に理解しているかと思いますが、作曲において使用するコードとスケールは表裏一体の関係にあります。コードをIII<sub class=\"symbol-quality\">7</sub>にすると決めたらメロディに利用する音階としてナチュラル・マイナーはやや使いづらくなります。逆にメロディでメロディック・マイナーを使う、ファ♯の音を鳴らすと決めたら、II<sub class=\"symbol-quality\">m</sub>のコードはファ♮を伴うため基本的に選択肢から外れます。  \nでは、ハーモニック・マイナーやメロディック・マイナーをスケールとして採用しているとき、どんなコードが基本の選択肢となってくるのでしょうか？ それを最後に確認したいと思います。",
+      "translation": "作曲時，和弦與音階是互為表裡的。決定用 III7，自然小音階就比較不容易直接搭配；反過來，決定旋律要用 Fa♯，含有 Fa♮ 的 IIm 通常就不適合作為基本選項。\n\n採用和聲或旋律小音階時，哪些和弦會成為基本材料？最後確認這一點。",
+      "source_sha256": "d7221fd08d722496de39fdf46224a9d8615b6c7e7fb970474748c5b930db5fe8",
+      "translation_sha256": "1a5d7c20dde83ae8a1145434792f58ec883be4013114d5a53e24087fa5420974"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        95
+      ],
+      "source": "SQPROTECTED025TOKENAハーモニックマイナーの場合",
+      "translation": "SQPROTECTED025TOKEN以 A 和聲小音階為例",
+      "source_sha256": "1a3cc7068a3302c6f40445738c5c22269b90ab1d869591a05bd0a54c8d1be96e",
+      "translation_sha256": "27844d72eb702fe4247f51bb7858504a5945552baeb2ab6a81d9b4858ed2c2e0"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        96
+      ],
+      "source": "ハーモニック・マイナーの音階に沿ってセブンスコードを作っていったものがこちら。ハーモニック・マイナーの使用時にはこれらのコードが基本的な選択肢となってきます。ただ単にソにシャープがついただけですが、コードシンボルはだいぶ難しくなりました。とりあえず全てシンボルを記載しましたが、コード編III章を読んでいないと分からない応用的なコードがチラホラ見られます。とはいえ既に強調しているとおり、コードネームの暗記は作曲において必須ではない。音階に沿ってコードを作ればいいというだけの話です。",
+      "translation": "沿著和聲小音階疊出七和弦，就得到這組基本選項。明明只把 Sol 升高，和弦代號卻複雜許多，其中有些要到和弦篇第三章才會學。不過，不必把代號背熟才能作曲；先理解依音階疊音即可。",
+      "source_sha256": "c48bb53bc6a132ecd3e8f1a52b27dd08b7c76a0fc3a57277c5f874e7f797accd",
+      "translation_sha256": "6f96c3b917b3c47477a8b625e57d174c99d1ee362782a63a4837e5e12cbc00e1"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        97
+      ],
+      "source": "続いてメロディック・マイナーの場合は次のとおりです。",
+      "translation": "旋律小音階的情況如下。",
+      "source_sha256": "db799a62ddb198c79ef6cec6aee276b2e855ccffa4fb9445a891d7520f07ea07",
+      "translation_sha256": "a440a8598e7ccfc5fbbea47a3cd9708ee1c2d90cc2b166def5a5c177c49e0254"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        98
+      ],
+      "source": "SQPROTECTED026TOKENAメロディックマイナーの場合",
+      "translation": "SQPROTECTED026TOKEN以 A 旋律小音階為例",
+      "source_sha256": "0dc7e7f5280148c0e1b2803a0a74aed15b69e8798184878cbc836b5fe4a81328",
+      "translation_sha256": "49443fd23985a9758ab7912a53b50c894f86c100c4ad881ce2e67f0fc3b41a06"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        99
+      ],
+      "source": "ファにもシャープがつくため、いよいよ見慣れたコードがひとつもなくなりました。一番親しみが持てるのがIII7という異様な状況です。",
+      "translation": "Fa 也升高後，熟悉的基本和弦幾乎都換了模樣，反而 III7 看起來最親切。",
+      "source_sha256": "2dd8c019b6ad26063460a264593e2c80bb04a10ee81a77d67388de6c70c27541",
+      "translation_sha256": "da69ba538fc92984cabfa251473c6ffea66273294760ae67825646e8ed4bc81a"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        100
+      ],
+      "source": "### 応用的コード、どこまで使う？",
+      "translation": "### 進階和弦要用到什麼程度？",
+      "source_sha256": "232b8b938c171bd5b0174864441e6cf1d83b45a2a8d87b5a5856602f684f9756",
+      "translation_sha256": "0f048596ad5c6fcac4f9e989c0677374d97876a60673b0e46415fffb2782faab"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        101
+      ],
+      "source": "「クオリティ・チェンジ」で昔からおなじみのIII<sub class=\"symbol-quality\">7</sub>で既にお分かりのとおり、臨時記号がひとつ付くだけでコードのテイストはずいぶん変わりますから、上のコード群はいずれも単純なナチュラル・マイナーではない世界観を演出するうえでの重要なカギとなります。",
+      "translation": "從熟悉的 III7 就知道，一個臨時記號足以明顯改變風味。以上和弦，是塑造不同於自然小音階世界的重要材料。",
+      "source_sha256": "fba0af0225077807159f488f6d1fe93f4a8d0e4bb8280b0f163bf414c44d0381",
+      "translation_sha256": "2f52211f8e7fec40930a8e9b2b91396a5764e0ed6349187d782cff3eaa88cfd7"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        102
+      ],
+      "source": "#### ソ♯系コードの有用性",
+      "translation": "#### 含 Sol♯ 和弦的用途",
+      "source_sha256": "f7baf5e776b424d609d3cfcd76a930f6f5b4149752f987d69107231549889918",
+      "translation_sha256": "851637e6661658787cf525143078b87376b1e5b31e3760ea41415572bc9735bf"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        103
+      ],
+      "source": "特にリーダーであるVImをセブンスまで積んだ際に生まれる「VImΔ7」はなかなか強烈なサウンドで、濁りは激しいのですが、ナチュラル・マイナーではないことを明確に提示する能力に優れています。澱んだ雰囲気を演出してくれる優秀な存在で、上の比較音源でもこのコードは多用しました。ド-ミ-ソ♯-シと積んで作る「I+Δ7」というコードも、かなりキャラの強い濁りを持っています。この2つを反復するだけでも、かなりおどろおどろしい空気が漂います。",
+      "translation": "尤其是 VIm 疊到七音形成的 VImΔ7，摩擦強烈，卻能明確表示這不是自然小音階，善於營造沉滯氛圍；前面的比較範例也經常使用。Do、Mi、Sol♯、Si 組成的 I+Δ7，同樣個性強烈。光反覆這兩個，就很陰森。",
+      "source_sha256": "64f1bdce7f1749e0723c2175bb436fd7b0db3ebce037dc6aa5e58d0053f0a6d2",
+      "translation_sha256": "6fa0eb8adce7e08c6222c0a1b80cad8900b7a528c0a70bf15094edc1113f2647"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        104
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub> I <sub class=\"symbol-quality\">+<span class=\"ch-qlty-maj7\">Δ</span>7</sub> VI <sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub> I <sub class=\"symbol-quality\">+<span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "VImΔ7 → I+Δ7 → VImΔ7 → I+Δ7",
+      "source_sha256": "661d2c9fa4644bc6577c7dd387df8227288293ca956e5c3926f4a3bec0cd81e2",
+      "translation_sha256": "7e771a88728eb1ed060dfd39c563c25f0a4959b05a8a24050eb2fb604e5ad567"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        105
+      ],
+      "source": "SQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED027TOKEN",
+      "source_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8",
+      "translation_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        106
+      ],
+      "source": "ナチュラル・マイナーでは絶対に出すことのできないダークなサウンドが魅力的です。",
+      "translation": "這種黑暗聲響，是單靠自然小音階無法得到的。",
+      "source_sha256": "b427c3ba43a79be6236b1bb33909c4a930cf2313081a4ff9d2f89c9630a2fe35",
+      "translation_sha256": "04964b561f439715d0ae9931f2628b52b8c43bb33e06dd6ad0b0d6055b43c372"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        107
+      ],
+      "source": "#### シンプルなコードを使う",
+      "translation": "#### 使用簡單和弦",
+      "source_sha256": "a4c73f4f0328c863b836f77b79c39d758c6e4b32297197f61b3cc92591d82af0",
+      "translation_sha256": "f04f48428f3657ac43c8ff83b009eda9fa3a672af8e319215baaeedbefbcc01a"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        108
+      ],
+      "source": "しかしそもそもマイナースケールを改造した本来の目的はメロディラインの引力や段差を調整することであって、コードの濁りや澱みはあくまでもその副産物です。シチュエーションによってはコードで余計なことをせずに、臨時記号の登場はさりげない範囲に抑えたいという場面だって当然あります。その場合は、VImだったらセブンスを積まずに単にそのまま三和音で使えばいいし、ド-ミ-ソ♯-シなんて危険物は使わずにド-ミ-ラ(VIm/I)で代用するなど、臨時記号をコードに含めないやり方はたくさん考えられます。",
+      "translation": "不過，改變小音階原本是為了調整旋律引力與間距，和弦的混濁只是附帶結果。有時希望變化含蓄一點，就不必在和弦上多做文章。VIm 可以只用三和弦；Do、Mi、Sol♯、Si 也可以換成 Do、Mi、La，也就是 VIm/I。避免在和弦中加入臨時記號的方法很多。",
+      "source_sha256": "d0a72313035d47b8d1453ec1be62a2cbacd344a575a6ed3a36790713224c9f62",
+      "translation_sha256": "5c86bc6297138a626b68c6fc8bf0b2b6523a4e2d4be9e183696dc421a2894ada"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        109
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub> <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">I</sub> VI <sub class=\"symbol-quality\">m</sub> VI <sub class=\"symbol-quality\">m</sub> <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">I</sub>",
+      "translation": "VIm → VIm/I → VIm → VIm/I",
+      "source_sha256": "59cf6b4b20c71ca7e6dcdce69b9caea9787e609f84f4f5c3f2cb94d85b6cc70e",
+      "translation_sha256": "045d38473c72e4c219b41c9994a3af78c20208f74a4dafb7de88e5dfdb80092c"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        110
+      ],
+      "source": "SQPROTECTED028TOKEN",
+      "translation": "SQPROTECTED028TOKEN",
+      "source_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e",
+      "translation_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        111
+      ],
+      "source": "この辺りはコード編II章の「パワーコード」の話に通じるところがあって、濁ったものから澄んだものまで使い分けることが重要になります。",
+      "translation": "這和和弦篇第二章的強力和弦概念相通：從混濁到清澈，都要能依需要選用。",
+      "source_sha256": "06aa702852d1569bfec4654ce748e6d5a84504ebd0241515ff700e5c7d6ce5e7",
+      "translation_sha256": "31389894d27acd92cae62567eff175c26aa4a8c1d663ab0f67622c1de3b4115b"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        112
+      ],
+      "source": "#### ファ♯系コードの難しさ",
+      "translation": "#### 含 Fa♯ 和弦的難處",
+      "source_sha256": "6c850275f8a908bc6e45b15562fc9c4146d7e27458026bd7635544eb18a8e281",
+      "translation_sha256": "b12fb848b2d531fbbe300c7d9e1ceb6d95a7cb442ca5ec78e6e1e3a081070759"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        113
+      ],
+      "source": "特にメロディック・マイナー由来のファ♯を含むコードは使い勝手に難しさがあります。先述のとおりメロディック・マイナーは構造的にメジャースケールに近しく、本来のマイナーキーが作る音楽観から逸脱しがちです。中でもとりわけIIやII<sub class=\"symbol-quality\">7</sub>は自然に聴かせるのが困難です。",
+      "translation": "旋律小音階產生的 Fa♯ 類和弦，尤其比較難用。它的結構接近大音階，容易偏離原本的小調世界；II、II7 特別不容易自然融入。",
+      "source_sha256": "5b36c7f92fbc2dfcc1ea61184e183ac2a7c58f1e85863c7dbec7e140a34493c5",
+      "translation_sha256": "fd702f9e3acf4891fb46975ce2181f7d5e3e62a2d99aa43eb01c9978d570ea73"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        114
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub> II <sub class=\"symbol-quality\">7</sub> VI <sub class=\"symbol-quality\">m</sub> <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">III</sub> III <sub class=\"symbol-quality\">7</sub> VI <sub class=\"symbol-quality\">m</sub>",
+      "translation": "VImΔ7 → II7 → VIm/III → III7 → VIm",
+      "source_sha256": "d23d3b8f835a2ed0ea4d8f37d8845675ed9d63a2047cddf977c52824b866ea97",
+      "translation_sha256": "8e9573b518e0ab1709880c7c75086d03f0e7de9af9fbcbd8b5f9e73dbaff7f14"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        115
+      ],
+      "source": "SQPROTECTED029TOKEN",
+      "translation": "SQPROTECTED029TOKEN",
+      "source_sha256": "51155072e214159f06c3cef9aba9c3c02ed153657886c9c7c4457d8bc5993ee6",
+      "translation_sha256": "51155072e214159f06c3cef9aba9c3c02ed153657886c9c7c4457d8bc5993ee6"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        116,
+        117
+      ],
+      "source": "こちらは前後をしっかりVI<sub class=\"symbol-quality\">m</sub>で挟んでマイナー感を強調しながらII<sub class=\"symbol-quality\">7</sub>を差し込んでみた例ですが、これでもずいぶんII<sub class=\"symbol-quality\">7</sub>単独で持っているファンキーな明るさによって全体のテイストがかき乱されてしまった感じがします。クラシカルなマイナー調の楽曲の中でこのコードを利用することは稀ではないかと思います。メロディメイクにおいても下行時はファ♯を避ける配慮が重要でしたが、そうしたケアはコードを考えるうえでも同様に要求されるのです。  \nですからベースがレのコードを使うとなった時にはメロディックマイナーは避け、コードはいつものII<sub class=\"symbol-quality\">m</sub>にするといったバランスどりが推奨されます。なお他のファ♯系コードに関しては前後の流れをうまく用意してあげれば、自然に聴かせられる余地はそこそこあります。",
+      "translation": "這個例子前後都用 VIm 強調小調，再插入 II7，但它自身帶有放克感的明亮，仍會明顯改變整體氣質。作者認為，古典小調作品較少這樣使用。就像旋律下行要考慮避開 Fa♯，配置和弦也需要相同的細心。\n\n因此，低音走 Re 時，可以暫時避開旋律小音階，回到一般 IIm，取得平衡。其他 Fa♯ 類和弦，只要前後銜接安排得好，仍有自然使用的空間。",
+      "source_sha256": "511124272f2d7cecfaf0fccb039894fd3805cad58035d0a202699da3f3dc8b9d",
+      "translation_sha256": "0c7c8c29723501f2e8c3b3603b0809c6caa0865dd1f67dbcbbb968ea5f8b093b"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        118
+      ],
+      "source": "メロディック・マイナーやハーモニック・マイナーを基本とした作曲をする際には、場面場面で繊細に3種類のマイナースケールを行き来して使い分ける技術が大切ということです。簡易的には、以下のようなポイントを押さえておくとよいでしょう。",
+      "translation": "以旋律、和聲小音階創作時，重要的是依情境細緻切換三種小音階。先抓住以下幾點：",
+      "source_sha256": "9afe123791b988500e1dd8eaea6da3fdd8d0dd5c7a343c1898413bfe3faf0204",
+      "translation_sha256": "946744d308a08156a2873705e83ed3a0ca59770e30c7ec03a9b815734ceb03d2"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        119
+      ],
+      "source": "- IIImがクオリティ・チェンジしたIIIの上では、ハーモニック・マイナーとメロディック・マイナーの二種類が選択肢としてありうる。旋律のなめらかさを求めるなら後者、「大きな溝」が生み出すサウンドをあえて利用する場合には前者がよい。\n- VImのコード上でハーモニック・マイナーやメロディック・マイナーを弾くと、クラシカルな調子が生まれる。\n- メロディ上のファ♯は上行させる形が基本。下行の流れの中ではファ♮の方が自然に聴こえる可能性があるので、常に検討する。",
+      "translation": "- IIIm 改成 III 時，和聲與旋律小音階都可考慮；想平順選後者，想利用增二度的特殊間距，選前者。\n- 在 VIm 上使用和聲或旋律小音階，容易形成古典風格。\n- Fa♯ 主要用在上行；下行時，應隨時考慮 Fa♮ 是否更自然。",
+      "source_sha256": "171b9ca1eabf9dd9d336b9135e7144336c805cfa52b351fe46572e2b8c82b3c3",
+      "translation_sha256": "b0bf7e0207c1ffad5e96b3816efe8f2ff12505a304a3940724ffb3d8e27dcdd4"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        120
+      ],
+      "source": "まずはIII系のコード、次にVI<sub class=\"symbol-quality\">m</sub>系のコードで各種マイナー・スケールを実践し、それぞれへの理解を深めていってもらえたらと思います。",
+      "translation": "先在 III 類和弦練習，再延伸到 VIm 類，逐漸熟悉各種聲響。",
+      "source_sha256": "4f680c36621eda9601d338aad25c275e8b0c3e6db55f3e7896428cea630a1e06",
+      "translation_sha256": "7d174cb3577c6ff5cbb1b0686cdc6fd90fc85740573ad0aca7fd252bd7790c30"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        121
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        122
+      ],
+      "source": "- 短音階には、主要なものが3種類存在します。\n- 特殊な音階を使う場合、コード進行にも気を使わないといけません。\n- IIIのコード上では和声的短音階と旋律的短音階が選べます。\n- クラシカルな短調では、III以外のコード、たとえばVI<sub class=\"symbol-quality\">m</sub>のコードにおいても、主音と導音の美しいメロディラインを作るために、和声的短音階や旋律的短音階を使うことがあります。",
+      "translation": "- 主要的小音階形式有三種。\n- 使用變化音階時，也要顧到和弦進行。\n- III 上可以選和聲小音階或旋律小音階。\n- 古典小調中，不只 III，也可能在 VIm 等和弦上運用這些形式，以建立主音與導音之間的優美線條。",
+      "source_sha256": "463cd2b5ac78e9887c0af3465ae4990fc4521448d3628467d6cb1b5339a32a34",
+      "translation_sha256": "4ad7d518994cd866af6c912c3368eccffc55f17e58d9d6632286b290cbe7e619"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        123
+      ],
+      "source": "[^sq-1]: 「増2度」は、「短3度」と異名同音程(どちらも[3半音]ぶん)です。  \n    度数の根本はまず「ドレミの数で数える」なので、ファ〜ラ♭ならこれは短い3度で「短3度」ですが、ファ〜ソ♯は距離の増えた2度で「増2度」となります。",
+      "translation": "[^sq-1]: 增二度與小三度是等音音程，都寬三個半音。但度數先按音名數量計算：Fa～La♭ 跨三個音名，是小三度；Fa～Sol♯ 只跨兩個，是增二度。",
+      "source_sha256": "5c18b96e049869aa137063eb804ae836643720617bc3664d716a12468f8b3616",
+      "translation_sha256": "415dd3f5f1d7eb47a7fb2c812961c41b8cddf842b8cc77d8d70ce54870cb296f"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

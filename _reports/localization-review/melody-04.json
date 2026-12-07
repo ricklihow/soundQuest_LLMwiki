@@ -1,0 +1,956 @@
+{
+  "section": "melody",
+  "unit": 4,
+  "review_notes": [
+    "逐段核對相對位置與音名、音級、七種功能名表、自然小音階第七音、首調唱名、大小調 Do／La、三段移調演唱、相對音感與四則註腳。",
+    "恢復原文的羅馬數字及完整功能名序列、固定唱名的 G／F 大調示例、日英唱名混用例子；補齊變化音唱法註腳。",
+    "2026-11-29：目視核對原圖，新增 12 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/04-body.md": "50db75fd5fbd4851472a6a7524f7b2659a6a7b5b1667ba2beac38434ac996a8c",
+    "_sources/melody/04-translation-template.md": "b80564a340b0b55913d7355124db879c6b60b8d0ccc9d18cd8b36b3a63f611ad",
+    "_sources/melody/04-zh-draft.md": "53ca584fb5e74cf6f0b01072cfbb1922fc00ce29836370783991035596e8a22c",
+    "03-旋律篇/01-結構拆解/zh-TW/04-音名與唱名.md": "672b11bc2e254c5eeef01cecb136f227476a79760ae98ca4d480bdbe497cb177"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.487061+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/04-body.md",
+      "sha256": "50db75fd5fbd4851472a6a7524f7b2659a6a7b5b1667ba2beac38434ac996a8c"
+    },
+    "template": {
+      "path": "_sources/melody/04-translation-template.md",
+      "sha256": "b80564a340b0b55913d7355124db879c6b60b8d0ccc9d18cd8b36b3a63f611ad"
+    },
+    "draft": {
+      "path": "_sources/melody/04-zh-draft.md",
+      "sha256": "53ca584fb5e74cf6f0b01072cfbb1922fc00ce29836370783991035596e8a22c"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/04-音名與唱名.md",
+      "sha256": "672b11bc2e254c5eeef01cecb136f227476a79760ae98ca4d480bdbe497cb177"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、過去2回で「モチーフ」「順次進行・跳躍進行」というメロディの基本概念を学びました。ここから先は、いよいよ*メロディ一音一音の性質*について見ていくことになります。",
+      "translation": "前兩單元學過動機與級進、跳進，接下來要看*各個音的性質*。",
+      "source_sha256": "bdb6fa2818609c89ae07caeabd22128ccbe36eb5a497cd7e3743e03f0317ea7a",
+      "translation_sha256": "67e6a681f3804578baf7a77f1852e65e33e6eb0bfcaee4883823a01a04bffe29"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ただその前に、ひとつやらなくてはいけないことがあって、それは音の*呼び名について*です。",
+      "translation": "但在之前，先得處理*怎麼稱呼音*。",
+      "source_sha256": "00bbb23968b4148ebcc7cdd460b4230ae38de3781721fd32389f0beebebe7397",
+      "translation_sha256": "f56ac5f3d8e3c4e4779ff84a9423e816ef0d4d6912c2da0d569a5690bd546171"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 1. キー相対的な名前",
+      "translation": "## 1. 相對於調的名稱",
+      "source_sha256": "3ee59ea0ade3917f94e24f4ef86cd166a8a2128e04c699baa2ba862608331d12",
+      "translation_sha256": "d25e8059aabb205722444be0b4381f6187a6c61e7ddcd2cf90e0479d6c1a0b78"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "例えば「ドの音をメロディで使うと、どんな効果がある？」と言われても、この質問には答えられません。なぜなら、**キーによって話が全く変わってくるから**です。",
+      "translation": "如果問「旋律用 Do 有什麼效果？」，其實無法直接回答，因為**換一個調，情況就完全不同**。",
+      "source_sha256": "b64ed3372b021590f476fdc1905d2af6f917761fc669194d167d747eade70ce4",
+      "translation_sha256": "284ae0923e0c42fdd584dbfcf86e20ecb2c2131fee17aa4d3a108a05e63bcb44"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "例えばCメジャーキーだったら、ドの音は*中心音*。「フレーズを着地させてスッキリ終わらせるのにぴったりの音」とかいう説明ができますね。でもFメジャーキーだったらドの音は全然違うポジションにいます。",
+      "translation": "C 大調裡，Do 是中心音，可以形容為適合讓樂句安穩落地。但 F 大調裡，這個 C 音又在不同位置。",
+      "source_sha256": "551740358c65e79869c4862dc856b77d5b19c98e6b56a5254084464c661bf0dd",
+      "translation_sha256": "f407ebe20b696498cb211a1e9f507fba67a321539056c470e58a87c052dc8807"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7,
+        8
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜譜例的調\n> Key: F＝F 大調。\n> <!-- sq-image-note: melody-04-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "6e6bb4b05abbcf66278434daf1d09ab268d23ffdf3bcd662bdc9610cfaa33255"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "ある組織ではリーダーでも、別の組織に行けば下っ端になる。音楽はそういう流動的な世界なのです。さらには、シャープが2個以上のキーになると、ド<sup class=\"symbol-accidental\">♯</sup>の音が基本メンバーとなって、ドの出番は激減しますね。",
+      "translation": "在某個組織當領導，換個組織卻可能變成最基層，音樂就是這麼流動的世界。而到了兩個以上升記號的調，C♯ 會成為基本成員，自然 C 出現的機會就大幅減少。",
+      "source_sha256": "d4a5ce783a552c24ed402dcddf5345e5ad16a74f6580dd99a64e4caf9be8371d",
+      "translation_sha256": "736e80e81fac8d8087610bca717e8a6f337d4f508eb064eefd0f86bc6bee1536"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜譜例的調\n> Key: D＝D 大調。\n> <!-- sq-image-note: melody-04-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "0b5afc903e304ed507c6de33cfbf4db5e62d43de82d030dcda855fa44f1de810"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "つまるところ、音楽理論はまずキーありきです。メロディー各音が持つ性質を考えるにあたっては音の絶対的な高さはあまり問題でなく、それよりも「中心」とか「中心の1個下」とかいった**キーに対して相対的な位置関係が重要になります**。",
+      "translation": "所以，分析這類旋律，通常得先知道調。絕對高度不是最重要，更重要的是「中心」「中心下方一格」等**相對於調的位置**。",
+      "source_sha256": "9ac653f9bf27e990d78495948707ab46084a65363b857958fd67c8256bd72750",
+      "translation_sha256": "5abc96cdd6da85717f8d2a545a01612b06d559feb4c66f6279b1bf2991d9d402"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "例えばカラオケで、歌いやすいように曲のキーを上げ下げしたとしても、メロディが持つメッセージは変わらずに保たれますよね。",
+      "translation": "例如卡拉 OK 升降調，旋律要傳達的主要訊息，仍能保留。",
+      "source_sha256": "dd2ba58fd13857207ce22e147d31e93ae6803588696047685413ec68a35f6b00",
+      "translation_sha256": "1f6ededb53c0ab52242148f5f59b22139749c1e828a624642aceb93d62033c5a"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "これが、「絶対的な高さは問題ではない」という言葉の意味するところです。したがってメロディを論じるにあたっては、**キー相対的な音の名前**がどうしても欲しいのです。",
+      "translation": "這就是絕對高度不是核心的意思。因此，我們需要**相對於調的音名**。",
+      "source_sha256": "a22073d62cf70f97659428293ab205efbc3eac553e8f7edef768c25d1bbdff5c",
+      "translation_sha256": "110e27afaa900b46cac3c099f9e31c79ff4cac41c943c2375fb0870a9fb374ef"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "例えば「*中心音*」という言葉は、キー相対的です。FメジャーキーならFが中心音、DメジャーキーならDが中心音。キーがどこであっても、そのキーのリーダーとなる音を指すワードです。",
+      "translation": "「中心音」就是相對的：F 大調是 F，D 大調是 D，不管哪個調，都指那個領導位置。",
+      "source_sha256": "0cfacbb7b9a253334f6bab9a968967f35c1b110b5454fa712ad7f578e8749dcc",
+      "translation_sha256": "481d70215e91323c614b231490b4c39f355495248cc034084984ed9508cb1012"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "キー相対的な言葉だからこそ、「中心音でフレーズが終わればスッキリ着地した感じになる」といった法則論が説明できます。これと同じようにして、*他の音にも相対的な名前をつけていこう*というのが、今回の主旨になります。",
+      "translation": "有了相對詞，才能說「停在中心音，就有落地感」。這次就要*替其他位置也取相對名稱*。",
+      "source_sha256": "58b3ed6f50f6bcca4a9424e331e09b1f81ff07dba5f6ff14d0f9e33488b196b1",
+      "translation_sha256": "363080bcde17771ef34b66aa62f690e93b577d602cccfea83cb0697c000326a4"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "## 2. 音度",
+      "translation": "## 2. 音級",
+      "source_sha256": "100f76afc2e48e0f05f80a46863657dbe9be82e47e11503031665f9b741d0444",
+      "translation_sha256": "d9a6e174b49b1c25b0701005ad659b8f0519f3faae490aaa7b395f01fd0d3c30"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "まず最もシンプルな方法として、**数字**をあてる方法があります。",
+      "translation": "最簡單的方法，是用**數字**。",
+      "source_sha256": "2692e012eb6ae5274376d706e9bfa93bd55e46560b4797c3fc76ec3403fd75b8",
+      "translation_sha256": "2ed11eb04cdb0f67d8b3c96522f1eceafd1fc5c2384ad0358e6fadb39d457a1d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜音級的兩種數字寫法\n> 「ローマ数字」＝羅馬數字：i、ii、iii、iv、v、vi、vii。「アラビア数字」＝阿拉伯數字：1～7，圖中數字上方加尖帽，表示音級。\n> <!-- sq-image-note: melody-04-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "41239196be0999f8f5ee69c0659a82630898f09256933e048c88bc9dc4130caa"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "ただの数字と区別がつくよう、ローマ数字にするか、上にキャレット(^)を乗っけるといった工夫が施されます。こうして音階にあてられた数字は、**音度<sub class=\"eng\">Scale Degree/スケール・ディグリー</sub>**といいます。",
+      "translation": "為了和一般數字區分，會用羅馬數字，或在上方加尖帽符號 ^。這些音階位置的編號，稱為**音級（Scale degree；日文作「音度」）**。",
+      "source_sha256": "863c645edf04d7f7cbea42149ff2efa28d3d654454eca1c6ae21dba544d7e549",
+      "translation_sha256": "0237559724e198a4b157293bade0a264b90a02815bde1654e14acd6d4c94de2e"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "参考までに、別のキーでの場合も見てみます。",
+      "translation": "也看看其他調。",
+      "source_sha256": "bc53f0fc8301b7ced00ac1a31a5fe21fd68744bb35e4281c0f8811fb2101a61b",
+      "translation_sha256": "7882eb54faf7b379c4d4dc1c2cd51982234abb5e39bf5c14bdd40c94c4a5afd6"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24,
+        25
+      ],
+      "source": "SQPROTECTED006TOKEN\")",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜G 大調的音級\n> Key: G＝G 大調。「ローマ数字」＝羅馬數字 i～vii；「アラビア数字」＝阿拉伯數字 1～7，數字上方加尖帽。\n> <!-- sq-image-note: melody-04-006 -->",
+      "source_sha256": "1fa93803fe280f3bb14465aa44f128e8cfda010ba9a92277496f18881900f873",
+      "translation_sha256": "1a6e42e6f9a9c13481fb2546c3362cc24b21f3bf1fa264fd4973be9e111ecc97"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "これで「第iv音」とか「iv度の音」とかいった表現をすれば、キーに関係ない抽象世界で理論を語ることができるというわけです。",
+      "translation": "如此一來，只要說「第四音」或「第四級的音」，就能在不受實際調高限制的抽象層次討論理論。",
+      "source_sha256": "766a32864b9ad1df5ea80ea0aff247f6e4ec3dd35624643294f2b5e4da086229",
+      "translation_sha256": "51221136888e5aa2946b1843717cf4f8ae4642cf232729f8728bd11a2f59e08e"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "ただこの表記は見た目のシンプルさが便利である一方、読む(歌う)ときには若干冗長であるという欠点もあります。",
+      "translation": "記號雖簡潔，但讀、唱的時候稍嫌冗長。",
+      "source_sha256": "9a31e98cd3e496e85909259d741105f0d7e88ddc64a9b5b7fce0bac273ce802d",
+      "translation_sha256": "b900f4e7ea75882d6fa571a1fc3c4949c9776589fc3b4e3ffabfafa4bda3d156"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "## 3. 位置・役割に基づく命名",
+      "translation": "## 3. 根據位置與功能命名",
+      "source_sha256": "e26b2d974e04199d5a246a2adadfb7c6a182ca6027e1cfd725e41fbf544abb87",
+      "translation_sha256": "3a377515c91a077413d49b4b19568b55252000fe4956e15a24c35f131d30e9be"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "数字ではなく、音の位置や役割を元にした命名も存在しています。メジャースケールの場合、次のような名前になります。",
+      "translation": "也可以依位置、角色取名。大音階如下。",
+      "source_sha256": "0372d2d2ccb8ae4ecb8dd100f902be4e9d52bcf373a7e67fe1ef83a48f4d0498",
+      "translation_sha256": "6abd643cf60e02867be7cca1b763ccdf0a8c0d025454e62f794ed983aa62067a"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30,
+        31
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜大調的音級名稱\n> 由低至高：「主音」「上主音」「中音」「下屬音」「屬音」「下中音」「導音」「主音」。\n> <!-- sq-image-note: melody-04-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "9d909aa7bdc40eebc13c11e44eebb755fe31fb53e4f1f778d4a11c794765460a"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "リーダーだから「主音」、リーダーの上にいるから「上主音」……といった風に、ちょっとした由来からそれぞれに固有の命名がなされています。英語だと、以下のとおりです。",
+      "translation": "因為是中心，所以叫主音；位在主音上面，所以叫上主音……各有名稱由來。",
+      "source_sha256": "a571c9652f959116bf07236732ecb802f0b07c9222aceec464996b4e0e056d9a",
+      "translation_sha256": "a083ef830977afc0990febbf8899d7618417b22ab65fd62f6bb6e1e52c6b9e38"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "| 日本語 | 英語 | フリガナ |\n| --- | --- | --- |\n| 主音 | Tonic | トニック |\n| 上主音 | Supertonic | スーパートニック |\n| 中音 | Mediant | ミディアント |\n| 下属音 | Subdominant | サブドミナント |\n| 属音 | Dominant | ドミナント |\n| 下中音 | Submediant | サブミディアント |\n| 導音 | Leading Tone | リーディング・トーン |",
+      "translation": "| 中文 | 英文 | 日文音譯 |\n| --- | --- | --- |\n| 主音 | Tonic | トニック |\n| 上主音 | Supertonic | スーパートニック |\n| 中音 | Mediant | ミディアント |\n| 下屬音 | Subdominant | サブドミナント |\n| 屬音 | Dominant | ドミナント |\n| 下中音 | Submediant | サブミディアント |\n| 導音 | Leading tone | リーディング・トーン |",
+      "source_sha256": "82177200eff12946af691894366dd2f93d2d71b5cb7869a29acee611287cc86c",
+      "translation_sha256": "8389b189e599c0860a48d2ba1a7404e940cf4a1a88fa3aadb9edc0de852d82f8"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "これらは学術的な雰囲気がありますので、主だっては専門性の高いコンテンツ、特にクラシック系で用いられる印象です。数字と違って、文脈一切なしでも「単音に関する相対名だ」というのが明確に分かるのがメリットですが、名前を覚えるのが大変です[^sq-1]。",
+      "translation": "這些比較學術，尤其常見於古典專門教材。優點是不看上下文，也知道在說單音的相對角色；缺點是要記的名字多[^sq-1]。",
+      "source_sha256": "2029c2fc98157543f5bb2945fa4dacbf761ee705a6851f955515d6e31715863a",
+      "translation_sha256": "2289e1ec724ed607929be4ac085047d40d9b2c88b4d18adb2f4f6fc1010edb9f"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "### マイナースケールの場合",
+      "translation": "### 小音階",
+      "source_sha256": "eeeed66217a2d2518d21142e9df2cbe08a8ce7bb7474b250ffe24ed048c1c32e",
+      "translation_sha256": "90f3eb87485d32301c8490c5bb072d88ad650393c47ed629b42546c67b6281ab"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36
+      ],
+      "source": "ここまでメジャースケールを例にしてきましたが、マイナースケールの場合も命名法はほぼ同じです。ただしマイナースケールの場合、7番目の音は「導音」ではなく「下主音」と呼ばれます。",
+      "translation": "小音階大致沿用相同方式，但這裡的自然小音階，第七音不是導音，而稱為下主音。",
+      "source_sha256": "cb14209884b6142c5aa4e88605197a7e4f7cd62ebebe3a21003970a2dd3a63d3",
+      "translation_sha256": "fb8b1ab4adccc54e9d6f57ef673b01d49576b81b304bba414fd99f7010e76276"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜小調的音級名稱\n> 標題：「以 A 小調為例」。第一至第七音級依序為主音、上主音、中音、下屬音、屬音、下中音、下主音；第七音級的「下主音」對應英文 subtonic。\n> <!-- sq-image-note: melody-04-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "a25d41898361c343e21b4f5eea654e8af93ed6cee0613e8e7f30fc7fb4267075"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "この辺りのルールがやっぱり、ちょっとややこしいところがあります。",
+      "translation": "這些規則確實有點容易混淆。",
+      "source_sha256": "bb43f3d74978063c17bc00a0cb2a123474bbe3d22aec38273a6fc0b9557ab1c6",
+      "translation_sha256": "5d06bd65f992eac475ed0691d4895a264a53bde3463cbe504e9d10c21a4d3d4b"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "## 4. 階名とシラブル",
+      "translation": "## 4. 唱名與音節",
+      "source_sha256": "3cc53867d9968a4678c14a54d84e7eda030b95844b8812c45fe34c024ccc5e86",
+      "translation_sha256": "db564b822b503ca2a2af7cd8bc584dbcc44b252d2da3efe6e8bf9d3489ea93a4"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "色々と名前を紹介したものの、こと「メロディラインを論じる」という観点からすると、いずれも冗長さが目立ちます。例えば「ドレミファミレド」を「i-ii-iii-iv-iii-ii-i」とか「主音-上主音-中音-下属音-中音-上主音-主音」と表現しなきゃいけないのは、かなり面倒ですよね。",
+      "translation": "不過，從「討論旋律線」的角度看，這些名稱都很冗長。例如，Do、Re、Mi、Fa、Mi、Re、Do，得說成「i–ii–iii–iv–iii–ii–i」，或「主音—上主音—中音—下屬音—中音—上主音—主音」，實在很麻煩。",
+      "source_sha256": "3922a730784f40978c4857df79f3066ff90e896116f5ebd25e7f2de8e5e0204c",
+      "translation_sha256": "fcf23c4d2f7c618bbfa4d2a53b44e48b4c1b913b8185f43337ed2f34453850cf"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "改めてみると、「ドレミファソラシ」という名前は爆裂に優秀です。全員が短い1音節で、しかも愛着が湧くような個性、可愛げがあります。",
+      "translation": "再看 Do、Re、Mi、Fa、Sol、La、Si，每個都短、好唱，又有容易親近的個性。",
+      "source_sha256": "554406384e37a7fa1eb13aee8ff85663597586c0302a82ec9416b314188e3155",
+      "translation_sha256": "7c9122522d46ca012b7bbe0c5c259e6d16f89878a5739cf1176b9096ceffaff9"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43,
+        44
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜唱名角色\n> 圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。階梯由左至右依此順序排列。\n> <!-- sq-image-note: melody-04-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "aa747dbbd94d0871f9468b4e8e5b662a06ba5e4f5922bbea9ebd615f557f6ef5"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "そこで、次のようなメソッドがあります。それは、**この「ドレミ」こそを、相対音名として用いよう**というものです。つまり、1・2・3… という無機質な数字の代わりとして「ドレミ」を使うのです。",
+      "translation": "因此，有一種方法：**把 Do、Re、Mi 用作相對名稱**，代替一、二、三等數字。",
+      "source_sha256": "dbb4ccebcd5075264b78c1a88ca3fdeab5bf26e74949dc8dc940ec47b72614d4",
+      "translation_sha256": "fd987ffc7156501a10e658c32f4224b1baf0897091bad65e6090a2b85a0f6891"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜音級與相對唱名\n> Key: G＝G 大調。「音度」＝音級；「相対名」＝相對名稱。由第一至第七音級依序對應 Do、Re、Mi、Fa、Sol、La、Si。圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。\n> <!-- sq-image-note: melody-04-010 -->\nSQPROTECTED011TOKEN",
+      "source_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177",
+      "translation_sha256": "10b81770921c4ce74d70106032a1e577cd70bd8005641ec50212a141763ccdb8"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        48
+      ],
+      "source": "**どんなキーであろうと、リーダーの音を「ド」と呼ぶというシステム**です。「ドレミ」が鍵盤の位置を表しているという観念をスッパリ捨てて、キー内の番号を象徴する存在として使うのです。",
+      "translation": "先以大調說明：**任何調的中心，都叫 Do**。放下「Do 固定是哪個琴鍵」的想法，用它表示調內的位置。",
+      "source_sha256": "ecffc5e8a59decf7f817344f9cdc1e88c56e86557b7b81e9f6156da4bfde8fcb",
+      "translation_sha256": "f1d9778e49b5415f73eb4030dca53e7f56eb9d2178e2407ad1f90975c82bd9b7"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        49
+      ],
+      "source": "上の楽譜は、今までだったら「ソ-ラ-シ-ド-レ-ミ-ファ<sup class=\"symbol-accidental\">♯</sup>」と読むところですが、このとおり「ド-レ-ミ-ファ-ソ-ラ-シ」と読みます。",
+      "translation": "上圖若依過去的固定唱名，應讀成「Sol、La、Si、Do、Re、Mi、Fa♯」，現在卻改讀成「Do、Re、Mi、Fa、Sol、La、Si」。它的實際音名仍然是 G、A、B、C、D、E、F♯。",
+      "source_sha256": "21736b1c3d660802abae7e82189c1e3928216f8808ad30e1a3bb4f96018ef18d",
+      "translation_sha256": "bd9e202c3075543e3d4bc74d6d692a64ebfe098b1fc9142070e7c1ed958bb98f"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        50
+      ],
+      "source": "別のキーでの例も見てみましょう。",
+      "translation": "再看另一個調。",
+      "source_sha256": "ca307ad3724ba222baf28801d93aa9d063131df91b5be1422739226023efcd2a",
+      "translation_sha256": "16e2994614e53760af22ca2b7c9baf2a377692d1d735f3be8872463f912a0853"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        51,
+        52
+      ],
+      "source": "SQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜音級與相對唱名\n> Key: F＝F 大調。「音度」＝音級；「相対名」＝相對名稱。由第一至第七音級依序對應 Do、Re、Mi、Fa、Sol、La、Si。圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。\n> <!-- sq-image-note: melody-04-012 -->\nSQPROTECTED013TOKEN",
+      "source_sha256": "e866aaf8ef120145e261a87d9a0d41b0a16ae922d46615956e5a60574e7c7458",
+      "translation_sha256": "714d82561388f991773fd3be65d749e0a9349a863c50649b7562aef30d134a1a"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        53
+      ],
+      "source": "この楽譜も「ファ-ソ-ラ-シ<sup class=\"symbol-accidental\">♭</sup>-ド-レ-ミ」とは読まず、やっぱり「ド-レ-ミ-ファ-ソ-ラ-シ」と読むわけです。  \n言い方を変えると、このシステムはどんなキーでも「もしCメジャーキーに直したらどうなる?」という目線で楽譜を変換している、とも言えます。",
+      "translation": "這張譜也不讀成固定唱名的「Fa、Sol、La、Si♭、Do、Re、Mi」，而仍讀成「Do、Re、Mi、Fa、Sol、La、Si」。  \n換句話說，不論什麼調，這套系統都在以「如果改成 C 大調，會變成什麼樣子？」的角度轉換樂譜。",
+      "source_sha256": "9e5540d1409eac2044566edfdc9b0024a8c209d64a48802d14b04151c68a8d0c",
+      "translation_sha256": "fea8b1d4eb1e1dbbb943241d3668b196cca80c229c6164fb0a67b8b13ac94370"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        54
+      ],
+      "source": "#### ABC音名に慣れていこう",
+      "translation": "#### 慢慢習慣字母音名",
+      "source_sha256": "70410d7673aa2f7fbf15e72ac0cc0a858a6a26afa8906712e03d997270a0ccab",
+      "translation_sha256": "f8e2682101d6f2c3d3c39eba16ca37fea4c1ed385b0316ebcb00a6cbda3a241d"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        55
+      ],
+      "source": "きっと最初は、頭が混乱すると思います。今まで「ソ」と呼んでいた音を「ド」と呼んだり、はたまた「ファ」を「ド」と呼んだりするのですからね。",
+      "translation": "一開始可能混亂：以前叫 Sol 或 Fa 的音，現在卻叫 Do。",
+      "source_sha256": "85ac1bf8ddfe8eb5694fb1ffa486f2b591d7b6fbb285ed3897e76f4ea8162e31",
+      "translation_sha256": "46b5d04f2ac589897cc313105a10dc1df73f01592850c1b8a34d5c253c089ad5"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        56
+      ],
+      "source": "しかし、英米の人たちはこの方式でも混乱することはありません。なぜなら彼らは、**音名にはそもそもABCを使うから**です。",
+      "translation": "但英美使用這套方法的人，比較不會遇到同樣問題，因為**他們原本就用字母稱呼實際音高**。",
+      "source_sha256": "f6456eec38cb896df45183d001bf087173ff032dd3e65644e910eabd178f8090",
+      "translation_sha256": "a050df7bee63b95355496e385cb8658191acf6617c033bbad2c37d8b45625c7d"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57,
+        58
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜G 大調的音名、音級與唱名\n> 「音名」＝絕對音名；「音度」＝音級；「相対名」＝相對名稱。G 大調從第一至第七音級的音名為 G、A、B、C、D、E、F♯，依序唱 Do、Re、Mi、Fa、Sol、La、Si。圖中的「ド、レ、ミ、ファ、ソ、ラ、シ」對應 Do、Re、Mi、Fa、Sol、La、Si。\n> <!-- sq-image-note: melody-04-014 -->",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "796b7d91b7a66fc9848f8dac3582d9e3bddb9467ea5b67d9866940d5ca683d87"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        59
+      ],
+      "source": "彼らからすれば、ドレミは「ちょうど都合よく余ってたヤツら」だったわけで、これを相対名として用いるのは合理的選択でした[^sq-2]。",
+      "translation": "對他們而言，Do、Re、Mi 是正好可以拿來當相對名稱的另一套詞，很合理[^sq-2]。",
+      "source_sha256": "9a005d7b81a2f1f8ae2bcd095c065ce009781c4a39eaafdc53d896d9a6f2025a",
+      "translation_sha256": "7fddbd338925d1f6f3c8943714c995de4408fd44bcdfa24566eb6cee32fe5a34"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        60
+      ],
+      "source": "日本人の私たちがこの方式に慣れるまでには、少し時間がかかります。でも考えてみれば、「*ト長調はGメジャースケール、主音はソ*」などという3言語混合のスタイルを続けるのはやっぱりバカバカしいところがあります。",
+      "translation": "日本讀者要習慣這套方式，得花一點時間。不過，想想看，一直沿用「ト長調是 G major scale，主音是 Sol」這種把日文、英文與固定唱名混在一起的三種語言方式，也確實有點繁瑣。〔這裡保留作者針對日本讀者所舉的例子。〕",
+      "source_sha256": "3e6c74ee943a5ef1aba67ac9b2a7a8455eb2496860d8c9c96c1f0e5462bd6cf0",
+      "translation_sha256": "96c4f4e323fd1ae954041e8e06ca83d700c6d9f4a8ef982fd375a85ae506b285"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        61
+      ],
+      "source": "なのでこれから少しずつアメリカンなABCの音名に慣れてもらって、一方でドレミは「相対名」という特別な役割として活用していくという、このメソッドを選びます。",
+      "translation": "所以，接下來慢慢熟悉字母音名，同時讓 Do、Re、Mi 專門負責相對位置。",
+      "source_sha256": "122c6c95604fce2f946cef2d2625a94cd27be3d5afcbb329604e74ff7ae1afa6",
+      "translation_sha256": "a702645cdf09bc050e15dfd5f43942fa776bfeaee8ec11a5cfe6d41b7d0005e4"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        62
+      ],
+      "source": "### 名称について",
+      "translation": "### 名稱的區別",
+      "source_sha256": "fd3f7056025ee9c06e5bd5ef73190b2a81aa635e4bf08eb1a5129090c5235e4f",
+      "translation_sha256": "0f094d2c37923a2910785dfd7cb5e3ad2d69ce1bd368a4c213a5566eb637a8dd"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        63
+      ],
+      "source": "このように、キーに対して相対的にあてられたドレミは、**階名**と呼ばれます。絶対的な位置を表す「音名」と対になるような概念です。また英語ではこのシステムを**ソルファ<sub class=\"eng\">Sol-fa</sub>**などと呼び、ドレミの各音は**シラブル<sub class=\"eng\">Syllable</sub>**と呼ばれます。",
+      "translation": "這種相對於調使用的 Do、Re、Mi，日文稱「階名」，本譯文稱**唱名**，也就是這裡採用的首調唱名。它與表示具體音高的**音名**相對。英文可稱這套系統為 **Sol-fa**，每個唱名音節則叫 **Syllable**。",
+      "source_sha256": "8aa8c7fd3b7689373cae584d7a0757f825fb93c185a5f2d06cec54d3cf2eff89",
+      "translation_sha256": "8f817bcfc38d6d1a498ddb1cfbbd204ac78c31279731ab3c8f1586712a86e6e5"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        64
+      ],
+      "source": "### マイナーキーと階名",
+      "translation": "### 小調與唱名",
+      "source_sha256": "b279436d75f983b60701a5e6bc57200b3f4e7adc0662f6aef6f00e8656ede57d",
+      "translation_sha256": "6b527b8745aad9b0b49cf57d453a6e5f64a1c573ae00f4d4aac982004e7d8911"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        65
+      ],
+      "source": "そしてマイナーキーの場合は、Aマイナースケールになぞらえるような形で**先頭をラとします**。",
+      "translation": "小調則仿照 A 小音階，**以 La 作中心**。",
+      "source_sha256": "60112af38d52904cbfa35521dd0a4fb33e4d87efe0106f3a9b6d03961de06959",
+      "translation_sha256": "91991b995c76550caf8d8e4771ea13667fc6c9dcd849ba10057e8e8cdd6fc054"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "SQPROTECTED015TOKEN\nSQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜A 小調的唱名\n> Key: Am＝A 小調。由左至右「ラ、シ、ド、レ、ミ、ファ、ソ」＝La、Si、Do、Re、Mi、Fa、Sol。\n> <!-- sq-image-note: melody-04-015 -->\nSQPROTECTED016TOKEN",
+      "source_sha256": "4a4e02667c17cb10f3f1793ed34eee3f95393845f7512fc6ae8938376b3a871e",
+      "translation_sha256": "966615398f3c42326704028fda1f263565fe625204d29e59bd5df4609442646e"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        68
+      ],
+      "source": "だから、先ほどは「どんなキーでも、リーダーの音をドと呼ぶ」と説明しましたが、これは厳密に言うと語弊がありました。「メジャーキーならリーダーをド、マイナーキーならリーダーはラと呼ぶ」ということですね[^sq-3]。",
+      "translation": "因此，剛才說「所有調的中心都叫 Do」，嚴格來說要修正為：大調中心叫 Do，小調中心叫 La[^sq-3]。",
+      "source_sha256": "aa33a882f1bebdd4758687373f602ace14379056e8a373808e3adcfd0fde9000",
+      "translation_sha256": "733f92077e0441db41c8008c6a5768891225a83f6536f62a98d48189af27c08b"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        69
+      ],
+      "source": "別のキーも見て見ましょう。",
+      "translation": "再看另一種小調。",
+      "source_sha256": "da41c2cfa2f3a65d63839a2d38629cbf88976da6acad27c50eed12d553b24ef9",
+      "translation_sha256": "50282ddba793f5d958bff65acd5b324e191bf30afeb0dc3396d3b1b536c9690e"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        70,
+        71
+      ],
+      "source": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED017TOKEN\n\n> [!note] 圖內文字譯註｜C 小調的音名與唱名\n> Key: Cm＝C 小調。「音名」一列由左至右為 C、D、E♭、F、G、A♭、B♭；「階名」＝唱名，對應 La、Si、Do、Re、Mi、Fa、Sol。這裡沿用本篇的小調唱名方式。\n> <!-- sq-image-note: melody-04-017 -->\nSQPROTECTED018TOKEN",
+      "source_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605",
+      "translation_sha256": "8e19062d379a2ad3c3c7548890523fa75cce3f5c44d927cb37379d438afbf600"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        72
+      ],
+      "source": "やっぱり最初は違和感があるとは思いますが、これは越えていかなければならない壁のひとつです。",
+      "translation": "最初仍可能不習慣，但這是接下來要慢慢跨過的門檻。",
+      "source_sha256": "6720c3f33b1a99f13904eb60a6ebcb32a91c804e43da69722d087bbbc0928895",
+      "translation_sha256": "73b7ba51ba7f68f6ce3a73cb9efa7f4f7b5a98a663712e392150d74296d68a90"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        73
+      ],
+      "source": "## 5. 見えてくるものの違い",
+      "translation": "## 5. 看見不同資訊",
+      "source_sha256": "c99fbbf26cc6e849d9f599a4435700064c7810d98c340ed648b86ffc352fe451",
+      "translation_sha256": "f71b96952cbee2ea1c3dcfe48dcddf810621da3d69e253e9d64dcc46b96da404"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        74
+      ],
+      "source": "音名と階名では、メロディのうち注目している部分が異なります。",
+      "translation": "音名與唱名，關注的資訊不同。",
+      "source_sha256": "2e48647d4073a3bc4a78d84bec2d163ce97f537dcf3ce67ba8f4a23700face4f",
+      "translation_sha256": "114a5a95b6c91db322309287e391cd544ffd0ccdfc307d3e19e3396d5aaa393d"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        75
+      ],
+      "source": "階名による歌唱",
+      "translation": "以首調唱名演唱",
+      "source_sha256": "61a441e36e1622b7a6cb889a70383f7e51da01a191c6d2c426dc7d8a1170cb97",
+      "translation_sha256": "32213aa7e74571816e6afc8170676c44b94aed423303e7d3b0b0c63e4ff77fd3"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        76
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        77
+      ],
+      "source": "音名による歌唱",
+      "translation": "以固定音名方式演唱",
+      "source_sha256": "d1820b3f8e1cf441ee8b93edf323bb22716c504fe4c598e1e9caa0bb21538d8a",
+      "translation_sha256": "b398eaaed13407217b72e96d1ac3ae838cedf1c1e84732d0b56db916d22488bd"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        78
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        79
+      ],
+      "source": "こちらは典型的な比較で、「ドレミファソファミレド」というフレーズをまずCメジャーキーで、それからDメジャー、Eメジャーと全音ずつ上げていったものです。",
+      "translation": "同一句上行、折返的旋律，先在 C 大調，再升到 D、E 大調。",
+      "source_sha256": "c1d15664ec59a14b156255c0827fd30ce5eb35d2d45f45d520867cce7c84aa48",
+      "translation_sha256": "1dceea49d85bf08e79420d89012265d119f96c79dcbd270a247a6dde809ed880"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        80
+      ],
+      "source": "階名の歌唱だと、常に中心をドと呼ぶので同じ言葉の繰り返しになりました。対して音名の歌唱では、音の高さが変わるので言葉も変わっていきました[^sq-4]。",
+      "translation": "首調唱名一直把中心叫 Do，所以念的相同；固定音高讀法則隨高度換字[^sq-4]。",
+      "source_sha256": "d4f16e461601ab3dd69ceaafe79275d2d8aa7c77ba567e6ae8e862d82baac403",
+      "translation_sha256": "7ae421e1a4317da0cea9ce83d66d2c9a94c9bad516cde26ac32cf249e0558cbe"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        81
+      ],
+      "source": "階名で歌うと、「キーがどんどん上がっていってる」という事実は見えづらくなります。一方で、「*キーは違うけど、フレーズの意味はずっと同じ*」という事実がハッキリと見えます。ここでいうフレーズの意味というのは、「中心音から順に上がって、折り返して戻ってくる」といった動きの情報のことです。",
+      "translation": "首調唱名不容易直接呈現升調，但清楚表明「*調雖不同，樂句的相對意義相同*」：都是從中心逐步上去、折返、回來。",
+      "source_sha256": "d7b7fec95488990b7c877c54b5039f1a2295f917205e5f0a6e7169fe7846a021",
+      "translation_sha256": "bbfe5916f7ec1ea1bc093c5175749b93807c5f7802d7f6f691ed0aeeea46ea0e"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        82
+      ],
+      "source": "そして音名は、ちょうどその正反対ですね。高さが変わっていることは伝わってくるけど、同じ意味のフレーズを繰り返していることに気づきにくい状態となります。",
+      "translation": "音名正相反，看得出高度改變，卻比較不容易立即看出相同的結構。",
+      "source_sha256": "fb5c71e7e222e9fa3dc10871b636f6726294faab41cdb68c16150381372f0733",
+      "translation_sha256": "b025e6ee57b8b3a59150d8173e248d1dd1ab069bc1aaa953b3d1e49f0b8c07be"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        83
+      ],
+      "source": "メロディ理論が掘り下げていくのは、「この曲とこの曲、キーは違うけど、使ってる技法は一緒だな」といった部分なわけですから、大事なのはキーの高低よりもフレーズの意味です。だから重要性の高い“相対名”の方に可愛らしく歌いやすいドレミを用い、一方で音名はABCで慣れていくという方針を採ります。",
+      "translation": "旋律理論重視的是「兩首調不同的曲子，用了相同手法」，因此相對意義比絕對高度更重要。讓好唱的 Do、Re、Mi 負責這部分，實際音高則用 ABC。",
+      "source_sha256": "4a7b9277e98ed19ff4621ff30d8a3ba18be0bc1c28a3a125ca9f34591b427f67",
+      "translation_sha256": "638a9d03e30d81f3a832e6e136d9d2c6a3587532a12fa89eb62d94f60b4fb9a4"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        84
+      ],
+      "source": "### 相対音感を磨く",
+      "translation": "### 培養相對音感",
+      "source_sha256": "396d70dce8806885cc714e8f3f21674586623a70b9d57334389da5d3440146af",
+      "translation_sha256": "dabdf4881973d9ea811b1f9e9a62b89dd7468862f78eb5ff3185ba168d76ca5a"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        85
+      ],
+      "source": "相対的な音名でメロディを分析することは、相対的な音感、すなわち**相対音感**を磨くことに繋がります。相対音感というのは、例えば中心音に着地したときにそれが分かる。音が跳躍したときに、何度跳躍したのかが分かる…といった類の音感です。そうした感覚というのは、メロディ作りのセンスにも大いに関わってくる部分です。",
+      "translation": "用相對名稱分析，也有助於**相對音感**。例如聽出何時回到中心、一次跳進跨了幾度。這些都與寫旋律的判斷密切相關。",
+      "source_sha256": "7deb5d2a1d80eb8cddf9e70c247113f361508865e16bb769e62c50a463231520",
+      "translation_sha256": "62d9a0b2b9c668505a910cd9b6793ba1439b90f307c1e2bcefba7c1400c67b49"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        86
+      ],
+      "source": "このメロディ編を通じて「階名」のシステムに徐々に慣れていってもらいたいと思います。",
+      "translation": "希望大家在本篇逐漸熟悉這套唱名系統。",
+      "source_sha256": "9056df4b61173ba6d136ee461ac65e4e2676c720f0910ff07b4fa4470c0a131f",
+      "translation_sha256": "9bcb55a66231fd69e04f7fd367512351837a903ade3926276bf5a1a5e2cdaac7"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        87
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        88
+      ],
+      "source": "- 絶対表記の音名ではなく、キーの中での立ち位置を示すための、相対表記の音名があります。\n- 音階に数字をあてていったものを、音度といいます。\n- 「ドレミ」を鍵盤の絶対的な位置情報ではなく、キーの中での相対的な位置情報として使う考え方もあり、そのようにしてあてられた名前のことを「階名」といいます。\n- 音度であれ階名であれ、キー相対的にメロディを捉えることでメロディの分析が捗るほか、相対音感の習得にも繋がります。",
+      "translation": "- 除了表示具體音高的音名，也有表示調內位置的相對名稱。\n- 音階位置配上數字，就是音級。\n- Do、Re、Mi 也能表示相對位置；本篇用首調唱名說明，大調以 Do、小調以 La 為中心。\n- 用音級、首調唱名理解旋律，有助分析，也能培養相對音感。",
+      "source_sha256": "9f25ffcec2290993520fedb7218857288750084df351003914b730812df1876f",
+      "translation_sha256": "1d5e0a530dac136d4244c62ed74a06bbfd2b50c02e7c3b49b8317064cdf9b235"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        89
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        90
+      ],
+      "source": "[^sq-1]: #### 語義の広がり\n    \n    加えて、英語名の「トニック・ドミナント・サブドミナント」の3つは、ここから派生した別の意味で用いられることも多く、ミスコミュニケーションを招きえます。同様にして「導音」も、これよりも広義の意味で用いられることが稀にあって、ややこしさを持つ語です。",
+      "translation": "[^sq-1]: **詞義的擴張**\n\n    Tonic、Dominant、Subdominant 常另用於衍生的和聲功能，可能造成誤會。「導音」偶爾也有較廣義用法，所以仍需看上下文。",
+      "source_sha256": "cf64d92708f333fd2378980e381410757036c6baa49ea5b69dfbd54fc04cb31a",
+      "translation_sha256": "b423fd2689fab969a1e4b579833860ebbe5239a8a54ed6b02c4a4687352799de"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        91
+      ],
+      "source": "[^sq-2]: #### ドレミの歴史\n    \n    そもそもドレミはこの「相対名」として使われていた時期の方が先にあって、17-18世紀にかけてイタリア・フランスを中心にドレミを現行の絶対名として使う人が増えていった…というのが定説です。その後19世紀に、改めてドレミを明確に相対名として用いることを提言するムーブメントがイギリスで起こり(→トニック・ソルファ)、以降は二種類の用法が混在するまま現在に至ります。",
+      "translation": "[^sq-2]: **唱名的歷史**\n\n    一般認為，Do、Re、Mi 較早是相對名稱，17、18 世紀才在義大利、法國逐漸增加固定音高用法。19 世紀英國的 Tonic Sol-fa 運動，又明確提倡相對用法，之後兩種一直並存。",
+      "source_sha256": "97c4cfac1333329bf9db19aee2a34a1205ef41719e18cbc350136b8c770af2e6",
+      "translation_sha256": "8f17ef870284490a2fd58413b9e3c0901f4b2f01f7168028df41eabc3c02c755"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        92
+      ],
+      "source": "[^sq-3]: マイナーキーであっても先頭をドと呼ぶ方式もありえますが、ポピュラー音楽での実践性では劣ると考え、原則的に採用しません。",
+      "translation": "[^sq-3]: 也有小調以 Do 為中心的唱名法，但原作者認為這對其流行音樂教學較不實用，因此原則上不採用。",
+      "source_sha256": "6f35f7aaf23f714f31675ab1bf7d8605f4105461faf4864a08b523df866c1a1d",
+      "translation_sha256": "89e28c44ac3290d51c963bbf8613094ed9c3f0df4d0d9ea65b13810c6b5dae2e"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        93
+      ],
+      "source": "[^sq-4]: #### シャープ・フラットの音名\n    \n    今回「ファ♯」や「ソ♯」はいかにも歌いにくそうですね。音名歌唱の場合、シャープやフラットは省略することもしばしばあります。\n    \n    一方で階名システムにおいては、ファ♯を「フィ」と呼ぶなど、同じように1音節の呼称を用意することでこの問題を解決している流派もあります。イギリスの「トニック・ソルファ」という流派が現在で最も強力な階名流派のひとつで、このような方式を提唱しています。",
+      "translation": "[^sq-4]: **升降音的唱法**\n    \n    這次的 Fa♯、Sol♯，看起來就不太容易唱。使用音名或固定唱名演唱時，常會省略升降記號。\n    \n    相對唱名系統也有另一種解法：有些流派把 Fa♯ 稱為 Fi，替變化音同樣準備一個單音節名稱。英國 Tonic Sol-fa 是現今很有影響力的相對唱名流派之一，也提倡這種方式。",
+      "source_sha256": "fd41432f632b074d1b4ab296de73d5bca8263339ee5eae7bf8461bb63c7c515a",
+      "translation_sha256": "1e033221e4d8fa5d6a240f3793da07c96ec36eeb686132caa33507d3b691b848"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

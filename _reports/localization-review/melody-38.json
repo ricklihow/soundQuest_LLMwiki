@@ -1,0 +1,593 @@
+{
+  "section": "melody",
+  "unit": 38,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 6 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    4,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/38-body.md": "949c79b139710544806b2ec240e454f62d83656804d7a48c57adba4b9830fbf9",
+    "_sources/melody/38-translation-template.md": "04fa5b6bcac26e03ed8f11af1a39c821e6f6b129e1ea426f85306da2ffe40884",
+    "_sources/melody/38-zh-draft.md": "7287b668514da25a017a758871b4f125f1ee030eedce96766125745b2f8e8e1d",
+    "03-旋律篇/04-Shell研究/zh-TW/38-自然Shell與變化Shell.md": "a3a0319aaa525680622a507b740db93aa50c1078eed25b46d7ad4c983e12347e"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.832229+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/38-body.md",
+      "sha256": "949c79b139710544806b2ec240e454f62d83656804d7a48c57adba4b9830fbf9"
+    },
+    "template": {
+      "path": "_sources/melody/38-translation-template.md",
+      "sha256": "04fa5b6bcac26e03ed8f11af1a39c821e6f6b129e1ea426f85306da2ffe40884"
+    },
+    "draft": {
+      "path": "_sources/melody/38-zh-draft.md",
+      "sha256": "7287b668514da25a017a758871b4f125f1ee030eedce96766125745b2f8e8e1d"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/38-自然Shell與變化Shell.md",
+      "sha256": "a3a0319aaa525680622a507b740db93aa50c1078eed25b46d7ad4c983e12347e"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ここまでで、Root〜7thまで全てのシェルの特徴を押さえてきたかのように思えます。しかし、*シェルの世界はまだまだこれから*です。だって、**ここまでずっと基調和音での話しかしていない**のですから。",
+      "translation": "看似已經介紹完根音到七音，*Shell 的世界卻還有很多內容*，因為**前面主要只談基本和弦**。",
+      "source_sha256": "3f851f5e26b3685808d6de9c35321b9b35e9a4533f8542e1a0981a88e0b9b4a3",
+      "translation_sha256": "b7bd28a600ff238a8b4d522639fb63f559a28eb6774faf1d9cde9bf31f096462"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "「コード編」の方では、I章で*クオリティ・チェンジ*、II章で*二次ドミナント*と*パラレルマイナーコード*、III章で*sus4やaug*と次々に“新顔”が登場しています。この節では、そういった「基調外和音」のシェルを考えるにあたって注意すべきこと、新しい事項などをチェックしていきます。",
+      "translation": "和弦篇已陸續介紹和弦性質改變、次屬和弦、同主音小調借用和弦，以及 sus4、aug 等。這一回要確認，分析這些非基本和弦時，有哪些新觀察與注意事項。",
+      "source_sha256": "2819206ff9f117aa5a3aeefcd9ead11e45bee8b003f42e65a71f60a771bba69c",
+      "translation_sha256": "1de9691d6dda64b146a276df3d8ede7184b8cfb99741db088f41d84879287d3b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "## 1. 自然シェルと変位シェル",
+      "translation": "## 1. 自然 Shell 與變位 Shell",
+      "source_sha256": "ef887536fd47ec8921522cec295d892068c287010e8f7da56e8af91fd957bdc2",
+      "translation_sha256": "3a44156b623a7a626a35573b5539c6f01b1049516ab73981ae2620f4743280e5"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "基調外和音は、I<sub class=\"symbol-quality\">sus4</sub>やIV<sup>(-5)</sup>といった一部を除けば、**たいていは臨時記号を伴います**。",
+      "translation": "除了 Isus4、IV(♭5) 等少數情況，非基本和弦**通常帶有臨時記號**。",
+      "source_sha256": "0ce3ff215149ee37efd7d562d6ad42a832bb8ffbd32322f36ab0298769651c0f",
+      "translation_sha256": "75a62652c3e8cc7ad7c38dd9b33a8c67a1556cc91c0d5917d732cdfc3dbdfc5e"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "コードに♯♭がつくことを、古典派理論では「変位」という。これは「クオリティ・チェンジ」の時に話しました。メロディの分析をするにあたり、メロがその「臨時記号の音」を取るか否かというのは、すごく重要な観点です。そこで、やっぱりココはきちんと名前をつけておきましょう。  \nあるシェルが、臨時記号を伴う位置をとっている場合にはそれを**変位シェル<sub class=\"eng\">Altered Shell</sub>**、そうでない場合は**自然シェル<sub class=\"eng\">Natural Shell</sub>**と呼ぶことにします。",
+      "translation": "古典理論把音的升降變化稱為變位，和弦性質改變單元已說過。旋律是否唱到這個變化音，是重要差別。因此，自由派把需要臨時記號的位置稱為**變位 Shell（Altered Shell）**，其餘稱為**自然 Shell（Natural Shell）**。",
+      "source_sha256": "efaf63c9044da724b47da5c569b075a3dcb4e0ff0be13ed174e291de18ee6211",
+      "translation_sha256": "bfd175712adfb8bf54fc36be9a703c21ed485ed05231d02faa06e63f537b7333"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜自然 Shell 與變位 Shell\n> 「自然シェル」＝自然 Shell；「変位シェル」＝變位 Shell。由左至右為自然、變位、自然、自然、變位、自然。音程標記 Rt＝根音、m3＝小三度、m2＝小二度、P4＝完全四度、+5＝增五度、m7＝小七度。\n> <!-- sq-image-note: melody-38-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "af938cc03566eb423051fd2baa572f81ee3b68e933577f0fe56983e3008a9efb"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7,
+        8
+      ],
+      "source": "Isus4におけるファは、確かに「3rdから変化した音」ではありますが、♯♭が付くわけではないので、これを「変位」とは呼びません。  \n要するに、「*メロディの楽譜に臨時記号がついていたらそれは変位シェルである*」という、シンプルな話になります。III章で扱った「ブルーノート」「クロマティック・アプローチ」「ハーモニック・マイナー」「メロディック・マイナー」で生じる臨時記号の音も同様に、変位シェルとします[^sq-1]。",
+      "translation": "Isus4 的 Fa 雖取代三音，卻沒有升降記號，因此不算這裡的變位。簡單說，*相對於原調，旋律需要臨時記號，就是變位 Shell*。\n\n第三章的藍調音、半音趨近、和聲與旋律小音階所引入的音，也納入這個廣義分類[^sq-1]。",
+      "source_sha256": "af47d9e75dd12684427a1b9c2e9fdb3460f65a92c5d7f319851c61f0fc306450",
+      "translation_sha256": "9f51fdd66ecbbdcc91c1115149420956f1aa9b1ee9df8ac5245504d38942d97f"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 2. 変位シェルと3rd",
+      "translation": "## 2. 變位 Shell 與三音",
+      "source_sha256": "8acb5b748839ed0b020ca69bd891120880e96f5c152bcb0aab9165566da744a2",
+      "translation_sha256": "c974656387812af193e49ea0136cb6e20cba30bc331e13fe6ff80d01143f13a3"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10
+      ],
+      "source": "さて、メインメロディが変位シェルを取ることの意味は非常に大きくて、必然的に**コードが変位しているのを強烈にアピールする**ことになります。特にコードチェンジの頭やロングトーンといった目立つ箇所でのシェルの取り方はやっぱり重要です。",
+      "translation": "主旋律採用變位 Shell，會**明確凸顯和弦已經改變**。和弦轉換的第一音、長音等醒目位置，尤其重要。",
+      "source_sha256": "9f436a2ec6b69a4c604e130e7428261fb7fe570a0262a6e79a917f2a5d924e7a",
+      "translation_sha256": "ab912824be847f824b5d6e5c449c78d9128f92b2785cca7f44e3c88e5ed91be8"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "最も分かりやすいのは*「クオリティ・チェンジ」によって3rdを変更している場合*で、そういうコード上で変位シェル(つまり3rd)を大々的に取ると、「本来は暗いけど今明るくなってるよ〜」「本来は明るいけど今暗くなってるよ〜」という明暗の変化を強調できるので、かなり分かりやすい曲想表現になります。",
+      "translation": "最容易理解的是*改變和弦三音*：旋律也唱出它，就能強調「原本暗，現在變亮」或「原本亮，現在變暗」。",
+      "source_sha256": "b03ec00ea0ed369deb42d9770e7021ead480ee082911e0d36429be9590751f51",
+      "translation_sha256": "ec03129ac0d5ea3d3bc1dc2dc1bb630c8bea284c9dad1ce7d5d2f66ded6a341e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "| 和音 | 変位音 | 現れるイメージ例 |\n| --- | --- | --- |\n| II | ファ<sup class=\"symbol-accidental\">♯</sup> | 元気な明るさ |\n| III | ソ<sup class=\"symbol-accidental\">♯</sup> | 感情のたかぶり |\n| VI | ド<sup class=\"symbol-accidental\">♯</sup> | 希望を感じる明るさ |\n| IV<sub class=\"symbol-quality\">m</sub> | ラ<sup class=\"symbol-accidental\">♭</sup> | 哀愁、切なさ |\n| V<sub class=\"symbol-quality\">m</sub> | シ<sup class=\"symbol-accidental\">♭</sup> | (何とも言えない) |\n| I<sub class=\"symbol-quality\">m</sub> | ミ<sup class=\"symbol-accidental\">♭</sup> | 暗さ |",
+      "translation": "| 和弦 | 變化音 | 可能帶來的印象 |\n| --- | --- | --- |\n| II | Fa♯ | 充滿活力的明亮 |\n| III | Sol♯ | 情緒高漲 |\n| VI | Do♯ | 希望透入的明亮 |\n| IVm | La♭ | 哀愁、惆悵 |\n| Vm | Si♭ | 難以簡單形容的變化 |\n| Im | Mi♭ | 暗色 |",
+      "source_sha256": "1ab4fcdc39328ec2bd9dfc3bcd48cbec01f66994662d5c829d0190518faa93a1",
+      "translation_sha256": "491c614b823539033af533a8b428c20a9e9f64c9dd57ca7489d2727a8df0f827"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "特にVIの和音、次いでIV<sub class=\"symbol-quality\">m</sub>やIII<sub class=\"symbol-quality\">7</sub>の和音において、3rdシェルを取って質の違いをアピールする事例が多く見られるように思います。",
+      "translation": "作者尤其常見 VI，其次是 IVm、III7，用三音明確表現和弦品質的差異。",
+      "source_sha256": "b71bb6b6398db15e7cf856008f245f9f3caf51a04f2e26542522a76bef066343",
+      "translation_sha256": "5741aadedf91759af311e4a6bb128a51340e49cd1723436d856970c26d13fa8c"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "こちらその典型例で、一番最後「くれるよ」のところで、VIの変位シェル(=3rd)を取っています。VIはやっぱり、*本来「短調のボス」であるところのVImが一変して明るくなる*というところに強烈なインパクトがあるので、それをメロでしっかり提示するのは定石なわけですね。特に手前をsus4でタメた場合には、「レ→ド<sup class=\"symbol-accidental\">♯</sup>」という流れは最も自然で効果的なメロディといえます。",
+      "translation": "這個例子最後「くれるよ」（會為我……喔）的位置，唱出 VI 的變位三音。原本的小調中心 VIm 突然轉亮，衝擊很強，所以讓旋律清楚呈現，是典型做法。尤其前面用 sus4 蓄勢時，Re→Do♯ 很自然，也很有效。",
+      "source_sha256": "f60e6218c5d7a56924c67a4b481010d148023c0dc1739fe40bbb21d8be7f20d4",
+      "translation_sha256": "fdc22a455f26192b8460c2ebee4f130460fca8f429c8f2144e0b536355c7b3a1"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "変位和音たちはみな、その変位によって新たなサウンドキャラクターを獲得するわけですが、変位シェルを取ることでそのキャラクターをより明示することが出来るわけです。",
+      "translation": "變化和弦透過變位獲得新性格；旋律唱出變化音，便進一步放大它。",
+      "source_sha256": "06f33ddcbf4e5bb916148c265818068b77e10b33513fdf2199ccbd23091e0c22",
+      "translation_sha256": "118b78eaeeca4068aa3c991382015e03435d115fb323a5e5103e22becb238b5a"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "逆に言うと、**変化をあまり目立たせずにさりげなく使いたい時には、自然シェルを選んだ方がいい**ということでもあります。例えばAメロでIII<sub class=\"symbol-quality\">7</sub>を使う時には自然シェルでさりげなく、サビでまたIII<sub class=\"symbol-quality\">7</sub>を使う時には変位シェル…なんて使い分けることで、効き具合を調節出来るということです!",
+      "translation": "反過來，**希望含蓄、不太突出變化，就選自然 Shell**。例如主歌的 III7 用自然音低調呈現，副歌再唱變位音，就能調整效果強度。",
+      "source_sha256": "7dd99c09af4ccf4b965eb93da25565fbd16cf52f60f4f7e991bc48177a9778d6",
+      "translation_sha256": "6a110e10e6ba9c47481a463576500f31b7528a21df0e4ef35a26f5ccf6450a04"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "どのパートが変位シェルを押し出すかで、聞き映えがどう変わるのか、比較をしてみましょう。",
+      "translation": "不同聲部負責變化音，又有什麼差別？來比較。",
+      "source_sha256": "5f6820b5ec4985c6f4c4bb869ded0616424526afd48ab12608cb5bfedf96d34c",
+      "translation_sha256": "c5e291efda3bb5387aebcd32e36191583e8fb179c16dca37aa39088c04957c2b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED001TOKEN  ",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜同一旋律的伴奏方式\n> 由上至下：「メロディ」＝旋律；「単音伴奏」＝單音伴奏；「コード伴奏」＝和弦伴奏。❶～❺為五種例子的編號。\n> <!-- sq-image-note: melody-38-001 -->",
+      "source_sha256": "9a6edea412432a3937c2cf46a5a1c11274be08dac919ee402f3d1eb32361f230",
+      "translation_sha256": "041daaf15aa4bb20c1e0eafd6ae88407be35ccfb427c4cb3dbdc785511a94086"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "source": "❶はメインメロディが変位シェルを取った場合。当然最大級に目立ちます。  \n❷はバイオリンやシンセリードなど、比較的目立ちやすい「単音の伴奏」が変位シェルを取った場合。これはなかなかバランスの取れた聴かせ方と言えます。  \n❸はピアノやギターなどのコード楽器が、トップノートに変位シェルを取った場合。和音であるぶん音が混ざりあうので、単音楽器の時ほどは目立ちません。やや控えめな方法と言えます。  \n❹は誰もトップノートには取らず、コードの内側に変位音を織り込ませたパターン。最も控えめなさりげない装飾と言えます。",
+      "translation": "①主旋律唱變位音：最突出。\n\n②小提琴、合成器主奏等較醒目的單音伴奏唱變位音：仍清楚，但更容易平衡。\n\n③鋼琴、吉他等和弦樂器把變位音放在頂音：聲音與其他和弦音混合，比單音聲部含蓄。\n\n④沒有人把它放頂音，只藏在和弦內部：最不顯眼，像輕巧裝飾。",
+      "source_sha256": "e060ea1da00efbd7a05491b5b21fe730c7fe76fa36a214ff0f3665a98f689551",
+      "translation_sha256": "ce1c0b91322cd2d26925bae962227b5383e6b1a7ce47ec9ab260de15308571a4"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        26
+      ],
+      "source": "❺はメインメロとリードが共に変位シェルを取る形で、これは変位音だけが目立ちすぎ、現実ではまず考えられない配分です。やらない方がいい例、悪い例として載せました。単体比較だと分かりづらいですが、*曲の流れの中だとこの違いはなかなか大きなものとして感じられます*よ。",
+      "translation": "⑤主旋律與主奏都唱變位音：可能過度集中，是原文特別提供的失衡對照。單獨比較未必明顯，*放進整首流動，差異就會放大*。",
+      "source_sha256": "bc30cc6f9c3974e82dc3a26717263e6c9d31251210b7daf1389210b09854c0ee",
+      "translation_sha256": "083114f8253a88b8c636c249c9695b50d9d17be718eb4bc7141bfe4e1cf976f2"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        27
+      ],
+      "source": "ほか、オクターブの高さも聞き映えに大きく影響しますよね。シェル配分というのはどんな時も大事ですが、変位和音の場合は、それをいつもより注意した方がいいということです。  \nまずは「コードチェンジ頭」「ロングトーン」での使い方を意識し、最終的には音の長さ・高さ・拍の位置・大きさを元に微細なバランスを考えられるようになるとよいです。",
+      "translation": "八度高低也有影響。所有和弦都需要分配 Shell，變化和弦更要仔細。先注意和弦第一音、長音，再逐漸把長短、高低、拍點與音量都納入判斷。",
+      "source_sha256": "3249ba3bd6a50a4cc0bc78f5f64a7b7f544ea6a6b2613334883beb2c82618a5a",
+      "translation_sha256": "86b12f90a08d86114841e1d798194ad6eaaf6c9d7334989d5fc19787bdd1a27b"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        28
+      ],
+      "source": "## 3. 変位シェルと7th",
+      "translation": "## 3. 變位 Shell 與七音",
+      "source_sha256": "9bd80781ed640aea03b1e8b344ad9e00933c02810614fe1e70e1b0174e6b7923",
+      "translation_sha256": "18578446e1a6fee95e4c121db18ffc8c73cc767d262c97314a321c2815256386"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        29
+      ],
+      "source": "例えばパラレルマイナーコードのIV<sub class=\"symbol-quality\">m</sub>では、7thにミ<sup class=\"symbol-accidental\">♭</sup>を乗せてIV<sub class=\"symbol-quality\">m7</sub>になったりしますね。",
+      "translation": "例如借自同主音小調的 IVm，再加入 Mi♭ 七音，就形成 IVm7。",
+      "source_sha256": "9c83bde066bbb553bf7110c8cf135132cc455745cfe764999676c326a7f12608",
+      "translation_sha256": "90c9db9c4d0eddc8b202241e4b2cc612941f045fcac6ae67190328576c75db40"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        30,
+        31
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜兩種七度 Shell\n> 左側「変位シェル」＝變位 Shell，m7＝小七度；右側「自然シェル」＝自然 Shell，M7＝大七度。\n> <!-- sq-image-note: melody-38-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "1f9d4235feb22801cfa085f0e77798e3109366c73db153049f7bda474d4c2706"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        32
+      ],
+      "source": "7thも3rdと似ていて、コードの質感に大きく関わっています。変位シェルを取ることは、コードのクオリティを強く前に出すことになります。3rd同様、どのパートが変位7thを担当するのかは、作編曲の際に注意した方がいいですね。",
+      "translation": "七音和三音一樣，深刻影響和弦品質。旋律唱出變位七音，也會凸顯這種質地，因此要留意由哪個聲部負責。",
+      "source_sha256": "358208e7aaec8012e8d84d965adda7a795e3da701ed1beb21fd4d17f003d2424",
+      "translation_sha256": "5f17b394ee3cc9339261c69613d60ea3e10caefb89418e0657540fc115732665"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        33
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        34
+      ],
+      "source": "こちらはBメロで、IVからIV<sub class=\"symbol-quality\">m7</sub>へと流れるパターンですが、「三角の**目を**し**た**」のところで、変位7thシェルであるミ<sup class=\"symbol-accidental\">♭</sup>をメロが奏でます。  \n雰囲気がガラッとパラレルマイナーの方面に傾いて、ベースはIV度から動いていないのに展開が大きく感じられて、非常に効果的な使い方です。このパートはもうこの変位シェルのインパクトひとつで成り立っているという感じですね。それくらい強い効果を持っているということです。",
+      "translation": "這首 B 段從 IV 走 IVm7，在「三角の**目を**し**た**」（有著三角眼的……）標出的音節，主旋律唱出變位七音 Mi♭。低音沒有離開 IV，氣氛卻明顯轉向同主音小調，讓發展感很強。這一段甚至幾乎靠這個衝擊就能成立，顯示效果有多大。",
+      "source_sha256": "0cef8d29307a1787abe99fff6ad6a975e3f7d9288fe406d069da2ec96dd3bba5",
+      "translation_sha256": "e41704382e278b6f475784729351014412c1371b277e588df90678748eb70cbd"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        35
+      ],
+      "source": "## 4. 変位シェルとRoot",
+      "translation": "## 4. 變位 Shell 與根音",
+      "source_sha256": "7a7a93fbdd9cb58209d8871e7326185429b638aa4320a19ba81ba4485bc23dfb",
+      "translation_sha256": "fbd09940fa2c16c62569c7c73562b713221f5ef04e1bf641432c6144cef9a2a8"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "一方で<sup class=\"symbol-accidental\">SQPROTECTED004TOKEN</sup>III<sup class=\"symbol-accidental\">SQPROTECTED005TOKEN</sup>VI<sup class=\"symbol-accidental\">SQPROTECTED006TOKEN</sup>VII、またIII章で学んだ必殺技<sup class=\"symbol-accidental\">SQPROTECTED007TOKEN</sup>IV<sub class=\"symbol-quality\">SQPROTECTED008TOKEN7</sub>なんかは、*コードのルート自体が変位しています*。  \nこうした場合、メロが小節頭やロングトーンで変位したRoot Shellを取るというパターンは、(コードにもよりますが)**わりと稀**であるはずです。特に<sup class=\"symbol-accidental\">SQPROTECTED009TOKEN</sup>IV<sub class=\"symbol-quality\">SQPROTECTED010TOKEN7</sub>でメロがRootを取っているのは見たことがありません。",
+      "translation": "另一方面，<sup>SQPROTECTED004TOKEN</sup>III、<sup>SQPROTECTED005TOKEN</sup>VI、<sup>SQPROTECTED006TOKEN</sup>VII，以及第三章介紹的 <sup>SQPROTECTED007TOKEN</sup>IV<sub>SQPROTECTED008TOKEN7</sub>，是*根音本身變位*。\n\n這些和弦上，主旋律在小節開頭或長音取變位根音，通常**比較少見**，實際也要看和弦種類。尤其 <sup>SQPROTECTED009TOKEN</sup>IV<sub>SQPROTECTED010TOKEN7</sub>，作者表示沒見過旋律如此處理。",
+      "source_sha256": "38408c75638efcee06a294ab24d6f3b3b06e3562ba96485dbc408c5443c0140c",
+      "translation_sha256": "91706d53fe60256300060fdc62abbeba2d475899b99caf1663daa0ed128e909f"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜變位根音位置的使用頻率\n> Rt＝根音。四例上方由左至右：「稍微少見」「稍微少見」「少見」「相當少見」。\n> <!-- sq-image-note: melody-38-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "e6d3e003bcae21a0e4e82ed744799e1224258eef5f457756f63b4a77d91c7e4c"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        40
+      ],
+      "source": "別にこれが従来の理論で禁則だとかいうことはないのですが、作曲する人たちが魅力的なメロディを追求していくと、*自ずとこの音選びは除外されやすい*という感じがします。",
+      "translation": "不是傳統禁則，而是創作者追求有吸引力的旋律時，*比較不容易選到這個位置*。",
+      "source_sha256": "052b58c89210467ade72ca9cdfc4db942883340ab5eefde5643c5932aa514382",
+      "translation_sha256": "d72815b35beb70b62f0c8a3de2fc3238cd17eb6ae0a61535b3ea7b0029e31226"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        41
+      ],
+      "source": "「ベースが変位した音を弾いている」という時点でもう十分に*変位はアピール出来ている*し、Root Shellはそもそも*彩りに欠ける*…といった要因が重なって、あまり選ばれないのだと思います。",
+      "translation": "低音已經充分表明變位，Root Shell 又比較缺少色彩，這些因素可能讓它較少被選。",
+      "source_sha256": "1c6f39c18e1bddbc9948765beb4b6f8116ff99e61f92ed716eeb2d193cfa62aa",
+      "translation_sha256": "dab66e90f3094f41006cca6ca94cbd722b6aab8160a06f2729250b5721a1af33"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        42
+      ],
+      "source": "#### ロック調とRoot Shell",
+      "translation": "#### 搖滾與 Root Shell",
+      "source_sha256": "ca5e6064e2887e540e24a9172e853a789fd69a613428eef8cbb980053683af8f",
+      "translation_sha256": "0ad40995e04af3eef1ba5960b98dcb7649c9898a3493bbb69a9f6c077b239d3d"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        43
+      ],
+      "source": "ただ<sup class=\"symbol-accidental\">SQPROTECTED012TOKEN</sup>III<sup class=\"symbol-accidental\">SQPROTECTED013TOKEN</sup>VI<sup class=\"symbol-accidental\">SQPROTECTED014TOKEN</sup>VIIは、「ロック的な使い方」という側面を持っていましたよね。曲がロック系の方向性であれば、「ベースとユニゾンするストレートなRoot Shellがカッコいいぜ!」という時もあり、そういう音楽でなら「目立つところでの変位Root」の実例は普通に見つけることができます。",
+      "translation": "但 <sup>SQPROTECTED012TOKEN</sup>III、<sup>SQPROTECTED013TOKEN</sup>VI、<sup>SQPROTECTED014TOKEN</sup>VII，也常有搖滾用法。這時旋律與低音同音的直接感，反而很酷，因此能找到醒目使用變位根音的例子。",
+      "source_sha256": "ee788df2b951263a4a1da63b29861ca88023bb2525ef49981f881b0a6f54927f",
+      "translation_sha256": "6d9e23d17207984b0ac04c65a67c4fbb12c01e9e85b6ce92a881f72606503ea4"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        44
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        45
+      ],
+      "source": "こちらがその例で、「リク*エ*スト*ちゅ*う」のところで<sup class=\"symbol-accidental\">SQPROTECTED015TOKEN</sup>VIのRoot Shellが発生しています。全体的にストレートな曲調なので、せっかく<sup class=\"symbol-accidental\">SQPROTECTED016TOKEN</sup>VIを使ったんならメロでもそこを歌おうという、ある種のバカっぽさがこの曲の魅力でもあります。",
+      "translation": "這裡「リク*エ*スト*ちゅ*う」（點播中）標出的音節，唱出 <sup>SQPROTECTED015TOKEN</sup>VI 的根音。全曲本來就直接，既然用了 <sup>SQPROTECTED016TOKEN</sup>VI，旋律也跟著唱；這種某種程度上傻氣、直來直往的做法，正是歌曲的魅力。",
+      "source_sha256": "a9224b20985dfd092bb7150f8fe20a2d77a5058abb3eefde3047d52d6bd88ae9",
+      "translation_sha256": "c2bff8eb8b1d5da206561b11018d73bec5d8164cd30b02071baf6f2b76c92c01"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        46
+      ],
+      "source": "この「変位したルートをとる」という行為は、II章で述べたRoot Shellの特質をしっかり理解したうえで使うのが望ましいです。",
+      "translation": "最好先理解第二章 Root Shell 的特色，再活用這種配置。",
+      "source_sha256": "7eb5540bea6977a7fb4a98cc50c6fc0102950867e883189dc0c33959e132d1b1",
+      "translation_sha256": "82dd8a1ecc9cb7afe7856bae4a317bb8cc4c1784e29dc1130c4e85fa465c5996"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        47
+      ],
+      "source": "## 5. 変位シェルと5th",
+      "translation": "## 5. 變位 Shell 與五音",
+      "source_sha256": "3766693128368f81ee9c6e2c8589a21c4051e18171baa2644dde5137e247eec2",
+      "translation_sha256": "87250ff05313dfc8e3dc17029eb69c8fe5981f7884be6c699954db979138c6ac"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "5thが変化するのは2種類のタイプがあって、ひとつは<sup class=\"symbol-accidental\">SQPROTECTED017TOKEN</sup>IIIや<sup class=\"symbol-accidental\">SQPROTECTED018TOKEN</sup>VIのように、ルートが動いた結果として5thも変位シェルになった、*ただ度数としては“無色透明”の完全5度になっている*というタイプ。  \nこの場合は、ルートとは別の変位音を押すということで、その音のキャラクターの面白さが楽しめる利点があります。また3<sup>rd</sup>と違って「目立ちすぎる」という事態も起きにくい。「普通に使える」という感じで、取り立てて意識することはないかと思います。",
+      "translation": "五音變位有兩種情況。第一種是 <sup>SQPROTECTED017TOKEN</sup>III、<sup>SQPROTECTED018TOKEN</sup>VI 這類，根音改變，五音也跟著移動，*但相對根音仍是透明的完全五度*。\n\n這樣可以凸顯不同於根音的另一個變化音，享受它的性格；又不像三音那麼容易過度突出，通常能自然運用。",
+      "source_sha256": "612548ad0e7fa295db0ada8f9e5020511ed42e6af29bf5625fa524afcfab91fb",
+      "translation_sha256": "fa036bb70e3ae38f2f71d997d9d69f8f1dd0b1589a666574183400f16bde5fda"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        50,
+        51
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN\n\n> [!note] 圖內文字譯註｜可自然使用的五度位置\n> 「普通に使える」＝「可以正常使用」。P5＝完全五度。\n> <!-- sq-image-note: melody-38-019 -->",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "10d401b23bf37ee4c1c0979e90a8917fb7137ce6e29857eb1d0ccf5e68fbe82b"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        52
+      ],
+      "source": "もうひとつのタイプはI<sub class=\"symbol-quality\">aug</sub>やIII<sub class=\"symbol-quality\">SQPROTECTED020TOKEN7</sub>のように、「シャープファイヴ」「フラットファイヴ」によって音が変位シェルになった場合です。",
+      "translation": "第二種是 Iaug 或 III<sub>SQPROTECTED020TOKEN7</sub>，由升五音、降五音使它變位。",
+      "source_sha256": "aa81a3d6f53dc6c759d3d485b3a11c8d32f3418d783ce24a09b4df8445b378d2",
+      "translation_sha256": "2290d9f325f4367f48cef1db7c0b510cc3ab02310e06fbd3d4a33b3d7073a2d6"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜需要留意的變化五度\n> 「要注意」＝「需要注意」。+5＝增五度；o5＝減五度。\n> <!-- sq-image-note: melody-38-021 -->",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "bdd8ecdf221a3009932a3d65396af06bc1e68075c543633720caded12196e0e8"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        55
+      ],
+      "source": "こうした音はかなり特徴的で主張が強いですから、使うならその刺激の強さを理解したうえで使う必要があります。歌モノではどちらかというと、背後でコッソリ鳴らすに留めてメロディでは他の音を取ったほうが、よいバランスに収まることが多いかと思います。",
+      "translation": "這些音個性強、刺激明顯，要理解效果再用。人聲歌曲常可先讓它留在伴奏後方，旋律選別的音，較容易平衡。",
+      "source_sha256": "6fa7aeed8641f2d71bbad34c4adb16e59e46b119043e95af1d6be3b941e2f817",
+      "translation_sha256": "529680db7e8ca9c2b45d1605b790fc702d81e681b903b7e8c69584068b14dd2e"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        56
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        57
+      ],
+      "source": "今回はかなり「編曲」の分野に突っ込んだ内容にもなりました。「シェル」という概念の本質は、音がコードに対して何度の位置を取るのか意識すること。入り口としてはメロディの理論でしたが、伴奏もいわばサブ・メロディなのだから、シェルをよく理解することは、**美しい編曲への確実な成長の道**と言えます。",
+      "translation": "這次已深入編曲。Shell 的本質，就是意識到每個聲音相對於和弦的度數。雖然從主旋律開始學，伴奏其實也是副旋律；理解 Shell，正是**讓編曲更細緻的一條路**。",
+      "source_sha256": "4bd663c7e7c36a69eae94f1268c4260b84231ce045491bb0745b8d9d14607ef5",
+      "translation_sha256": "dfadb6a6d9f44696848d6ce00c180cd79646c86e1a8bba92b0e6855d8dcfa7f0"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        58
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        59
+      ],
+      "source": "- メロディが、臨時記号を必要とする位置をとった時、それを「*変位シェル*」と呼びます。\n- 3rdや7thの変位シェルを取ることは、変位和音の効果を強調することに繋がります。\n- Rootの変位シェルを取ることは、響きが乏しくなりがちで、あまり使われません。\n- どのパートがどのように変位音を弾くかで、変位の強調度合いをコントロールすることができます。",
+      "translation": "- 旋律唱到相對原調需要臨時記號的音，稱為變位 Shell。\n- 變位三音、七音，會強調變化和弦的效果。\n- 變位根音容易缺少聲響變化，因此較少用，但搖滾可能適合。\n- 把變化音分配給不同聲部，能控制它有多突出。",
+      "source_sha256": "dcf23a7983b638d6e2ce146f810497996babfc490c84330031c402c4131de50b",
+      "translation_sha256": "99c5a9d46d5a570640d13a1867bf1667a69b9131d34026c7b996318d37d8483d"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        60
+      ],
+      "source": "[^sq-1]: クロマティックアプローチの音などは、厳密に言えば「変位」の定義からは外れますが、それらだけを除外するメリットもさして存在しないので、現状ではまとめて、広義の「変位シェル」に含めるものとします。  \n    また教会旋法を演奏する際に生じる臨時記号については、ただこれは調号のシステムが教会旋法に対応していないせいであって、教会旋法サイドとしては「音が変位している」という意識はないはず。したがってこれを変位シェルと呼ぶことはしません。単に「シェルが特性音だ」などと言うことにします。",
+      "translation": "[^sq-1]: 半音趨近等，嚴格說未必都符合狹義變位，但排除它們沒有太大實益，因此一併納入廣義用法。調式的特性音則不同：臨時記號只是傳統調號不易表達調式的結果，調式自身未必把它當外來變化，所以本教材稱它為特性音，而非變位 Shell。",
+      "source_sha256": "04403913923c7ee0b7cfe3299b9111c0b22e91a2fbd609d906fb7bb924120f5b",
+      "translation_sha256": "718281ea11c3c900815ff3aa9689af9a9d9612e45015c6e3e5e34e5fde485e60"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

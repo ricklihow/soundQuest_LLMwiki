@@ -1,0 +1,541 @@
+{
+  "section": "melody",
+  "unit": 43,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 3 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/43-body.md": "a352a8a5d581973c167d74072a599b486d76d75eef463513359f774c37b68be8",
+    "_sources/melody/43-translation-template.md": "cb0acf9157047e1f3d65acab311f93c7b3d973c816f02d5e9c2e8dee669c457b",
+    "_sources/melody/43-zh-draft.md": "d16e6cdac5062ee662989d97f08411d3adf236ca1022c9e12d115ffcc09bcdc5",
+    "03-旋律篇/05-和聲配置解析/zh-TW/43-配置Shell與Re-shell.md": "fc10fc060cc13f48130a8b919b7a97ee4bda52031554a2271ef917f5ae1a06bc"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.905305+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/43-body.md",
+      "sha256": "a352a8a5d581973c167d74072a599b486d76d75eef463513359f774c37b68be8"
+    },
+    "template": {
+      "path": "_sources/melody/43-translation-template.md",
+      "sha256": "cb0acf9157047e1f3d65acab311f93c7b3d973c816f02d5e9c2e8dee669c457b"
+    },
+    "draft": {
+      "path": "_sources/melody/43-zh-draft.md",
+      "sha256": "d16e6cdac5062ee662989d97f08411d3adf236ca1022c9e12d115ffcc09bcdc5"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/43-配置Shell與Re-shell.md",
+      "sha256": "fc10fc060cc13f48130a8b919b7a97ee4bda52031554a2271ef917f5ae1a06bc"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. メロディ編の歩み",
+      "translation": "## 1. 旋律篇走到哪裡了？",
+      "source_sha256": "b764cf1ade235a8c34b4df2c639741a40d80af574d6c950a0bbb4ff98f6383d2",
+      "translation_sha256": "9f780a4d05e4e92636985e2594b7cb1a09693f0e5e31b9401fe20ea8b35a414e"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "前回「オーダー」という言葉を定義し、作曲においてはメロディ・オーダーとコード・オーダーが頻繁に入れ替わることを確認しました。ではメロディ編のこれまでの歩みは、どんなオーダーを想定して構成されていたのでしょうか? まずはそれを確認します。",
+      "translation": "上一回定義 Order，也確認創作時，旋律主導與和弦主導經常切換。那前面的教材，預設的是哪種模型？先回顧。",
+      "source_sha256": "f1a57ad75c9220bd8804487186e0713562a9b74860d48a0488f62df36cd61362",
+      "translation_sha256": "7fd14b1c6980e4837734b007c10b5bd4336beaf91bd950520b80ddc08996a671"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "### メロディ編のこれまで",
+      "translation": "### 到目前為止",
+      "source_sha256": "cf0e706ef16b900f76fc1d527f3c46ee3d77319a506004c4e8ce8651a2370329",
+      "translation_sha256": "b4c4265bba39a75212a7bacad7aca16d4dd66c4018a0de8229c0397e53b6a238"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "II章・IV章の「シェル」の理論は、実は*コード・オーダー形式の理論とも言えます*。コード進行が先にあり、使いたいシェルがあり、コードチェンジ頭がそのシェルになるようにメロディラインの方を調整していくような発想法ですからね。",
+      "translation": "第二、四章的 Shell，其實*可以視為和弦主導的理論*：先有進行，再選想用的 Shell，調整旋律，讓換和弦的第一音落在預期位置。",
+      "source_sha256": "fb529b0dcc81ca717510b45b83ef25040b8cb9326bc49228442cd8bfd0bb4783",
+      "translation_sha256": "1121f108e4335a5937979cac625af0b79dced3ce26ba4599a2774935dfdc6f8c"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "やはり初期の作曲段階では「コード進行にメロを乗せる」という形も多いと思いますし、それこそループフレーズを利用した作曲ではコード・オーダーでやるしかありません。そうでなかったとしても、シェルが持つ共通的性質を理解したり、綺麗にシェルを組んだときのメロディの響きを体得するという点で「コードからメロディ」の構築練習は、メロディセンスを会得するために重要な課程といえます。",
+      "translation": "初學常先有和弦再寫旋律；使用既有循環素材時，更必須依它創作。即使不是這樣，從和弦寫旋律，也有助於認識 Shell 的共同性質，熟悉精巧配置的聲響，是培養旋律敏銳度的重要練習。",
+      "source_sha256": "c9430417b92503a024b42970b59dd1e6cf484edd4b49ca31132003edf0bfa936",
+      "translation_sha256": "fbc1db5af58410de4eae187b46e49c91d40e0f8c49a29f48adc9aefa05ae5f21"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "### メロディ編のこれから",
+      "translation": "### 接下來的方向",
+      "source_sha256": "af123e65903087c8330795e3afe7d18efa60a244371867dc04f07f1858985a91",
+      "translation_sha256": "3980e36ef3e4ea10fb95ddda7154f1e9f99db7ba07df4c7e980c5e5de881be40"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "一方このV章では、「リハーモナイズ」や「ソプラノ課題」に相当する方法論、つまりメロディ・オーダーで曲を構築する能力を強化していきます。コード編で学んだコードの知識を活かして、**メロディが引き立つように柔軟にコードを変える**ことを考えていくのです。",
+      "translation": "第五章改為加強類似重新和聲化、高音課題的能力：以旋律主導，運用和弦知識，**彈性改變和聲，讓旋律更突出**。",
+      "source_sha256": "f3fd9d2f8be84722ba6d36630db30070800ea14668a8c17cc27c25aaa6314f64",
+      "translation_sha256": "a853d177144e0126f5c129a4180c42bc4edf8588be14a917c68230b55f564bd4"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "こちらはド(主音)に対してコードをあてたいと思ったときの、主な候補となるコードたちです。まさに上下正反対の思考法になりますが、IV章でやった「m6シェルの傾性を、スラッシュコード化することで解消する」なんていうのはこのV章の先取りとも言えます。",
+      "translation": "這是想替主音 Do 配和弦時的主要候選。思考方向完全反過來。第四章把 IIIm 上 m6 改看成斜線和弦、減少解決需求，已經有一點第五章的思路。",
+      "source_sha256": "3ef07ef50cb7bbb4282c2a8ba479487e5329551827aa56b65d30ee0369dc9688",
+      "translation_sha256": "29a9e3c3a7f94bd9497c7c51d2e4f5aede62030e9fe5e99186a1a8be166f40bf"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜兩種 Shell 的比較\n> 左圖 R/6 表示根音與六度音構成的 Shell；右圖 m6 表示小六度 Shell。ド＝Do。斜線配置與音域保留。\n> <!-- sq-image-note: melody-43-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "405b5b5f5f5dc7586f1a440d7898d87bf71511f81188afe1f48b8126653e7a10"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "「この上から下」向きの思考をバシバシ鍛えていくわけです。",
+      "translation": "接下來就鍛鍊這種由上往下的思考。",
+      "source_sha256": "684a32f6b4e3b5be79839a8ecb073ebac708e4af636ab90fb6baf41edee5735f",
+      "translation_sha256": "c88eea0c4e80aab7b364f1433a1d9826b8d4e4ac69c1cb3c5afef9e1b7620717"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "## 2. リハーモナイズの実例",
+      "translation": "## 2. 重新和聲化的實例",
+      "source_sha256": "baddb3451162010049e5e453e1147f2994735d12a26d5863ee45a0415187e3cb",
+      "translation_sha256": "c4ea37e88879130d5c1724c2f264171005c219c110ec0df6ff92ad984d1b45f6"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "メロディを保ったまま、コードを変更する。この種の技能は、実際の作曲でめちゃくちゃ使います。実例を見てみましょう。",
+      "translation": "保留旋律、改變和弦，在實際創作中非常常用。來聽例子。",
+      "source_sha256": "864739d396c4d6cc06ab4e1ea11aec58432ed8c75d6497ba6bdaa4ff747af1fd",
+      "translation_sha256": "79c7af392b7bc9dbe0c8bd4d98262aa973879dcfe7744cd4a577b9285d384e30"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "こちらは「魔女の宅急便」のテーマソング。0:14からメインテーマ部分がはじまって、同じようなメロディラインを4周するわけですけど、**1・3周目と2・4周目はコード進行が違います**。",
+      "translation": "這是《魔女宅急便》的主題配樂。0:14 起的主題反覆四輪，**第一、三輪與第二、四輪的和弦不同**。",
+      "source_sha256": "68f5b51d260e5371dfffe1458c26ad6a9f2127bd441a2fefbe85c39d2514be42",
+      "translation_sha256": "e38b1a574db812432773d1c511c54b7ebf0ad9bb3899b828788a606113912f7b"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "1・3周目はメロディに沿ってベースが*下行*して、おなじみ3rdシェル中心の構成。",
+      "translation": "第一、三輪，低音跟著旋律*下行*，以熟悉的 3rd Shell 為主。",
+      "source_sha256": "3302d0e86dcc2a49a4c137165f6c5a34b2343a6414bc06e179fa8c9625719c7d",
+      "translation_sha256": "6846ed67291ab947205f31f3d1878adb416937b77deee009b1457867123667dc"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "“久石譲おなじみの”とでも言うべき進行とシェル編成です。しかし2・4周目のベースは逆に*上行*して、色とりどりのシェルを構築していくのです!",
+      "translation": "很有久石讓代表性的進行與配置。第二、四輪低音反而*上行*，創造多彩的 Shell。",
+      "source_sha256": "f47f7dae47fec26cb1e530f2d773032848fb04d408deda7ba69803b59701b9ac",
+      "translation_sha256": "63aef450469e81ceb6cad2c4a0954d60ce3dd7ab40a85b93232558abd083e053"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "非常に古典派クラシックに忠実な転回形(スラッシュコード)の使い方で、コード進行自体も綺麗だし、シェルの変化も鮮やか。「ソプラノ課題」を山ほどこなしてきた人ならば、こうしたリハーモナイズもお手の物というわけです。",
+      "translation": "轉位用法很接近古典和聲，進行漂亮，Shell 變化也鮮明。熟練高音課題後，就更容易完成這種改配。",
+      "source_sha256": "8c061a0bb82126fb5ecdb9d2864c8324d4e9590870b7e2889ecb66129ccb4dc8",
+      "translation_sha256": "6d716e6653bd7314f2a442b553246fb1963ef3eda79304dd7e202e4f197bd1ac"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "#### 歌物とリハーモナイズ",
+      "translation": "#### 人聲歌曲的重新和聲化",
+      "source_sha256": "25ffda6d3875e30dde669acfc8f1b008caad37fa886283e16bcd598b032fea41",
+      "translation_sha256": "c7561d8c1b6ce6b6b2b8c52b8148e9a69c7c95986c0ddb27e6c8ebacbed361e7"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "ポップスの歌物でも、この“リハモ”の技能は大活躍します。",
+      "translation": "流行歌曲同樣常用。",
+      "source_sha256": "9d296cc6f5088547b8463f62516ca9e5662e56bba7ff1c4995a1d40dd6d829ce",
+      "translation_sha256": "ed23bb03a68dab1725247a750b0af5e5807b78bd7f1b848789b76522c779f7fa"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "こちら、通常のサビと、ラストのサビの前の静かなサビ、いわゆる「落ちサビ」とでコード進行を変えているという例。通常サビがシンプルな4-5-1-6であるのに対し、3:28からの「落ちサビ」では、二次ドミナントのIII<sub class=\"symbol-quality\">7</sub>や、J-Popの必殺技であるVI<sub class=\"symbol-quality\">m</sub>からのベースライン・クリシェを使ってエモーショナルさを増大させています。メロは同じだけど、コードが違う。それにより、J-Popに必要な分かりやすさを保ちながらも、表現に広がりを作っているのです。",
+      "translation": "這首在一般副歌與最後大副歌前的安靜副歌（日文稱「落ちサビ」），使用不同和弦。一般是簡單的 4–5–1–6；3:28 起的安靜版本，加入 III7 次屬和弦，以及從 VIm 出發的低音線 cliché，增加情感。\n\n旋律相同、和聲不同，既保留 J-Pop 易懂的重複，也擴充了表現。",
+      "source_sha256": "ef673f34aa551eef200c79417ff6c10e3ed99d39c42417889d8522866109e703",
+      "translation_sha256": "70c27ffd0f57920061512b0d48fe0e017663ce572fbfe183d8eab4f03a93232f"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "## 3. シェル付けとリシェル",
+      "translation": "## 3. 配置 Shell 與 Reshell",
+      "source_sha256": "c2ceb6679c8865f97d1c019ba3ccd08a62a06e007260fcf91c1c0c65fb7fa439",
+      "translation_sha256": "f84e1308c6c9e4e88de01bd3d0303ee6fad24c8310a502852eb76ac5c50f5726"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "改めて述べると、ここから中心的に解説していくのは、メロディに何度のシェルを着せるかを決めて、それに合わせたコードを付けていくという作業です。コードがあって、そこからひとつのシェルを選んでメロディを組むというメソッドとは、オーダーが逆です。",
+      "translation": "接下來的工作，是先想要讓旋律呈現哪種 Shell，再依此配置和弦；與先有和弦、再從中選旋律音的順序相反。",
+      "source_sha256": "6e5ef89433f49f572d3f36c272d45f6abea8a0e1d432e84a4e2a27476025e5f7",
+      "translation_sha256": "efaf2cdf283a84e8efe0d93f797ff75243baefdc6a2fd27560c3f86e435dec86"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "この「メロディに何度のシェルを与えるかを考え、それにあったベース音をつける」行為を、**シェル付け<sub class=\"eng\">Shelling/シェリング</sub>**と呼ぶことにします[^sq-1]。",
+      "translation": "自由派把「決定旋律的 Shell，並為它放置適合低音」稱為**Shell 配置（Shelling）**[^sq-1]。",
+      "source_sha256": "cf6223af149b2c1cc02ee40335cf607ea009d6dad2fbd52a63671ae42c73bcb7",
+      "translation_sha256": "d549c44831c4971b0388506a2e8487eaeee2451543f6257e2efbff60d3833d28"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30,
+        31
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜由旋律到和弦配置\n> 由左至右：原質的產生→配置 Shell（表質）→配置和弦（加上聲部配置）。Shelling＝配置 Shell；Voicing＝聲部配置。ド＝Do；m7＝小七度。\n> <!-- sq-image-note: melody-43-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "db841350d85ebea99c9eeee57a02cf861a58454f1a77333ae5bb0a5e73ecd682"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "メロディがそこに生まれたと同時に、まずカーネルが発生する。そこにベース音を置くと、シェルが構築される。最後に内側の音で肉付けをしていく作業がヴォイシングであり、そこでコードが確定する[^sq-2]。",
+      "translation": "旋律出現，先有 Kernel；放上低音，形成初步 Shell；再補內聲部，也就是 voicing，最後確認和弦[^sq-2]。",
+      "source_sha256": "9439e25529faf6838bc9a0a97c4e0445dd63950e5588e5c2d69a8dbb70aa10c9",
+      "translation_sha256": "2bb3fe87bad3f924c732347239336fae9f271e743879f9a26d101d21bc421a87"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "メロディ・オーダーの作曲を、このような3プロセスで捉えます。",
+      "translation": "旋律主導的作曲，可以這樣分成三個過程。",
+      "source_sha256": "aac134e8a218f430d2adc549816136788daff5e840adce1d3b6b7da49b4a76aa",
+      "translation_sha256": "1b0601f59d1361f880bef2b5d7f42bd24e05b9f359b53fd3278f79d557ec2506"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "### リシェル",
+      "translation": "### Reshell：重新配置 Shell",
+      "source_sha256": "5795c37d39203c693b18f224e0e6bc25777282a90bf9f2456a33b4826df1c46d",
+      "translation_sha256": "b6f0b2249cbccb18dfd47ba73ba878591573555625b683cbf307725edbd95f0c"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "もしシェリング後のヴォイシング段階で「ここはやっぱりスラッシュコードにしよう」となれば、シェルが変わります。あるいはベース音を置き直しても、もちろんシェルが変わります。そのようにメロディのシェルを変更することは、「**リシェル<sub class=\"eng\">Reshell</sub>**する」と呼ぶことにします。",
+      "translation": "如果補內聲部時改用斜線和弦，Shell 會改變；換低音也一樣。這種改變稱為**重新配置 Shell（Reshell）**。",
+      "source_sha256": "4b923b1011d687c651f33f712d7ae1c79a42ebc2b4f117d27a4994565a874ff3",
+      "translation_sha256": "4cdbcc8ab9a01567267f89eb7a8fe2d513379ad42954aaa0f8cbc928bbc920f8"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "「リシェル」は「リハーモナイズ」と似ていますが、指すところが微妙に異なります。例えば曲の流れの中でひとつのフレーズをリピートしながらコードだけ入れ替えていくような行為も「リシェル」という言葉の範疇に含めるものとします。",
+      "translation": "它與重新和聲化相近，但範圍稍有不同。歌曲中反覆同一樂句、只更換和弦，也可稱為 Reshell。",
+      "source_sha256": "96a300d88436f20da55251705a149a9c812716bd4978ea404d0e9ef10b4b8a0c",
+      "translation_sha256": "b964cd9df4e96bdcf617c48e47b3cff811af15f51f1c0e1de8bdb23d94d1cb08"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> IV <sub class=\"symbol-quality\">6</sub> V II <sub class=\"symbol-quality\">m7</sub>",
+      "translation": "VIm → IV6 → V → IIm7",
+      "source_sha256": "7808d068aa22b5d92dbb8fbba968273cf57524c01a6f0b2f5e0550084ec16ea3",
+      "translation_sha256": "d647e364d39ae8f6c05a4bab11d5a4b36ae4cf4d48f2c842b7c43b9004a34330"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "こういうやつですね。そしてリハモがどちらかというとコード進行を面白くすることに焦点が当てられているのに対し、リシェルはあくまでもメロディの聴かせ方を変えるのが目的です。それから状況によっては、**リハモをしてもシェルが変わらない**ということもありますね。",
+      "translation": "重新和聲化通常著重讓和弦進行更有趣；Reshell 著重的是改變旋律的聽感。而且，**換和弦不一定改變 Shell**。",
+      "source_sha256": "575f9753e5f337ef1f75c82a5a5a50af6b86d3dd36a2bdc5729b0badaea2157b",
+      "translation_sha256": "ae539af715d65f170d8546e6c98aa8d9f72e23afe5b31ff403b104c55da9fb8c"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40,
+        41
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜不改變 Shell 的重新和聲配置\n> 標題：不改變 Shell 的重新和聲配置（Reharmonizing without Reshelling）。ド＝Do；m7＝小七度。\n> <!-- sq-image-note: melody-43-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "2c1ba1f9790d6a4d8284b6efb9625206c47fac991120a1efe8698c0aa0e966cd"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "特にこの「リシェルのないリハモ」という行為は、シェル関係を崩さずにサウンドの彩りを変えるということですから、テクニックとしても重要です。そういったところを意識する意味でも、「リハモ」とは別に「リシェル」という言葉を持っておくことは都合がよいでしょう。",
+      "translation": "這種不改 Shell 的重新和聲化，也很重要，因為它保留旋律與低音的關係，卻改變其他色彩。分開命名，更容易注意到這個差異。",
+      "source_sha256": "2939a0f7d9951736dd987877ba76acecc33ffcfb0bd11f3735743a6b8387128f",
+      "translation_sha256": "6bf938ee0e27a292377a8f20fa1dd275e8de1b7d4a44a0320dabedb88181d7ec"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "さて、前回と今回はまだV章のイントロ、導入ですね。「オーダー」「シェル付け」「リシェル」といった用語を整理したことで、ハーモナイズを論じる準備が整ってきました。次回からいよいよ、本論に突入します。",
+      "translation": "前兩回是第五章的導入。整理 Order、Shelling、Reshell 後，已準備好正式討論和聲化。",
+      "source_sha256": "287e724307fdeffab6f6e37707cb52285e1b1a823f7bc8e655801d80ebbc086d",
+      "translation_sha256": "f1f9659ce52cc727d283ffeecf0a51f122eb5c75506404966e62995c74f35dbd"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46
+      ],
+      "source": "- ハーモナイズに精通すると、ひとつのメロディに対して複数のコード進行を効果的にあてられるようになり、リピート構造を保ったまま楽曲に展開をもたらせるようになります。\n- ハーモナイズの作業を大別すると、ベースをつける「シェリング」と、内部の音を肉付けする「ヴォイシング」の2段階に分かれます。\n- あるメロディについて、ベース音を変えるか、もしくはスラッシュコードに読み替えると、シェルが変わります。このことを、「リシェル」と呼びます。",
+      "translation": "- 熟悉和聲化後，就能替同一旋律配多種進行，在維持重複結構時增加發展。\n- 配和聲可先分成放低音的 Shelling，以及補內聲部的 voicing。\n- 換低音，或改用斜線和弦，可能改變旋律 Shell，稱為 Reshell。",
+      "source_sha256": "3af6ca4568d455b6a859f1de69223833076d4be9c5369f97461a96002065eac5",
+      "translation_sha256": "02d1b1c13abc6524d2ff9e9de547a0ee4ccaa2abdcb5bf1daca3236f9e03a14a"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        47
+      ],
+      "source": "[^sq-1]: むろんこの語にこだわる必要はなく、「シェルあて」「シェル組み」「シェル塗り」など、個人の感覚にしっくり来る表現を使ってもらってかまいません。また、「シェル」自体が自由派独自の用語ですから、シェル関連の用語はみな自由派独自のものです。",
+      "translation": "[^sq-1]: 不必拘泥這個名稱，也可以依個人語感，稱為「配 Shell」、「組 Shell」、「塗上 Shell」等。Shell 本來就是自由派自訂用語，相關衍生詞也都是自由派自訂的。",
+      "source_sha256": "50e8e858731359babc1c8d13dfc1abd216c349ff6ef560754323655b762977ca",
+      "translation_sha256": "5e1f6cef07838f567886ee105c98fdde5344f356909c541f3328d88b2f8eba68"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        48
+      ],
+      "source": "[^sq-2]: 厳密に言えば、スラッシュコードの場合があるので、ヴォイシングを完了しない限りシェルは確定しませんが、ひとまずベースを決めた段階で初期のシェル付けが完了するものとし、ベース音を置く行為をシェリングとします。",
+      "translation": "[^sq-2]: 嚴格說，因為可能形成斜線和弦，完成 voicing 前，Shell 尚未完全確定；但先決定低音時，可視為完成初步配置。",
+      "source_sha256": "c506368dd5f4fc49bbcf5837f9c52e5fe8d4552d55c11f7dabff2b316e4bdbbc",
+      "translation_sha256": "c8a16a17b285ab2f8efb0a8d7c0c2e07e5d31f957e201f3e816bc848da8e91d7"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

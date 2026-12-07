@@ -1,0 +1,819 @@
+{
+  "section": "melody",
+  "unit": 24,
+  "review_notes": [
+    "完整比對微分音、3:5 位置、三種藍調音、三套音階與四則註腳；補回歌曲定位及四七省略音階的說明。",
+    "2026-12-01：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/24-body.md": "433f501850ce361eb7fd7df2ecf455eaa41f9ec5494176ae6755911e3f7ce991",
+    "_sources/melody/24-translation-template.md": "7eb1dc0a66abbeedb8153bf80736ce11acdf19179507e204f8916f8bd322f499",
+    "_sources/melody/24-zh-draft.md": "82d2d37aac120d1c4fc8a6bbe9fd757d1793b4b9329b3b8f95540edf3b6bc5d3",
+    "03-旋律篇/03-音階探索/zh-TW/24-藍調音.md": "3a2e17f020d1018c686fd724f911f7a59b04b43029578c64bb0ebb82a8985f5f"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.693970+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/24-body.md",
+      "sha256": "433f501850ce361eb7fd7df2ecf455eaa41f9ec5494176ae6755911e3f7ce991"
+    },
+    "template": {
+      "path": "_sources/melody/24-translation-template.md",
+      "sha256": "7eb1dc0a66abbeedb8153bf80736ce11acdf19179507e204f8916f8bd322f499"
+    },
+    "draft": {
+      "path": "_sources/melody/24-zh-draft.md",
+      "sha256": "82d2d37aac120d1c4fc8a6bbe9fd757d1793b4b9329b3b8f95540edf3b6bc5d3"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/24-藍調音.md",
+      "sha256": "3a2e17f020d1018c686fd724f911f7a59b04b43029578c64bb0ebb82a8985f5f"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0,
+        1
+      ],
+      "source": "今回は「*メロディラインの技法を知る*」回です。  \nここではブルース、ジャズ、ロックといったジャンルにおいて重要な技法である「ブルーノート」を紹介します。理論的にそこまで難しいわけではなく、簡単に導入できるので、即戦力になる知識です。",
+      "translation": "這一回要*認識旋律線的技法*。\n\n這裡介紹藍調、爵士、搖滾中很重要的「藍調音」。理論不算難，也容易導入，是能立刻派上用場的知識。",
+      "source_sha256": "3647aea165cbf97eb48080e8c1969dbafbca9924606db494106f90c1b74e693f",
+      "translation_sha256": "608cd391f2cf95bfce57fcc076cf07b1484f4e06aa7345e15eb48e7f6930b136"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”60,100,00,5,5,50,80″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 60、爵士 100、古典 0、影視配樂 5、電子 5、流行 50、搖滾 80。",
+      "source_sha256": "e32f24ea5dc1e305daa66524e2b5eb915bce85147f9e13590a2f178f0061b43d",
+      "translation_sha256": "01445e6526978e1a9c84022b3816f4d343805f6fd3d8fc67917e59f8e9706fe0"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. 憂いを帯びたメロディ",
+      "translation": "## 1. 帶有憂愁的旋律",
+      "source_sha256": "d84b58ca67b1deb15cc140b261041d6b49bf4a214c5bed0b1a17665010c9088c",
+      "translation_sha256": "4ddc6d9e21ff1efa95c754720df5873c852a988693e356e554b63faa6299fb1d"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "音楽における「憂いの表現」とはなんでしょうか? その答えのひとつとなるのが、今回学ぶ「ブルーノート」です。",
+      "translation": "音樂如何表現憂愁？藍調音就是其中一種答案。",
+      "source_sha256": "f0c203f9c6f30fa6d726990cbef85e010f32ae84ebe5bf968794ed4a61d39b24",
+      "translation_sha256": "d4d05e318443789f84e48c5d4b7008dfc074d318a5ff94d24043dfdbcaaed672"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> III <sub class=\"symbol-quality\">m</sub> IV I",
+      "translation": "VIm → IIIm → IV → I",
+      "source_sha256": "c3d57b396e33aa5fe060bfcba10653c2ed24bac2342cf3b660b9e9d486fde4e7",
+      "translation_sha256": "33aaf1b0df021ac41a83e476a0165ceff4ebf4d9e173a427397e0152f265f5c1"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "まずこちらはちょっとしたEDMのフレーズです。声を模したシンセリードは、「ミレレドドレ」というようなフレーズを繰り返しています。伴奏は暗めのコード進行ですが、「憂い」を感じるかというとそうでもない。そこで、シンセリードにちょっとした工夫を施します…。",
+      "translation": "先聽這段 EDM。模仿人聲的合成器主奏，反覆唱著 Mi、Re、Re、Do、Do、Re。伴奏雖偏暗，卻未必帶有憂愁。現在對主奏做一點調整。",
+      "source_sha256": "e5a3916b016c6d06550011c0145525535cdc936b77fd28a8ff177203d727ddee",
+      "translation_sha256": "1cc7d84aab46131184d04e155a8031d0a85fc849abf85183771884442ac2c172"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> III <sub class=\"symbol-quality\">m</sub> IV I",
+      "translation": "VIm → IIIm → IV → I",
+      "source_sha256": "c3d57b396e33aa5fe060bfcba10653c2ed24bac2342cf3b660b9e9d486fde4e7",
+      "translation_sha256": "33aaf1b0df021ac41a83e476a0165ceff4ebf4d9e173a427397e0152f265f5c1"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "どうでしょうか? ほんの微妙な差ではありますが、どこか憂いを帯びています。ほんとうに微妙な差ですので、何が変わったかをお伝えします。「ミレレドドレ」というフレーズの頭、**「ミ」のピッチがちょっとだけ下がっている**のです。",
+      "translation": "是不是多了些惆悵？差異很細微：樂句開頭的 **Mi，音高稍微降低了**。",
+      "source_sha256": "1bb05affb0cb9c5b78008413307830d91adcf7b44199bf42a0f1c0377b061b61",
+      "translation_sha256": "4bbbc7c651a37c405b80bad128420cb18176ad10ad11a53aac50399322849d30"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12,
+        13
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜用彎音降低音高\n> 橘字「ピッチを下げる操作（Pitchbend）」＝降低音高的操作（彎音）。黑色音符上的「ミ」＝Mi；藍色曲線顯示彎音變化。\n> <!-- sq-image-note: melody-24-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "35d8d3709299a64d05e97c35ce5601bc7124311884fc7d158941cf36a9ee7145"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "下がり方は毎回微妙に変えていますが、だいたい*ミ<sup class=\"symbol-accidental\">♭</sup>とミを3:5に内分するくらいの高さ*周辺に設定しました。楽譜では表現できない、「歌心」とでも言うべき微妙な音の下がりが、この哀愁を生み出していたのです。",
+      "translation": "每次下降幅度略有不同，大致放在*Mi♭ 與 Mi 之間、將間距分為 3：5 的位置附近*。這種難以用一般樂譜完整表現的細微下降，帶來了帶有歌唱性的哀愁。",
+      "source_sha256": "684c924e5b14f419ae257c59ea34d6bf947afb810537f7df7bb47c03739c9019",
+      "translation_sha256": "5e70ee1321635d21ca218213c8b5dbc88d3fd5694a5f7548a2be5d75981357d8"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜介於 Mi♭ 與 Mi 之間的音高\n> 左端「ミ♭」＝Mi♭；右端「ミ」＝Mi。兩端間的箭頭、中央波浪及三角標記保留，表示圖中介於兩者之間的音高位置。\n> <!-- sq-image-note: melody-24-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "b50e818650f53afbb9a26777e968baf1e56b246949d025aae65885f2380149e4"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "だからこれは*音が上がりきっていない、ピッチの外れたメロディ*と言えるかもしれません。だけど「音痴」という感じはしなくて、**むしろそれが独特な哀愁を生んでいる**。この「上がりきらないピッチのために憂いを帯びた音」のことを、**ブルーノート<sub class=\"eng\">Blue Note</sub>**といいます。メジャースケールの中でこのブルーノートが発生するとされているのはこのミの音の他にはシの音、それからソの音があります。",
+      "translation": "從標準音高來看，也許可以說它沒有完全唱到位，但聽起來不是單純走音，**反而產生獨特的憂鬱色彩**。這種因音高略低而帶有憂愁的音，稱為**藍調音（Blue Note）**。以大音階為參照，除了 Mi，也常討論 Sol 與 Si 的這種變化。",
+      "source_sha256": "0ed8753d0a984d57b6d83b86f9ff2e55c535ad8da7fce9d83474d55aa4f4ec5d",
+      "translation_sha256": "613510065026ecc5b91267f6adb3812561c108aa1cc6d5be34dd6e2156341b77"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "- *ブルーノート*  \n  ミ・ソ・シのピッチが微妙に上がりきらず(半音以下の範囲で)下がることで哀愁を帯びたメロディラインの音のこと。",
+      "translation": "- *藍調音*：Mi、Sol、Si 在半音或更小的範圍內降低，讓旋律帶有哀愁的表現。",
+      "source_sha256": "96c2abd22eccebcc9e017a6eb845d0f04a23a1746249d52e39b12050e59a7546",
+      "translation_sha256": "7fcfc641536f0c17c3117a0f1da0c7b4fdb0b3105cb899587ed6da840fc4588f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "ポイントは、*伴奏はきちんと通常のミを鳴らしている*ということ。伴奏とメロディとで使う音が分離して、濁った響きが生まれる。この「ブルーノート」はブルースのジャンルで生まれたユニークな音楽表現であり、クラシックやジャズの理論の基本体系内にはない存在です。そのため、「伝統的な音楽理論ではブルースをうまく説明できない」などと言われます[^sq-1]。この記事でも下がった音のことを便宜上ミ♭・ソ♭・シ♭と呼びますけども、実際には具体的なピッチは定義されていないものであることは頭の隅に置いていてください。",
+      "translation": "關鍵是，*伴奏仍然正常演奏原本的 Mi*。人聲與伴奏的選音因此分離，產生摩擦。這種表現來自藍調，並不容易完整納入以固定音高為基礎的古典或爵士基本系統，因此有人說傳統理論無法充分解釋藍調[^sq-1]。\n\n本文為方便稱作 Mi♭、Sol♭、Si♭，但要記得，它們實際並沒有唯一固定的精確音高。",
+      "source_sha256": "f1de497d8801a2cfe45f6a2ca8efbc572c3822cc68d7be492feae7fa6c7cbe13",
+      "translation_sha256": "d0f8eabe41e5848e71b081c6f42a1225deef80e94c385976b12d1cd3971b237a"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        21
+      ],
+      "source": "#### ブルーノートと傾性",
+      "translation": "#### 藍調音與傾向性",
+      "source_sha256": "0a973a042ce29f8ac40891b838c89aaa767115cddd9f072bbf546368f3bcb233",
+      "translation_sha256": "c3bcec419ced63034486e47f2ddfa05ef0567272b9361d1ab4d75c3ef37437ed"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "少しカーネル目線の話をすると、音程がフラットしたことにより、**ブルーノートは基本的に下方への強い傾性を持ちます**。ですから、「ミ♭」は「レ」へ、「シ♭」は「ラ」へ・・・と半音進行することでなめらかなメロディラインを作るのが基本です。",
+      "translation": "從 Kernel 角度看，音高降低後，**藍調音基本上會有向下的強烈傾向**。例如 Mi♭→Re、Si♭→La，以接近半音的移動，形成流暢線條。",
+      "source_sha256": "5a8265dfe06bbf4610f27d8d6da21465afe3216f6235e71617c37fe527ae9e4c",
+      "translation_sha256": "b615dc4c22e83506b71adcc147a0b2961fa7fcf20526b940a5f32497a7e14a0d"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "ソ<sup class=\"symbol-accidental\">♭</sup>は、ポピュラー音楽で見かけることは稀ですね。ミ<sup class=\"symbol-accidental\">♭</sup>が圧倒的に使いやすく、使用例も多いです。",
+      "translation": "Sol♭ 在流行歌曲中較少見；Mi♭ 最容易使用，例子也最多。",
+      "source_sha256": "16154003617299ef54ad4387d3f867073974a9faf7c733163c6ac298c7a5efd1",
+      "translation_sha256": "084c5860092b686f0a5afee3a98882b6cf056a41814168d0a0f87715ebb543ea"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "## 2. ブルーノートの実例",
+      "translation": "## 2. 藍調音的實例",
+      "source_sha256": "afa4798a7d270d6db3c2091f6c31f8fd47edb21701b2adba4b24ae7b8e16186c",
+      "translation_sha256": "062729f3fe938a6bf031435a222be1c803f954b53b11c6cdda740703ef6fcce0"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "ブルーノートはポピュラー音楽でも、ブルースに源流を持つジャズやロック系のテイストを付加するときに用いられます。実例を聞いてみましょう。",
+      "translation": "流行歌曲也會用藍調音，加入源自藍調的爵士或搖滾風味。來聽幾個例子。",
+      "source_sha256": "260532fcde179b950c9f997e6b43cb7309748a3e580ff6692c516fa59311e728",
+      "translation_sha256": "187fd63a3fc98d7fb1ffdab46694a621b6f2cb65e4378adaede226d508ec1455"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "#### 米津玄師 – 馬と鹿",
+      "translation": "#### 米津玄師 – 馬と鹿",
+      "source_sha256": "48af4a2b2f3fb87006468a44ebf8f2f036a6626e220062a159691da7a43be19c",
+      "translation_sha256": "48af4a2b2f3fb87006468a44ebf8f2f036a6626e220062a159691da7a43be19c"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "サビ終わりの「鼻先が触れる呼吸が」「痛みは」のところが「ミレドド」というフレーズの繰り返しになっていますが、そのミの音が微妙に下がっていて「ブルーノート」になっています。「半音に満たないわずかな下がり」というのが本当に重要で、**「ミレドド」のそれぞれ毎に下がり方が微妙に異なるため、繰り返しのフレーズでも表情にバリエーションが感じられる**のがポイントです。",
+      "translation": "副歌結尾「鼻先が触れる呼吸が」（鼻尖相觸時的呼吸）、「痛みは」（這份痛楚）兩處，反覆出現 Mi、Re、Do、Do，而 Mi 稍微偏低，形成藍調音。*不到半音的細微下降*非常重要：**每次反覆，下降幅度都略有不同，因此同一句也有多種表情**。",
+      "source_sha256": "97c38abedf6242313f13b722a4d3bccd8c371d9efd550a523ec8229556f9412a",
+      "translation_sha256": "384a3b0d42e20fb3cbb1c41ccb35faabaebee38a9dccb114ae0ae0ad00b0773d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "また、この直後の「消えな**い**」のところのミはクッキリと本来の音程で伸びているため、そこのコントラストが最後に花を添えているようなところもあり、ブルーノートの活かし方という意味でも素晴らしい例です。",
+      "translation": "緊接著「消えな**い**」（不會消失）最後的「い」，Mi 長音則清楚回到原本的音高，最後再用對比添上一層光彩。這是很好的藍調音運用。",
+      "source_sha256": "e2a39a1d3d94c2f6a7633fc69d6c6f9519bc9e2b6e2046f545db34f157bc2607",
+      "translation_sha256": "bbae302d62a5e5fa3b244efd60b1277f85c03b979207f3200c627b083ef4aff2"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "###### カバー版と比較",
+      "translation": "###### 與翻唱版本比較",
+      "source_sha256": "c518fa2b077ec74df161837b1de95950fd98ecb31be9956ebd6cbf59b8b20f3f",
+      "translation_sha256": "c807d783ee16bef75b2015575f0b1b5b3c9f9beb25d690ea4f3840bfebd9b971"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "例えばこの曲はオリエンタルラジオの慎吾ちゃんもカバーしていますが、そちらの歌唱はブルーノートになっていません。ピッチを正しくあてるよう意識したマジメさの結果ではないでしょうか。",
+      "translation": "例如東方收音機的藤森慎吾也曾翻唱，但這個版本沒有使用相同的藍調音。作者推測，可能是認真追求準確音高的結果。",
+      "source_sha256": "90f73e0c37bf018dcc8eb66d4229423f58dc1712971af95112e2309562971b63",
+      "translation_sha256": "f3dc78aea7d4794ca22c14ee15b6890cf3d403c8fa9e997e5aa1533aaa86248c"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "本当に微妙な差ですけども、ブルーノートの欠落のために原曲の持つ“憂い”がこのカバーだと減じているのを感じて頂きたいところです。「ずれたピッチの方が魅力的」ということで、ブルーノートはシンプルだけどもその内にすごく奥深いものを抱えていて、西洋音楽理論の根幹に疑問を投げかける存在でもあります。",
+      "translation": "差異雖小，少了藍調音，原曲的憂愁也就減弱。「稍微偏離標準反而更迷人」，正顯示這個簡單手法的深度，也讓我們重新思考西方音樂理論的基本前提。",
+      "source_sha256": "95d46b4881ee1665d8267c10b43227776cad60087237b010dc8f789eb102dde7",
+      "translation_sha256": "ebfa15e3cd1e8006d046bdae61f10a596aa0cd1af56c485f967ed6f4a43908ff"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "#### Fantastic Plastic Machine (FPM) – Beautiful Days",
+      "translation": "#### Fantastic Plastic Machine (FPM) – Beautiful Days",
+      "source_sha256": "031e2faf24f94b461fc618048f61fb93f6ce493912b0d8487f02e4e15754b7f1",
+      "translation_sha256": "031e2faf24f94b461fc618048f61fb93f6ce493912b0d8487f02e4e15754b7f1"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        37
+      ],
+      "source": "曲全体に渡り、かなり多くのブルーノートが使われています。最も分かりやすいのが、1:40からの「Beautiful」を連呼しているところ。ずっとひたすら「ミ<sup class=\"symbol-accidental\">♭</sup>→レ→ド」の反復になっています。この妙に気だるい感じ、明るすぎない感じの背景には、ブルーノートの効果があるわけです。",
+      "translation": "全曲使用很多藍調音，最容易聽出的是 1:40 起反覆唱「Beautiful」（美麗）的位置，一直重複 Mi♭→Re→Do。那股特別的慵懶、不過度明亮的感覺，背後就有藍調音的作用。",
+      "source_sha256": "a25b2e08063cb8a13c1d56872a2e7d1c5d3a65213e6877b66c66a54cbe9dfab0",
+      "translation_sha256": "0aab7ac47b9616c4cfe9e1f73f2094d2f048fd5c9802db25fbf8db7bc6e738c5"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        38
+      ],
+      "source": "#### aiko – 初恋",
+      "translation": "#### aiko – 初恋",
+      "source_sha256": "e4150fd4035155f201dade2c5cdbcf509be9ca589789561c2782951200fd26a2",
+      "translation_sha256": "e4150fd4035155f201dade2c5cdbcf509be9ca589789561c2782951200fd26a2"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a",
+      "translation_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "サビの「絶えず絶えず絶えず」のところで、珍しい「シ」のブルーノートが発生しています。aikoはジャズっぽさのあるアーティストですが、その理由のひとつにこのブルーノートの使用があります。",
+      "translation": "副歌的「絶えず絶えず絶えず」（不斷、不斷、不斷）處，出現較少見的 Si 藍調音。aiko 的音樂帶有爵士味，運用藍調音也是原因之一。",
+      "source_sha256": "1042ec171bf351fa706dd02adaeedb8bcf22cb15f9f8b8f8b2b5e48e26328180",
+      "translation_sha256": "a941814a4af039f3f8adc69ec132a9d8d28f513cc1f13257fb93476c3da077e0"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "### ブルーノートの実行法",
+      "translation": "### 如何演奏藍調音",
+      "source_sha256": "97fe963cdbf0ca325de26ec72b97ff7bb8f447150c68f30fcea3df4a22aed25a",
+      "translation_sha256": "7863fd2cc1fcdc330c8a056d77b2287b3ad9abb6a16ee221a8b67c2eba5b37e2"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "ブルーノートは、どれくらい下がるかでその露骨さをコントロールできます。楽器でこれを表現するためには、DTMでいうところのピッチベンドを用います。サックスやトロンボーンなんかにはベンドする奏法がありますし、ギターでいえばチョーキングがあります。ピアノのようにベンドできない楽器では、ミとミ<sup class=\"symbol-accidental\">♭</sup>を同時に鳴らす、片方を装飾音符として鳴らすといった工夫で、「擬似ブルーノート」ができます。",
+      "translation": "下降多少，可以控制效果有多明顯。數位音樂製作可用 pitch bend；薩克斯風、長號有彎音技巧，吉他也能透過推弦調整音高。鋼琴無法連續彎音，可以同時彈 Mi 與 Mi♭，或把其中一個當裝飾音，做出近似效果。",
+      "source_sha256": "a358f150bd2819f15115e916687d1586fec45c4feaf27004ec43b57ceb1c3add",
+      "translation_sha256": "d374724175448c374e907302b8b193dae5c36bcdf940f0aa5a1df512cc560b83"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "この場合は、フラットした音の混ぜ具合、その強さや長さによってブルーの度合いを調整できますね。",
+      "translation": "這時可以調整降低音的混入比例、力度與長度，控制藍調色彩。",
+      "source_sha256": "1c33e295a7ad7ffbc57430b7b93ed4b53984ff5d2c1ad726fe606ccb48945a1d",
+      "translation_sha256": "6ecb1a44370e25df7142efbe13277401fb95029dad55bdde03f5f0fb70a4ca1e"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45
+      ],
+      "source": "## 3. ブルースの理論",
+      "translation": "## 3. 藍調的理論",
+      "source_sha256": "57457fad2b0bb844eaba4cf1e64dd7ef0ecb12997a2ddaca6ce96663d6e18f64",
+      "translation_sha256": "73066c14689bd81577348b08aa1509817823d9f4bb417987a78c0d5c2ff15350"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "現在のポピュラー音楽理論の原型はジャズ理論ですが、そのジャズの源流のひとつにブルースがあります。そのためジャズ理論は、この歌心溢れるブルーノートの世界をきちんと理論として取り込んできました。  \n本来的にブルーノートは、演奏とメロディが別々の音階を奏でている、しかも半音単位で表せないくらい微細なニュアンスを持っているという点で、音楽理論のシステムの中には取り込めない存在です。しかしそれでもその音楽性を後世に伝えるために、理論化が行われたのです。",
+      "translation": "現代流行音樂理論的重要來源是爵士，而藍調又是爵士的源頭之一。因此，爵士理論也試著把這個充滿歌唱性的世界納入。\n\n藍調音本來就可能讓旋律與伴奏使用不同音高，還包含小於半音的細膩變化，很難完全塞進固定音階的系統。不過，為了傳承其音樂性，仍然發展出理論模型。",
+      "source_sha256": "77ab1ed662c3062619eccad868ad92999f30347171219750b88a9eddf3c9acea",
+      "translation_sha256": "dd3623eb7d1f4735f5eb3f2d9acfcbc39f7ba786a26b88860136cbdfbf860eb8"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "ブルースに関する理論展開のスタート地点として、ブルーノートの存在は「メジャーキーのコード上にマイナーペンタトニックスケールを重ね合わせたもの」と説明されたりします[^sq-2]。",
+      "translation": "常見的起點，是把它解釋成「在大調和弦上，疊加同主音的小調五聲音階」[^sq-2]。",
+      "source_sha256": "d7f1f367e76ad795627674f00b3ce69722f38e1225bb234d326d2e23117d9c94",
+      "translation_sha256": "e39216ccaae6a7ffbdaa205bf709b3ebf71fa6693f0b995d31296fbb163f5410"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49,
+        50
+      ],
+      "source": "SQPROTECTED006TOKEN\nSQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜把小調五聲音階疊在大調和弦上\n> 上方 C minor pentatonic scale＝C 小調五聲音階；下方 C major key chords＝C 大調的和弦；中間 superimposed over＝疊加在其上。\n> <!-- sq-image-note: melody-24-006 -->\nSQPROTECTED007TOKEN",
+      "source_sha256": "56795db1008756825646c62736c941c50432104f392a40679c8bcd3d61680bdb",
+      "translation_sha256": "a6a3cb2528514205ff893364857c70b96c219a1b055f77a154cf858017337e98"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "「マイナー・ペンタトニック・スケール」は、[I章で登場](SQPROTECTED018TOKEN)しました。砕けた言い方をすると「ヨナ抜き音階の暗いやつ」でした。メジャーキーの伴奏の中にフラットを帯びた音が入るという現象を、「*メジャーキーにマイナースケールを重ね合わせる*」という解釈でモデル化したのです。",
+      "translation": "[第一章介紹過](SQPROTECTED018TOKEN)小調五聲音階，白話說，就是「四七省略音階的暗色版本」。這個模型，用*大調之上疊加小調音階*，描述大調伴奏中加入帶降記號音的現象。",
+      "source_sha256": "3d8f0c51b455bb00fa5264434c4cda3ee40d7b2655fb70169bd469027192d5fa",
+      "translation_sha256": "bc44d808c91dbd42ff7e4254dd612c18fc668b9847961a30978d155b69727293"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "元来的にはブルーノートというのは微妙なニュアンスの問題であって、楽譜にできないようなの歌声の妙、味のようなものです。それをはっきりと「ミの代わりにミ<sup class=\"symbol-accidental\">♭</sup>の音を使います」と言ってしまうのは、ちょっと音楽の奥深い部分を切り落としてしまった感じもありますが、理論的にまとめるためには仕方ないというところです。",
+      "translation": "藍調音原本是難以完整記譜的細膩韻味；直接說成「用 Mi♭ 取代 Mi」，難免略去深層變化，但為了建立可操作的理論，仍有其用途。",
+      "source_sha256": "400bb7cea787bd3aac601db981763a0267170bb5e52d9fb7b8b012fc2463ce63",
+      "translation_sha256": "3d9498fa5529bd01e10f5b6f1b01e1f52c543595e08e52216204a908bee1d34c"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "### ブルース・スケール",
+      "translation": "### 藍調音階",
+      "source_sha256": "d33d21690ca752fde2e7c4f81bccc26d4fb7beb6fc7916616e459d913509827b",
+      "translation_sha256": "e83b24fbac578853dbf0400dbadf4a3ca8709fd55d945ae32c578345ba3882a3"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "ただ、マイナーペンタトニックにはソのフラットが含まれていません。そこでソ♭を加え、3つのブルーノートを勢揃いさせた「ブルース・スケール」というスケールも定義されました[^sq-3]。",
+      "translation": "小調五聲音階沒有 Sol♭。為了把三個藍調音都納入，又加入 Sol♭，形成六音的**藍調音階（Blues Scale）**[^sq-3]。",
+      "source_sha256": "6770323fbc89e72451116849bfdfb0368e3bcc980b2972e0c858495951933dd4",
+      "translation_sha256": "6eea0ff4684cccc6c6a84381545bb398e2561bdff91c500a9d5e762f8d49d0a5"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "SQPROTECTED008TOKEN  \nSQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜藍調音階\n> C blues scale＝C 藍調音階。\n> <!-- sq-image-note: melody-24-008 -->\nSQPROTECTED009TOKEN",
+      "source_sha256": "f5942fad88cf459a915a77ecbecef52a93d6f0618f35a9dac33548654facbc79",
+      "translation_sha256": "b8eff9b2c70318fbc908c05e952a6c1fb0d03a92378c0a11f85c7b36b2b70355"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        57
+      ],
+      "source": "ソ<sup class=\"symbol-accidental\">♭</sup>についてはこうやってファ<sup class=\"symbol-accidental\">♯</sup>で表記されることもあり、先ほど「下方傾性を持つ」と述べたものの、実践においてはファ♯として利用されソへ上行することもままあります。演奏を聴き比べると、ファ<sup class=\"symbol-accidental\">♯</sup>が入った分だけより濁りが深まりました。",
+      "translation": "Sol♭ 有時也記作 Fa♯。雖然前面說它偏向下行，實作中也常把它當成 Fa♯，往上走到 Sol。比較音檔，就能聽到加入這個音後，摩擦更深。",
+      "source_sha256": "9af46c29a5442d37b7e509db333c4bea4119047635169f9a1e7773230b5bfa12",
+      "translation_sha256": "761ee07e112ab847d7c492f4bc6dfa872413c5a56f5e500a2f0e8c1692161094"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        58
+      ],
+      "source": "### ブルーノート・スケール",
+      "translation": "### 十音的藍調音集合",
+      "source_sha256": "a3e2312d573be35252f6e07bae7c5467edb33344827578256fdb6c9a8c808988",
+      "translation_sha256": "067146b9136177360e1b1d8c027f2eed7f8e5bdb629f7362c2c127041fffcf42"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        59
+      ],
+      "source": "そしてやはり最終的には、フラットした音とそうでない音を両方織り交ぜた音階で演奏したいなという話になります。メジャースケールの7音に、3つのブルーノートを加えた計10音をくまなく使用する音階は、「ブルーノート・スケール」と呼ばれます[^sq-4]。",
+      "translation": "最後，也可以同時使用降低與未降低的音。大音階七音，加上三個藍調音，共十音；原文把這種形式稱為 **Blue Note Scale**[^sq-4]。",
+      "source_sha256": "f4ea4fda10ef0e0ad597504de6c7e43d5d38eca666f4f033d3dc98e45cd1ad71",
+      "translation_sha256": "ea8416117693062598870c3234362bad9fa9e7d4b029376e7a2ddd787059c507"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        60,
+        61
+      ],
+      "source": "SQPROTECTED010TOKEN  \nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜藍調音音階\n> C blue note scale＝以 C 為中心的藍調音音階。\n> <!-- sq-image-note: melody-24-010 -->\nSQPROTECTED011TOKEN",
+      "source_sha256": "676eca82ba4c6f7ca012163d6b465bd3396f88414bd88ce73c1dbcf6ffba1719",
+      "translation_sha256": "b1fded79208c9f9da88b30d14e98376fd13c5aabc077b0f35f5802ef0533e30d"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        62
+      ],
+      "source": "このスケールで演奏する練習をしっかり積めば、基本のメジャースケールからどれくらいブルージーさを加えるかをコントロールしながら演奏ができるようになるというわけです。",
+      "translation": "熟練這套材料後，就能以基本大音階為基礎，自由控制要加入多少藍調風味。",
+      "source_sha256": "37cea6b296998445b08a8ea4651878efc182aeb6c4bf7e728817a077c4381e54",
+      "translation_sha256": "4d0b16e78c339a310a85eb04864e32d90ae8a17f0a0db4a303487537cd27e237"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        63
+      ],
+      "source": "Cブルーノート・スケールだけのジャズ演奏",
+      "translation": "只用 C Blue Note Scale 的爵士風演奏：",
+      "source_sha256": "db7e4608d65609e9dbec271d97afb87110dfbd62c09c34cb2c1dde66880ebd30",
+      "translation_sha256": "0cddd0b4b570d6bfde728680adb9f089c560ef7ce82037c99a629f388636a79e"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        64
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        65
+      ],
+      "source": "こちらがブルーノート・スケールを使ってジャズ風な演奏をしたもの。ブルーノート・スケールは、言ってしまえば「お手軽にジャズっぽさを得られるアイテム」なのです。",
+      "translation": "這個範例示範如何用這組音得到爵士感，可說是容易上手的色彩工具。",
+      "source_sha256": "44e6de57ac436e4bc63fbda44f91a781f5ccf04316ced00a4efa23ca6cbb08f6",
+      "translation_sha256": "f382e449a0cd5e17e1d61e3c79ad3f4199f2ecbd44255e0978ce06f5fb4c22f3"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        66
+      ],
+      "source": "#### ロックにもぴったり",
+      "translation": "#### 也適合搖滾",
+      "source_sha256": "5e4a2caa2a5633447f2cd7260e2d0b8ec33617db246ffef1eb96cfe34eae795b",
+      "translation_sha256": "323ebcb1b54ff60e69667f336fff0fbb621071d8b351b6c1430c34d228f19052"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "このメジャーキーともマイナーキーとも言い難いサウンドはクラシック理論の基盤に存在しない概念のため、“反体制”の精神が根本にあるロック音楽との相性もバッチリです。",
+      "translation": "這種難以簡單歸為大調或小調的聲響，不屬於古典基本模型，也很契合搖滾的反叛精神。",
+      "source_sha256": "bb98e6240f64741f278fbf69a28b3199b06245ad5a7da0d0be6905968ca22f20",
+      "translation_sha256": "e66022054c6b837926c0c6221b2d638e8aa85cc2cd540c2538c01a9c6eb38e33"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69
+      ],
+      "source": "こちらはブルーノート・スケールをリフやソロに活用したロックソングです。基本的にはマイナー調寄りかと思いますが、要所にミ・シのナチュラルとファ<sup class=\"symbol-accidental\">♯</sup>が入ることで、ブルースやジャズを思わせる混沌としたサウンドを作っています。",
+      "translation": "這首搖滾作品把這些材料用在 riff 與獨奏。整體偏小調，但關鍵處加入自然 Mi、Si 與 Fa♯，產生讓人想到藍調、爵士的混合聲響。",
+      "source_sha256": "3107caf19c6f6a0b06a0d52400b761c34f8077af854cbb8cb7e0f20d9375de40",
+      "translation_sha256": "dfd956922ef22fe873453febe188d940470f09d1f18c7995953d3fe67a974978"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        70
+      ],
+      "source": "SQPROTECTED013TOKENKing Crimson. 「21st Century Schizoid Man」",
+      "translation": "SQPROTECTED013TOKENKing Crimson〈21st Century Schizoid Man〉。",
+      "source_sha256": "0d2f8e80672c0464b56bd8416d531eb9e46757cde8ed1130054a8e103f04c344",
+      "translation_sha256": "97b14f9098e6abc918588c5cebce393c8894db38c88f646d4cbb25373cfb54fe"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        71
+      ],
+      "source": "新しい音階を手にすることは、新しい表現を手に入れることです。III章ではこういった音階の知識を増やしていきます。",
+      "translation": "取得新的音階，就是取得新的表達方式。第三章會繼續擴充這方面的知識。",
+      "source_sha256": "c993e1310efd00241827aa1a9bbd479c14c0e895f065f6e0a2d725f31e9a2971",
+      "translation_sha256": "7bc70edbaca69f096960c68060b7ad8f6f049f9de07fb8f61491cfa4451039d4"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        73
+      ],
+      "source": "- ミ・ソ・シのピッチが半音か、あるいはそれ未満の範囲で下がることで哀愁を帯びた音を、ブルーノートといいます。\n- ポピュラー音楽では、ミの♭がもっとも導入しやすいです。\n- ジャズ理論では、これをメジャーキーにマイナースケールを重ねたものとするところから解釈を発展させています。",
+      "translation": "- Mi、Sol、Si 降低半音或更小幅度，所形成的帶有哀愁之音，稱為藍調音。\n- 流行歌曲中，最容易導入的是降低的 Mi。\n- 爵士理論常從大調上疊加小調材料的角度，發展相關解釋。",
+      "source_sha256": "b79a649c77cfdf4cb02ebf1c0cd89697f2e0a3a975bf0eb0d296ff6f81a74f3c",
+      "translation_sha256": "1a89e1e73d0027151eb29e2df8783e945181a0093518fc18053b841e03f40ab3"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        74
+      ],
+      "source": "[^sq-1]: Mark Levine “The Jazz Theory Book” (Kindle の位置No.3201-3202)",
+      "translation": "[^sq-1]: Mark Levine《The Jazz Theory Book》，Kindle 位置 3201–3202。",
+      "source_sha256": "703a9a0e990c89d7cb8f15692d55aabd3029e0b544aea2a1d56a45de63fa9922",
+      "translation_sha256": "d8cf5beac8c7a2a71a1e1122b176d3138cdaeb57efac1188938c228e8aac7bba"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75
+      ],
+      "source": "[^sq-2]: Barrie Nettles, Richard Graf “The Chord Scale Theory Jazz Harmony”, p98",
+      "translation": "[^sq-2]: Barrie Nettles、Richard Graf《The Chord Scale Theory & Jazz Harmony》，第 98 頁。",
+      "source_sha256": "adb62207e3614509fb55d741eefe0c28d5a9501d8614a76e95f42dfa59b7a416",
+      "translation_sha256": "e40b910fa152099063449fc61dabc4b7e7a9d5e8fbaf834bc10c3beec64ce192"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        76
+      ],
+      "source": "[^sq-3]: Mark Levine”The Jazz Theory Book” (Kindle の位置No.3206-3207)",
+      "translation": "[^sq-3]: Mark Levine《The Jazz Theory Book》，Kindle 位置 3206–3207。",
+      "source_sha256": "e8ec8b8358a026f945f39e5d6cdcf625bc8efd9d6340f22569ce0d645c65a09c",
+      "translation_sha256": "bd7f751b6e40bdfbf45866c2f5fe564e29c3bd79026051f294459de13f474ff9"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        77
+      ],
+      "source": "[^sq-4]: 「ブルース・スケール」「ブルーノート・スケール」といった呼称と音階の対応関係はなかなか説明するものによってまちまちで、ブルーノート・スケールをブルース・スケールと呼んでいるコンテンツも見かけます。やはり、こうした俗称周りに関してはこだわりすぎないのがよいです。  \n    また洋書ではあまりこれが用語として登場するのを見かけません。例えばThe Berklee Book of Jazz Harmonyでは「More Complete Blues Scale」などと称されています。",
+      "translation": "[^sq-4]: Blues Scale、Blue Note Scale 等名稱，和實際音組的對應並不一致；也有資料把此處的十音形式稱為 Blues Scale，不必過度執著於俗稱。英文書也較少直接使用 Blue Note Scale 這個名稱；例如《The Berklee Book of Jazz Harmony》稱為 More Complete Blues Scale。",
+      "source_sha256": "8a37433b6d0fe2bfcd126b4866b512f34f7a4c840d6b6d9017a8ec4ef404f827",
+      "translation_sha256": "0c58a5b6c972de2a06b8aefc682bb1d9b1ab513c22982a6487383fd4256e81d9"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

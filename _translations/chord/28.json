@@ -1,0 +1,122 @@
+{
+  "title": "同主音調的借用和弦①",
+  "blocks": {
+    "1": "## 1. 從同主音調借用",
+    "2": "繼[副屬和弦](https://soundquest.jp/quest/chord/chord-mv2/secondary-dominant)之後，這次要繼續拓展和弦的選擇。",
+    "3": "這次的技巧，是暫時**借用同主音調的音階，增加變化**。同主音調上一課才剛介紹：它的主音，也就是中心音相同，只有大、小調不同，英文是 Parallel Key。",
+    "6": "這次先以大調為基礎，考慮*從同主音小調借用和弦*。以 C 大調而言，就是從 *C 小調*借來。換個說法，就是**使用 Mi、La、Si 帶有降記號的和弦**。",
+    "8": "### 同主音小調的和弦",
+    "9": "從同主音小調（Parallel Minor Key）引進的新和弦，級數名稱如下。",
+    "11": "根音帶有臨時記號時，級數名稱也會加上臨時記號，看起來很新鮮吧！",
+    "12": "III、VI、VII 的情況，是*根音本身降低半音*，所以**級數名稱也要加上 ♭**。",
+    "13": "#### 第二級和弦再延後介紹",
+    "14": "不過，第二級和弦帶有 (♭5) 符號，這是一種既非一般大和弦、也非一般小和弦的特殊和弦，目前先不處理。",
+    "16": "這類特殊和弦會在第三章集中介紹。從使用頻率與重要性來看，也比其他幾個略低，晚一點學沒有問題。",
+    "17": "#### 帶降記號的級數",
+    "18": "在 C 大調以外的調，從同主音小調借用時，受白鍵、黑鍵關係影響，實際和弦名稱不一定帶降記號，但級數名稱仍然稱為 ♭III、♭VI、♭VII。",
+    "19": {
+      "replace": {
+        "Eメジャーキーの場合。Eマイナーキーから借用する": "以 E 大調為例：從 E 小調借用。"
+      }
+    },
+    "20": "像這樣，在升記號調裡，常常使用還原記號，而不是降記號。G、C、D 這三個和弦，就出現「和弦名稱很簡單，級數名稱卻帶降記號」的情況。這裡容易混淆，要注意。",
+    "21": "#### 和弦性質變換的成員再登場",
+    "22": "Im、IVm、Vm 在*和弦性質變換*那一課已經介紹過，所以*剩下三個才是這次的新主角*。",
+    "26": "## 2. 小和弦類型的複習與補充",
+    "27": "先重新複習已介紹過的三個和弦，再補充一些知識。",
+    "29": "### IVm：明顯的惆悵",
+    "32": "IVm 稱為**下屬小和弦（Subdominant Minor）**。它具有獨特的哀愁，在抒情歌等場合很實用。上面音檔走向 I，但平順地接到鄰近的 V 或 IIIm，也是經典做法。",
+    "35": "這是歌曲橋接段常見的進行，很能襯托 V。當然，比起單純的 IV–V，也增添了惆悵。",
+    "38": "這是經典 4–5–3–6 的變形。以小下屬和弦取代屬和弦 V，等於捨棄「高昂」，選擇「哀愁」。",
+    "39": "我的印象是，IVm 走向 I、IIIm、V 以外的情況不算多。這類和弦都有強烈個性，因此*能發揮它的模式，終究比較有限*，不像基本和弦彼此之間，不論怎麼接，都能展現各自的魅力。",
+    "41": "### Vm：出乎意料的明暗反轉",
+    "42": "個性更強的 Vm，稱為**屬小和弦（Dominant Minor）**，用法更加受限。先前介紹的是往 IV 流動的模式。",
+    "45": "此外，也能構想各種用法。",
+    "48": "這是連續使用四個小和弦的例子。只混入一個基本和弦以外的和弦，氣氛就複雜許多。以 C 大調來說，Vm7 對應 Gm7；其中的 Gm 三和弦，也屬於 F 大調、B♭ 大調等調。  \n尤其這次連用四個小和弦，聽起來會有點不確定現在究竟在哪個調。但這並非壞事，也有它的趣味<a id=\"easy-footnote-1-397\"></a>\n[^sq-1]。",
+    "50": "### Im：明暗的大轉換",
+    "51": "Im 稱為**主小和弦（Tonic Minor）**。它把作為歌曲領導者的和弦直接翻轉明暗，是非常強烈、使用時機有限的表現。因此第一章和弦性質變換一課，沒有安排音檔示範。這次就正式說明！",
+    "52": "其中一種用法，是先以 I 呈現樂句，接著換成 Im，表達由明轉暗。",
+    "55": "這是蕭邦的〈離別曲〉。先以 A–E7 呈現樂句，再改成 Am–E7 重複。同時配合速度與力度的起伏，清楚營造出「喔……發生什麼事了？」的驚訝感，可說是完美發揮主小和弦的方式。",
+    "56": "另外，也能在偏小調的歌曲中，把它當成出奇制勝的一招。",
+    "59": "這個版本還沒套用。最後的 I 稍微太明亮，感覺有些不對。於是大膽把結尾改成小和弦。",
+    "62": "變得稍微黑暗、帶點壞壞的感覺了。先前的 Vm 也一樣：以循環為主的電子音樂，有時會用「持續連接小和弦」這類大膽的進行。在這樣的脈絡裡，運用 Im 就比較容易。",
+    "63": "話雖如此，與 IVm 等和弦相比，Im 的用法確實更考驗想像力。",
+    "64": "接下來，終於要介紹完全新的和弦了！",
+    "66": "## 3. 根音帶降記號的和弦",
+    "67": "<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 的根音帶降記號，會明顯產生離開原調的感覺，因此具有大幅改變曲想的力量。  \n基本上，最後要回到基本和弦，才能恢復安定；若想自然地回來，後續的目的地也就比較有限。",
+    "69": "### ♭VII：帶有漂浮感",
+    "70": "這三個降根音和弦中，最常用的是 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII。以 C 大調而言，就是 B<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup> 和弦。實際聽聽音樂。",
+    "73": "這是先前沒有的聲響。降根音和弦不像性質變換的大、小和弦轉換，能用明暗對照來描述，因此更難將質地化為語言。不過，我覺得 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 帶有某種輕輕飄在空中的漂浮感。",
+    "75": "〈請給我翅膀〉是運用這種輕飄感的典型範例。「想飛去啊」（飛んで行きたい**よ**）最後那個 **yo** 的和弦，就是 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII。",
+    "76": "像這樣後接 V，是把 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 當作 V 的助跑或陪襯，在抵達屬和弦高昂的終點前，先做個轉折。其他常見目的地還有 IV、VIm；接到這些和弦時，<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 本身就成了主角。",
+    "79": "這裡先走 IV–IIm，再只用一拍的 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII，隨即自然落到 VIm，營造出光靠基本和弦無法表現的憂鬱氣氛。  \n<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII → VIm 的根音以半音滑順下行，非常柔順、優美。先前根音的半音移動只有 III 與 IV 之間，因此這種聲音聽起來格外新鮮。",
+    "81": "### ♭VI：帶有神祕、妖異感",
+    "82": "<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI 雖能呈現多種表情，曲想卻帶有難以形容的強烈個性，使用便利性稍遜。以 C 大調而言，它就是 A<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>。",
+    "85": "進入第三小節時，應該能聽出氣氛突然改變。這種帶點神祕、妖異的感覺，是 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI 的典型用法之一。  \n與 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 相比，它的個性更濃，用法也稍微受限；像上例那樣，以半音平順下行到 V，是經典做法。",
+    "87": "### ♭III：平順的銜接者",
+    "88": "<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III 也有多種曲想，使用場合相對有限。最常見的是當作「*IIIm 下行到 IIm 之間的連接*」，因為這樣就能整齊地逐個半音下行。",
+    "91": "這是可能已經聽熟的 4–5–3–6–2–5–1。把其中 VIm 改成 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III 試試。",
+    "94": "這次使用七和弦形式。原本應由平穩的 VIm 落地的位置，突然來了非自然音階和弦，首先就帶來意外的刺激。其次，IIIm → <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III 的平順半音下行，與力量強大的 IIIm → VIm 五度下行形成對比。再加上 Mi♭、Si♭ 這兩個調外音擾動調性，聲響也產生相當獨特的氣氛。",
+    "96": "aiko〈初戀〉的副歌開頭，使用 IV–IVm–IIIm–<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III，一口氣放入兩個同主音調的和弦，分別表現惆悵與不安定感。想營造一點爵士氣氛時，同主音調和弦也很適合。",
+    "98": "## 4. 搖滾風格的用法",
+    "99": "從小調借用和弦，會讓大、小調變得曖昧；從這個意義來看，也許與強力和弦有些相通。尤其 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII，*非常常見於搖滾的 riff*。下面介紹幾個進行範例，供你參考。",
+    "102": "這是直率、爽朗的龐克風進行。上述三個都是大和弦，底色明亮，因此很適合龐克。引入同主音調和弦，就算全用大和弦，也能創造各種變化。",
+    "103": "<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 與 I 反覆交替 → IV",
+    "105": "光是 I 與 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 往返，就足以構成 riff。",
+    "108": "I → <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII → <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI 連續全音下行，也許因為都是大和弦，且連續以全音移動，帶有強大、雄偉的感覺。",
+    "111": "這是使用 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III 的模式。它果然很有個性，感覺不像另外兩個那麼通用。前面提過 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III 通常以半音下行，但在這裡的搖滾用法中，又能出現不同模式的可能性。",
+    "114": "IV–V–<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI–<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 這種連續二度上行，也是搖滾的經典做法。若只用先前的和弦，從 V 往上就會到 VIm，流動在那裡安定下來。改走 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI，就能不給人落地感，繼續往上推！這正是這個模式的優點。另外，這次後半段使用 I 與 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 交替；這兩個和弦往返，在搖滾進行中非常常見。",
+    "116": "於是，我們新增了 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>III、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI、<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII 三個和弦！它們不像性質變換只改變大、小和弦，而是根音本身就帶臨時記號，具有非常戲劇性地改變曲想的力量。最後，再整理常見進行。",
+    "117": {
+      "replace": {
+        "進行": "進行",
+        "典型的な曲想": "典型曲想",
+        "典型的な使用場面": "典型使用場合",
+        "切なく穏やか": "惆悵、平和",
+        "サビ終わり": "副歌結尾",
+        "切なく感情的": "惆悵、情緒濃烈",
+        "サビ始まり": "副歌開頭",
+        "切なさ＆感情のたかぶり": "惆悵與情緒高漲",
+        "サビ直前": "副歌前",
+        "浮遊感からの高揚": "由漂浮感轉為高昂",
+        "浮遊感からの着地": "由漂浮感轉為落地",
+        "どこでも": "各種位置皆可",
+        "妖しげ": "神祕、妖異",
+        "(曲想は様々)": "（曲想多樣）",
+        "サビの途中": "副歌中途",
+        "豪快なロック風": "豪邁的搖滾風格",
+        "サビの終わり": "副歌結尾"
+      }
+    },
+    "118": "真是豐富多彩！重要的是，**理解這些曲想，並與自己想表達的內容適切連結**。當然，上述曲想只是將感受化為語言的一種例子；實際上，它們會隨用法展現各式各樣的表情。",
+    "119": "#### 借了就要還",
+    "120": "副屬和弦一課也說過，這些和弦是暫時從其他調或音階「借來」的。重點在於很快「歸還」，就能在不讓聽眾覺得已經轉調的情況下，適度拓展曲想。",
+    "121": "因此，看上面的經典進行，除了「<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VI–<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord/28/images/5265793960-flat.svg\"/></sup>VII–I」之外，其餘都在借用和弦之後回到基本和弦。當然，大膽使用也有趣；但若要建立一般流行音樂，可以先把「最多用一、兩個，就回到原本基本和弦」視為基本做法。",
+    "122": "關於從同主音調借用和弦，還有許多內容要補充，因此這篇先在這裡告一段落。",
+    "123": "[^sq-1]: 不只 Vm，其他基本和弦以外的和弦，也可能出現無法明確判斷究竟從哪個調借來的情況。"
+  },
+  "image_labels": {
+    "Cメジャー": "C 大調",
+    "Cマイナー": "C 小調",
+    "同主調からの借用": "從同主音調借用",
+    "除外": "暫不介紹",
+    "Eメジャーでのパラレルマイナー": "E 大調中的同主音小調",
+    "Featured": "本次主角"
+  },
+  "semantic_review": {
+    "status": "agent_full_text_reviewed",
+    "reviewed_utc": "2026-11-20T02:32:10.011599+00:00",
+    "source_sha256": "1bfda7c4c3c4a90094d935e228dfc9121caceec5cd65cea820be42ea5217b7a0",
+    "translation_sha256": "e8d7d447fd1d1b8b0c1e0857d0973ac5b4dcc6c4a2981f89201115e67c2da37d",
+    "notes": [
+      "逐段比對日文全文，保留所有範例、條件、反例、表格與註腳；圖片、音訊及原始 SVG 引用保留。",
+      "台灣術語統一為副屬和弦、同主音調與關係調，首次介紹時保留英文及日文對照；獨立人工審校尚未進行。"
+    ],
+    "independent_human_reviewed": false
+  },
+  "image_annotations": {
+    "19": [
+      "> [!note] 圖內文字譯註｜和弦名稱與級數\n> Chord Names＝和弦名稱；Degrees＝級數。上下列的英文字母與羅馬數字依原圖對位保留。\n> <!-- sq-image-note: chord-28-19 -->"
+    ]
+  }
+}

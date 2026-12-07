@@ -1,0 +1,836 @@
+{
+  "section": "melody",
+  "unit": 42,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/42-body.md": "8dec3dc49922591b768d285f1de36599e046a29d69958dd92e6f810917948b36",
+    "_sources/melody/42-translation-template.md": "8181c265f017c52327040464fed3f829f1c15611e3a339719dd775d5288c913b",
+    "_sources/melody/42-zh-draft.md": "bc27b7023bed88859f71642e4dcfb85967982e6c272666cbf24fab1afaf1a2a6",
+    "03-旋律篇/05-和聲配置解析/zh-TW/42-Order與獨立、從屬.md": "bc33a5b11d53c6db1f9ba9edb223789fc55d865c1bd31cbfff6645c3c68df1b2"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.895264+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/42-body.md",
+      "sha256": "8dec3dc49922591b768d285f1de36599e046a29d69958dd92e6f810917948b36"
+    },
+    "template": {
+      "path": "_sources/melody/42-translation-template.md",
+      "sha256": "8181c265f017c52327040464fed3f829f1c15611e3a339719dd775d5288c913b"
+    },
+    "draft": {
+      "path": "_sources/melody/42-zh-draft.md",
+      "sha256": "bc27b7023bed88859f71642e4dcfb85967982e6c272666cbf24fab1afaf1a2a6"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/42-Order與獨立、從屬.md",
+      "sha256": "bc33a5b11d53c6db1f9ba9edb223789fc55d865c1bd31cbfff6645c3c68df1b2"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. オーダー",
+      "translation": "## 1. Order：優先順序與秩序",
+      "source_sha256": "da403ca98b3b5f102a9d56bec3e4f1ede4ed5b18100f00bf205907c78651b050",
+      "translation_sha256": "596150cfcc2938c554f36b3eb6ae535964b14471cba84cd35c610a37a429c9f3"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "作曲するとき、メロディから作ってるか、コード進行を先に作ってからメロディを乗せるか。「何を中心に曲を組み立てているか」というのは、ちょっと堅い言い方をすれば「作曲法のモデルを想定する」ということであり、理論構築において極めて重要なポイントになります。  \n特に「メロディ理論」というものをしっかり論じるにあたっては、コードからメロディを起こすのか、メロディに対しコードを肉付けするのかでメロディに対する考え方もずいぶん変わってきますよね。",
+      "translation": "作曲時，先寫旋律，還是先排和弦？以什麼為中心組織音樂，就是在選擇創作模型，這對理論非常重要。尤其討論旋律時，從和弦生出旋律，或替既有旋律配和弦，思考方向很不同。",
+      "source_sha256": "5f7955959fae2a2145efbc1d5c5ed310160ea1edfb0a0e4d04235e29550c2d77",
+      "translation_sha256": "a253cae3edef4a2c3df767f1fd1ce389fe8358b5ea8730330741739b86c6a9c5"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "### 通常理論の想定モデル",
+      "translation": "### 傳統理論預設的模型",
+      "source_sha256": "66cfb168c044e53b09ec143706b9eac276444e7bc25465c6d130ce8798146577",
+      "translation_sha256": "126944fef521882893bfbf8049bfc55b307d4243e1ae6c6bd78c1a49eb4f9428"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "従来の音楽理論は、「コード理論」と呼ばれることもあるように、コードからメロディを起こしていくのが基本モデルです。クラシック系なら決まったベースラインに音を乗せていく練習から始まるし、ジャズ系もコードトーンとテンション・アヴォイドを区別することから理論が始まります。ただ、**一部のエリアでは逆パターンも想定されています**。ジャズ理論では、既存曲のメロディに対してコードを付け替える「リハーモナイズ」がその代表です。",
+      "translation": "傳統教材常被稱為和弦理論，基本模型多從和弦走向旋律。古典先練習替指定低音配音，爵士則常先分和弦音、張力音與避免音。不過，**部分領域也會反過來**，例如替既有歌曲更換和弦的重新和聲化。",
+      "source_sha256": "62f2225492766157ce6867dfeccb2c73214d0e871928e93d28bfba0a55e12100",
+      "translation_sha256": "2355a444bef8cb02c2d449e4b038e56e4d070300ac0723d97d623cfbcd79c766"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "リハーモナイズの例",
+      "translation": "重新和聲化的例子：",
+      "source_sha256": "e0899c5024304b6d21f24ad5e6329ff1b5355e206c4716de5b6ce120d0684821",
+      "translation_sha256": "107fd1ea1203358171c2aa75f9b9c1a66ef6eaf38302f6f7848e41633412e8e6"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "メロディに合うコードを選びつつ、コード進行自体も綺麗に組み立てなくてはいけない。なかなかテクニックの要る作業ですが、コード理論に精通した後でならば、メロディの魅力を削がずにいいコードを当てることが可能になるわけですね。",
+      "translation": "既要配合旋律，又要讓進行本身漂亮，頗需要技巧。熟悉和弦後，就能在不削弱旋律的前提下換出好和聲。",
+      "source_sha256": "8daa03af216fa47a400a1b802973cb4b1cf8ee3d07af4af5a9b7f4ae740e5c64",
+      "translation_sha256": "0d15cffe2fc5067ad1981189204ed1ebda1cc15975bbb4650a4ab0b8eeeab5a5"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "同じようにクラシック系の学習課程でも「ソプラノ課題」と呼ばれる、決まったメロディに対してコードを付けていく練習が途中から登場します。",
+      "translation": "古典課程也會出現「高音課題」，替指定旋律配和聲。",
+      "source_sha256": "8adebc66b180d880071a64c13b044cde9247593675c8dd248953451adf0af207",
+      "translation_sha256": "024ab68ba19d3f361e143347f9a5f8f0e136d69fa8d9c52bb2d796b7b0e31452"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "ソプラノ課題の例",
+      "translation": "高音課題的例子：",
+      "source_sha256": "d94b1d524ff0bc2171c02bd1cef374eb35d53f38b77a399d75df01ce5c95763c",
+      "translation_sha256": "ec320e19ed580d2540f7406ba0e382b7aa5d0e50624bada9578bec1a6e60bfcb"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "コードを入れ替えるのは「リ・ハーモナイズ」ですから、そもそも何もないところにコードをつける行為は**ハーモナイズ<sub class=\"eng\">Harmonize</sub>**といいます。",
+      "translation": "更換既有和弦是 re-harmonize；原本沒有和弦，開始替旋律配和聲，則稱為**和聲化（Harmonize）**。",
+      "source_sha256": "20412a177801306c5681f02c6a2048a75db2b175e5ea025c91a17d0eeb469e87",
+      "translation_sha256": "1532e1d6e64446be3360b83cae903c925742c8d46b5940e223afecf323aa46f9"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "こちらはクラシック風のハーモナイズ。これもやっぱり厳しいルールを守りながら肉付けしていかなきゃいけないので、大変なんですよ。本格ジャズ・本格クラシック理論ではこういった作業を通じて、「*メロディを生かしながらも、その下に魅力的なコード進行を組む*」という技術を習得します。",
+      "translation": "古典和聲化也有嚴格規則。這些練習，都在培養既照顧旋律、又建立有吸引力進行的能力。",
+      "source_sha256": "53cd00da8a0c68cb7cb77ce5bd3d999b8271e2ea312b3a3ce2257b067c8a1dcf",
+      "translation_sha256": "7a85be89947f779f4abc541b0d46fe9c2444adb267ac8dc2499303a9c7a886ec"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "この作業は、*完全にメロディ優先の作曲モデル*ですよね。だから「コードにメロディを乗せる」時とは思考回路を逆向きに回しているわけですけど、従来の理論ではそれをことさら言語化しません。当たり前のことだからと言えば、それまでなのですが。",
+      "translation": "它們其實是*旋律優先的創作模型*，思考方向與先和弦後旋律相反；傳統教材卻未必特別為這個差異命名。",
+      "source_sha256": "eb6bda72e0c672211c4217b1a486877358c847952f1b5f07290a697e01862696",
+      "translation_sha256": "da646863b30bb75737742454e52794e06d06e3823a60fdfe75d444d51967ae7b"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "### 言語化する",
+      "translation": "### 把概念說清楚",
+      "source_sha256": "f6eed1a6a829c9092dd6d4a9e7c852e5fddc3430ece4e6ab251fe727bb41afa5",
+      "translation_sha256": "409e36221e1c25991b43731c89ab93d360a8bf277e7089e0f4dd1d64b15a5d80"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "しかしやはり「メロディ理論」をしっかり構築していくためには、ここについてもきちんと言語化しておいた方がずっと都合のよいことです。そこで自由派音楽理論では、この「作編曲におけるある事項の優先度」を、その状況での秩序、序列、階級であるという意味から**オーダー<sub class=\"eng\">Order</sub>**と呼ぶことにします。",
+      "translation": "為了建立旋律理論，自由派把**創作、編曲時某個要素的優先地位**，稱為 **Order**，同時帶有順序、層級、秩序的意思。",
+      "source_sha256": "d22f24b44f8b7230b4c8b34b2e9cdc032ee2c637e92aedc371394e2381af885f",
+      "translation_sha256": "0a7c043a983887971850c189c5e61cde719f0e2048c28869e3d6671d2df61259"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "「オーダー」という言葉を使って、作曲の中のプライオリティをスッキリ言語化できます。例えば・・・",
+      "translation": "例如：",
+      "source_sha256": "5e757a09ff545f4903931f4ef6207a12a5163b866bd593356f8b3d72fb896161",
+      "translation_sha256": "2eeeceff78bfedebe3eab620973524782c809387e7cba8b1760cee33ec874481"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "- コード進行が決まっていて、そこにフレーズを乗せる即興演奏のセッションでは、*コードのオーダーが高い*。\n- 既存曲をカバーアレンジする場合、コードを変えることはあってもメロディは基本的に変えられないので、*メロディのオーダーが上である*。\n- 詞先で作曲をする場合、基本的に歌詞を変えることはできないので、メロディよりも*歌詞の方がオーダーが上*である。\n- 出せる音域が決まっている楽器においては、メロディよりも*音域の方がオーダーが上で*ある。",
+      "translation": "- 即興合奏已指定和弦，和弦的 Order 較高。\n- 翻唱改編可能換和弦，旋律卻通常要保留，因此旋律 Order 較高。\n- 先有詞，歌詞通常不能任意改，歌詞 Order 高於旋律。\n- 樂器音域有限，音域限制的 Order 高於旋律選擇。",
+      "source_sha256": "b60d9e53d6f469d329954219c344ce3520bd35254d80887e9672660dee955c35",
+      "translation_sha256": "cd490289cc421cbaf2d48b55e63e0be2037235c49de8030efe9e061bac14d026"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "どれもこれも当たり前のことばかりですが、こうして「オーダー」という言葉を与えることにより、**いまの自分の音楽構築モデルについて意識的になれます**。「オーダー」を論じる対象となる代表的な項目はメロディ、コード、リズムが挙げられますが、上のように「歌詞」「音域」といったものも、「制約があって、それに従った作曲をしている」という意味ではオーダーの一種として捉えることができますね。",
+      "translation": "這些看似理所當然，但命名能讓我們**更清楚自己採用的創作模型**。除了旋律、和弦、節奏，歌詞、音域等限制，也都能納入。",
+      "source_sha256": "b0d53721597036dc92bdacac72f2372b40129453572cb3659b169a66ba6c7526",
+      "translation_sha256": "041675becc58f83c86afe362dcfa42b2fd7e8eb404387008eefd4baa93e3af5d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "### メロディ・オーダー/コード・オーダー",
+      "translation": "### Melody Order 與 Chord Order",
+      "source_sha256": "37ee497dbcf8624b315fb11b9feafd9204556c4ef3e92f7e7b7420aaf015379e",
+      "translation_sha256": "79af151a527fb6fc23c515932a865e30ade32684dcdfd22b697c03019a8888f6"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "もう少し言語化を推し進めて、ある作曲の場面でメロディやコードがオーダーのトップに立っていることを、簡略的にそれぞれ「メロディ・オーダー」「コード・オーダー」などと呼ぶことにします。",
+      "translation": "旋律或和弦位於優先層級最上方時，分別簡稱 **Melody Order（旋律主導）**、**Chord Order（和弦主導）**。",
+      "source_sha256": "827ec4e6c6f00886419ef6c7de74a912d832938a9855ac4e30531eb9c116ca41",
+      "translation_sha256": "fb121da50587935ebe08d6be3c299c759950ea792878a70ef3df89004baf4ba8"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "つまり、「メロディ優先型の思考で」とか、「メロディが固定された状態で」とか、そういう煩わしい言い方を、今後は「メロディ・オーダー」という表現で代替していくということです。  \n「優先」というと他を犠牲にしている感じがするし、「固定」というほど固まっていない場面もあるし、「なんとなくメロから先に作っている」という時もある。「オーダー」という言葉は、**そういった状況全般を包括するためにあえて曖昧に定義された用語**だと思ってください。",
+      "translation": "它可以包含旋律優先、旋律暫時固定，甚至只是先從旋律開始等多種情境。「優先」容易像犧牲其他要素，「固定」又可能太死，因此這是**刻意保留彈性的總稱**。",
+      "source_sha256": "a93f270eed62a480bdb06b2fc8d19c38e2bcb1ab077c4e569daababe51c207e8",
+      "translation_sha256": "41d0ae64db3d8e61d7be1ef749a4e07d8fb2a3b7da45f0530798213331a3d2ed"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "## 2. オーダーの変更",
+      "translation": "## 2. 切換 Order",
+      "source_sha256": "e27eb4f95000289e35d19654b58c0f8232bbb71a29ced11e73579e27f93b6e9b",
+      "translation_sha256": "77747fa39fab1827b6a8bc400e8c082163e66f988b795db3a51176acea69741e"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "実際の作曲作業の中で、オーダーは頻繁に入れ替わります。特にメロディ・オーダーとコード・オーダーを変更しながら作曲を進める場面は誰しもが経験しているのではないかと思います。",
+      "translation": "實際創作，順序經常改變，尤其旋律與和弦之間的切換，很常見。",
+      "source_sha256": "062cb5a262b1f551bfb618515bb91ca3f27ca18268c219b6f3fb0f58343bb592",
+      "translation_sha256": "3ddd3f01b93172c7a80f4c2ce986859ec75b26ed840cc8e30207a79fa9a8aa17"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "メロディ・オーダー",
+      "translation": "旋律主導",
+      "source_sha256": "e1514525ddaa143f94a635cc98dbfa6643b8d218b6d3f84f7e9e2b6338a952c1",
+      "translation_sha256": "f2e2a273a3afa7db6ec2352f385b117508f95fed104fc81fc6c577d2799e67e7"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "よし、いいメロディが思いついたぞ! 　帰ったら打ち込んでみよう\n",
+      "translation": "「想到好旋律了，回家輸入看看！」",
+      "source_sha256": "cd844f67f52dce404127c5c383ca6352cd7a004b4c4c1f48c9c628d2121d2f58",
+      "translation_sha256": "92028f1e9810f20e2283462dc0a5e80b087a701d9447b5f5a8a94c76ad08c220"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "\nSQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "10567979d3068a4acb22951db43cc3fcea2ca8d7790fef6911cc6317bdc812df",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "(問題の発生)",
+      "translation": "（遇到問題）",
+      "source_sha256": "5522f1bd7c8b257e054d4eb7b9b5ea2d4cd47798cd2df096209170e8de502b06",
+      "translation_sha256": "16648bc66b256dd9b7059007c2d47f4259d5a205fb613c121732bea5fa22e7b3"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "なんか、ここに付けるコードがよくわかんないな・・・\n",
+      "translation": "「這裡不知道該配什麼和弦……」",
+      "source_sha256": "c44e9710129b8aee25ac8d3eec62739c4c04e0fb478c332b22093c0ba666ef1d",
+      "translation_sha256": "c29ebf57987b0963a52208396b67bf4dd205b270105feb897df71606bb91af88"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "\nSQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "1174c1b88f7b1bc3b4711083ad9af9c5026bb831537606c69a5ee9ea0801048f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "コード・オーダー",
+      "translation": "和弦主導",
+      "source_sha256": "2f11231d2c8d16dd400cb16506afaef9f3b1104cbd3919c7066f5be07cfb73d3",
+      "translation_sha256": "fd1d4c5d6460dabf1b45ab26cbca234f52a49f6b746fbf1c352b47b531ba6340"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31
+      ],
+      "source": "ちょっとココのメロディだけは変えることにして、まず何のコードが合うのか考えよ。\n",
+      "translation": "「先允許這一小段旋律改動，想想適合的和弦。」",
+      "source_sha256": "39b7c0bc49783379d456664ec55dbc647e24741d56651898536b06fb9d1b1898",
+      "translation_sha256": "01db611ace5f406686794e777ed3a8f06adff2f87842d814c6002227ef22e825"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        32
+      ],
+      "source": "\nSQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "497b2e2f2b5d11e10366098837f3d891c789f635125a79756606b6ec6dd2fbc2",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        33
+      ],
+      "source": "コード・オーダー",
+      "translation": "和弦主導",
+      "source_sha256": "2f11231d2c8d16dd400cb16506afaef9f3b1104cbd3919c7066f5be07cfb73d3",
+      "translation_sha256": "fd1d4c5d6460dabf1b45ab26cbca234f52a49f6b746fbf1c352b47b531ba6340"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        34
+      ],
+      "source": "よし、このコード進行ならイケるからここにメロディを乗せよう\n",
+      "translation": "「這個進行可以，就照它重新寫這一段旋律。」",
+      "source_sha256": "9c094ac8b7d34193aa230c2bdcc74b874762302288c62687bbbdabd8f188e210",
+      "translation_sha256": "c356c7371d3011d0b14352168604f1444ca2d9578803fdd277ef1c2fa352417b"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        35
+      ],
+      "source": "\nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "12c0ba206285a5a06a8fb27e56d7535876c69957450989f7ea676ec2e8df118f",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        36
+      ],
+      "source": "メロディ・オーダー",
+      "translation": "旋律主導",
+      "source_sha256": "e1514525ddaa143f94a635cc98dbfa6643b8d218b6d3f84f7e9e2b6338a952c1",
+      "translation_sha256": "f2e2a273a3afa7db6ec2352f385b117508f95fed104fc81fc6c577d2799e67e7"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        37
+      ],
+      "source": "せっかくならここはクオリティ・チェンジした方がメロディの質感が生きてくるかな?",
+      "translation": "「這裡再改一下和弦性質，是否更能凸顯旋律？」",
+      "source_sha256": "f812561335399a110ad9206821fcb78af1313b696c9873cb4ad13a3b93790c39",
+      "translation_sha256": "a811898489750dfc3c6d04293a0dfbac372877ffbf97defe27f09c278f6623c3"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        38
+      ],
+      "source": "こんな具合です。もちろん理想は「全てがクッキリ見えた状態で頭に音楽が浮かんでくる」ことですけど、でもその域に至るまでには、こういう試行錯誤の過程というのは必要ですよね。",
+      "translation": "理想當然是所有要素一起清楚浮現；但達到那種程度前，反覆試作很正常。",
+      "source_sha256": "dd61bd3935e09b1e21322114d8264461e08ade612b9b205772e7998e795ca071",
+      "translation_sha256": "bdb0357840a4c467a22115410380b2d20052da8820c7d763866b8d711b8e418c"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        39
+      ],
+      "source": "## 3. 表層と深層",
+      "translation": "## 3. 表層與深層",
+      "source_sha256": "97bf2128c47b0c505fb38e5df8e461ca015a81ff9bfb6dbe4473f9715c0ea91a",
+      "translation_sha256": "6ffe59af531d2df0a53b4765595846d04a2d2d19cc1b1c3290d7b90987883cad"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        40
+      ],
+      "source": "オーダーは作曲の際の要素の序列であり秩序です。それをもっと根本的なところまで考えると、「キー」「スケール」「拍子」などもオーダーと言えますね。取り立てて意識はしないものの、「変えるぞ」と思わない限りはそれに従った作曲をしているのだから、それこそまさしく“秩序”に他なりません。",
+      "translation": "更根本地看，調性、音階、拍號也能算 Order。除非決定改變，創作通常就在它們之內進行。",
+      "source_sha256": "60ddd93875e03a5243ca5a53787aefa7d7474d01540d8b100b91f723e902d522",
+      "translation_sha256": "49da88966ae1dc281b8439a6e0b4315f3ca42608a45a4194b24f110fd1f7b3c1"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        41
+      ],
+      "source": "これらはある種コードやメロディよりも“優先”されている事項かもしれませんが、序列の“頂点”にいるという表現も、しっくり来ません。むしろ逆で、*奥底の深いところに存在する秩序*であるように思えます。比喩的に言うならば、演奏として現れる表層でのオーダーとは別に、深層部分で作曲の枠組みとなっているオーダーもまた存在しているということです。",
+      "translation": "但它們不像排列在最上方的優先項目，更像藏在底層的組織。因此，可以比喻成表層與深層兩種秩序。",
+      "source_sha256": "e52f522960f2517fbea27c0d2d0fcf00c833cf4ba1ad2e38de8ba2359228e3eb",
+      "translation_sha256": "f2770b6f6c64933fc9091a0687ab321fae00036800de0f5dad45824860a9a4da"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        42
+      ],
+      "source": "| 表層 | 具体的に鳴る音響そのもの | メロディ  コード  リズムパターン  歌詞  など |\n| 深層 | 抽象的に形成される認知物 | スケール  トーナリティ  拍子  ビート(アクセント)  テンポ  など |",
+      "translation": "| 層次 | 性質 | 例子 |\n| --- | --- | --- |\n| 表層 | 實際出現的聲音與內容 | 旋律、和弦、節奏型、歌詞等 |\n| 深層 | 聽覺中形成的抽象框架 | 音階、調性、拍號、節拍重音、速度等 |",
+      "source_sha256": "0d41fe5abb349c5b8361f6f541c0346b386585174cd041efd198720ba816309e",
+      "translation_sha256": "d5334e449bed309fad3e4fa7d9940d9d88651d8496bed4fc60ec9db5f3822823"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        43
+      ],
+      "source": "表層のオーダーは、実際の作曲の際にどれを優先させるかすぐに切り替え可能という点で、オーダーはオーダーでも「序列」に近い意味合いです。一方で深層にあるオーダーはそうした要素をまとめる骨組みであり、全体の在り方を緩く規定しているという点で「秩序」に近い意味合いであるといえます。ですから「オーダー」というひとつの言葉にまとめはしましたが、この二者はけっこう性質の違うものかもしれません。",
+      "translation": "表層可以很快切換誰優先，較像層級順序；深層則統整各要素，較像整體秩序。雖共用 Order 一詞，兩者性質並不完全相同。",
+      "source_sha256": "9baec63447a5295d273694f52683596577970aadf188fd35b22f59fd2ba5af2b",
+      "translation_sha256": "4665cea9567bb70dafed5e28e439afb34a7d7900d3fa9a4d29f7594a5f7d36be"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        44
+      ],
+      "source": "## 4. 独立と従属",
+      "translation": "## 4. 獨立與從屬",
+      "source_sha256": "74c7204606725c1a4f621d6008afca936d4df4f873a6b4a59948cbe2a98c6b79",
+      "translation_sha256": "cf3ad237193923d8c0fb2b1556a7fa2d3e88e9183295d549c6f3372ebfbc1175"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        45
+      ],
+      "source": "作曲においては、各要素が秩序オーダーに従うことで音楽が成り立っています。全員が違うコードを演奏したり、全員が違うリズムで演奏していたらば、当然めちゃくちゃな音楽になってしまう。しかし一方で、音楽の中でどこかのパートが、何らかの形で他の秩序から「はみ出る」ことはあります。これまでに学んできた知識の中でも、そういう類のものはありました。",
+      "translation": "各要素遵循共同秩序，音樂才形成整體。若每人都演奏不同和弦、不同節奏，音樂當然會亂成一團；但另一方面，也會有某個聲部以某種方式走出其他秩序。前面已學過這類例子。",
+      "source_sha256": "6d186fc3d233611d99d56ae8f743c94102f92a1d82c4bce34d3f4fdf3af4bc27",
+      "translation_sha256": "2fc14c795b964cb742d31b98775a192be5a0dfac4471228bbf412da14c214469"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        46
+      ],
+      "source": "### ブルーノート",
+      "translation": "### 藍調音",
+      "source_sha256": "4b35cf3c382335148bd7bebfff0b0155032b7599432c5b169ceab217cacc9d7a",
+      "translation_sha256": "701f74c901fbc831a879bc0eead5165c5bde39b319e843231648a870408d9ba5"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        47
+      ],
+      "source": "例えばメジャーキー、メジャースケールの世界の中にマイナースケールの香りを持ち込む「ブルーノート」は、その典型と言えます。",
+      "translation": "在大調裡加入小調味的藍調音，就是典型。",
+      "source_sha256": "140c1b3d64a50ebe3a4ed0ecafb521223a0639501c44d852476eb3e9312e4449",
+      "translation_sha256": "eeca5965fddb13eab99c0b929f36c0250ae834fe3643a27ac9ab51b241814629"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜疊加藍調音階\n> C minor pentatonic＝C 小調五聲音階；C major＝C 大調。圖示把小調五聲音階疊在大調和弦之上。\n> <!-- sq-image-note: melody-42-007 -->\nSQPROTECTED008TOKEN",
+      "source_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89",
+      "translation_sha256": "601a66856975453e8e8c2344df823085eb33f4bef983d324e315e453741eadd5"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        50
+      ],
+      "source": "ブルーノートを理論的に解釈していく時の基本理解モデルが「メジャーキーのコード群にマイナーペンタトニックスケールを重ね合わせたもの」でした。ブルーノートは、**メジャーキーという深層のオーダーからはみ出した存在**であるわけです。",
+      "translation": "其基本模型是大調和弦上疊小調五聲音階，也就是**離開大調這個深層秩序**。",
+      "source_sha256": "319f10bba00e5a116662ab4b06c62ddb358e61401df1ea8b0ba07d1a92284ec8",
+      "translation_sha256": "84709d6b41ed1f4bf80b08e17610eb6a8f66f76c0f45dcd9e4b9544c08f8a39a"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        51
+      ],
+      "source": "このようなとき、ブルーノートはキー(またはスケール)というオーダーから**独立<sub class=\"eng\">Independent</sub>**であると表現することにします。逆に、(あまり使うことはないと思いますが)オーダーに従っている状態は**従属<sub class=\"eng\">Dependent</sub>**と呼びます。",
+      "translation": "這時可說它相對於調性、音階 **獨立（Independent）**；遵循的情況則稱為**從屬（Dependent）**。",
+      "source_sha256": "67ef6bd5d52d05f6cdcef0e7202203dd5c1f4df1f83756c4e7861969fdca3f60",
+      "translation_sha256": "f91db738533c7febe8088aa0bfa14ed2e2ad43b4245e1c7c6edcb4c0f155b201"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        52
+      ],
+      "source": "#### 変位のキャンセル",
+      "translation": "#### 變位抵銷",
+      "source_sha256": "605f9ba4d04257d3aed2039512790cfa1c40201cc868a224ed1367805c563f72",
+      "translation_sha256": "c2c8b4495ea439cf56aa61d39910f87b425e9396a23c95243ab0f94bde2c32d4"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        53
+      ],
+      "source": "コードが変位しているのにメロディがそれを無視する「変位のキャンセル」も、本質はブルーノートと同じです。",
+      "translation": "和弦變位，旋律卻保留原音，本質上也相似。",
+      "source_sha256": "cd4ff2bfc0c26080ee7edd3b1fde016fe8d9f1636edbfc809dfd9388239867fc",
+      "translation_sha256": "12c37929b19db999a5c73e0b673fe059b0d0f7a6e7cedc9a71cb37c90c0aea33"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        54,
+        55
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜旋律保留自然音\n> 兩處「シャープしない」均為「不升半音」，指箭頭所示的旋律音。\n> <!-- sq-image-note: melody-42-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "8efcd2f19f6b8a1df6d809912fe3d48e65b02743dc290554777e1ea725921e62"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        56
+      ],
+      "source": "コードが臨時記号を伴うものになることで、メロディが使うべきスケールも変わる。それが本来の、秩序ある演奏です。しかしメロディだけがそのスケールのオーダーから独立している状態も実際にありえることで、それを「変位のキャンセル」と呼ぶ…というような説明になります。",
+      "translation": "和弦引入臨時記號，通常也會影響配合的音階；但旋律有時獨立於這個新音組，形成抵銷。",
+      "source_sha256": "b2e644b3206caf949e97d0c3daf55eb606605b6175873b9fafc56fdf275825c8",
+      "translation_sha256": "55937cb9e8d563addc50739d24e2bd8a7330f1c802fef77f69d5032ce1757e1f"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        57
+      ],
+      "source": "### ペダルポイント",
+      "translation": "### 持續低音",
+      "source_sha256": "6cef75c2dd6ed7748c24cc32a2eb0ca696a3b1d36253558977dc9746a8f43fa2",
+      "translation_sha256": "0b908ece264b76240ff071c30e12bc6961defaa605235c4b923ba6f0962607f1"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        58
+      ],
+      "source": "ベースが他と“独立”してある音を弾き続ける「ペダルポイント」も、独立の例と言えます。",
+      "translation": "低音獨立於其他聲部，持續演奏某音，也是例子。",
+      "source_sha256": "c74f84e2bf59e2f5ecdf717eb0a12fc85dd2d8bc99071985821da007a0b3b412",
+      "translation_sha256": "4cceac4486b4cfbecd647041d9561dd806ab9ce050f1bcb23d223b069d2aa510"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        59
+      ],
+      "source": "I <sup class=\"symbol-accidental\">SQPROTECTED010TOKEN</sup> VII <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">I</sub> <sup class=\"symbol-accidental\">SQPROTECTED011TOKEN</sup> VI <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">I</sub> Vm <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">I</sub>",
+      "translation": "I → <sup>SQPROTECTED010TOKEN</sup>VII/I → <sup>SQPROTECTED011TOKEN</sup>VI/I → Vm/I",
+      "source_sha256": "2a62e834b155e4fae0a0fc01d5d87c8e52e8d37b0ae8bb79c77734c9f9c9da07",
+      "translation_sha256": "426d0727725835188f6538e6caba95bf0b2f4f649d6be16615b1be72d9cf1ddb"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        61
+      ],
+      "source": "全体が作ろうとしているコードを、ベースだけが無視しているわけですからね。**コードというオーダーからの独立**です。ですがこの場面、より大きな視点で見れば「パラレルマイナーコードが調性を脅かしている中、ベースだけは元々の調性を守ろうと頑張っている」という見方もできますよね。",
+      "translation": "低音不跟著上方和弦移動，是**相對於和弦秩序的獨立**。但從更大角度，也能說上方借用小調材料、偏離原調，低音卻努力維持原本中心。",
+      "source_sha256": "f750b2793f3f5a6e85eac1583f946f0a25aab1f9722511c03405328c32be8739",
+      "translation_sha256": "91f96fb9b030efae3f4a690c793ea34d46cfe1a123ca1dbaa9ca0d12c6965afa"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        62
+      ],
+      "source": "| パート | 調性に対して | コードに対して |\n| ウワモノ | 独立 | 従属 |\n| ベース | 従属 | 独立 |",
+      "translation": "| 聲部 | 相對調性 | 相對和弦 |\n| --- | --- | --- |\n| 上方聲部 | 獨立 | 從屬 |\n| 低音 | 從屬 | 獨立 |",
+      "source_sha256": "9ac654ed6b134dde2e464c09a46ad1349a5989edf8fe7fe68ed25cedc208cade",
+      "translation_sha256": "384e40e776ad12cb4b725dd5ccb62b920d6e07d266e2b270a58fa38165adec6d"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        63
+      ],
+      "source": "こうやって眺めると、音楽の中に小さな“社会”が見えてきます。ウワモノたちは本来の調性から離脱しようとする“反逆者”たちなわけですが、それが多数派に回ると、逆にベースだけが異端者で独立しているように見えてくるわけですね…。なんとも世知辛いものがあります。",
+      "translation": "像一個小社會：上方原本像反叛者，一旦占多數，低音反而看起來成了異類。",
+      "source_sha256": "89cd0ea07b2bd2069fa8f1278c165701fd6553157a6556f6e2e6b7b0ea16071f",
+      "translation_sha256": "9367b3a776a5b2bca8524af177e84bc39bf81c4b417842885377b2e9303f599f"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        64
+      ],
+      "source": "### ポリリズム",
+      "translation": "### 複節奏",
+      "source_sha256": "fcd6d52be09e5f3d960f59380fe10dd523672c64302622243f41ca7cb1523dba",
+      "translation_sha256": "132ee39f178ed41ecf516b57a8d2604a2a6b6ad566cd699c480fb2d18dcb19df"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        65
+      ],
+      "source": "あるパートが拍子から独立すれば、それはすなわちポリリズム(ポリメーター)の発生です。",
+      "translation": "若某聲部獨立於共同拍號、分組，就可能產生複節奏或複拍號。",
+      "source_sha256": "0172ec201394b32bbf039d0a4af262ccb4a6a28f7fcfef81bf213474078c596c",
+      "translation_sha256": "c024bfda8fcabe96f0eb5f179071d6f00b132f7a2c47c3be3fcfd4c0e6071295"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        66
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        67
+      ],
+      "source": "初めはキックが4つ打ちをキープしてくれていますが、途中からはキックも独立してしまい、オープン・ハイハットの裏打ちだけが辛うじて深層の拍子に従属している状態になります。",
+      "translation": "這個例子起初由大鼓維持四拍踩點，後來連大鼓也獨立，只剩開放 hi-hat 的反拍仍維持原本框架。",
+      "source_sha256": "92348614878df363d3c265b674338b918fe716981081d3979b77ff1bb170929e",
+      "translation_sha256": "98d8ec97a18ff176ca7bc57041aa5fdf88c0e4736a4185637b199b409f1f8f98"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        68
+      ],
+      "source": "#### 混沌と音楽の情報量",
+      "translation": "#### 混沌與資訊量",
+      "source_sha256": "30f2618e5edca414fac3ad721621d5e4b06801276d6b8b026a0c8053e77709a7",
+      "translation_sha256": "823c6cbebeff1a7738e9196db04881f1ca4ea3fd1837e8bc8833af962c2ded04"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        69
+      ],
+      "source": "こうした技法は、曲の統一的な秩序オーダーを乱して混沌ケイオスを引き込んでいるわけですが、それが曲を面白くしているというのが、音楽の奥深いところですね。リスナーはひとつの場面で複数の動きを体感することになるので、その情報量の多さが刺激に繋がっているとも言えそうです。",
+      "translation": "這些做法擾動共同秩序，卻也讓音樂更有趣。聽眾同時感受多條動作，增加的資訊量，可能就是刺激來源之一。",
+      "source_sha256": "6096a96d7dead05541aa4b2284f3581e52c50f1c55278482140715a6681b10f9",
+      "translation_sha256": "74e25afadc25783c66af8deb3fbad86722c646a7d1b254e72729f2808348170a"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        70
+      ],
+      "source": "いずれにせよ、「オーダー」という用語を定義することで、私たちはまず音楽の秩序について自覚的になった。その結果、「ブルーノート」「変位のキャンセル」「ペダルポイント」「ポリリズム」という、メロディ・コード・リズムにかかわる技法に共通した性質のようなものを見出すことができました。またひとつ、音楽をクリアに観測する道具が増えたというわけです!",
+      "translation": "有了 Order 這個概念，就能看出藍調音、變位抵銷、持續低音、複節奏之間的共通性。又多了一個觀察音樂的工具。",
+      "source_sha256": "c0003fcf0fefbe63c38901c881bfadde00230939e18ec71c5c18ad8f7b2e31d7",
+      "translation_sha256": "950678e1501482e5c63b6251fce5981e232e3d7e89ab36f368f2b8ffb9c30822"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        71
+      ],
+      "source": "この「オーダー」という言葉は、今後ちょこちょこ現れて、言葉を用意したことのありがたみがジワジワと実感できてくるはずです。下準備を整えたところで、次回はメロディ編V章の概論に入っていきます。",
+      "translation": "後面會繼續使用這個詞。準備好概念，下一回正式進入第五章概論。",
+      "source_sha256": "8275e9651dccf04f06e4c244bf977e43a9171b749450ab10c2f7b75582f6a119",
+      "translation_sha256": "b4091f8f4b105fe33ddb052cde4580171b7359b40a10ace7be78be45f36c0dc6"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        73
+      ],
+      "source": "- 作編曲中のある場面において、メロディ・コード・リズムパターンといった要素のうちどれを優先的に考えているかという序列を「*オーダー*」と呼ぶことにします。\n- 加えて、ある要素が序列のトップになり、それを固定して作編曲を行っているとき、それを簡易的に「*⚪︎⚪︎オーダー*」と表現します。\n- 曲中にあるパートがオーダーから外れた演奏をすることを、オーダーからの「*独立*」と表現します。\n- 「オーダー」という言葉を用意したことで、「コードからメロディ」や「メロディからコード」といった作曲のモデル差から来る理論形式の違いを、より明快に論じることができるようになります。",
+      "translation": "- 創作時各要素的優先層級，稱為 Order。\n- 某要素主導、以它為依據安排其他內容，可簡稱某某 Order。\n- 聲部偏離共同框架，可稱為相對於該 Order 的獨立。\n- 這組用語，能更清楚討論從和弦寫旋律、或從旋律配和弦等不同模型。",
+      "source_sha256": "e5ff4ab8a3e5ddc9f432408b3de489e183f8f66a1bf6ae09e4e24adf2bc43778",
+      "translation_sha256": "03204cd9caf24e603218bfbb16d5cc7b6ccbed633b555f8958b9c3f14e76e6f6"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

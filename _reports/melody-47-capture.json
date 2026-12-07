@@ -1,0 +1,155 @@
+{
+  "schema_version": 3,
+  "unit": 47,
+  "pages": [
+    "https://soundquest.jp/quest/melody/melody-mv5/harmonize-a-tone/"
+  ],
+  "counts": {
+    "img": 18,
+    "audio": 5,
+    "iframe": 1,
+    "video": 0
+  },
+  "footnotes": 2,
+  "headings": 16,
+  "text_fragments_checked": 122,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://www.youtube.com/embed/8-7JVqPlUJ4?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&start=36&wmode=transparent"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/M5-intervals-to-parity.svg": {
+      "path": "_assets/melody/47/images/028470b80c-M5-intervals-to-parity.svg",
+      "relative": "../../../_assets/melody/47/images/028470b80c-M5-intervals-to-parity.svg",
+      "bytes": 46850,
+      "sha256": "25643336a7253755d65bcc2f258410c11233d434ff7b5d405e2156ae4b99ea3a"
+    },
+    "https://soundquest.jp/files/svg/M5-from-shell-to-chord.svg": {
+      "path": "_assets/melody/47/images/14ae8e085b-M5-from-shell-to-chord.svg",
+      "relative": "../../../_assets/melody/47/images/14ae8e085b-M5-from-shell-to-chord.svg",
+      "bytes": 99622,
+      "sha256": "145cefa5681fe1274d21e7aac8dd244c4138c2939808f32dfe379975f0b3f300"
+    },
+    "https://soundquest.jp/files/svg/c2-parallel-minor-all.svg": {
+      "path": "_assets/melody/47/images/1c8dbf2756-c2-parallel-minor-all.svg",
+      "relative": "../../../_assets/melody/47/images/1c8dbf2756-c2-parallel-minor-all.svg",
+      "bytes": 50451,
+      "sha256": "48fe6359471a3c235c87b1da063f4dd07f9006d5d173b26af1a3454c2a31e153"
+    },
+    "https://soundquest.jp/files/svg/M5-organizing-chords-folder.svg": {
+      "path": "_assets/melody/47/images/32d4994fa1-M5-organizing-chords-folder.svg",
+      "relative": "../../../_assets/melody/47/images/32d4994fa1-M5-organizing-chords-folder.svg",
+      "bytes": 43004,
+      "sha256": "27766c1b5a4170cd37b9f53052dbb8e723cc5502a03d94722fa6bb4f9f3b05c0"
+    },
+    "https://soundquest.jp/files/svg/M5-organizing-chords-tag.svg": {
+      "path": "_assets/melody/47/images/0370856a25-M5-organizing-chords-tag.svg",
+      "relative": "../../../_assets/melody/47/images/0370856a25-M5-organizing-chords-tag.svg",
+      "bytes": 47834,
+      "sha256": "5c293e73d62813f8a3c3e9c08804013c856b31934097fc41ebab47d048ee2690"
+    },
+    "https://soundquest.jp/files/svg/M5-organizing-chords-filtering.svg": {
+      "path": "_assets/melody/47/images/b380afe337-M5-organizing-chords-filtering.svg",
+      "relative": "../../../_assets/melody/47/images/b380afe337-M5-organizing-chords-filtering.svg",
+      "bytes": 27390,
+      "sha256": "2f44eb6e87e1b2c60baa162f70f23f9f2077e670fed770951d5563063a15f38c"
+    },
+    "https://soundquest.jp/files/svg/M5-filter-by-function.svg": {
+      "path": "_assets/melody/47/images/c46bf12a4d-M5-filter-by-function.svg",
+      "relative": "../../../_assets/melody/47/images/c46bf12a4d-M5-filter-by-function.svg",
+      "bytes": 28847,
+      "sha256": "6c2012d049fd8f1d1a22e47ac98ce5b3de7b4d4675094b314d3fdc264670d7da"
+    },
+    "https://soundquest.jp/files/svg/M5-do-haromonize-T0123.svg": {
+      "path": "_assets/melody/47/images/57a096fd5a-M5-do-haromonize-T0123.svg",
+      "relative": "../../../_assets/melody/47/images/57a096fd5a-M5-do-haromonize-T0123.svg",
+      "bytes": 52586,
+      "sha256": "aabc30f2c1cf7f881c63cfd9b61afe6684ffe828d81445aebf1c662e721b007b"
+    },
+    "https://soundquest.jp/files/themes/imgs/phai.svg": {
+      "path": "_assets/melody/47/images/2b459c9b77-phai.svg",
+      "relative": "../../../_assets/melody/47/images/2b459c9b77-phai.svg",
+      "bytes": 1451,
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741"
+    },
+    "https://soundquest.jp/files/svg/M5-do-on-vii-available.svg": {
+      "path": "_assets/melody/47/images/46410fa08e-M5-do-on-vii-available.svg",
+      "relative": "../../../_assets/melody/47/images/46410fa08e-M5-do-on-vii-available.svg",
+      "bytes": 58103,
+      "sha256": "9ff42d8891b28d125c9a0643abe48d1586b9903ed0b2b36f315314e1f9543cfd"
+    },
+    "https://soundquest.jp/files/svg/M5-do-haromonize-Tminus.svg": {
+      "path": "_assets/melody/47/images/a9c90d9aeb-M5-do-haromonize-Tminus.svg",
+      "relative": "../../../_assets/melody/47/images/a9c90d9aeb-M5-do-haromonize-Tminus.svg",
+      "bytes": 36042,
+      "sha256": "91a36a6acbb0178b2b1ab73e093ba710bbcbec5e5409e5e63926d8201dcb008e"
+    },
+    "https://soundquest.jp/files/svg/M5-do-haromonize-flats.svg": {
+      "path": "_assets/melody/47/images/40d1186a08-M5-do-haromonize-flats.svg",
+      "relative": "../../../_assets/melody/47/images/40d1186a08-M5-do-haromonize-flats.svg",
+      "bytes": 83229,
+      "sha256": "074f531fc3bc6a67dc91847447a0052bbb3a28ac1c6e9c92bea2b597cd2686cf"
+    },
+    "https://soundquest.jp/files/svg/M5-haromize-do-sharps.svg": {
+      "path": "_assets/melody/47/images/97c588fc0a-M5-haromize-do-sharps.svg",
+      "relative": "../../../_assets/melody/47/images/97c588fc0a-M5-haromize-do-sharps.svg",
+      "bytes": 51693,
+      "sha256": "921d69f6c9e548aa7f9da29b84cf8b230b8b8afbda43cd5d4d154a26b6cb9f16"
+    },
+    "https://soundquest.jp/files/themes/imgs/sharp.svg": {
+      "path": "_assets/melody/47/images/12211c67d1-sharp.svg",
+      "relative": "../../../_assets/melody/47/images/12211c67d1-sharp.svg",
+      "bytes": 1381,
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68"
+    },
+    "https://soundquest.jp/files/svg/M5-do-on-V-straight.svg": {
+      "path": "_assets/melody/47/images/731de55686-M5-do-on-V-straight.svg",
+      "relative": "../../../_assets/melody/47/images/731de55686-M5-do-on-V-straight.svg",
+      "bytes": 50470,
+      "sha256": "03a5e5316316cc5de5ff3e14a06fcc3f423f008f0594d2dd317203611e192173"
+    },
+    "https://soundquest.jp/files/svg/M5-do-on-V-ease.svg": {
+      "path": "_assets/melody/47/images/8e2532b795-M5-do-on-V-ease.svg",
+      "relative": "../../../_assets/melody/47/images/8e2532b795-M5-do-on-V-ease.svg",
+      "bytes": 48594,
+      "sha256": "24f5b93b945aa6890a0bbd3660803fabf1abe56c9573c690d7d1fa9f92b1ca6c"
+    },
+    "https://soundquest.jp/files/svg/M5-inner-voice-tendency.svg": {
+      "path": "_assets/melody/47/images/c2568202aa-M5-inner-voice-tendency.svg",
+      "relative": "../../../_assets/melody/47/images/c2568202aa-M5-inner-voice-tendency.svg",
+      "bytes": 18933,
+      "sha256": "555471051cf935c399cf2542621ae42a84baa03d494f9ecbd864f0ddf5f6a424"
+    },
+    "https://soundquest.jp/files/audio3/M5-do-on-vii-available.mp3": {
+      "path": "_assets/melody/47/audio/057ad9f40a-M5-do-on-vii-available.mp3",
+      "relative": "../../../_assets/melody/47/audio/057ad9f40a-M5-do-on-vii-available.mp3",
+      "bytes": 306240,
+      "sha256": "af3c4dbfe10691d5d14262c926f9693f8c5f82f1e574e20f3a44ec69400c54aa"
+    },
+    "https://soundquest.jp/files/audio3/M5-do-on-Iso7.mp3": {
+      "path": "_assets/melody/47/audio/7f193f315c-M5-do-on-Iso7.mp3",
+      "relative": "../../../_assets/melody/47/audio/7f193f315c-M5-do-on-Iso7.mp3",
+      "bytes": 384000,
+      "sha256": "b9f54f881e0b854cf7a839a6f24a437002df710603deaf8bac7784b73153246d"
+    },
+    "https://soundquest.jp/files/audio3/M5-do-on-V-straight.mp3": {
+      "path": "_assets/melody/47/audio/4c5aa93aca-M5-do-on-V-straight.mp3",
+      "relative": "../../../_assets/melody/47/audio/4c5aa93aca-M5-do-on-V-straight.mp3",
+      "bytes": 400320,
+      "sha256": "578c1ea4e2d76b15f76342ba65fcda632566652ae7e02fee2a6d2d2959ea3fe5"
+    },
+    "https://soundquest.jp/files/audio3/M5-do-on-Vm9.mp3": {
+      "path": "_assets/melody/47/audio/c43f254bc9-M5-do-on-Vm9.mp3",
+      "relative": "../../../_assets/melody/47/audio/c43f254bc9-M5-do-on-Vm9.mp3",
+      "bytes": 320640,
+      "sha256": "eb44d489df9d287a3482e64134019309a6db4ff1e47c594f1ed57902316e05e4"
+    },
+    "https://soundquest.jp/files/audio3/M5-do-on-V-ease.mp3": {
+      "path": "_assets/melody/47/audio/4d220afe03-M5-do-on-V-ease.mp3",
+      "relative": "../../../_assets/melody/47/audio/4d220afe03-M5-do-on-V-ease.mp3",
+      "bytes": 320640,
+      "sha256": "394be7c5fb71cc581580d1be58741bb3e1106d2332b13b422063eb4c6555e1ce"
+    }
+  },
+  "failures": []
+}

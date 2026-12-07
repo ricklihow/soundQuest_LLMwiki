@@ -1,0 +1,946 @@
+{
+  "section": "melody",
+  "unit": 18,
+  "review_notes": [
+    "完整比對所有古典、爵士、流行、EDM、配樂案例、音列、時間點及三音的限制。",
+    "補回副歌結尾與君をのせて的歌詞定位；統一和弦大／小性質的用語。",
+    "2026-12-01：目視核對原圖，新增 0 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/18-body.md": "49e1185130f5268e4af7bf303ffdec72e8c09bf49188b7b840e00013206363e6",
+    "_sources/melody/18-translation-template.md": "4328cce40a07d58f590dcb4765f9a1cef6f55002d3ac3ede90122fb20cc363b0",
+    "_sources/melody/18-zh-draft.md": "889d5e86af29ba3b2eb9b9214d08eec4c7fcdef2d1d37e8670569661431c4bb6",
+    "03-旋律篇/02-旋律與和弦/zh-TW/18-3rd Shell的用法.md": "c1f889fb2f0103400c7f772e429b5ec6f9ad671ccc8dd832c464dcacaa24aa3d"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.651865+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/18-body.md",
+      "sha256": "49e1185130f5268e4af7bf303ffdec72e8c09bf49188b7b840e00013206363e6"
+    },
+    "template": {
+      "path": "_sources/melody/18-translation-template.md",
+      "sha256": "4328cce40a07d58f590dcb4765f9a1cef6f55002d3ac3ede90122fb20cc363b0"
+    },
+    "draft": {
+      "path": "_sources/melody/18-zh-draft.md",
+      "sha256": "889d5e86af29ba3b2eb9b9214d08eec4c7fcdef2d1d37e8670569661431c4bb6"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/18-3rd Shell的用法.md",
+      "sha256": "c1f889fb2f0103400c7f772e429b5ec6f9ad671ccc8dd832c464dcacaa24aa3d"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は、概論で「エース的存在」と説明した*3rdシェル*の紹介です。",
+      "translation": "這次介紹的是概論中稱為「王牌」的 *3rd Shell*。",
+      "source_sha256": "1d780036c202841f49f0b26b2f8a52fba06326d8f42597d9852bc3d6d2bf5598",
+      "translation_sha256": "1413cdea99950c455e72da7061682936a24a0d6aeeb0c3e8c8e1ed2c9c21effb"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 3rdシェルの特質",
+      "translation": "## 1. 3rd Shell 的特性",
+      "source_sha256": "cf51e10b92db947c1eb64a67f33fe513000bb7e50be89fdbc8264fa9c9b75322",
+      "translation_sha256": "92b45cacf3f186e67bbddcd4e52c9cf4f3d32d89062999f622ce7b51b273d298"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "3<sup>rd</sup>は和音の長短を決定づける音であり、和音の響き、カラー、キャラクターを司る存在です。したがってこの音をメロディとして用いた場合には、*コードのサウンドカラーを強く増幅させることになります*。",
+      "translation": "三音決定和弦的大、小性質，掌管它的聲響、色彩與性格。因此，把三音放在旋律裡，就會*強烈放大和弦的聲響色彩*。",
+      "source_sha256": "3b1d1b2a336e6468858d56bce9e033d2763e4790d8ebf7f4c471a36727b03d50",
+      "translation_sha256": "9dd13b6d18c57add3053e8d8bc0efa9a818fda3207af97282c94582f0c3b160d"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "3<sup>rd</sup>のサウンドは本当に優秀で、延々と続けても全く単調に感じることはなく、ずっと心地よく聴いていられます。",
+      "translation": "三音的表現非常出色，即使連續使用，也不容易顯得單調，能一直舒服地聽下去。",
+      "source_sha256": "a8615e2e0f015ee5b784879e7a51b16a7188c25ce9da93c4cb1dd4fa4b6eec03",
+      "translation_sha256": "16fac5338dd650562086da047fdb4bd52d0215b3ec8ff81802ba326f8171f999"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "おなじみカノンの進行",
+      "translation": "熟悉的卡農和弦進行：",
+      "source_sha256": "1e24cd4d4fcb14c81d35137e1a1aa7bcf2c1602daee75557e40accdbcf7e015f",
+      "translation_sha256": "034fac5784292d46a8be129faa30160fa5a95822ed0adfb9d99c4cf1bdcbc712"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "6-5-4-3-2-1と降りていく定番の進行",
+      "translation": "6–5–4–3–2–1 逐步下行的常見進行：",
+      "source_sha256": "56671b251d0a87b96d77012b89885222620c8bbf054a98c42421eca9f6cba4cc",
+      "translation_sha256": "6564f54036db2851775bc03ef0921b74238788720cd9abd7b7d6a1729732d40d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "4-5-3-6の王道進行",
+      "translation": "4–5–3–6 的王道進行：",
+      "source_sha256": "815a3930a7dfe129f4ae840833fdfd941753d09bc0137d189fec152ba2febd6f",
+      "translation_sha256": "7e662db0becdb1a03dfec993abecc90447f900894c5405d3bdf243bbb1bfdeab"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "メロディはずっと3rdシェルを中心に構成しています。どれにしても、どこかで聴いたことのあるようなメロディじゃないでしょうか？ それくらい、3rdシェル中心のメロディラインは定番、鉄板なのです。一応念のため、Rootシェルにしてみた場合もチェックしておきますね。",
+      "translation": "這幾段旋律都以 3rd Shell 為主。是不是每一段都像曾經在哪裡聽過？這正顯示，以三音為軸的旋律有多典型、多可靠。為了比較，再聽一次改用 Root Shell 的版本。",
+      "source_sha256": "1a47b10fe9d529f453a31958b89456fc95e472904eba4b8e731ebe5c8e47166e",
+      "translation_sha256": "e7e5b18ab5085c39a00a6c421aa9ca730d4d1628c12ecd52554f1999e8b1e050"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "おなじみカノンの進行+Rootシェル",
+      "translation": "熟悉的卡農進行，加上 Root Shell：",
+      "source_sha256": "5eec299767104622c4319d96cbfa6a70c5a963ba3270dc4270d67fce5e54578c",
+      "translation_sha256": "135945cdb66a34870d7f13b83636570041094527c5a31bf1e78c7f8998243fcc"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "やっぱりストレート・素朴すぎて、この場合はずいぶん子供っぽく感じられてしまいます。童謡ならいいけれど、ポップスのメロだったらダサいと思われてしまいそうです。聴き比べると、3<sup>rd</sup>が持っている情緒とポピュラー音楽との親和性の高さが伺えます。",
+      "translation": "果然太直接、太樸實，在這個例子裡甚至顯得很孩子氣。用在童謠或許很好，放進流行歌曲卻可能不夠吸引人。對照之下，就能聽出三音的情緒性，和流行音樂有多合拍。",
+      "source_sha256": "aa27184ea47e46a5455088b5fae9af6da5db357c9739b884f7a7c4b6447b810f",
+      "translation_sha256": "61145205484adbcb53647a584c6bcbf2b356f6d777bb4b792636b327e50f42e8"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "## 2. 3rdシェルとクラシック/ジャズ",
+      "translation": "## 2. 古典與爵士中的 3rd Shell",
+      "source_sha256": "5c4becd8277d3ce4335742c4e33a19c84a6493607d41ac1f99e071ce36796b18",
+      "translation_sha256": "6fcdbce263d26e4e6ed247c3a0193c8641dc678aa7d5141a2f676902ea057ea2"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "3rdシェルの明暗を提示する力は特にクラシック音楽において極めて重要な役目を果たしており、またそれはジャズにおいても同様です。音楽理論の二大流派を築いたジャンルどちらもが大切にしているのが3<sup>rd</sup>なのです。",
+      "translation": "三音呈現明暗的能力，在古典音樂中非常重要，爵士也一樣。建立音樂理論兩大傳統的這兩種曲風，都很重視三音。",
+      "source_sha256": "3e9178c1392bdfe014d4e58273175bc56e5c43e36c8d275afd536264d765c803",
+      "translation_sha256": "45b2e9d7020f638cd6adb2573c44213857994ffa387439048a80d9696a8d86fe"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "### クラシックの場合",
+      "translation": "### 古典音樂的情況",
+      "source_sha256": "46fc20c1fb420325b93aa932df37f24ca3806756c80c9b086560f763aa590539",
+      "translation_sha256": "49a8c8d2093102d943edc10b3338305282749fb37ce4c8b6223678dd395c2fbc"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "こちらはバッハの「G線上のアリア」。冒頭の美しいメロディに注目すると、多くの重要な場所で3rdシェルが選ばれていることに気づきます。",
+      "translation": "這是巴赫〈G 弦之歌〉。注意開頭優美的旋律，就會發現許多重要位置都使用 3rd Shell。",
+      "source_sha256": "f2de7d08cac6c04fbd6ed5f17fc88945a3e4dcc9425cfd0d71d93a3c398f1aba",
+      "translation_sha256": "1499b07e71ba0c98ec5b0250382a0478e1cddbdecbd4d6b4ff93c8eebcde1854"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "各小節の頭が常に3<sup>rd</sup>です！ これは決して偶然などではなく、バッハは意図的にリッチなハーモニーが生まれるようこのメロディとコードを設計したはずです。",
+      "translation": "每小節開頭都是三音！作者認為，這不是巧合，而是巴赫有意讓旋律與和弦產生豐富和聲的設計。",
+      "source_sha256": "24c5555ed17ce272be60f6579529520ab41dc54dc7bbb5971287177ad6b0f32f",
+      "translation_sha256": "a8beed24de5bf79ea49d25839183070920ec00e6788c2059100b9d2a70a47fe4"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "### ジャズの場合",
+      "translation": "### 爵士樂的情況",
+      "source_sha256": "71b24d2328aeb986c13fb499e00e1e60a9a09cd16a59af5a14e7d6f868c8e545",
+      "translation_sha256": "2ecaed5ea756fee106cb8e2c4b24297a06232d911f65c7954b920e46f72bf6ae"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "ジャズにおいても、メロディが3rdシェルを主軸としたスタンダード曲をよく見つめることができます。",
+      "translation": "爵士標準曲中，也經常能找到以 3rd Shell 為主軸的旋律。",
+      "source_sha256": "c9bc71f30bf0293b7e045916e251f7de6a8ee520996372d0b170ecdeeb5602c3",
+      "translation_sha256": "d26cd9ad67ae8ff25dd6f5f185d5e2d10b151f8c162d1ab3f62767104ebe27a3"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "「Fly Me To The Moon」は最も有名なジャズスタンダードのうちのひとつですが、テーマとなるメロディの冒頭8小節はなんと完全に3rdシェルだけで構成されています！",
+      "translation": "〈Fly Me to the Moon〉是最著名的爵士標準曲之一，主題旋律開頭八小節，竟然全都以 3rd Shell 為基礎建構！",
+      "source_sha256": "b37ae4a886ef2996b665b5c36a36659984079a1b718d205df8e7a51967909720",
+      "translation_sha256": "af5443e5450194bbc6150b3eb502a1517dde2b7a7e0738e3c92055bce36b5b73"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED006TOKENメロディとベースを簡略化したもの",
+      "translation": "SQPROTECTED006TOKEN旋律與低音的簡化示意",
+      "source_sha256": "75a6056ea4451001117cead4dc0b65d3af6ecd3afab8f531840aa2463e01a2bb",
+      "translation_sha256": "6e21bd4aa7546433f8dd958345aa1dc851c26e9fade2a63951c547443d80b00b"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "まるで針の穴に糸を通すように、次々と3rdを辿っていきます。一見すると水平的なモチーフの反復を重視しているように見えて、それと同時に垂直的にも統一された構造を保っている——。本当に洗練された刺繍作品を見ているかのようです。",
+      "translation": "彷彿穿針引線般，一個接著一個準確落在三音。乍看重視水平的動機反覆，同時又維持垂直上的統一結構，像一件精巧的刺繡。",
+      "source_sha256": "aecefeaa07f381a61c03075db4cb489cee00a07dac8714c5cc90abc7a7252ac5",
+      "translation_sha256": "d1421afc8cb0ef9f761d64501df9f1e45194bb8987c43619e380243d0d375f20"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "こうした例は氷山の一角に過ぎず、こうしたジャンルにおいては3<sup>rd</sup>を軸にしたメロディというのはある種メロディメイクの基本フォームと言っても過言でないくらい重要な役割を担っています。そしてポピュラー音楽においても、その重要性はほとんど変わりません。",
+      "translation": "這些只是冰山一角。在古典與爵士裡，以三音為軸幾乎可說是旋律創作的基本形式；到了流行音樂，它的重要性也沒有減少多少。",
+      "source_sha256": "aa5c838d706469ca532ba310fd762c6ba3d8ca3d754e12561fd1eed138518550",
+      "translation_sha256": "dd3b585ba1746ece15e9f012c748f6f7ffbfd573c1af430d93ff752ed9ea12f0"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "## 3. 3rdシェルとポップス",
+      "translation": "## 3. 流行音樂中的 3rd Shell",
+      "source_sha256": "e40214e8e082f7a647fe9961596774ae8ec59ea1ec36785ac7d0af3b9ce6e110",
+      "translation_sha256": "806c825f5f76b2e1fa6e18bee03b01bbd8ea296d3ba36d63c3320d7e1a8d23da"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "ここからはいよいよ、現代のポップスでの実例を見ていきます。",
+      "translation": "接著看看現代流行歌曲的例子。",
+      "source_sha256": "8b5dc62ba3874965a9aff5a648350dbf2953035d3b4c0def24c743b15443fdc9",
+      "translation_sha256": "6976d92b66db4c1e9ff8ea944c8245504e8dd4db45057e7f6df078c37e3d0b0b"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### サラバ、愛しき悲しみたちよ / ももいろクローバーZ",
+      "translation": "#### サラバ、愛しき悲しみたちよ / ももいろクローバーZ",
+      "source_sha256": "24dafa714319c6205660f171631701ebbbf6ca1ce95723c9009213055da93cd7",
+      "translation_sha256": "24dafa714319c6205660f171631701ebbbf6ca1ce95723c9009213055da93cd7"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        32
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        33
+      ],
+      "source": "サビのメロディがほとんどずっと3度を中心に作られています。",
+      "translation": "副歌旋律幾乎一路以三音為中心。",
+      "source_sha256": "73f3ae95b02cb5066e61fb93da134bd34f7d736129b450fae626040064d79e26",
+      "translation_sha256": "857ecf64d99f9905fa5a50bf1f06268815d9eccce6b80b2dfba167fa14e4015e"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED007TOKEN ももいろクローバーZ.「サラバ、愛しき悲しみたちよ」. (作曲：布袋寅泰)",
+      "translation": "SQPROTECTED007TOKENももいろクローバーZ〈サラバ、愛しき悲しみたちよ〉，作曲：布袋寅泰。",
+      "source_sha256": "0e05da04ac368556fa8ba7fdfd30cb321803f011fa6d7532610f3055dfd25151",
+      "translation_sha256": "e58b58b692e7f06f338c9416883f981d42634d2269603efa7ed066b7042bc9b1"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        35
+      ],
+      "source": "上楽譜はサビ部分のメロディとベースを抜き出したものですが、赤マルでつないだセットが3度の関係です。ここまで統一感のある構成になっていると、もはやクラシック古典派の音楽かのようです。",
+      "translation": "譜例抽出副歌旋律與低音，紅圈連接的音組都是三度關係。如此統一的配置，甚至讓人聯想到古典時期的音樂。",
+      "source_sha256": "60b989c9a1c227e6613a7d2bd4cf92cbb1b3657216173a177fa4fd96610ba8e5",
+      "translation_sha256": "77b89f92afe8c242f806eb40f7b9d2605c04ec09dda0f062674435a32a598925"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        36
+      ],
+      "source": "ちなみにこの曲はサビ終わりの「始まったばかりだ」のところは、四抜きの旋律でかなり水平指向なラインになっていますから、そのコントラストも非常に印象的です。“垂直”と“水平”の両方を使いこなすことがメロディメイクのカギであることがよく分かる一曲になっています。",
+      "translation": "不過，副歌結尾的「始まったばかりだ」（才剛開始而已），改用省略第四級音的旋律，呈現很強的水平取向，對比也令人印象深刻。這首歌很能說明：靈活運用垂直與水平兩種思維，是旋律創作的關鍵。",
+      "source_sha256": "c2b11892a9ee46ea41cb48b9587fdb4aa95e61bccc020150bd6376c10981329a",
+      "translation_sha256": "c563c62982be74bc8e9f5473743c3801057867388c5186fbeb036902646a197a"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        37
+      ],
+      "source": "#### Coldplay – Magic",
+      "translation": "#### Coldplay – Magic",
+      "source_sha256": "460484c726dfc22313afa5c6e588a514d02dd812070b9c7d52af2dccfee2556d",
+      "translation_sha256": "460484c726dfc22313afa5c6e588a514d02dd812070b9c7d52af2dccfee2556d"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        38
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        39
+      ],
+      "source": "イントロに注目。シンプルに単音のフレーズを奏でるギターですが、実はベースとぴったり3度の関係を保っています。",
+      "translation": "注意前奏：吉他只是演奏簡單的單音樂句，卻精準維持與低音的三度關係。",
+      "source_sha256": "0e451a3d001739e32fd7ff4a57c3bac5cc18dd9ae621322694fed73495ff78b3",
+      "translation_sha256": "56032e7b79478b4d8367fdf1923d7aad26fb0cd3aa4a2eb855fef6db78257d32"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        40
+      ],
+      "source": "色々なシェルを織り交ぜればサウンドにバリエーションが生まれるのですが、あえてそうしないことで静けさが助長されている感じがします。シェルは3<sup>rd</sup>のみで単調ですが、3<sup>rd</sup>自体が長短の色を司どるカラフルな特質を持っているため、これでも全然飽きません。",
+      "translation": "混用各種 Shell 能增加變化，但這裡刻意不變，反而加強了寧靜感。雖然只用一種 Shell，三音本身卻掌管和弦的大、小色彩，具有豐富的特質，因此仍不容易聽膩。",
+      "source_sha256": "dce2d743b0df9463c82e300fa90ce2125df68a89e7baa4b33874ec3ee52d41f4",
+      "translation_sha256": "4a400ee86db2ab05c22ffc5741f1d2cfdb1b54d292623cf22d922aa98d70c6a1"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        41
+      ],
+      "source": "#### Nujabes – Luv Sic Pt5",
+      "translation": "#### Nujabes – Luv Sic Pt5",
+      "source_sha256": "e143d96d9c61858d45a28bb5cbc9c119ca5e6afbaca9f2834334b181d3ccbb14",
+      "translation_sha256": "e143d96d9c61858d45a28bb5cbc9c119ca5e6afbaca9f2834334b181d3ccbb14"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        42
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        43
+      ],
+      "source": "ラップ音楽ですが、バックトラックがずーっと3rdシェルです。6-5-4-3-2-4-5と進んでいく暗めの進行ですが、メロディもそのコードの流れにピッタリ寄り添ったまま3<sup>rd</sup>を保ち続けます。この曲は「大切な人の死」をテーマにした曲で、そのテーマに対して3rdシェルの情感の強さがとてもよくマッチしています。",
+      "translation": "這是饒舌音樂，但背景伴奏一直使用 3rd Shell。和弦沿著偏暗的 6–5–4–3–2–4–5 前進，旋律也緊貼進行，持續維持三音關係。歌曲以重要之人的離世為主題，三音的強烈情感非常貼切。",
+      "source_sha256": "8f0d43fc518af7cb1008156c5d806222fe995a9e6b73efa6c4265b1a88764e18",
+      "translation_sha256": "222071c44f2df905543d8888fd7ae070a399b4716e37bece85f6410753c66dab"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        44
+      ],
+      "source": "#### 旅立ちの日に(合唱曲)",
+      "translation": "#### 旅立ちの日に（合唱曲）",
+      "source_sha256": "ce94ef599d387f30eb38d5a70459ed72138cc9498c54c34673e36c16f30844dd",
+      "translation_sha256": "3ac2eadbab2ee79151b07f706da4faa158ab435e15988c3d02680968d5c28e46"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        45
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        46
+      ],
+      "source": "卒業式ソングとしておなじみの一曲。間奏(1:48~)の中でおよそ15個のコードが進行しますが、なんと*そのうちの13個は頭が3<sup>rd</sup>*です。この思わず涙を誘うような豊かな情感は、3<sup>rd</sup>シェルがもたらしているものなのです。またこの曲は、サビにおいても非常に高い割合で3rdシェルが使われています。感動的なバラードを作るうえで、3<sup>rd</sup>の存在は欠かせません。",
+      "translation": "這首日本畢業典禮常見的歌曲，在 1:48 起的間奏裡，大約經過十五個和弦，*其中十三個的起始旋律音都是三音*。令人鼻酸的豐富情緒，就與 3rd Shell 有關。副歌使用的比例也很高；寫感人的抒情曲時，三音非常重要。",
+      "source_sha256": "847f7034a940d91737a1d39afb94afa9aa4cc062799597588c329ed0767d00a8",
+      "translation_sha256": "4180c1b2c7afa664e3c1d554d545f51b2cf48b9876b6852d497106d7e16d7eff"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        47
+      ],
+      "source": "## 4. 3rdシェルとEDM",
+      "translation": "## 4. EDM 中的 3rd Shell",
+      "source_sha256": "f0d5f69a0dfdff0adfcc9a67704c4e2bec307f59b111585b5a830d8509090974",
+      "translation_sha256": "bb05e1ffd8ad0bba17d1642593ef1069438ec9920f4999b693a60e6eda73c2f5"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        48
+      ],
+      "source": "昨今のダンスミュージックでは、この3<sup>rd</sup>の持つ豊かな響きをフルに活かして、ベースとリードを3度差で動かし続けるような曲もあります。",
+      "translation": "有些舞曲會充分利用三音的豐富聲響，讓低音與主奏持續保持三度距離移動。",
+      "source_sha256": "7c5689f980226b4bdc3d858d316ae76cf67c37c5e3acaae9f2c4a490f5b8728a",
+      "translation_sha256": "852401b9950b1339e1040a1423e200aad8bf1a1c4ca62092f958c697efbd37ca"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        49
+      ],
+      "source": "#### Zedd – I Want You To Know",
+      "translation": "#### Zedd – I Want You To Know",
+      "source_sha256": "2048fa51801c1e3092a5ba573d602c18e200e1358a31d3fe4d0e1facbabff630",
+      "translation_sha256": "2048fa51801c1e3092a5ba573d602c18e200e1358a31d3fe4d0e1facbabff630"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        50
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        51
+      ],
+      "source": "フルバージョンは[こちら](SQPROTECTED016TOKEN)。0:08~のメインパートで、シンセリードとベースがほとんど3度で平行に移動し、3rdシェルがキープされています。",
+      "translation": "[完整版本](SQPROTECTED016TOKEN)。0:08 起的主要段落，合成器主奏與低音幾乎一路以三度平行移動，維持 3rd Shell。",
+      "source_sha256": "0f1a066a53867032cdea9d01d36f0ebdf2f3fa5a67c6fe851baf96ed7072fa9d",
+      "translation_sha256": "ada9e7cbe4f38a8f475624117cf45af519a02d2810412bc29a601511ccca8e5f"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        52
+      ],
+      "source": "#### Skrillex and Diplo – Where Are Ü Now",
+      "translation": "#### Skrillex and Diplo – Where Are Ü Now",
+      "source_sha256": "d27cf72c3d8e811dd5c8c54805cb68d40065857afe5d432c918c5ad59e7713e7",
+      "translation_sha256": "d27cf72c3d8e811dd5c8c54805cb68d40065857afe5d432c918c5ad59e7713e7"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        53
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a",
+      "translation_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        54
+      ],
+      "source": "1:09からドロップが始まり、しばらくベースライン単体のみのパートが続きます。その後1:37で倍テン4つ打ちになるところから、リードベースとサブベースが別動しだすのですが、そこでは大部分が3rdシェルで動きます。手前が単調なRootシェルだからこそ、ここでの3<sup>rd</sup>のカラーはよく活きています。",
+      "translation": "1:09 開始 drop，先維持一段只有低音線的配置。到 1:37 轉為倍速感的四拍踩點時，主奏低音與超低音開始分開移動，大部分維持 3rd Shell。正因前面是單純的 Root Shell，這裡的三音色彩才特別鮮明。",
+      "source_sha256": "92f3dddf5f3b395f008b95471d4dfc38797f37abbd0c87cca69cb1ad9e778bdc",
+      "translation_sha256": "53ad262a24eadb03bdab35076cea8c682519c2a9358640aa16949bda974803f9"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        55
+      ],
+      "source": "#### Ariana Grande – One Last Time",
+      "translation": "#### Ariana Grande – One Last Time",
+      "source_sha256": "681c077275a9c6804e13193675cadbe5d9091f1c0bd34fe9d47cecdc42097c2e",
+      "translation_sha256": "681c077275a9c6804e13193675cadbe5d9091f1c0bd34fe9d47cecdc42097c2e"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        56
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        57
+      ],
+      "source": "こちらはかなり究極的な例で、イントロから繰り返されるメインフレーズにて、一部メロディが速く動く箇所を除いてはずっとベースとメロディが3<sup>rd</sup>の関係を保ち続けています。こうなるともはやメロディというより、ベースラインに対してハモリを重ねているような感覚に近いかもしれません。",
+      "translation": "這是很徹底的例子。從前奏開始反覆的主要樂句，除了少數旋律快速移動的位置，幾乎一直維持旋律與低音的三度關係。與其說是獨立旋律，甚至更像在低音線上加一條和聲。",
+      "source_sha256": "53b7bd28f78f43acb340d481cb5e38fddacd2bc14c4aba0b5a29700854d30d51",
+      "translation_sha256": "2d200aa104b12e7554b0c5376cb17509c6f3e0c512a5eb53684cd63baa44d177"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        58
+      ],
+      "source": "特にEDMではあまりコード楽器に音量を割かずベースとリードの2音だけを大きく鳴らして迫力を出すのは常套手段ですから、たった2音でも豊かに聴こえるハーモニーを成立させたいと考えたとき、コードの長短を提示できる3<sup>rd</sup>がリード音に選ばれやすいのは必然的な結果でしょう。",
+      "translation": "EDM 常把較少音量留給和弦樂器，改由低音與主奏兩個音大聲呈現力量。如果希望只用兩個音也能有豐富和聲，能交代和弦大、小性質的三音，自然很容易成為主奏選擇。",
+      "source_sha256": "391ad3342da330b9305b5ef626a0fc13738eb770e22158793779263a45cb04b4",
+      "translation_sha256": "a2bd51b55b36d35820b46781f33402eebdf9394ed09edf07fd5fef8bc398e413"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 5. 3rdシェルと映画音楽",
+      "translation": "## 5. 電影音樂中的 3rd Shell",
+      "source_sha256": "641a9b6a1101c3a9b8cea90193502ac6b4b2192b67ea3172d37e59f0fea4ed35",
+      "translation_sha256": "a66dc3c30d9daabeca0a3099da07134639e032be1882beaf0f662ee66a4b61d6"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        60
+      ],
+      "source": "ところで、先ほど2個目のVI<sub class=\"symbol-quality\">m</sub>から降りていくやつ、なんとなくジブリの音楽っぽいと思いませんでしたか？",
+      "translation": "剛才第二個從 VIm 向下走的範例，是不是有點吉卜力音樂的感覺？",
+      "source_sha256": "fea70a92c2c728747328c64fd064723e70a744b3dc6abe6c4f0d6b1c584af66b",
+      "translation_sha256": "dbd8ef5c99b27bdd9622c938ac87c0f0f5ae30f3f326c98756e6aaccb87efaaf"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        61
+      ],
+      "source": "6-5-4-3-2-1と降りていく定番の進行",
+      "translation": "6–5–4–3–2–1 逐步下行的常見進行：",
+      "source_sha256": "56671b251d0a87b96d77012b89885222620c8bbf054a98c42421eca9f6cba4cc",
+      "translation_sha256": "6564f54036db2851775bc03ef0921b74238788720cd9abd7b7d6a1729732d40d"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        62
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        63
+      ],
+      "source": "実は久石譲さんの音楽も御多分にもれず、3rdシェルがエースとして大活躍しています。",
+      "translation": "久石讓的音樂也一樣，經常讓 3rd Shell 擔任王牌。",
+      "source_sha256": "7b0337ac6c2dddd0c7472427df1f2293053e008358e2ba9a766f2d6c6c1f71d7",
+      "translation_sha256": "0e7cb7c0d363fd9c30112d0bba1d134cbfc5058be3f1afcbcae4e7a09fc26225"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        64
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        65
+      ],
+      "source": "こちら、3rdシェルのパワーで押し通した典型例です。「あの地平線輝くのはどこかに君を」までの一連の流れで、ずっとコードの変わり目はかならず3<sup>rd</sup>でメロディを乗せています。この強烈な哀愁は、3<sup>rd</sup>の力なのである。",
+      "translation": "〈君をのせて〉就是典型例子。從「あの地平線輝くのはどこかに君を」（那道地平線之所以閃耀，是因為某處有你……）這一連串旋律，每次和弦變換時都以三音進入；那股強烈的哀愁，正是三音的力量。",
+      "source_sha256": "9a138456816e481008e7fc4d7dda6cfae6b3b1b01ae36c80a036ee31483d2e73",
+      "translation_sha256": "ab345ffb3ac838fb6475eb2040da08050432b24f2553bfb44699193f3f50a984"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        66
+      ],
+      "source": "ジブリシリーズではこの3<sup>rd</sup>と暗いコード進行は定番で、「コクリコ坂から」の「さよならの夏」や、「魔女の宅急便」の「海の見える街」、それから「千と千尋の神隠し」の「[あの夏へ](SQPROTECTED020TOKEN)」でも似たような構成が見られます。  ",
+      "translation": "吉卜力作品裡，三音配上偏暗進行是常見組合。像《來自紅花坂》的〈さよならの夏〉、《魔女宅急便》的〈海の見える街〉，以及《神隱少女》的[〈あの夏へ〉](SQPROTECTED020TOKEN)，都能找到相似結構。",
+      "source_sha256": "47073504aeaf6324640bbaf5fa431be14f3d405ac974120902748fc9b9cb8705",
+      "translation_sha256": "f6df4e2b19090c18f1d90403664fb1bc0d6fc602789b325bcb6e4e6cf15f66f6"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        67
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "source_sha256": "5dd8f644a363fd30a4acd342996cf77d64f36d1b7f07158c3ea7c05a635f5554",
+      "translation_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        68
+      ],
+      "source": "\n[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "98febd67cd057882162f00506bd542d35d9843dac574b1d10d4758362abbaaa4",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        69
+      ],
+      "source": "こちら、「君をのせて」と似ているなあと感じる人も多いはず。それは、コード進行が似ているだけでなく、シェル編成までもが似ているのも要因のひとつなのです。  \nまた2018年の映画「羊と鋼の森」の[メインテーマ](SQPROTECTED023TOKEN)も全く同じようなコード進行に同じようなシェル編成で作られていて、ある種もうブランドイメージのような感じで使っている気さえします。兎にも角にもまさにエース級の活躍。これが3rdシェルの力です。",
+      "translation": "不少人應該會覺得，這些作品和〈君をのせて〉很像。原因不只是和弦進行接近，Shell 的配置也相似。2018 年電影《羊與鋼之森》的[主題曲](SQPROTECTED023TOKEN)，同樣使用相近的和弦與 Shell 組合；作者甚至覺得，它已像某種品牌形象。不論如何，這就是三音王牌般的實力。",
+      "source_sha256": "6fbe39f65b7878c10b277e932fee05adec14225ab272b0595f4c600f61b83def",
+      "translation_sha256": "22531184cced0ebae9b9baf0f91711add1047803c60e3976fe21718d90e63111"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        70
+      ],
+      "source": "ジブリ映画以外でも、感動を誘うBGMに3rdシェルが活用されている例は見つけることができます。",
+      "translation": "吉卜力以外的電影配樂，也能找到用 3rd Shell 引發感動的例子。",
+      "source_sha256": "1623b46559d6ae2fb99a9742f000d49975fe66a64fd81a165c9daf705fc96e25",
+      "translation_sha256": "6876ae6e4265cfbe86e5b27fe9d6af4d81d404d12fd891a75a74cda59a48af74"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        71
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        72
+      ],
+      "source": "映画「ALWAYS 三丁目の夕日」のメインテーマでは、冒頭の穏やかな場面を過ぎてVI<sub class=\"symbol-quality\">m</sub>に入ったところ(0:44-)から、大半の場面で3rdシェルがコードチェンジ頭の音として選ばれています。",
+      "translation": "《ALWAYS 幸福的三丁目》的主題曲，越過開頭平靜的段落，在約 0:44 進入 VIm 後，大部分和弦轉換的第一音都選三音。",
+      "source_sha256": "5bd4c3c013861cf2cb2fde364fb864ec141780f771c87a3b45a387a2838a7087",
+      "translation_sha256": "2986f4150c86697d62d20c753b80dcde01997d6be881b6faedcf6e10e321381a"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        73
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "source_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f",
+      "translation_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        74,
+        75
+      ],
+      "source": "坂本龍一の「Aqua」は、映画のために書かれた曲ではないですが、映画「怪物」の劇中音楽としておなじみです。  \nこの曲はまず0:10-から始まるVI<sub class=\"symbol-quality\">m</sub>III<sub class=\"symbol-quality\">m</sub><sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">V</sub>IVに対するメロディの乗り方が3<sup>rd</sup>の連続になっていて、このフレーズは曲中で何度も繰り返される中核的な存在となっていますね。さらにもうひとつ、1:00-の箇所では、ラ-シ-ドと上行するベースにド-レ-ミとメロが重なり、先ほどとは正反対の順次上行で3<sup>rd</sup>を利用します。情緒豊かな3<sup>rd</sup>シェルと上行/下行の対比によって、シンプルなピアノソロ曲でも豊かな表情を生み出しているわけです。",
+      "translation": "坂本龍一〈Aqua〉雖然原本不是為電影創作，也因《怪物》採用為配樂而廣為人知。\n\n0:10 起，VIm、IIIm/V、IV 上的旋律連續採用三音；這個樂句是全曲反覆出現的核心。1:00 左右，低音沿 La、Si、Do 上行，旋律疊上 Do、Re、Mi，改以相反方向的逐級上行運用三音。豐富的 3rd Shell，加上上行、下行的對照，讓簡單的鋼琴獨奏也有多樣表情。",
+      "source_sha256": "367a27293cb83f95daf4f6adee1905dff301e76607efc99011f9855d5767bd9b",
+      "translation_sha256": "4a4175e2e605d055e8bb5b426e7c424648c8429fd3a84b1b8c6f0a5390b0279b"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        76
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "source_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf",
+      "translation_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        77
+      ],
+      "source": "映画「ニューシネマパラダイス」の「愛のテーマ」では、冒頭6-2-5-1の進行に対して3rdシェルが連続して乗っていきます(0:12-)。心を揺さぶる感動的なテーマ曲を作りたいという時に、3rdシェルは非常に強力な選択肢となります。",
+      "translation": "《新天堂樂園》的〈愛的主題〉，約 0:12 起，在 6–2–5–1 的開頭進行上連續使用 3rd Shell。想寫出感人、撼動內心的主題旋律時，它是非常有力的選擇。",
+      "source_sha256": "13debf001bb3c46ea2bb223a496ab186215e9fae18b197091a2cfa196ffac06d",
+      "translation_sha256": "c69523c72d756d595868a5b8eb4063f6cdefd30d46cb34409cb7fd34a60771ca"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        78
+      ],
+      "source": "#### 3rdシェルの弱点",
+      "translation": "#### 3rd Shell 的弱點",
+      "source_sha256": "994f8dae257c79872daba34d1be886d14a3255998a5143c5ffe5c5f02dc4da7e",
+      "translation_sha256": "6d3c9c40ae17999feff0dd18085c839efd78f2228cff8b556c54c6575ffed1bb"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        79,
+        80
+      ],
+      "source": "そんなわけで、幾らでも使えて曲想がドンドン豊かになっていく3rdシェル、これといった欠点は無いのですが、強いて言えば*情緒が強くなりすぎる危険がある*くらいでしょうか。カラッと明るい曲や元気な曲では、Rtや5<sup>th</sup>の方が活きるという可能性があります。  \nそれからIやVI<sub class=\"symbol-quality\">m</sub>のコード上で音楽を完全に終わらせたい、完全なるフィナーレを演出したいというときにはやはりRtの方が適役となるでしょう。先ほどの「ALWAYS 三丁目の夕日」のテーマでも、最後の最後はRtでどっしりとシメています。",
+      "translation": "三音可以反覆使用，讓音樂更豐富，沒有太明顯的缺點。真要說，就是*可能讓情緒過於濃厚*。乾爽明亮或充滿活力的歌曲，根音與五音有時更合適。\n\n另外，在 I 或 VIm 上想徹底結束、營造完整終幕時，根音通常更適任。前面的《ALWAYS 幸福的三丁目》主題曲，最後也是以根音穩穩收尾。",
+      "source_sha256": "53845b68be4c26cb4971b7999a152c83bc6e3d1941faee20e60748ab2941ec2e",
+      "translation_sha256": "ab7337a285b4daed10502209e88271ce14757003fba3576738349688319679da"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        81
+      ],
+      "source": "シェルごとの違いは決して優劣ではなく、あくまで演出できる方向性の差であるということは忘れないでいつつも、3rdシェルの便利さはぜひ活用してみてほしいと思います。",
+      "translation": "別忘了，Shell 的差異是表現方向，而不是優劣。不過，仍很值得積極試用三音的便利性。",
+      "source_sha256": "f1fd5d78af3b67ae4c1c89d76f300e487783f25ce1ae0f358776eb0112fa6433",
+      "translation_sha256": "1aa29401793976abe8a8abbad27a43fe22712fd277e4ca738a194f9976e0ce52"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        82
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        83
+      ],
+      "source": "- コードの長短を決定する3<sup>rd</sup>は、その明るい/暗いのカラーを強化し、情感を強める機能があります。\n- Rootシェルと違い、どれほど連続で繰り返しても退屈になることがなく、極めて使いやすいシェルです。\n- ただしストレートさには欠けるので、曲調によっては使いすぎが好まれない可能性もあります。",
+      "translation": "- 三音決定和弦的大、小性質，能強化明暗色彩與情感。\n- 相較於 Root Shell，它即使連續使用也不容易無聊，是非常好用的 Shell。\n- 不過，它較缺乏直接感；有些曲風未必適合大量使用。",
+      "source_sha256": "04c83f47a1d1312d7d7b161e2992ca41e6f8deecca2945a12e4697e84097e4c9",
+      "translation_sha256": "21363a256af5f076d23aeb0b7360f28c99d611066ea2cfe129ca25dc5d146a2f"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

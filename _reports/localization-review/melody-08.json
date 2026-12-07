@@ -1,0 +1,1045 @@
+{
+  "section": "melody",
+  "unit": 8,
+  "review_notes": [
+    "逐段核對伴奏改變、長音與空白、三種入唱時機的每首例曲、所有時間及三則註腳。",
+    "恢復 My Way 引句的中文全文與原轉折，拆回合併的減法美學／人物與背景段落。",
+    "補回〈ミュージック〉關鍵詞、搖滾喊句、Spitz 歌名位置、NiziU 的助跑與重心詞、John Lennon 1:49 歌詞與轉調關係，以及山口隨節奏搖擺和錄音聲學細節。",
+    "2026-11-29：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/08-body.md": "8df067f548e4f82396815d03279207533d02750ce3f2f6a32bcd84b0bb5bdcfb",
+    "_sources/melody/08-translation-template.md": "31694d83c298712b5756100881bb800eed13d60c882cf0a93c19bb4821476603",
+    "_sources/melody/08-zh-draft.md": "ffb92daba8c43a7d9a6be4914b40f0cef2b780ff0b605dac0e9c6cc795fef215",
+    "03-旋律篇/01-結構拆解/zh-TW/08-旋律與伴奏的時間關係.md": "6e47e7619861d2019248cb2237491cd78bb662ed6e1446aa74e8ed3152f1633a"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.533167+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/08-body.md",
+      "sha256": "8df067f548e4f82396815d03279207533d02750ce3f2f6a32bcd84b0bb5bdcfb"
+    },
+    "template": {
+      "path": "_sources/melody/08-translation-template.md",
+      "sha256": "31694d83c298712b5756100881bb800eed13d60c882cf0a93c19bb4821476603"
+    },
+    "draft": {
+      "path": "_sources/melody/08-zh-draft.md",
+      "sha256": "ffb92daba8c43a7d9a6be4914b40f0cef2b780ff0b605dac0e9c6cc795fef215"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/08-旋律與伴奏的時間關係.md",
+      "sha256": "6e47e7619861d2019248cb2237491cd78bb662ed6e1446aa74e8ed3152f1633a"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "この記事では前提知識として、リズム編I章の序盤で紹介される[小節](SQPROTECTED001TOKEN)という言葉を知っている必要があります。",
+      "translation": "閱讀前，需要先了解節奏篇第一章前段介紹的[小節](SQPROTECTED001TOKEN)。",
+      "source_sha256": "b668e61ba724d5e782b781a644bca66cd29f080bb78f1b0204fb79a4fbbea7ec",
+      "translation_sha256": "45ac323147c051cd5455c4b7ac3fe62590933c2c8aab03721b6f48d0b2ee89b1"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[音域と5種類の進行](SQPROTECTED002TOKEN)、[全音と半音](SQPROTECTED003TOKEN)。これでタテに関する情報はだいぶ集まってきました。  \n今回は、*ヨコの関係*に関するポイントをいくつか見ていきます。",
+      "translation": "[音域與五種進行](SQPROTECTED002TOKEN)、[全音與半音](SQPROTECTED003TOKEN)，已累積不少縱向資訊。  \n這次改看*橫向，也就是時間關係*。",
+      "source_sha256": "d8eb338d9a95b4e4e467f659c83bf824e135ee4806fdd891b5557ea59c643bbe",
+      "translation_sha256": "469184022fe7cf3a41bb3454be79b323051fa6bc5b065b187749cae02362d5bb"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 1. 伴奏との関係性",
+      "translation": "## 1. 與伴奏的關係",
+      "source_sha256": "289e40bd3fff91a530120463b107616eb20df1268b45c28b2bd0ddc995276ad2",
+      "translation_sha256": "0ff58b3c12f287ce29b092f86075d4e3509476b1d53c255bcd3369398506078f"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "これまで全く触れてこなかった要素の一つとして、*メロディと伴奏との関係性*というものがあります。ここまでメロディの動き方ばかりに注目してきたけども、実際にはメロディと伴奏がワンセットでひとつの音楽です。",
+      "translation": "前面主要注意旋律如何移動，還沒談*它與伴奏的關係*。實際上，兩者合起來才是一首音樂。",
+      "source_sha256": "31f9e45a48ae2a58b80822113637e2f644e2772ba129d4c62c0d443e1f016151",
+      "translation_sha256": "0943b20a605a2f825f8d5577338c1c2f4844e0ad76eec940a01184b1dfd1a1c0"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "二者の関係性についてはII章以降に詳しく扱うわけですが、本当に基礎的なところだけ先にチェックしておきたいと思います。",
+      "translation": "第二章以後會深入，這裡先確認最基礎的部分。",
+      "source_sha256": "779a8a0d3c8680ae971b9a51b1da869f1bdea065ce3d77d00bf86d5e65cca364",
+      "translation_sha256": "e9715a1846477c0d6bf89da1a30a849c5d4ad179197137d2025de4220ed177d2"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "### メロディの聴こえ方を変える",
+      "translation": "### 改變旋律的聽感",
+      "source_sha256": "5f65b102dce9a3604f7f82b5f31132e53bdf36e8eec7fde05ba789dd585d02a8",
+      "translation_sha256": "c0b978ec39e6df3e64e62e90dde765d34cfcaa451f4cdf1186cc5a6b9b06b9cd"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "[モチーフ](SQPROTECTED004TOKEN)の回では、メロディ作りにおいては単純なリピートも効果的という話でした。より極端な話をすると、メロディが動かなくても、**伴奏が移り変わっていけばそれだけでパートが成立します**。",
+      "translation": "[動機單元](SQPROTECTED004TOKEN)說簡單重複也有效。更極端一點，就算旋律不動，**只要伴奏在變，也能形成段落**。",
+      "source_sha256": "9014e697554223c52846b6371e6c72296bbb61ef0503cd2ee37d2a24fe73a91b",
+      "translation_sha256": "34bac6bb4a362c0b2f7c7df1903ecbe5b9010bd8edee59d60562d422e72d738d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "こちらは非常に極端な例で、*サビの中で音の高さが一切変わらない*という作りになっています。メロディは単調な同音連打ですが、伴奏のコードが変化することで、結果的にメロディの質感の感じられ方というのが微妙に変わります。そのため曲が動いている、進んでいるという感覚は十分に得られるわけです。",
+      "translation": "這首副歌*音高完全不變*，只反覆同音。但和弦移動，改變了旋律的質地，因此仍有推進感。",
+      "source_sha256": "2a18c6813c27d257619ed85e97979c6d4931512fb12e3409dc067c9ce2c5d7b5",
+      "translation_sha256": "8f4d5970870ae7ffb06b3442d241b5ca5961526e470c33ccb454ab321881d93e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "こちらもさらに究極的な例で、ただ**1音を伸ばしっぱなし**なだけでサビが終わります。こちらも伴奏のコードが移ろい、ギターの合いの手が入ることでパート内の彩りを作っています。このように一つの音を長く伸ばすメロディは「*ロングトーン*」と呼ばれます[^sq-1]。",
+      "translation": "這個例子更極端：副歌**只把一個音拉長**。和弦、吉他回應句負責變化。這種拉長音的做法，可稱為*長音（Long tone）*[^sq-1]。",
+      "source_sha256": "5898393662ca82378fa738cebca60d1c806085aa9f95bea58f4cd8476d2e777e",
+      "translation_sha256": "2f013b7cf2586365e6c738c726c80e393671b5de3bc825bdfc53d3d567bd352f"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "ロングトーンはシンプルかつ印象的であるので、メロディ作りにおけるある種の必殺技のようなものと言えます。伸ばして、その後ちょっとしたフレーズで区切りを作って、また伸ばして…で十分魅力的なパートが出来上がります。",
+      "translation": "長音簡單又醒目，像寫旋律的一招絕技。拉長、接一小句收尾、再拉長，就可能很有魅力。",
+      "source_sha256": "96007ef314fba96cc95a0ca0ea69b60f59d471a99a43865bc0f8137d02d25834",
+      "translation_sha256": "5f913e581d98a902667fe7829c3447263167701da08a6fb2247ad56eae0e74cc"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "伴奏のコードによってメロディの印象がどう影響されてくるかについては、II章で詳しく取り扱うことになりますが、「メロディを伸ばしたいけど退屈にさせたくなければ、コードを変えるという手がある」という発想は持っておくとよいでしょう。",
+      "translation": "第二章會詳談和弦如何改變旋律的感受，但先記得：想把旋律拉長又不無聊，可以讓和弦改變。",
+      "source_sha256": "1dc74a048f3ce5f1c616961d3843c9f923cfc9a749bf7e667b34b3febe7acb07",
+      "translation_sha256": "696c56eb40f9bba9afbb45b06ac28f518b6b7a6b0f235fdb45b9115868f072ba"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "### メロディに空白を設ける",
+      "translation": "### 在旋律裡留白",
+      "source_sha256": "c91903bed2d025ce1d871f8bec899edc6673552b5b65b19d85487054596e3b95",
+      "translation_sha256": "ad6bc2530a05bde89bc5fe543a9e34c9c4571e4d794b85e6aaf83f5c6572e4cc"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "より抜本的なことを言うと、伴奏だけでも楽曲は成り立つわけですので、**メロディのない“空白の時間”を設ける**ことが、表現として非常に効果的である場合もあります。メロディラインでの特徴的な空白は「静けさ・澄んだ感じ・停滞・ためらい」などといった様々な表現へと昇華させることができます。",
+      "translation": "既然單靠伴奏也能成立，**留一段沒有旋律的時間**，也可能很有效。這種空白能表達安靜、清澈、停滯、猶豫等不同情緒。",
+      "source_sha256": "4b6b005f08f9dae9eb910b988539270652ab12185d69fb7e1ed9ca27e5b59ea3",
+      "translation_sha256": "0663c4cb2ab14cbaf4c4de052857b0695aa7bc72af7d43fa49ec51bb6e9ae66f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "#### Frank Sinatra – My Way",
+      "translation": "#### Frank Sinatra – My Way",
+      "source_sha256": "ba55ede13562158b4c5955f8b3083a872b3d7664d5d76b5900d94577a10daf8c",
+      "translation_sha256": "ba55ede13562158b4c5955f8b3083a872b3d7664d5d76b5900d94577a10daf8c"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "こちらは一言一言の間に毎回ちょっとした隙間が挟まるという特徴的なメロディ構成をしています。「今までの人生を振り返る」というようなテーマの歌詞で、ポツリポツリと言葉が出てくることで、あたかも語りかけているような調子が歌にリアリティを与えている側面があります。非常にユニークな空白の活用法ですね。",
+      "translation": "這首每一句之間都有小間隙，配合回顧人生的主題，像在緩緩說話，增加真實感。",
+      "source_sha256": "50e339fc585fb68108ac3632798fe19a58def9f364100eadc974aef29db150d7",
+      "translation_sha256": "5b84a337c9a0d3279d823dead657f60170c55dac6188d740fc1d58413e1e24aa"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "例えば0:56〜の一連などはその効果が顕著です。",
+      "translation": "例如 0:56 起的一連串樂句，就特別能聽出這種效果。",
+      "source_sha256": "06248762325a021346a9bf00cd289267e7b88b24ede2119b689822e518897cbf",
+      "translation_sha256": "423ed692275a90fa85165d7d76130d37ca94b3c85fd704738c5d59672f1a91c6"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "> Regrets, I’ve had a few. But, then again, too few to mention\n>\n> 後悔も、少しはあるけど、 でもやっぱり、言うほどにもないちっぽけなことだ\n>\n> Paul Anka (Lyrics). “My Way”.",
+      "translation": "> 後悔，我也曾有過幾件。不過，再想想，其實少得不值一提。  \n> Paul Anka，〈My Way〉歌詞。〔依原文列出的英日文引句合併譯為中文，保留原有轉折。〕",
+      "source_sha256": "4a70773f95a7f77170ff541ae63ec6bdb766561e2be7989841a4956b94ecad98",
+      "translation_sha256": "77f0a23c446c15cadf8891c6535f562a6210a7ff7f7f42a4f53dfa4f68278cf2"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "前半の内容を“But”で切り返して否定するという起承転結の利いた歌詞ですけども、その都度に空白が挿入されることで、「言おうかどうか迷って、結局言わない」というような繊細な感情の揺れ動きを、時間を使うことでリアルに表現していることが分かります。もし空白なしにメロディを詰め込んでしまったら、“But”の登場が速すぎて、歌詞の微細なニュアンスが変わってしまうでしょう。",
+      "translation": "歌詞先提出前半的內容，再用「But」（不過）轉折、否定，起承轉合很清楚；每個地方都加入空白，就能透過時間，真實呈現「想說又猶豫，最後決定不說」這種細膩的情緒晃動。如果毫無空白地把旋律塞滿，But 便出現得太早，歌詞的細微語氣也會改變。",
+      "source_sha256": "f68a52700c473a6cfb8c9796eb9bc719ba2ef67dbc52415f540028c83f7534f2",
+      "translation_sha256": "63a9241f1848423c86a4ecd4f071c149b660d2ebc8344591d7799c5dbe780b03"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "#### サカナクション – ミュージック",
+      "translation": "#### サカナクション – ミュージック",
+      "source_sha256": "2efe22e6ca0682a6053e7c62df973531fe6787ee3e28d1d27da99c55347e8c66",
+      "translation_sha256": "2efe22e6ca0682a6053e7c62df973531fe6787ee3e28d1d27da99c55347e8c66"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "1:54~のサビが特徴的で、「消えた」という一言に強いエコーがかかってゆっくり消えていくという構成になっています。この曲は半分ダンスミュージックであり、サウンドを聴かせるためにメロディが控えめという側面もあるでしょう。",
+      "translation": "1:54 起的副歌很有特色：「消えた」（消失了）這一詞加上強烈回聲，慢慢消去。這首歌有一半是舞曲，也可能是為了讓人聆聽聲響，才讓旋律較為收斂。",
+      "source_sha256": "98b881f1d8b8d2c144262df8084c819fd9080732840224de37bd21903be9ded0",
+      "translation_sha256": "e9c2f6e6b04006a5c0e9298fab7b6334e09538ea6495548e6b88daeae935e7a7"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "一方4:03~からの大サビでは言葉数がギュッと詰まった激しいメロディが現れます。これによって曲全体を見たときの緩急のコントラストが際立ち、メリハリのある展開が構成されています。",
+      "translation": "4:03 起的大副歌卻塞進密集、激烈的旋律，前後緩急形成明顯對比。",
+      "source_sha256": "6c0cfaec0d3ecbde88e96085b94a0a202806ff3f094f0619e6754979a252132b",
+      "translation_sha256": "17958a7192c3ec6641a8d9f27e82c0803458486862c9b3b347a657cace1ae917"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "#### 吉澤嘉代子 – 残ってる",
+      "translation": "#### 吉澤嘉代子 – 残ってる",
+      "source_sha256": "c6b75fa8a177be459cf78f9bb025eec55a4a233d78957df2a539a12146efc957",
+      "translation_sha256": "c6b75fa8a177be459cf78f9bb025eec55a4a233d78957df2a539a12146efc957"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "こちらも「My Way」と同様に、ゆっくりと始まる“語り”のようなメロディが、倦怠感や停滞感を演出していますね。この曲の場合、前半/後半ではなくメロ/サビ間でコントラストが形成されていて、サビだけが急き立てるような調子になっています。",
+      "translation": "同樣像緩慢說話，表現倦怠、停滯。但這首是在主歌與副歌之間建立對比，只有副歌變得急促。",
+      "source_sha256": "f80e59562be1f4689ac74f88eed8191d61c55619d3a782ae7612b60ce2c2ee2a",
+      "translation_sha256": "3d4828f4a65a18ac5de88c4924964be6d6a0f381d49f9d3e5b6931d6a5e2110f"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "この曲もテンポがゆっくりですから、その中で緩急を構成するにあたって、メロでの空白はとても重要な役割を果たしています。",
+      "translation": "速度本來慢，主歌的留白就更重要，幫助在同一速度中形成緩急。",
+      "source_sha256": "3f86ed2a2ec9b05546f1faecb537468721955729cc04815d8925aacfc7d298f2",
+      "translation_sha256": "cbd834e17cb36c244882e3e2d7b2063198ee1f45bdfe15626576e2028cd9bcc7"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "#### 引き算の美学",
+      "translation": "#### 減法的美學",
+      "source_sha256": "7aacaeccc18001ccf2c5cd327433ed3c14809d16e06801d5f1cd8fcb3d9108d0",
+      "translation_sha256": "4e1ed082682e06ad6d0837a9e66def37b7a758a587ebc73be97134cf12f3efd3"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31
+      ],
+      "source": "同じ音を繰り返す、長く伸ばす、メロディを鳴らさない……。このような基本動作を改めてここで確認したのには理由があります。ここまでで「跳躍上行」とか「傾性音の解決」とか、いくつか理論的な知識を学んできました。  \nそうすると、人間どうしてもメロディを「どう動かすか」という方向に注意が向いてしまって、今回紹介したような逆方向のアプローチというのをついつい忘れてしまいがちです。つまり、動かしすぎ・詰め込みすぎなメロディに走ってしまうリスクが考えられます。それを予防するような意味を込めて、ここでしっかりと紹介をさせてもらいました。",
+      "translation": "同音反覆、拉長、不唱……之所以在這裡重新確認這些基本動作，是有原因的。前面學了跳進上行、傾向音的解決等理論知識，人很容易只把注意力放在「要怎麼讓旋律動」，忘了這次介紹的相反方向，結果寫得動作太多、音符太滿。為了避免這種情況，才在這裡特別介紹。",
+      "source_sha256": "6489addcd55e03a984dcba4d8cbd3ec4421fc20162dc9e60efc8c740884f65ec",
+      "translation_sha256": "0775e181351ed2114a7079b02289329b93043a85b18d938991042f55263150aa"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        32
+      ],
+      "source": "こと歌モノにおいては、伴奏が「時間・場所」であり、そこに乗る歌が「登場人物」であるというような関係性が自ずと想起されます。メロディ作りにおいて全体像のビジョンが大事という話は以前にありましたが、メロディラインだけでなく伴奏との関係性まで含めてビジョンを構築できると、より幅広い、より奥深い表現が可能になります。",
+      "translation": "尤其在歌曲裡，自然可以把伴奏理解為「時間與場所」，歌聲則是置身其中的「人物」。先前說過，寫旋律時要有整體構想；如果這個構想不只包含旋律線，還包含它與伴奏的關係，就能做出更寬廣、深刻的表現。",
+      "source_sha256": "224c20d4b3fe020ab68d7448c0c791b0b5293338b6c387cbc018f024340a409e",
+      "translation_sha256": "1622bf24b0ae1fcc4eb256a7eab94abca2823cf811c6a93fb665dcd776946a56"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 2. 歌い出しのタイミング",
+      "translation": "## 2. 開始演唱的時機",
+      "source_sha256": "0e4c52f8b89c50002f984edb77e4a3a3acce2404626d0dfde043bfa938227761",
+      "translation_sha256": "24c33e1d85090ece9970f33be05883054e9a25fe29688a9ea20ea67df8db9232"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        34
+      ],
+      "source": "もうひとつ歌と伴奏の関係性で注目すべき点として、**パートの始まりに対して歌がどのタイミングで入ってくるか**というのがあります。",
+      "translation": "另一個重點，是**相對於段落開始，歌何時進來**。",
+      "source_sha256": "69aa7fc36b7b5bac1ac3e3db1e1ecaa628dc8d666183c334dd03c0941a0cc56e",
+      "translation_sha256": "9e3d067ed31e91e3e60de5073a685f2ad2c2e2928102b4f5f0c5750e60b4871b"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        35
+      ],
+      "source": "例えばメロからサビへパートが移るとき、伴奏隊は楽器をジャーンと鳴らしたり、シンバルをバシーンと鳴らしたりして、サビに突入したことを明示しますよね。そこがメロとサビの区切りということになるわけですが、その区切りに対してメロディがどう乗ってくるかというのは3種類に分けられます。",
+      "translation": "例如從主歌轉副歌，伴奏可能以和弦、鈸聲宣布新段落。旋律相對這條分界，可分三種。",
+      "source_sha256": "1d2afdced773acfffffc13e11ce0527b1c9507cfd1078d4930684ffc21946a8d",
+      "translation_sha256": "0c4b233dd88d7c8b9bd4f15c0d711dcb51bffa499fd2d307e04af17a21143067"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜旋律進入的時機\n> 「メロパート」＝主歌段落；「サビパート」＝副歌段落。括號「メロディが入るタイミング」＝「旋律進入的時機」：①與副歌段落開始同時；②提前進入；③稍後進入。\n> <!-- sq-image-note: melody-08-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "4844bac1cf7c2bdd0b11b4b2e8921e7b13e501d4157baebdea424666bb5b9fa6"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "- ①小節の先頭ぴったり(同時型)\n- ②小節の先頭より手前(先発型)\n- ③小節の先頭より後ろ(後発型)",
+      "translation": "- ① 與小節開頭同時進入：同時型。\n- ② 比小節開頭早：先進型。\n- ③ 比小節開頭晚：後進型。",
+      "source_sha256": "f89c73cc3624c274b1c0d37d40a61904869fc63c93cefea9b8540e2ca74f0fc1",
+      "translation_sha256": "234e1f58d368f3243ae42a132fcddeb0726ed8521458af8bd8feaf033c1f5f22"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "この3つですね。3つそれぞれがどのような効果を持つのかを、確認していきます。",
+      "translation": "分別看看效果。",
+      "source_sha256": "c9af2aa46511f9394e5eee2ffebed6f7bdc1d6bfffa1c7f423e18d3450981f40",
+      "translation_sha256": "0cc6e8a9feb778930b13c739dbe0eedfe1a12c4d31c18f1114168024a24cc4ed"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "## 3. 同時型のメロディ",
+      "translation": "## 3. 同時型旋律",
+      "source_sha256": "7e6b62180689471b08bdd9a25d250140c0e80ddcf43b89efb89b36aee676f36a",
+      "translation_sha256": "3a54b86070e6708b8bc3a75da0bd9e9c10bf6cb0c94b9c9312eb69f8f9acb191"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "①の同時開始型は最も明快単純でわかりやすい形です。全員がドカーンと一斉に始まるので、その瞬間のエネルギーの総量は三種の中で最も強く感じることになるはずです。",
+      "translation": "① 最明快，所有聲部同時開始，瞬間能量往往最集中。",
+      "source_sha256": "b51b3e01a2c63dc9efed9ae486082de0653c4c23f4c65568dd5be739433f8f07",
+      "translation_sha256": "63cfed2f219f329976134356dd2d21c5b48d667e79096c222b17f28ff455181c"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        43
+      ],
+      "source": "特徴的な4曲をピックアップしました。",
+      "translation": "這裡選四首典型歌曲。",
+      "source_sha256": "74e156f8d958be635f329570fbe739d481da70dac867fe8c8b5fc70dcd190762",
+      "translation_sha256": "6065907a0a6d94f993ece8586bc6324eaa4c749b3b1a19a03201935a24a10231"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        44
+      ],
+      "source": "「創聖のアクエリオン」は、サビの直前で全員の演奏が一旦止まりますね。「*ブレイク*」と呼ばれる演出技法です。全員が止まってから、歌も含めた全員で一斉にサビへ突入する。「同時型」のメロディが持つ一体感を活かす最もベタなテクニックと言えます。",
+      "translation": "〈創聖のアクエリオン〉副歌前全體暫停，這叫 break，再連同歌唱一起衝進副歌，最直接展現整體感。",
+      "source_sha256": "ad46715120413423412bac1d72b16b4874c78a240e850d245978b65f97dd166a",
+      "translation_sha256": "c6b395dc41eb1f4438c7f970d13c61a1786479770ed925cde46348d2565c6606"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        45
+      ],
+      "source": "「American Soul」も似たようなことですが、こちらはギターが残り、ドラムのフィルインがあってからサビという、ロックバンドならではの形になっています。「同時型」にはパワフルさや豪快さがあるので、「You are Rock ‘n’ Roll!」と叫ぶ今回のような曲にはピッタリ。ロックとの相性がいい表現法でもありますね。",
+      "translation": "〈American Soul〉做法相似，但吉他留下來，接著鼓做過門才進入副歌，很有搖滾樂團的特色。同時型既有力量又豪邁，非常適合這首大喊「You are Rock ’n’ Roll!」（你就是搖滾！）的歌，也是與搖滾很合拍的表現方式。",
+      "source_sha256": "8c05fd0dafe5353221cc5cb15fc6c5d371f6542ca09d66edd2494f20aaf29bfa",
+      "translation_sha256": "2b6d904287d1bab5be8b9b2b5419002bfacd13e0057139c37b35e85bdd97bd09"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        46
+      ],
+      "source": "「Pick Me Up」はサビの前に「3,2,1」というカウントダウンが入っているのが特徴。カウントダウンしたからには、小節の頭ぴったりに入るのが理想的な演出になるでしょう。",
+      "translation": "〈Pick Me Up〉在副歌前倒數，既然倒數，準時落在小節開頭，就特別有力。",
+      "source_sha256": "36dc7411b6e2418876a6100a35706dbd3fddfaef184e6ba44b45b4ac5775fc42",
+      "translation_sha256": "3328a76d4afc18620e254d218191025f60254f582ea153e654716d0e346b62cd"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        47
+      ],
+      "source": "「恋」は、サビが始まる瞬間だけでなく、その後もほとんどのフレーズにおいて小節の頭から綺麗に入っているのが特徴です。比較論としてはこの「同時型」は最もシンプルで分かりやすい歌いやすい、大衆性のあるスタイルだとも言えます。加えて区切りの分かりやすさは、ダンスの振り付けの分かりやすさにも繋がりますよね。「誰もが親しみやすい」という方向性を考えたときに、小節頭から始まる「同時型」は強みになります。",
+      "translation": "〈恋〉不只副歌開始，後續多數句子也從小節頭進。這種方式簡單、好唱、好理解，也方便編舞，適合親切的大眾方向。",
+      "source_sha256": "1012ae707599d12daf875a183a1fe39b94e5f433a5702d10947ad711f46036cf",
+      "translation_sha256": "9b05f3c13a8b0f6a2cad7f459f8206093eefc40e1fe1386daf0ed1ee7b7a83ea"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        48
+      ],
+      "source": "このように、「同時型」は*一体感・パワフルさ・豪快さ*、あるいは*明快さ・分かりやすさ・シンプルさ・素朴さ*といった要素を持っていて、それを活かすようなテーマ性や演出・構成などがあると相乗効果を発揮することができます。",
+      "translation": "總體而言，同時型能表現*整體、力量、豪爽*，也能表現*明快、單純、樸素*。若題材、編曲也配合，就能加乘。",
+      "source_sha256": "ab519a24cbc8754e79d0c674651610824ebb18b201de2371833fc9897cabe6be",
+      "translation_sha256": "a99604377a5602ec648a35b686e7154330d9201665dfa83bb01a678021ed9779"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        49
+      ],
+      "source": "## 4. 先発型のメロディ",
+      "translation": "## 4. 先進型旋律",
+      "source_sha256": "71204799e8828860ef830fe28a8ae6aa7a98f41e9efc633a9c013bacf4b00821",
+      "translation_sha256": "1c5deb2cd781f9ad43b7d0f5f053176979ba0f37f31965ee46c55554cf13228c"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        50
+      ],
+      "source": "②が実は、メロディメイクでは一番効果的と言われる形で、**弱起<sub class=\"eng de\">Auftakt/アウフタクト</sub>**という名前がついています[^sq-2]。  \n多くの曲では、小節の頭でコードが切り替わったり、クラッシュシンバルが鳴ったりしますよね。アウフタクトはそれよりも“フライング”で歌い始めるわけなので、そのぶん聴き手の注意を引き付けることで「*小節頭の音をハイライトし、強調する働き*」があるとされます[^sq-3]。",
+      "translation": "② 其實被認為是旋律創作中最有效的形式，稱為**弱起（Auftakt）**[^sq-2]。  \n很多歌曲在小節頭換和弦、敲 crash 鈸，弱起卻先於這些聲響開始唱，因此先吸引注意，據說具有*凸顯、強調小節頭那個音*的作用[^sq-3]。",
+      "source_sha256": "fedfd28e7b9ca88202e79c572a5b7185d2f54747d027c6335e58815e5d483832",
+      "translation_sha256": "82d91b8da855e4fbed8df97d2f224f6091df00ba8559a9323f210c5ae417846a"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        51
+      ],
+      "source": "メロディが全体をリードする形になるので、歌曲では最も歌を引き立たせる形といえそうですね。今回はその効果が分かりやすい例をピックアップしてみます。",
+      "translation": "歌唱走在前面，特別能突出旋律。看看實例。",
+      "source_sha256": "2999e4656b3194443d163a2ad96f7bd7503d7cf5ca26e5d76dbc0ec4944fc856",
+      "translation_sha256": "78645c4fb0bbdd00a4195b1e2bfcce3ee80b624cc9417f799dc442bea2e712b5"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        52
+      ],
+      "source": "#### 春の歌 / スピッツ",
+      "translation": "#### 春の歌／Spitz",
+      "source_sha256": "3108343817ab5daadf0ebafb2a04cd927c1b5fc7a3e1434ce156b1e6db04a35d",
+      "translation_sha256": "f060b5cfd6a741626b0ba6ef3c28f6844385087bda757fdcacaffc0c92bad4de"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        53
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        54
+      ],
+      "source": "こちらザ・典型例で、 ボーカルだけが「春の」と先行することで、タイトルを際立たせています。先発型の中でもこんな風に周りの楽器が全員消える演出を伴うものは、いちばん「ボーカルを聴いて!」というのが分かりやすい、聴き手に優しい演出と言えますね。",
+      "translation": "這是非常典型的例子：只有人聲先唱「春の」（春天的……），藉此凸顯歌名。在先進型之中，像這樣讓周圍樂器全退開的安排，最清楚地傳達「請聽人聲」，是很容易讓聽眾掌握的設計。",
+      "source_sha256": "390109f9c72b6913c1ad187b95104e58fb78872eaee5a0790bf561ab3d40d234",
+      "translation_sha256": "5d98f1c092f8cec833aba912283d508a0a26c20d6867867128e2690abd91684c"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        55
+      ],
+      "source": "#### Make You Happy / NiziU",
+      "translation": "#### Make You Happy／NiziU",
+      "source_sha256": "2936aabaa675528ac198845fe4d58008474cd5f141f902a254804cef2e320fa8",
+      "translation_sha256": "552e00f2aeef461be4dce5fe7214de801d8d0436da17264ce096031b22e7b28a"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        56
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        57
+      ],
+      "source": "NiziUの代表曲「Make You Happy」も先発型ですが、こちらは少し歌詞との関係性が異なります。この曲においては先行する「Ooh I just wanna」の部分は歌詞としてはあまり重要でなく、それが先行した*結果としてタイトルである「make you happy」の部分がサビの頭に来る*という点が重要です。  \nですからこの場合は歌が先陣をきって音楽をリードというよりは、ドラムのフィルインと足並みを揃えた“助走”のような役割をアウフタクト部分が担っていて、盛り上がりのインパクトの重心としては「同時型」に近いものがあると言えます。その後の「What do you want? what do you need?」の部分も同様にwant,needという単語があくまでも主役で、「What do you」部分は助走という構図。こんな風に、強調の度合い次第ではアウフタクトを軽い助走のように使うこともできるわけです。",
+      "translation": "NiziU 的代表作〈Make You Happy〉也採先進型，但與歌詞的關係略有不同。先唱的「Ooh I just wanna」（喔，我只是想……）並非歌詞中最重要的內容；重點是，*因為它提前出發，標題「make you happy」（讓你快樂）恰好落在副歌開頭*。  \n所以這裡與其說是歌聲帶頭引領音樂，不如說是和鼓過門一起「助跑」；升溫的衝擊重心，其實接近同時型。後面的問句也是如此：want（想要）、need（需要）才是主角，前面的「What do you」（你……什麼）只是助跑。依強調程度不同，弱起也能輕巧地當作助跑使用。",
+      "source_sha256": "c4fe1265d44e0e16dd56492963a8254ffb886271d512f6f7ad5de01c3ab954e4",
+      "translation_sha256": "76ac066108735953e2d1d3b962da028c0834900ae8fd32e734cff27176df9fbb"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        58
+      ],
+      "source": "#### Love / John Lennon",
+      "translation": "#### Love／John Lennon",
+      "source_sha256": "f9d3d08b2b0b8fe470d24802795926fe62922af6f27fed8d57f3874ca80aa11f",
+      "translation_sha256": "e4a44de1967c918c2c825ee6686fe64bad24708e9e45bd6f00615655be2eaa30"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        59
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        60
+      ],
+      "source": "この曲は「Love is…」という肝心の歌詞が毎回毎回アウフタクトになっています。結果として、「Love is ○○」という歌詞が提示された直後にコードが変わるため、語り手のメッセージに応じて背景が変わっていくような、心地よい展開が演出されています。  \n特に、中盤の「Love is you」の部分(1:49)などまさにアウフタクトの妙が光るところで、哲学的だった歌詞からラブソングに変わる瞬間、「you」が出てくる瞬間に曲が転調します。こうした演出は、まるで歌のメッセージの力に音楽が引っ張られたかのような印象をリスナーに与えることができるでしょう。",
+      "translation": "這首每次都把重要的「Love is…」（愛是……）安排成弱起。結果就是，每次先提出「愛是某某」的歌詞，和弦才跟著改變，營造出背景回應敘述者訊息、逐步轉換的舒服發展。  \n尤其 1:49 的「Love is you」（愛就是你）最能展現弱起的妙處：歌詞從哲學式描述轉成情歌的那一瞬間，當 you 出現，歌曲便轉調。聽眾因而彷彿感覺到，是歌詞訊息的力量拉動了音樂。",
+      "source_sha256": "604b44f25440219fa3cb35b20499012bfbcf778c6e98d93acc05ca8fdfcf4cd7",
+      "translation_sha256": "53fc1cd1cbb12e0c673c069da9d4ab24b6c455455642f11c699801fe7d347084"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        61
+      ],
+      "source": "「先行型」はこんな風に、メロディと歌詞が音楽全体の方向性をリードしているような構図を描きたいときにベストな選択肢と言えます。もちろん歌モノに限らずとも、注意を引きつける効果はどんなジャンルでも利用価値が高いですね。",
+      "translation": "想表現旋律、訊息引領整體，先進型很合適。即使不是歌唱，先吸引注意的作用也有價值。",
+      "source_sha256": "0331b582e237777f068fee20098aea8af8be673bc0611297e56a5439cbe88faa",
+      "translation_sha256": "402a44223c77f9ff736cf25196e5e12e49ef664e1110ff5dd9691481a575a85d"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        62
+      ],
+      "source": "## 5. 後発型のメロディ",
+      "translation": "## 5. 後進型旋律",
+      "source_sha256": "f4890632c18d4d8dd022c4900c53c89e858948f5bbae749e4c52d2ee135d7f76",
+      "translation_sha256": "6d485a937a718fbdcaf2107b8f5c90ac3315938e03e31d77f133501263ae6b84"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        63
+      ],
+      "source": "そう考えると、歌曲においてメロディが遅れてやってくる「後発型」はやや変わったパターンと言えます。",
+      "translation": "相較之下，歌聲晚進來，在歌曲中像比較特別的選擇。",
+      "source_sha256": "fd381bb6bce483ab02af1b9abce2fdd49e0c8518fbfd0b61ea888a7c656243dd",
+      "translation_sha256": "e0edbd6c4894a3fb48edf29561560a21402137964a3ac7103531ab935b9cf995"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        64
+      ],
+      "source": "#### Sir Duke / Stevie Wonder",
+      "translation": "#### Sir Duke／Stevie Wonder",
+      "source_sha256": "3a89a8b2ee872a37208eea23e632796348b69d5e30be585c30f1231d19e49c57",
+      "translation_sha256": "bc5b154d199f9e24c267d4054f00cb2867a20a840cba7f7f18a70912c5a07721"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        65
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        66
+      ],
+      "source": "こちらはAメロとサビが後発型です。このような「ゆったりしたパーティー」感のある曲では、歌が落ち着いて後から入ってくる形が自然に聴こえるという側面はあるでしょう。",
+      "translation": "主歌與副歌都是後進型。這種輕鬆派對感，歌聲不急、晚一點來，很自然。",
+      "source_sha256": "dc1951f7de826207aec45a898307c0d2562bf80eab5012fa99b81ea11afec0cd",
+      "translation_sha256": "37d272eccbfed4c10aa38045b751ab8b5da23421f2ed8f8679baaf25ae3549b7"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        67
+      ],
+      "source": "###### その他の“ゆったりパーティー系”の音楽例",
+      "translation": "###### 其他輕鬆派對風格的例子",
+      "source_sha256": "8abe521e4d6f26506d90d25a5d499a4bef063616bfd8211753730d578429fef3",
+      "translation_sha256": "e80b454d8ef47fbd63a18c00c8382f3091b8a53687c595b2adf8951681a84bee"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        68
+      ],
+      "source": "- AKB48 – [恋するフォーチュンクッキー](SQPROTECTED015TOKEN)\n- Daft Punk – [Get Lucky](SQPROTECTED016TOKEN)\n- Calvin Harris – [The Rain](SQPROTECTED017TOKEN)",
+      "translation": "- AKB48 – [恋するフォーチュンクッキー](SQPROTECTED015TOKEN)\n- Daft Punk – [Get Lucky](SQPROTECTED016TOKEN)\n- Calvin Harris – [The Rain](SQPROTECTED017TOKEN)",
+      "source_sha256": "89f71f4bcea2c6a45be8c40833620a3455b2ec85ae8d72e9a334aad7fe59b234",
+      "translation_sha256": "89f71f4bcea2c6a45be8c40833620a3455b2ec85ae8d72e9a334aad7fe59b234"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        69
+      ],
+      "source": "いずれもサビが後発型です。先発型は悪く言うと「歌が押し付けがましく前に出てくる構図」とも言えるので、こういう曲では歌が一歩後ろに引く形が活きているという見方ができます。",
+      "translation": "副歌也都晚進。相較先進型可能顯得歌聲急著站前面，這裡退一步反而合適。",
+      "source_sha256": "762fb2b948d6c2ce8c858e5aa5699236385a76a83cffd371af89f40c9e1064a7",
+      "translation_sha256": "181811085d30a538bd29a2366d968aec80aff846545f7d59cd231898adad98df"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        70
+      ],
+      "source": "### 心情反映としての後発型",
+      "translation": "### 反映心情的後進型",
+      "source_sha256": "b8410f154735dfc98298ad4e3a128845b89b8086d9c1ee99da2a28643e47ff5e",
+      "translation_sha256": "fa4161cd8ae76a41eec46a1d8fd1bf38f5d80a63ccc5dfef574b2c114795cfab"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        71
+      ],
+      "source": "先発型が「気持ちが急いて、言葉が先走ってしまう」ような人間の精神状態と対応しているとすれば、後発型は逆に「気持ちが追いつかず、言葉が出てこない」状態と対応すると言えるかもしれません。「伴奏は空間と時間、歌はそこに乗る人物」という構図から考えるなら、後から入ってくるメロディというのはまさしく時間の流れに置いていかれた人物の姿に見立てることができるでしょう。そのような構図があるからか、失恋や喪失をテーマにした名曲たちの中にちょこちょこと「後発型」が散見されます。",
+      "translation": "如果先進型像心急、話先跑出來，後進型就像心情還沒跟上、一時說不出口。背景是時間與空間，歌唱是人物，那麼晚到的旋律就像被時間留在後面。因此，失戀、失落的名曲也常用它。",
+      "source_sha256": "f11080aec096a06f5e7c216255c0c17fe27d25c388c21512ef02b6c68989ed46",
+      "translation_sha256": "d78d35d8d3ab924148a5d0b65e4e1b60e7c94edc2071080698f0744f93293e27"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### Tears In Heaven / Eric Clapton",
+      "translation": "#### Tears in Heaven／Eric Clapton",
+      "source_sha256": "7705e315f181f9dc9d45a1b97d140db8b7b0a50178f0b62a87a37fb25a17c79d",
+      "translation_sha256": "e9e5e08d3f113ed07a7c9cd8e0641c59ad7e496ec88287575bbe93619fae5bfa"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        73
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        74
+      ],
+      "source": "この曲は、幼くして亡くした息子に向けた哀悼の歌で、全パートがみな後発型のメロディでスタートします。小節頭にメロディが不在で後から追いつくという構図が、わびしさや勢いのなさの演出に繋がり、曲をより寂しげなものにしています。",
+      "translation": "這首悼念早逝兒子的作品，各段都以後進型開始。小節頭缺席、稍後才跟上，增添寂寥與無力感。",
+      "source_sha256": "772e8eb499bafc68cd611b3461752aa4d04c7fecaab1f9c10285c5f9310341c8",
+      "translation_sha256": "da472d5194a485765dff35eb43116b87a65e9f63cc065945224b91c30714412b"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        75
+      ],
+      "source": "###### その他の“悲哀系”の音楽例",
+      "translation": "###### 其他感傷風格的例子",
+      "source_sha256": "0a61b5f917115ef9f2b3e4e7df4f6e79438a63b45143f2d25884776b7511d8ca",
+      "translation_sha256": "b1c2c73157c45ee82956733e6a53376caa14f79530637492148181a5340b369a"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        76
+      ],
+      "source": "- ドリカム – [やさしいキスをして](SQPROTECTED019TOKEN)\n- James Blunt – [You’re Beautiful](SQPROTECTED020TOKEN)\n- Weezer – [Island in the Sun](SQPROTECTED021TOKEN)\n- Police – [Every Breath You Take](SQPROTECTED022TOKEN)",
+      "translation": "- DREAMS COME TRUE – [やさしいキスをして](SQPROTECTED019TOKEN)\n- James Blunt – [You’re Beautiful](SQPROTECTED020TOKEN)\n- Weezer – [Island in the Sun](SQPROTECTED021TOKEN)\n- The Police – [Every Breath You Take](SQPROTECTED022TOKEN)",
+      "source_sha256": "9f10c9b8d977c11c87741704574d3a815153b8e4eaecc2e40e09c7e607be207b",
+      "translation_sha256": "78fec3614c69bc09659e6a6a8a5c030930b0de7045381d580bcf28d75b401760"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        77
+      ],
+      "source": "これは確立された理論と呼ぶには微妙なところですけども、いずれもトボトボした感じ、ジメジメした感じを演出するのに「後発型」が一役買っていそうです。",
+      "translation": "這還不算嚴格確立的規律，但原作者認為，晚進可能幫助形成低落、拖著腳步的感覺。",
+      "source_sha256": "5abcff06e7406ea12f13fd9fcb0463c01d24988cccc3e8f69d5c2068227ef891",
+      "translation_sha256": "14282dfccba6630110b9d76ac10513e657940ca402b0a13db78eadc39ca8f4ca"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        78
+      ],
+      "source": "### サウンド映えとしての後発型",
+      "translation": "### 為聲響讓位",
+      "source_sha256": "a0160fe5a0f3185ed43f9e0e3eaa69715d6c9accc324167fd3762e8aaf4dbf2a",
+      "translation_sha256": "ee95f0978dac9d241e846d04c23edd5f4aba504023c90059adc02aca100840b4"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        79
+      ],
+      "source": "それからもうひとつ、純粋に歌以外のサウンドを聴かせることに重点をおいた結果としてメロディが後ろに引いているという構図もあります。",
+      "translation": "另一種情況，單純是為了先讓伴奏好好發聲。",
+      "source_sha256": "8b279d3dfe4cc1cbb4358cfd54a70c4ccd6bbec2f987db9b9f03ad7d6930d75d",
+      "translation_sha256": "aad9ad211ebc742881d08b7641f19c2b9d3a5452efd1637c3f56a964eff876da"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        80
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        81
+      ],
+      "source": "こちら、ボーカルの山口氏がリズムに合わせて体を揺らしていることからも分かるとおり、ベース・ドラム・シンセがいっぺんに「ジャン!」となるフレーズが曲のアイデンティティとなっている一曲。そのためか、それぞれの連において頭の「ジャン!」がちゃんと鳴ってから歌が入ってくる形になっています。  \n実際問題として音源に収める場合には、全員がいっぺんに音を鳴らせばそれだけ個々の音量は絞らざるを得ません。たいていドラムやベースは頭でガツンと鳴るので、タイミングをずらすことでそれぞれの音をクリアかつ大音量で聴けるという音響上のメリットが後発型にはあります。",
+      "translation": "從主唱山口隨節奏搖擺身體的樣子，也能看出：貝斯、鼓、合成器同時奏出的「鏘！」這個樂句，就是歌曲的辨識特徵。或許因此，每個單位都先讓開頭的「鏘！」完整發聲，人聲才進來。  \n實際錄音時，所有聲部若同時發聲，個別音量就不得不降低。鼓與低音通常在開頭強力發聲，讓歌聲錯開時間，就能以清楚且較大音量，分別聽見各聲部；這是後進型在聲學上的優點。",
+      "source_sha256": "d608240e48ae971a7a01c0bbd2314b382b1b70a6a90610fff54c04f79d29d30f",
+      "translation_sha256": "fc3f2687e0675d0c7fadc02d1e86b967207b380c7b48474d4a66ba6885d0a7d8"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        82
+      ],
+      "source": "ちなみにこの曲の場合、サビでは一転して「先行型」ですが、こちらもユニークで、先行している間にフレーズを歌いきって*小節の頭はポッカリ空白を作る*構成になっています。結果としてこちらも、小節頭の「ジャン!」がしっかり聴こえるようになっています。",
+      "translation": "有趣的是，副歌改先進型，卻在小節頭前已唱完，*故意把第一拍空出來*。結果一樣：伴奏的關鍵聲響清楚可聞。",
+      "source_sha256": "f8796c4076b3f90838375729caa4759a2d4503abd68155cfe468e70af8209532",
+      "translation_sha256": "a1aedd9b63b34382f2bc82fd61919e9e6e6578d48c2d86c9b77878288dde039e"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        83
+      ],
+      "source": "#### 簡単なまとめ",
+      "translation": "#### 簡單整理",
+      "source_sha256": "c1ec588bf5b70da2f01719ec363d90f084966be54bb9917849c5fa00f3c0915e",
+      "translation_sha256": "1573bf83eddc8f2a5c699806ba1f4827bfe6db1ac124ebbae944af3c32ed6d5d"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        84
+      ],
+      "source": "例外があることを承知でザックリとまとめるならば、こんな風に言えそうです。",
+      "translation": "承認有例外，仍可粗略歸納：",
+      "source_sha256": "c66022693c3349d074e7f033fd9dda5eefa6cfda0eaaa8ae64345a1f807f8190",
+      "translation_sha256": "de8e5fae1543c5b1328de250349855d7d4d837bf1ab0b45606591d297a3f9a72"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        85
+      ],
+      "source": "- *①同時型*  \n  伴奏との一体感があり、ストレートさ、素朴さや力強さの表現に長ける。\n- *②先発型*  \n  歌が注意を引きつけ、強いメッセージを伝えるのに長ける。\n- *③後発型*  \n  背景空間が強調され、歌は控えめに見え、全体から置いていかれたような見せ方ができる。",
+      "translation": "- *① 同時型*：與伴奏一體，直接、樸素、有力量。\n- *② 先進型*：歌聲先抓注意，適合強烈訊息。\n- *③ 後進型*：背景突出，人聲較退後，也能像人物被時間留下。",
+      "source_sha256": "4ddb7800fe38b3229b8603d07c1251326e20d252f44e28c724359b4b82805eb0",
+      "translation_sha256": "69d79671668f7825aac6732da7355ea410d7d257d670eed57a2d8cded6176cfd"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        86
+      ],
+      "source": "たとえばメロディメイクがマンネリ化してきたときに、アウフタクトに頼りっきりになっていないだろうか？とか、情景が中心な曲を書いてみたいときに後発型を使ってみようかなとかいう風に、この分類を活用してみるとよいかと思います。",
+      "translation": "遇到旋律瓶頸，可以問自己是否太依賴弱起；想讓場景更突出，也可以試後進型。分類是用來啟發選擇的。",
+      "source_sha256": "29a48136fc271defbb9fd0af296887bc9ca10bc989d414dbc75a9ab3db6e85ab",
+      "translation_sha256": "b3ffd2fda06ba4009be7320020df0e26939f99b52477116daebb89e4d084ae4a"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        87
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        88
+      ],
+      "source": "- メロディを変化させずに、伴奏のコードを変えることでメロディの聴こえ方を変えていくという手法もあります。\n- メロディ中の空白部分には音楽全体のスピード感をコントロールするような働きがあり、同じテンポでも空白の多さで緩急をつけることができます。\n- メロディの歌い出しが小節頭ぴったりなのか、前後にずれるかで、曲想に大きな変化が現れます。\n- 小節頭よりも手前からメロディが始まる形を「アウフタクト」といい、聴き手を引きつける働きがあるため、特に歌モノにおいては効果的な技法です。",
+      "translation": "- 旋律不變，也能靠換和弦改變聽感。\n- 留白影響速度感，同一速度也能做出緩急。\n- 歌聲準時、提前或延後進入，會改變情緒。\n- 弱起能吸引注意，是歌曲常用技巧。",
+      "source_sha256": "46d1c54d3b5cdc155b09db2d80920e12c968c44c05ad4664b69052b4f106bbee",
+      "translation_sha256": "8ad5db0f7f13a5df1ae2cdc1543df99c8558f9ab6b0bbb5a284adff0a7947d5b"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        89
+      ],
+      "source": "[^sq-1]: ###### 語義の広がり\n    \n    「ロングトーン」という言葉は、声楽や吹奏楽をやっている人間にとっては、一つの音を長く出し続けて安定した音が出せるようにする「練習」のことを指します。",
+      "translation": "[^sq-1]: 在聲樂、管樂領域，Long tone 也常專指持續一個音、培養穩定發聲的練習。",
+      "source_sha256": "1e54e5fd10fb511b9ec76c9846061935d29060b44a4e94dc2f26f86f98776696",
+      "translation_sha256": "66a71b8a9a35a4f7ee40ac025c186d181671af68a4f5a7fc52a9da161926c29f"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        90
+      ],
+      "source": "[^sq-2]: 英語では”anacrusis”、あるいはより砕けて”pickup notes”などと呼ばれたりしますが、日本ではこのドイツ語であるアウフタクトが一般に使われています。",
+      "translation": "[^sq-2]: 英文也用 anacrusis、pickup notes；日文常採德文 Auftakt 的音譯。",
+      "source_sha256": "0cf2e599505496ec6f5a7d60f6762f47f1db1050afd58416fd076b9ffaeea69d",
+      "translation_sha256": "af78a53f1b04dd29d1838fb67f058244787b69ebfff35eb6fafb41194bf65b9e"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        91
+      ],
+      "source": "[^sq-3]: Perricone, Jack. Melody in Songwriting (Berklee Guide) (p.69)",
+      "translation": "[^sq-3]: Jack Perricone，《Melody in Songwriting》（Berklee Guide），第 69 頁。",
+      "source_sha256": "46b21a75fd692c833191931348be25748eb6bb1b55bd910ec029235562e9a7a2",
+      "translation_sha256": "b476f3246673019b1eacca3d1d1ebe9f39498defc4403d9dcb9683f243099c49"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

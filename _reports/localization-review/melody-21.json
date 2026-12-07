@@ -1,0 +1,320 @@
+{
+  "section": "melody",
+  "unit": 21,
+  "review_notes": [
+    "完整比對鋼琴反例的各小節、Fa 跳 La、終止與三連音、K/S 分析定義及註腳，資訊完整。",
+    "2026-12-01：目視核對原圖，新增 3 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/21-body.md": "7f77776a0c45412ea8caa2ba9ddafb43001166b81cc7823bf4ff2f03c0177ced",
+    "_sources/melody/21-translation-template.md": "29de9324c92bf20ba1d73cb264de75d6a93085ea27b80ff7205c73e5077227bc",
+    "_sources/melody/21-zh-draft.md": "05d9e82360efe89b02c0360107937350337823902b91d22329cec295809ec9af",
+    "03-旋律篇/02-旋律與和弦/zh-TW/21-進行K／S分析.md": "d78fe3a45749ee41e6521983b1ec9ffb01cce781de7ebfdf6b1619f2cda1aebe"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.669133+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/21-body.md",
+      "sha256": "7f77776a0c45412ea8caa2ba9ddafb43001166b81cc7823bf4ff2f03c0177ced"
+    },
+    "template": {
+      "path": "_sources/melody/21-translation-template.md",
+      "sha256": "29de9324c92bf20ba1d73cb264de75d6a93085ea27b80ff7205c73e5077227bc"
+    },
+    "draft": {
+      "path": "_sources/melody/21-zh-draft.md",
+      "sha256": "05d9e82360efe89b02c0360107937350337823902b91d22329cec295809ec9af"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/21-進行K／S分析.md",
+      "sha256": "d78fe3a45749ee41e6521983b1ec9ffb01cce781de7ebfdf6b1619f2cda1aebe"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. おまけ",
+      "translation": "## 1. 補充分析",
+      "source_sha256": "e5f54e1a04cbefb220b69f74fe4c5e0af0c04de2cd924a48313e19ca4f3f3d61",
+      "translation_sha256": "6f63743f3392d42391b83c0334972913dd9b5f85e6a4154b9e33be27dbb42c57"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "この回は、ちょこっとしたおまけです。いちばん初めの序論にて、「戦場のメリークリスマスをマネして静かで冷たい雰囲気を出そうとしたピアノ曲」を用意したのを覚えているでしょうか?",
+      "translation": "這一回是一點額外補充。還記得最初的序論，曾提供一首「想模仿〈Merry Christmas Mr. Lawrence〉，寫出安靜、冰冷氛圍」的鋼琴曲嗎？",
+      "source_sha256": "59d22897847e11a239e47eaee7fbb769a12c098a4a01d260823f1b73a1c00b3f",
+      "translation_sha256": "69bb4b737c1c5d0b066d6bcd99352caafe0898323033d162be3e18236aef4e16"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "序論ではこれを「*ヘタクソ*」と評し、「理論的に見ると実は“冷たさ”とは正反対で暑苦しい表現がたくさん詰め込まれている」と述べました。前回「シェル」のコンセプトを得たことで、その「暑苦しさ」の原因を理論的に分析可能になりました。だからちょっと種明かしというか伏線回収というか、ここで改めて楽曲分析をしておきたいと思います。",
+      "translation": "序論把它評為*不高明的模仿*，並指出，從理論看，它其實塞滿了和冰冷相反、顯得燥熱的表現。認識 Shell 後，我們終於能分析那股燥熱的來源。現在就來揭開答案，回收先前埋下的伏筆。",
+      "source_sha256": "c717fcfada9ecfb06e9e8f024bc26bd9e9254a2646b1a46d297c8179b4d0b829",
+      "translation_sha256": "7c87ee7bba19cb4210e9a8d393670aa1b7ce01cf74a2cfa1c36d5e6853e4b274"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "### コード頭のシェル",
+      "translation": "### 和弦起始處的 Shell",
+      "source_sha256": "5d5ba7d49702128b8283b2aa1becdfa7fb0aa669c1e75f04cacd5d2e2b319fbe",
+      "translation_sha256": "b3f398b25c81da99d8fc3275ee8630433843d40e12c5e35a49741d1ec92dfa8d"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "シェル分析の際には、特にコードが変わった瞬間の頭に注目するとよいです。頭に鳴る音の印象というのはやはり大きいですからね。頭の音か、さもなくばロングトーン。この辺りが重要になってきます。",
+      "translation": "分析 Shell 時，特別值得注意和弦剛轉換的瞬間，因為第一音很影響印象。除此之外，長音也是重點。",
+      "source_sha256": "812ecbb1b0e1970be934fa21c2186af8c00dce6f1af84345c8f7fd000d5d8cc0",
+      "translation_sha256": "e47d468869a785ebde855bd6107bad48e9e93351357cda89b30e8272ee21cac5"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN\nSQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；3rd＝三度位置；5th＝五度位置。右側橘字「下属音のムダ撃ち」＝「不必要地使用下屬音」，圈出作者認為多餘的音。\n> <!-- sq-image-note: melody-21-001 -->\nSQPROTECTED002TOKEN",
+      "source_sha256": "acb6902de85f65e96bbf18bec25c37e06f1ae2b54d0d58884e5edee95518b5d4",
+      "translation_sha256": "dd7a53f0564b529eeb7b62fa1155ea9950885ef34f3eb350e9d8a9b7da0fb702"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "まずは冒頭4小節を楽譜化しました。見てのとおり、5<sup>th</sup>シェルがかなり多いですね。だからそれがまず*硬いし強い*です。そしてメロディは2小節をかけて少しずつ上昇していって、3小節めで3<sup>rd</sup>の音に着地します。コレもじわじわ順次上昇というのは明らかに盛り上がりの波を構築していくやり方なので、静かな雰囲気を作りたいのだったら少し表現として暑苦しい感じがします。",
+      "translation": "先看開頭四小節。五音很多，所以聲響首先就*偏硬、偏強*。旋律又花兩小節逐步上升，在第三小節落到三音。這種逐級上升，明顯是在堆疊熱度；如果目標是安靜，就顯得有些過於熱切。",
+      "source_sha256": "20d8a2e061fa36fefed628c527c211de18a58d3ce17a8b05b3d992195da493d7",
+      "translation_sha256": "61788ef28ca9f8fbd48ff070cc5f1aae2352a0e374545b3f6df76b405e40b770"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "さらに4小節めラストのところでは、強傾性音のファが初めて登場します。そこまではファを使わない「四抜き音階」で進んできているんですが、こんな場所でファを打ってもファはさほど生きてこないし、せっかく四抜き音階が演出してきた世界観もここで消失してしまいました。このファは次に隣接する音へは進まずラへと中途半端に跳躍していて、あまり意味のある傾性音の使い方とは言えません。I章では、こういったムダ撃ちが伝えたい想いのパワーにブレーキをかける“摩擦力”になってしまうという話をしました。今回はまさにその典型例です。",
+      "translation": "第四小節末端，強傾向音 Fa 首次出現。前面明明都避開 Fa，維持省略第四級音的世界，卻在這個位置把它放進來，既沒有充分發揮 Fa，也讓原本的音階氛圍消失。接著它不是走到相鄰音，而是不上不下地跳到 La，傾向音用得缺少明確意義。第一章說過，這種多餘的動作，可能成為阻礙表達的摩擦力；這裡就是典型。",
+      "source_sha256": "4413c8ec9cf485a177cbf459c2e470aae062552df6b860b6c8dfbe9d975af45d",
+      "translation_sha256": "5368339bc43748037a5af31d845b85721396b03ea8131ef1ef4ee3cbdcabe889"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED003TOKEN\nSQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；3rd＝三度位置；5th＝五度位置。彩色方框標出旋律相對和弦的位置。\n> <!-- sq-image-note: melody-21-003 -->\nSQPROTECTED004TOKEN",
+      "source_sha256": "bb50d51b1c5965f0539ff303331cdef306e7456072c560b05289ea026d48a6e7",
+      "translation_sha256": "733de4cc03e54b9dbf3e5b8208e379efcca702cda93e89cf613b5e6f1c3544e2"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "続いて5-8小節目。まずシェルに注目すると今度は7,8小節めで、Rtを2連続でとってます。これもやっぱりサウンドとして単純すぎて、ロック音楽のユニゾン演奏のようなパワーが出てきてしまっています。",
+      "translation": "接著是第五至八小節。第七、八小節連續以根音進入，聲響過於單純，甚至產生類似搖滾齊奏的力量。",
+      "source_sha256": "c4b378c5f2930f0b80a25720ea03b52c35152b74b3d2d8ab765e759e9cb63f07",
+      "translation_sha256": "4ec6a9c5743894631035672bea232fe82f50197fe8c99f4db26f8389f6774118"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "そして、5小節目冒頭のメロディも微妙で、せっかくさっきの3小節目でかなり高いところまでいって最高音の「レ」を叩いて、盛り上げてから下降してきたのに、ここでまた*中途半端に「ド」に終止*しています。これではストーリー展開としてメリハリがないですよね。終止の無駄遣いであると言えます。「声域区分法」の時にやったような盛り上がりの配分が、うまくできていません。さらに9小節目以降を見ると……",
+      "translation": "第五小節開頭的旋律也有些微妙。第三小節才剛到達高音 Re，堆出高峰，再往下走，這裡卻又*不夠俐落地停在 Do*。故事起伏因此不夠分明，像是浪費了終止。聲域區分法談過的熱度分配，並沒有安排好。再看第九小節以後。",
+      "source_sha256": "8adac576c925be24ce1b5bfaa43128b93e8fa3013dfccfcdb604d8a2a46150a3",
+      "translation_sha256": "c7bef6655de180e3cd818551378fef14344f56bb73766c04dabe0a76d89eceae"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；5th＝五度位置。彩色方框標出旋律相對和弦的位置。\n> <!-- sq-image-note: melody-21-005 -->\nSQPROTECTED006TOKEN",
+      "source_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b",
+      "translation_sha256": "8a526e9bf691ab402928c3e0d6f515778aacd6dc754c7319ebe384d756d07fe6"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        16
+      ],
+      "source": "最後の最後まで5<sup>th</sup>Rt押しでした。そうなると、*全小節で頭のメロディが1・3・5度のどれかだった*ことが分かります。それもやっぱり、冷たく美しい雰囲気を演出したいのであれば表現が単調すぎます。前回紹介した7度や、今後紹介していく2度や6度などをうまく織り交ぜた方がより大人っぽい曲調にできます。この曲は*全編通じてストレートすぎる*のです。",
+      "translation": "直到最後，仍然偏重五音與根音。也就是*每一小節開頭的旋律，全部都是一、三、五度之一*。若要營造冰冷、優美的氛圍，這樣就太單一；適度加入上一回的七度，以及後面將介紹的二度、六度，更能做出成熟感。這首曲子*整體太過直接*。",
+      "source_sha256": "7259c23828415e281d80b0bdab5e90465927c661abe99261db77584952f1b33f",
+      "translation_sha256": "09f7c5bca1366a6b1ad0ee961e28543834945458256a5c2b51eba9c92deb7da8"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17,
+        18
+      ],
+      "source": "さらに言えば、メロディのモチーフとして*3連符*[^sq-1]を採用しているのも、全然よくないです。3連符というのは特殊なリズムを突っ込むことでメロディを強調する技法であり、どちらかというとパワーを出すときに使われます。静けさをテーマにする時に使ってもその良さが活きてこなくて、逆効果になってしまいます。他にも細かいハーモニーの付け方が変だったりして、そういったところでも良さを損なっています。  \nそんなわけで、このピアノ曲は単純で、直線的で、硬くて強くて暑苦しい。マッチョのおじさんが炎天下のビーチでポーズを決めてるような曲を、「静かで冷たい雰囲気をマネしてみました！」と言ってたわけですね。しかしながらそれでも、ただ「スローなピアノソロ」という表面的な部分のおかげで、多少それっぽくは仕上がっています。非常に粗い情報の解像度でこの曲を眺めれば、「戦メリに似ている」と言えなくもない。",
+      "translation": "此外，選用*三連音*[^sq-1]作為旋律動機，也不符合這次目標。三連音藉由特殊節奏凸顯旋律，通常偏向增加力量；放在以安靜為主題的這個例子裡，特色沒有被善用，反而有反效果。其他細部和聲也有不自然的地方，進一步削弱了表現。\n\n總結這個例子，它單純、直線、硬而有力，甚至顯得燥熱。彷彿把烈日海灘上擺姿勢的健壯大叔，說成安靜冰冷的模仿。不過，僅憑慢速鋼琴獨奏的表面形式，還是能有幾分相似；如果只用很粗略的資訊理解它，確實不能說完全不像。",
+      "source_sha256": "839a37461528104cc96b1f9ab80a036ea9a65c7735a0ad985e00ae07163c5258",
+      "translation_sha256": "c1859026864bb08dcc5e402211a498159e134eb183ae467d9c5ea91f9867ee2d"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        20
+      ],
+      "source": "素人目にはそこそこ似ているように聴こえるかもしれないけれど、しかしその中身には歴然としたクオリティの差が確かに存在する。音楽に根本的な正解不正解はないけれども、表現したい内容に適した音かという観点からみた良し悪しはある。それが音楽という目に視えない芸術に取り組むことの難しさであり、理論という言語を持つことがいかに大切かという話であります。",
+      "translation": "對未受訓練的耳朵，它也許頗相像，但內部確實存在明顯的完成度差距。音樂未必有根本上的對錯，然而從「聲音是否適合想表達的內容」來看，仍然能討論好壞。這正是面對音樂這種看不見的藝術時，困難所在，也說明了理論語言的重要。",
+      "source_sha256": "3e19db06bc8e5acdf3d61d017c5f23afe51ba2f57d0e35e2b3f67dec575e12dc",
+      "translation_sha256": "c6499f2ebc0ccc3f62e5b529d2ea4b9008fc59e28b94cd1747e1e809b6f48bd3"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        21
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "こうやって、調性引力論を活用することで、「曲想の正体」を幾らか詳細に暴くことが出来ました。こういうところは、知識として脳が意識していなければその正体を感じ取ることすら難しいのではないでしょうか?  \nこうやってカーネル・シェルの観点からメロディを分析していくことを、自由派音楽理論では頭文字をとって**K/S分析<sub>(ケーエスぶんせき)</sub>**と呼びます。",
+      "translation": "運用調性引力論，我們得以更細緻地辨認音樂表情的來源。如果沒有相關知識，可能連這些差異的根源都很難察覺。自由派把同時從 Kernel 與 Shell 觀察旋律的方法，依首字母稱為 **K/S 分析**。",
+      "source_sha256": "5376f7f4738e5d7ca097f533bc27ecfec972f3f8d854172ad7fd8384c0fb43cf",
+      "translation_sha256": "a9944cccbbc30fe8ad2f3434dd4d8fe2893c1e9337cbc3aa82104036fcd89451"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "「3連符がなんか似合ってないな」は、理論を知らない人でもけっこう勘付けると思います。リズムというのは、身体にダイレクトに来ますからね。でも「なんか和音に対するメロディの乗せ方が、硬くて強い響きを作ってる気がする」なんて具合に違和感の原因を突き止められる人は、そうそういないでしょう。それが目に見えない音楽という芸術に対する、素のままの人間の知覚能力の限界であると思います。だから、メロディメイクにこそ、理論によるサポートが重要です。ぜひうまく曲作りに活かしてください。",
+      "translation": "「三連音好像不太搭」，即使不懂理論也可能感覺得到，因為節奏直接作用於身體。但要指出「旋律放在和弦上的方式，造成了硬而有力的聲響」，就不容易。作者認為，這顯示人類單靠直覺理解無形音樂的限制。因此，旋律創作尤其需要理論支持，值得把它用在作品裡。",
+      "source_sha256": "218247e1785bde8a5898df6e6dd9d42ba9083800199a8f335b03913b34d62be6",
+      "translation_sha256": "72e737300bc5ef0bd4fc7c96ad81171de3e25be53228729953639474b3e0b109"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "まずは作曲/分析をする中で1・3・5・7度の質感の違いを意識できるようになれば十分ですね。そこからさらにスキルアップしたいという時には、メロディ編のⅣ章へと足を踏み入れるのがいいでしょう。",
+      "translation": "目前先能在作曲、分析時，意識到一、三、五、七度的質地差異，就很足夠。想進一步提升，再進入旋律篇第四章。",
+      "source_sha256": "797a6d2ac66ab605b0294050a8f68eebe86b1550c312c95733dc562183a29f20",
+      "translation_sha256": "80727c3ee0050e182e30e4582be76e596448f6d980857a0552046408a9f7309f"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "- カーネルとシェルの両面からメロディを分析することで、より詳細な解析が可能となります。\n- シェル分析に関しては、小節頭、コードチェンジ頭といったリズムの要所、または最高音、ロングトーンといった展開の要所に着目することから始めるとよいでしょう。\n- カーネルもシェルも、表現上のムダを削ぎ落とすことでより音楽を伝わりやすいものにすることができます。",
+      "translation": "- 同時分析 Kernel 與 Shell，能更詳細地理解旋律。\n- Shell 分析可以先看小節頭、和弦轉換點等節奏要處，以及最高音、長音等發展重點。\n- 不論 Kernel 或 Shell，減少不必要的表達動作，都能讓音樂更清楚地傳達。",
+      "source_sha256": "d2937f5bc6fcd1542246766ad0d0ab2fa7d113f804e08ef56985cd06d34f0d6d",
+      "translation_sha256": "f95b7d6c722e72ec2750e4258348c80213bae8ee10d6c9e8e3c6ffb72f61b76c"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "[^sq-1]: 3連符……1拍を2分割や4分割ではなく3分割にするリズムのこと。詳しくはリズム編II章「[シャッフルビート](SQPROTECTED008TOKEN)」の記事にて解説されています。",
+      "translation": "[^sq-1]: 三連音：把一拍分成三份，而不是兩份或四份的節奏。詳見節奏篇第二章的[Shuffle 節拍](SQPROTECTED008TOKEN)。",
+      "source_sha256": "150b23163bcaad6f9942bbed1d3eb0f09f4d3039c9d0382de39901a207c039bd",
+      "translation_sha256": "60e267283116ed981f19c887d6b43e57bf4a724f1d381a5f24b96ff08f591873"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

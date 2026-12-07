@@ -1,0 +1,1025 @@
+{
+  "section": "chord",
+  "units": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "updated_utc": "2026-12-03T09:13:58.813537+00:00",
+  "status": "completed",
+  "asset_files_inspected": 103,
+  "annotations_added": 37,
+  "units_detail": [
+    {
+      "unit": 1,
+      "published": "04-和弦篇/01-基本體系/zh-TW/01-開始學習和弦理論.md",
+      "plan": "_translations/chord/01.json",
+      "previous_published_sha256": "92b2d31b9917d491eab0eab51020c86f1be56e2cd4c633a0d40e715ed271060f",
+      "annotations": [
+        {
+          "source_block": 31,
+          "asset": "_assets/chord/01/images/1120ddeefd-c1-gather-styles.svg",
+          "asset_sha256": "3e3749880d6b53d136ef6f2bd9b3c213b2bc12ea3d0d6999a883aac13e8a6c7f",
+          "annotation": "> [!note] 圖內文字譯註｜各種理論的風格觀\n> 古典理論：「這就是基本。」爵士理論：「這就是基本。」流行音樂界：「現實是這樣。」自由派音樂理論：「有各式各樣的風格，依目的選擇運用吧！」\n> <!-- sq-image-note: chord-01-31 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/chord/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+          "asset_sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+          "annotation": "> [!note] 圖內文字譯註｜音樂理論的三個層次\n> 由下至上：①名稱；②效果；③風格慣例。\n> <!-- sq-image-note: chord-01-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "published": "04-和弦篇/01-基本體系/zh-TW/02-關於大調與小調的區分.md",
+      "plan": "_translations/chord/02.json",
+      "previous_published_sha256": "50c535ac3d721bb2b8dbf7b436f1c0f8c2c933785117e7f6459ae85e44ac6fef",
+      "annotations": [
+        {
+          "source_block": 24,
+          "asset": "_assets/chord/02/images/0443973df9-c1-classic-dualism.svg",
+          "asset_sha256": "a52af697747f3d140ae4a7d6a0f37c8db4403cc4fc28cd603779958f7ec824ff",
+          "annotation": "> [!note] 圖內文字譯註｜古典音樂的大小調兩端\n> 左端「明」＝明亮，圈選古典派大調；右端「暗」＝陰暗，圈選古典派小調。\n> <!-- sq-image-note: chord-02-24 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 34,
+          "asset": "_assets/chord/02/images/b7192aa034-c1-popular-monism.svg",
+          "asset_sha256": "6d5f6e1a3caf2730a150fde86b72a092f1ddcbb23aff47dd8b3408b42d40850a",
+          "annotation": "> [!note] 圖內文字譯註｜現代流行音樂的範圍\n> 左端明亮，右端陰暗；中央圈選範圍為「現代流行音樂」。\n> <!-- sq-image-note: chord-02-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord/02/images/e3b1467d98-c1-popular-intermediate.svg",
+          "asset_sha256": "59dea97be2b2a3e78b52eb6fbe0716ca21fb5a953d415840feeef3948c37a75c",
+          "annotation": "> [!note] 圖內文字譯註｜大小調之間的狀態\n> 左端「長調」＝大調；右端「短調」＝小調；中央「中間状態」＝中間狀態。\n> <!-- sq-image-note: chord-02-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "published": "04-和弦篇/01-基本體系/zh-TW/03-兩個音的和聲.md",
+      "plan": "_translations/chord/03.json",
+      "previous_published_sha256": "bc1fabe3526e79bc7a48300a8c925174c68537b3f3e3e50d475b680a1da14d65",
+      "annotations": [
+        {
+          "source_block": 45,
+          "asset": "_assets/chord/03/images/62c9b9e86c-c1-int-M3-or-m3-names.svg",
+          "asset_sha256": "a611887d8a66a6985c0c2faa0447c2eeff6383db50c206b2e7b5b32f24a60af1",
+          "annotation": "> [!note] 圖內文字譯註｜兩種三度\n> 左圖「長3度」＝大三度；右圖「短3度」＝小三度。\n> <!-- sq-image-note: chord-03-45 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 50,
+          "asset": "_assets/chord/03/images/8207811bce-allintervals.svg",
+          "asset_sha256": "03b0bc11a70fdf4b00eb28036c43e108b1220d56b5d0e85eb2653d01807ce9ac",
+          "annotation": "> [!note] 圖內文字譯註｜音程總表\n> Intervals Chart＝音程總表。由上至下：小二度、大二度、小三度（增二度）、大三度（減四度）、完全四度、增四度（減五度）、完全五度、小六度（增五度）、大六度（減七度）、小七度（增六度）、大七度（減八度）。大二度列另註減三度。括號保留原圖同一半音距離的異名；各欄為不同起音。\n> <!-- sq-image-note: chord-03-50 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 52,
+          "asset": "_assets/chord/03/images/af7cb1b7d2-c1-int-anki-kyohi.svg",
+          "asset_sha256": "345829559490f70fbe849ae21b2e0780e8bffa03f93f613f3d32e0c48db4ee61",
+          "annotation": "> [!note] 圖內文字譯註｜拒絕死背的對話\n> 投影幕「諸程一覧」為音程一覽表；人物：「這誰做得下去啊！」（やってられるかァ）。\n> <!-- sq-image-note: chord-03-52 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "published": "04-和弦篇/01-基本體系/zh-TW/04-六個基本和弦①.md",
+      "plan": "_translations/chord/04.json",
+      "previous_published_sha256": "ae5b3f4d44e1708f542a2868dccab5215347190a9927ec1723377663798941cc",
+      "annotations": [
+        {
+          "source_block": 52,
+          "asset": "_assets/chord/04/images/26ceb65bc2-tchaiko_keychords.png",
+          "asset_sha256": "abeef569f413ca455b0a1ad6f1586c1e3e65d96f67c1f58673ac1bfb0c1f0083",
+          "annotation": "> [!note] 圖內文字譯註｜理論書中的六個和弦\n> 淡色英文段落：全部大、小三和弦可兩兩分為三組：主和弦組為第一、六級；屬和弦組為第五、三級；下屬和弦組為第四、二級。\n> 藍框英文與下方日文譯解：第七級減三和弦因具有不協和性，與其他三和弦形成鮮明對比；先完全掌握其餘六個三和弦的連接，之後再討論這個和弦。\n> <!-- sq-image-note: chord-04-52 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/chord/04/images/a032ecc25f-c1-diatonic-interval-stacked.svg",
+          "asset_sha256": "2b2d7e42cabe4dcc89429318990500a14f892187dc7d24e1da41c0b8456431e6",
+          "annotation": "> [!note] 圖內文字譯註｜三和弦的三種類型\n> 下方由左至右：類型 1、2、2、1、1、2、3。ド、レ、ミ、ファ、ソ、ラ、シ＝Do、Re、Mi、Fa、Sol、La、Si；♯ 表示升半音。各欄從黑底根音向上，以半音距離標示三音、五音的位置。\n> <!-- sq-image-note: chord-04-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 71,
+          "asset": "_assets/chord/04/images/da11bba4c2-c1-diatonic-interval-stacked-per-type.svg",
+          "asset_sha256": "759384e999a6a95420a60dab4209f4949cd248b65b4edb452a27ecd4004f7ef5",
+          "annotation": "> [!note] 圖內文字譯註｜依類型排列的三和弦\n> 左組「タイプ1」＝類型 1，根音依序 Do、Fa、Sol；右組「タイプ2」＝類型 2，根音依序 La、Re、Mi。唱名對照：ド Do、レ Re、ミ Mi、ファ Fa、ソ Sol、ラ La、シ Si；♯ 為升半音。\n> <!-- sq-image-note: chord-04-71 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "published": "04-和弦篇/01-基本體系/zh-TW/05-大和弦與小和弦.md",
+      "plan": "_translations/chord/05.json",
+      "previous_published_sha256": "4625ab7632d25a26c5a660754991569fcb3927d9eb9603ca30189d30c7c444c8",
+      "annotations": [
+        {
+          "source_block": 30,
+          "asset": "_assets/chord/05/images/1a17ad6276-2-3_135.svg",
+          "asset_sha256": "9a9bbdc314364949653c981d598eb52b503227e932c445d5315e231ba12331c0",
+          "annotation": "> [!note] 圖內文字譯註｜三和弦的構成音\n> 由下至上：根音（root）、三音、五音。\n> <!-- sq-image-note: chord-05-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 13,
+          "asset": "_assets/chord/05/images/6438d6a132-c1-cmaj-and-amin.svg",
+          "asset_sha256": "6ed34a0b5256e74248df5d6fa36b9edfba5ad8d13574117fc45e1b1d0bdf2cab",
+          "annotation": "> [!note] 圖內文字譯註｜大小三和弦的名稱\n> 左 C major＝C 大三和弦；右 A minor＝A 小三和弦。\n> <!-- sq-image-note: chord-05-13 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 11,
+          "asset": "_assets/chord/05/images/7083632c57-1-2_names.svg",
+          "asset_sha256": "8b96b504af82e3c4d20529ad22470a83a033de77c0820b0297cfa29553cd42d4",
+          "annotation": "> [!note] 圖內文字譯註｜音名的三種寫法\n> 由左至右：唱名 La、Si、Do、Re、Mi、Fa、Sol、La；英文字母音名 A、B、C、D、E、F、G、A；日式音名 イ、ロ、ハ、ニ、ホ、ヘ、ト、イ，依序對應相同的音。\n> <!-- sq-image-note: chord-05-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 6,
+          "asset": "_assets/chord/05/images/aa52ac68cb-c1-diatonic-interval-stacked-major-minor.svg",
+          "asset_sha256": "be6873ceb0f70db2f671b7b429bde55f9baf10f321b84b8b3e0c75c12849624d",
+          "annotation": "> [!note] 圖內文字譯註｜大三和弦與小三和弦\n> 左組「メジャーコード」＝大三和弦；右組「マイナーコード」＝小三和弦。ド、レ、ミ、ファ、ソ、ラ、シ＝Do、Re、Mi、Fa、Sol、La、Si；♯ 為升半音。\n> <!-- sq-image-note: chord-05-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 43,
+          "asset": "_assets/chord/05/images/c7269e2f05-c1-chord-sound-system.svg",
+          "asset_sha256": "264a5697e9cedb15c8a4f68e7a7cee484c81897389fdf858856799ab43cb4fec",
+          "annotation": "> [!note] 圖內文字譯註｜三音與五音的角色\n> 5th：五音是「無色透明」的輔助角色。3rd：三音是決定聲響個性的要素。\n> <!-- sq-image-note: chord-05-43 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 1,
+          "asset": "_assets/chord/05/images/da11bba4c2-c1-diatonic-interval-stacked-per-type.svg",
+          "asset_sha256": "759384e999a6a95420a60dab4209f4949cd248b65b4edb452a27ecd4004f7ef5",
+          "annotation": "> [!note] 圖內文字譯註｜依類型排列的三和弦\n> 左組為類型 1，根音 Do、Fa、Sol；右組為類型 2，根音 La、Re、Mi。ド、レ、ミ、ファ、ソ、ラ、シ＝Do、Re、Mi、Fa、Sol、La、Si；♯ 為升半音。\n> <!-- sq-image-note: chord-05-1 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "published": "04-和弦篇/01-基本體系/zh-TW/06-六個基本和弦②運用五度圈.md",
+      "plan": "_translations/chord/06.json",
+      "previous_published_sha256": "c057e0bde488ff228f411bbc3d67ca51c3537ff499f92cf5ee0dab9ffdc0edae",
+      "annotations": []
+    },
+    {
+      "unit": 7,
+      "published": "04-和弦篇/01-基本體系/zh-TW/07-和弦的演奏與分析.md",
+      "plan": "_translations/chord/07.json",
+      "previous_published_sha256": "6121b4b2170cb7d45d2d7e006f1c548137356a51ddf22a420d3141cbd8dbfd76",
+      "annotations": [
+        {
+          "source_block": 17,
+          "asset": "_assets/chord/07/images/1e0fb5ef9f-2-3_yosuruniC.svg",
+          "asset_sha256": "7917855ab0b8604f41af8d22c7cec30bf33fda841d9a8a69a4929daf481fdd28",
+          "annotation": "> [!note] 圖內文字譯註｜和弦名稱的概括\n> 上方「ようするに」＝「也就是說／概括而言」。圖中不同八度的構成音，統稱為 C 和弦。\n> <!-- sq-image-note: chord-07-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 13,
+          "asset": "_assets/chord/07/images/4efee44dfb-2-28_voicing_C.svg",
+          "asset_sha256": "e27783616df3ada5b325ba1e147470123ff8dee911e414295bed3ece7f6dd313",
+          "annotation": "> [!note] 圖內文字譯註｜兩種聲部配置\n> 左側「密集」＝密集配置；右側「開離」＝開離配置。\n> <!-- sq-image-note: chord-07-13 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 41,
+          "asset": "_assets/chord/07/images/9cd2d7a670-2-3_root.svg",
+          "asset_sha256": "ef8368166e25237f8b1d5b91c3b5f06acf25cc842d0c7e1ed4ad81dd1582bca8",
+          "annotation": "> [!note] 圖內文字譯註｜低音的基本安排\n> 「低音部はルートが基本」＝低音聲部以根音為基本。\n> <!-- sq-image-note: chord-07-41 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 107,
+          "asset": "_assets/chord/07/images/a1bf20f0ef-c1-music-to-chordname.svg",
+          "asset_sha256": "383b96494c1f563cdd5118cd49423553239cf328db4ee7d4b393123c021aa9b6",
+          "annotation": "> [!note] 圖內文字譯註｜從音樂到和弦名稱\n> 左：音樂——正在發聲的音樂本身，是時間與聲響的資料，資訊量龐大。箭頭「言語化」＝用語言表達。右：和弦名稱——簡化後的文字記述，屬於文字資料，資訊量較少。\n> <!-- sq-image-note: chord-07-107 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 82,
+          "asset": "_assets/chord/07/images/c2eeb483b5-c1-kaeru-gassan.svg",
+          "asset_sha256": "93ed15a0ecac7c433b2781e4065b9c46c5ce63be43dee96104725db9f456cc2e",
+          "annotation": "> [!note] 圖內文字譯註｜把音全部相加的疑問\n> 「こういう和音？」＝「是這樣的和弦嗎？」\n> <!-- sq-image-note: chord-07-82 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 21,
+          "asset": "_assets/chord/07/images/c7269e2f05-c1-chord-sound-system.svg",
+          "asset_sha256": "264a5697e9cedb15c8a4f68e7a7cee484c81897389fdf858856799ab43cb4fec",
+          "annotation": "> [!note] 圖內文字譯註｜三音與五音的角色\n> 5th：五音是「無色透明」的輔助角色。3rd：三音是決定聲響個性的要素。\n> <!-- sq-image-note: chord-07-21 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 79,
+          "asset": "_assets/chord/07/images/cd46783bd2-c1-kaeru.svg",
+          "asset_sha256": "32c6ece2b8d2baa752637f1868b3eec90d4182430ab73889beed77f99e6837d8",
+          "annotation": "> [!note] 圖內文字譯註｜歌曲中的音節\n> 「かえるのうたが」＝「青蛙的歌聲……」。保留假名與旋律音符的對位。\n> <!-- sq-image-note: chord-07-79 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 70,
+          "asset": "_assets/chord/07/images/ed0821769d-2-3_bunsu.svg",
+          "asset_sha256": "8d4f9caccb57b30053c0f195a0fefec804685be0cf114fdc332a1e826a73242f",
+          "annotation": "> [!note] 圖內文字譯註｜斜線後方的低音\n> 「低音部に使う音を明記する」＝明確標出低音聲部使用的音。箭頭指向 C/E 的 E 與 C/G 的 G。\n> <!-- sq-image-note: chord-07-70 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "published": "04-和弦篇/01-基本體系/zh-TW/08-和弦級數名稱.md",
+      "plan": "_translations/chord/08.json",
+      "previous_published_sha256": "f7bd89ad2862dc467a7a086d007a1815c298b1a51716fb247331fe53bf65792e",
+      "annotations": [
+        {
+          "source_block": 113,
+          "asset": "_assets/chord/08/images/1c88975f6f-c1-RNA-uniforms-LMT.svg",
+          "asset_sha256": "32de4fee3c6b5af4ae8592f4958c31e0029451db8b7bc13838a0dfc2fa75f763",
+          "annotation": "> [!note] 圖內文字譯註｜統一編號的球衣比喻\n> 上列 C Major Key＝C 大調；下列 A Minor Key＝A 小調；captain＝隊長。上下兩列採用相同球衣編號，隊長分別為 I 與 VIm。\n> <!-- sq-image-note: chord-08-113 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 106,
+          "asset": "_assets/chord/08/images/409d836b0a-c1-RNA-uniforms-battle.svg",
+          "asset_sha256": "e784af161f76979206615edff74a8bcdc665fec8930bd2114ffd46ba71c8123c",
+          "annotation": "> [!note] 圖內文字譯註｜兩套編號描述相同和弦\n> 上列 Major Key＝大調，下列 Minor Key＝小調。同一組 Am、C、F、C，上列標為 VIm、I、IV、I；下列標為 Im、♭III、♭VI、♭III。\n> <!-- sq-image-note: chord-08-106 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 95,
+          "asset": "_assets/chord/08/images/4105081a73-c1-RNA-uniforms-major-minor.svg",
+          "asset_sha256": "c9da8e43781efba75343c69f6a39341adc04609233a6153a6aa82dc25dcc8ddb",
+          "annotation": "> [!note] 圖內文字譯註｜大小調各自編號\n> 上列 C 大調、下列 A 小調；captain＝隊長。上列隊長 I，下列隊長 Im。球衣上的和弦級數保留各自系統。\n> <!-- sq-image-note: chord-08-95 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/chord/08/images/862e22cdd9-c1-RNA-uniforms-abstract_ja.svg",
+          "asset_sha256": "7350a89bba6b47d1d4b25488f6d5af10f738617ee9d77525e7363d2c35a284cc",
+          "annotation": "> [!note] 圖內文字譯註｜抽象系統與具體和弦\n> 上層「大調系統」：抽象的內容、相對的編號、本質的結構；「キャプテン」＝隊長。下層：具體的內容、絕對的和弦種類、表層的聲響。兩列標題依序為「C 大調的陣容」「D 大調的陣容」。\n> <!-- sq-image-note: chord-08-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 84,
+          "asset": "_assets/chord/08/images/9d3eb10745-c1-nashville-in-text.svg",
+          "asset_sha256": "ec9115769e5d8b5833c962b43dcad9226d17659ca3e72dd095187f0538b429eb",
+          "annotation": "> [!note] 圖內文字譯註｜以數字討論和弦進行\n> 貼文：「比起 6-4-5-1，我更喜歡 6-4-1-5。6-1-5-4 聽起來也很新鮮！6-1-5-2 更讓人興奮。」標籤 #chord＝和弦、#chord_progression＝和弦進行；Share＝分享。帳號名稱 Love Love Chord，@love_love_chord 保留。\n> <!-- sq-image-note: chord-08-84 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 27,
+          "asset": "_assets/chord/08/images/ab09790a0b-c1-RNA-relativize-scale.svg",
+          "asset_sha256": "d96546c553eb5dfa8f5388622a70c31f8383f4b179ce40cb422f1d4c8c895fd1",
+          "annotation": "> [!note] 圖內文字譯註｜調性中心與音距\n> Tonal Center＝調性中心；W＝全音，S＝半音。\n> <!-- sq-image-note: chord-08-27 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 120,
+          "asset": "_assets/chord/08/images/cecabb8733-c1-RNA-LMT-6141-anyway.svg",
+          "asset_sha256": "6dee5878983433ad92e082b64d6bcc689f90f78b4b32816a5e149c14496fce65",
+          "annotation": "> [!note] 圖內文字譯註｜大小調使用同一組編號\n> Major Key＝大調；Minor Key＝小調。圖中兩者都把 Am、C、F、C 標成 VIm、I、IV、I。\n> <!-- sq-image-note: chord-08-120 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 9,
+      "published": "04-和弦篇/01-基本體系/zh-TW/09-和弦的循環與變換速度.md",
+      "plan": "_translations/chord/09.json",
+      "previous_published_sha256": "1606edf6b9382507a2371b4261a9e6f16de746867b2a4141795f647fc1db8f43",
+      "annotations": [
+        {
+          "source_block": 53,
+          "asset": "_assets/chord/09/images/563fe896c1-c1-cycle-lyrics-and-prog-2_ja.svg",
+          "asset_sha256": "708aad519ecf92a1bb02248ab1248d1938ab4dabd60cd16f8bc5bc5e8378f4a3",
+          "annotation": "> [!note] 圖內文字譯註｜歌詞與和弦進行一起更換\n> 上列由左至右：歌詞 1、2、3、4；下列：和弦進行 1、2、3、4。\n> <!-- sq-image-note: chord-09-53 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord/09/images/d6a045cb6a-c1-cycle-lyrics-and-prog-1_ja.svg",
+          "asset_sha256": "13c2404ac3e261a0034a12ba88365ceb09e2b2fdca3fb9138a882d5cb8ab7325",
+          "annotation": "> [!note] 圖內文字譯註｜固定循環與不同歌詞\n> 上列由左至右：歌詞 1、2、3、4；下列四段都標為「和弦進行 1」，表示重複同一進行。\n> <!-- sq-image-note: chord-09-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 10,
+      "published": "04-和弦篇/01-基本體系/zh-TW/10-三個主要和弦與替代和弦.md",
+      "plan": "_translations/chord/10.json",
+      "previous_published_sha256": "fc5e67e6bbefa869a768fa297dc22f9ffdf8315eb9616b5f4fc62602844862dc",
+      "annotations": [
+        {
+          "source_block": 61,
+          "asset": "_assets/chord/10/images/3060e9a3a8-c1-relative-mirror.svg",
+          "asset_sha256": "2c80f884abf2c00ed69c6b7cf1e9c9d62c62464500c5d26ee8905a5f20da3dee",
+          "annotation": "> [!note] 圖內文字譯註｜關係大小調的對應\n> Major＝大調；minor＝小調；Relative＝關係調。上列 I 為領隊，IV 為下方的夥伴，V 為上方的夥伴；下列 VIm 為領隊，IIm 為下方的夥伴，IIIm 為上方的夥伴。\n> <!-- sq-image-note: chord-10-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/chord/10/images/8b464835fb-c1-popular-monism-resolution.svg",
+          "asset_sha256": "4c0ca83d9a40a6fb26ac3786acc13ad218170c44a3023a05ecfd3e252605e515",
+          "annotation": "> [!note] 圖內文字譯註｜大小調的收束位置\n> 左端大調，右端小調；monism＝一元論。I への着地＝落在 I；VIm への着地＝落在 VIm。\n> <!-- sq-image-note: chord-10-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 7,
+          "asset": "_assets/chord/10/images/c1f8c9900d-c1-major-minor-relation.svg",
+          "asset_sha256": "16b583b4102cff9640b8f2dd854aca50b66399e8f7bdfdc88ae46ba86859d4ba",
+          "annotation": "> [!note] 圖內文字譯註｜兩組唱名的相同音距關係\n> 上圖由左至右：Fa、Do、Sol；下圖由左至右：Re、La、Mi。原圖弧線標示的音距關係保留。\n> <!-- sq-image-note: chord-10-7 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/chord/01/images/1120ddeefd-c1-gather-styles.svg",
+      "sha256": "3e3749880d6b53d136ef6f2bd9b3c213b2bc12ea3d0d6999a883aac13e8a6c7f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/01/images/336c802a09-2-1_triad.svg",
+      "sha256": "ee1f84d8dff9ee9dbb1e3584c722d11433f43e808b7814774ac6a4eb25da2f1a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+      "sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/0443973df9-c1-classic-dualism.svg",
+      "sha256": "a52af697747f3d140ae4a7d6a0f37c8db4403cc4fc28cd603779958f7ec824ff",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/6866bdcf48-1-3_minor.svg",
+      "sha256": "37244d22c29f2a6bb5fc0cac751934bbae5eaedddc0a26eda51de47b425f034a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/9bcfbb91da-1-3_twins.svg",
+      "sha256": "1d3fb3b0401fcc7c58a6d253ae1faeade5937fee44a0c681e4ce1abdc038cdc7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/b7192aa034-c1-popular-monism.svg",
+      "sha256": "6d5f6e1a3caf2730a150fde86b72a092f1ddcbb23aff47dd8b3408b42d40850a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/e02fa2a0f8-1-3_major.svg",
+      "sha256": "bbbf661855301360b9edc958daa85ea7431a66e36c43c11714fcd58f5a9b3e52",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/02/images/e3b1467d98-c1-popular-intermediate.svg",
+      "sha256": "59dea97be2b2a3e78b52eb6fbe0716ca21fb5a953d415840feeef3948c37a75c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/0378db51cf-c1-interval-es-bb.svg",
+      "sha256": "84e9115d368f3089f0d87164189aa32e7aa3a0a21cb57c8ad8059be4b6f60791",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/22b890cd9d-c1-interval-c-g-semitonex7.svg",
+      "sha256": "487cd87deac3fc33049bbb9a9f20c8977994faaac49ca1908740f944719f9566",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/62c9b9e86c-c1-int-M3-or-m3-names.svg",
+      "sha256": "a611887d8a66a6985c0c2faa0447c2eeff6383db50c206b2e7b5b32f24a60af1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/8207811bce-allintervals.svg",
+      "sha256": "03b0bc11a70fdf4b00eb28036c43e108b1220d56b5d0e85eb2653d01807ce9ac",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/976c7e11e2-c1-int-3rd-minor.svg",
+      "sha256": "6dff6aa7c498fe0049ced4fe8296cc09f41ff052f016a3409a4f52aea50f4710",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/a2ad31f2ea-c1-interval-b-f.svg",
+      "sha256": "acdde417bb2d295147d7d2bf3e3c22ad2c6047a00ce99ac14ef507a174a557cd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/af7cb1b7d2-c1-int-anki-kyohi.svg",
+      "sha256": "345829559490f70fbe849ae21b2e0780e8bffa03f93f613f3d32e0c48db4ee61",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/b6bf131878-c1-interval-c-g.svg",
+      "sha256": "2738f8d02aabe5f73b0ecb8eaacfc887249ad84d0606490db335e11cf7e3fe62",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/c13a8ab44c-c1-int-3rd.svg",
+      "sha256": "0898cbf17ddae88d5bb5425d30ef08650f66e2af5f6b9cff3333c2147e45e849",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/03/images/e822f0ed42-co5th.svg",
+      "sha256": "85b24f2added21af19c3ec23db2435037d20f38d9a03fb468adfd2fc92e410c2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/26ceb65bc2-tchaiko_keychords.png",
+      "sha256": "abeef569f413ca455b0a1ad6f1586c1e3e65d96f67c1f58673ac1bfb0c1f0083",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/36a9429046-c1-diatonic-triads-without-VII.svg",
+      "sha256": "0d49b0abb97388df276973ac26a01f7d2c5454196a230fc80b2a41dea74da62a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/3bf03c98aa-c1-quartal-chords.svg",
+      "sha256": "1d5331cd64e3c0322e42dcc9b3bd882dcd92191fe84eacc03b1bdef875e9d07a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/604f09a4ca-c1-more-tones-harmony.svg",
+      "sha256": "97eea41e328b051a7bf63bd231ca46b95f303115ac5a055d9468bc8faa4703e0",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/757fff18fe-1-3_onkai_cmaj.svg",
+      "sha256": "3879b38e2a11ff8c741fd8af967677ecbc4e2f5819b46261891487f1eebfe305",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/7d68b292a1-c1-diatonic-triads-with-numbers.svg",
+      "sha256": "8fbd857d17446ad7953ae4519df7c51b02e623329f6bd6e425cc2d2148d26213",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/a032ecc25f-c1-diatonic-interval-stacked.svg",
+      "sha256": "2b2d7e42cabe4dcc89429318990500a14f892187dc7d24e1da41c0b8456431e6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/d0ca45a8ae-c1-diatonic-triads.svg",
+      "sha256": "0773d00f5b06d8ce4319108d1bb69a225a7ec86046a0b63b4e15cdfa5fe873fd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/da11bba4c2-c1-diatonic-interval-stacked-per-type.svg",
+      "sha256": "759384e999a6a95420a60dab4209f4949cd248b65b4edb452a27ecd4004f7ef5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/04/images/ffa5441c24-c1-diatonic-seventh-chords.svg",
+      "sha256": "03feabc4c7937337d6cd662618e4aad6c002af831fb86748de51702087e51314",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/07e037cf0a-c1-maj-min-symbol-variation.svg",
+      "sha256": "b4a708d053733f91b827ae8d088160b686c8b1c84ac05625b4dbfa4b31732d57",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/1588e74f5a-c1-C-chordtone.svg",
+      "sha256": "3275ffcb986509866d36e9696e7d3410dc06d6f72112b96358a82a42c4232583",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/1a17ad6276-2-3_135.svg",
+      "sha256": "9a9bbdc314364949653c981d598eb52b503227e932c445d5315e231ba12331c0",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/244d1ce384-c1-prime-chords-with-symbol.svg",
+      "sha256": "6f9b1971b91b6e7efd9a2f308ff57339b4558b60c72638fc7f76df3170ea0123",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/60c4a43f4a-c1-Cm-chordtone.svg",
+      "sha256": "eb0def20b4b197147d15ee89bbd1cc0726e32e0df08b12c88c8061e34168e124",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/6438d6a132-c1-cmaj-and-amin.svg",
+      "sha256": "6ed34a0b5256e74248df5d6fa36b9edfba5ad8d13574117fc45e1b1d0bdf2cab",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/7083632c57-1-2_names.svg",
+      "sha256": "8b96b504af82e3c4d20529ad22470a83a033de77c0820b0297cfa29553cd42d4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/a1b61ebda3-c1-cmaj-and-amin-symbol.svg",
+      "sha256": "b70065642412ab57792b51d8821139bac3b065c4288f68ac82acfa347697ace7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/aa52ac68cb-c1-diatonic-interval-stacked-major-minor.svg",
+      "sha256": "be6873ceb0f70db2f671b7b429bde55f9baf10f321b84b8b3e0c75c12849624d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/c7269e2f05-c1-chord-sound-system.svg",
+      "sha256": "264a5697e9cedb15c8a4f68e7a7cee484c81897389fdf858856799ab43cb4fec",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/05/images/da11bba4c2-c1-diatonic-interval-stacked-per-type.svg",
+      "sha256": "759384e999a6a95420a60dab4209f4949cd248b65b4edb452a27ecd4004f7ef5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/0dc76b4b26-2-4_dia_amajor_highlighted.svg",
+      "sha256": "dcdd46b58bdefb8444cd9d09dab86d0fb52b0812594985c4c636d620394ca329",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/244d1ce384-c1-prime-chords-with-symbol.svg",
+      "sha256": "6f9b1971b91b6e7efd9a2f308ff57339b4558b60c72638fc7f76df3170ea0123",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/8e6e25ea80-2-4_base6_bb.svg",
+      "sha256": "f637862e937db7af07e01ccf9ff3c0f303b3b19d7c0c6d43033bd4f4c99839e4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/a4bc2db6a5-2-4_key_amajor.svg",
+      "sha256": "0daeb2af448781e370232f9bdf474be5067a240852141fc6be844dab8ee0821e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/e822f0ed42-co5th.svg",
+      "sha256": "85b24f2added21af19c3ec23db2435037d20f38d9a03fb468adfd2fc92e410c2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/f422b0f40c-2-4_ascale.svg",
+      "sha256": "738fcc15fbac40a7b37fda0989592cdda94610826da9df21726a23b836698b49",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/06/images/fa3d0cec46-2-5_A.svg",
+      "sha256": "d7507fb257d29de81a07fcabc0af6ada12c50f3b2bcff30178e0dfd5e735ed20",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/1e0fb5ef9f-2-3_yosuruniC.svg",
+      "sha256": "7917855ab0b8604f41af8d22c7cec30bf33fda841d9a8a69a4929daf481fdd28",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/46cabd429e-voiceleading-better.svg",
+      "sha256": "ba07ebd8010a631ac31317ff3f260ef5dd0956deac52541b49de61e0756e42a8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/4efee44dfb-2-28_voicing_C.svg",
+      "sha256": "e27783616df3ada5b325ba1e147470123ff8dee911e414295bed3ece7f6dd313",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/5787c0a148-c1-walking-bass.svg",
+      "sha256": "2ad373805314d2d919ccbc3922c06879546b1d3a599490b33ec665a866a2a8f5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/5988b7fe3b-c1-I3-IIIm.svg",
+      "sha256": "b108c2d6b9ef1f425544ae5669aa3cb139f9323fbc41127494938e04ea5bc746",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/7a67d52935-2-3_C-open.svg",
+      "sha256": "1defb8f05a92cc7297af0a23c367062059986688b7cb976a0725dc637316024d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/96fa3c8479-2-4_base6.svg",
+      "sha256": "94615017c6c6fe7062055d67e32f7ccdfe4545413372ae3720f28d17e0939dcd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/9cd2d7a670-2-3_root.svg",
+      "sha256": "ef8368166e25237f8b1d5b91c3b5f06acf25cc842d0c7e1ed4ad81dd1582bca8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/a1bf20f0ef-c1-music-to-chordname.svg",
+      "sha256": "383b96494c1f563cdd5118cd49423553239cf328db4ee7d4b393123c021aa9b6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/a989ececa6-c1-walking-bass-analyze.svg",
+      "sha256": "6d2b390581d484ce05cdffd5a6e45066014efe6194c914279e5cd42d37de0bf4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/c2eeb483b5-c1-kaeru-gassan.svg",
+      "sha256": "93ed15a0ecac7c433b2781e4065b9c46c5ce63be43dee96104725db9f456cc2e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/c7269e2f05-c1-chord-sound-system.svg",
+      "sha256": "264a5697e9cedb15c8a4f68e7a7cee484c81897389fdf858856799ab43cb4fec",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/ca7e664c95-gogh-rhone.jpg",
+      "sha256": "f07dbc33ddc92e4939267a14bd2da4449d4b6845c212bd9b708f0976d20f4abc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/cb6ec7bcf9-c1-kaeru-edaha.svg",
+      "sha256": "c6f8a88a0140058da2ac08a41cea9afc9e7e2252c075bc809930768b8c280616",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/cd46783bd2-c1-kaeru.svg",
+      "sha256": "32c6ece2b8d2baa752637f1868b3eec90d4182430ab73889beed77f99e6837d8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/e004bf8e0c-voiceleading-hetapi.svg",
+      "sha256": "54214626d217a3b38b2adf398090f2784025ead398e503e86e31c8c77bd04e9e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/e10b03bb56-c1-nct-add9.jpg",
+      "sha256": "aacdc1dadc6fbee1a83a1b76eba70a1e603fdc5a5e334ecd01cda2636124f068",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/ed0821769d-2-3_bunsu.svg",
+      "sha256": "8d4f9caccb57b30053c0f195a0fefec804685be0cf114fdc332a1e826a73242f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/f21200b64b-voiceleading-compari.svg",
+      "sha256": "0918005d690c176384a7d453338907d2d14f5bac76b974ea3ac033e75a767908",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/07/images/f8a8e0a05d-monet-levant.jpg",
+      "sha256": "c9950bbbec64531f25764b4675d6bddc95d853815fdc4e08e7ee0f57aede91c8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/02a948ff0c-2-5_co4th_G.svg",
+      "sha256": "9c119465a8ecd823aebc82e222e88e5c071d4da0c961bbd1ad3467d5993d707c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/055b13ba2a-jazzmanL.png",
+      "sha256": "3879bae73a4744189b26db1b0ae950f8aec337ccfc68b125d7ccb5b72fd046d2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/06c1a129ee-degreename-prime.svg",
+      "sha256": "40c20adc749bc019fd6259b7546ea5aff0c3d8e030ceb2e38501d3e9e9eeae1a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/1c88975f6f-c1-RNA-uniforms-LMT.svg",
+      "sha256": "32de4fee3c6b5af4ae8592f4958c31e0029451db8b7bc13838a0dfc2fa75f763",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/299005baa5-2-5_G.svg",
+      "sha256": "fd4e771b60a47208b948202aef510ba4f75f9b56d9461f63db86da86491cb0f4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/2eec1cb60d-claman.png",
+      "sha256": "bfbcd8459a23386678eedb1f1145af9048308f5f96509ff6562dd468866ac073",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/373fc5e3e7-c1-RNA-in-Aminor-LMT.svg",
+      "sha256": "5893dcfcdf5ff5ca562b79bbd9f4424e1d5aeda17ef52e939661d70aab5a7942",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/40230c13a5-degreename-prime-nashville.svg",
+      "sha256": "d6a20a9670467b0b1997db5025b04922ac07f42e1006a8b0c5627fdb1c22b101",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/409d836b0a-c1-RNA-uniforms-battle.svg",
+      "sha256": "e784af161f76979206615edff74a8bcdc665fec8930bd2114ffd46ba71c8123c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/4105081a73-c1-RNA-uniforms-major-minor.svg",
+      "sha256": "c9da8e43781efba75343c69f6a39341adc04609233a6153a6aa82dc25dcc8ddb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/4b7daceb81-c1-RNA-in-Aminor-jazz.svg",
+      "sha256": "297a8f85a42cd7f22d0a7b405ffcc7d51925e881cc9e8fa60bc184ae61759023",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/59cb0f320b-2-5_G2.svg",
+      "sha256": "692988fa9edd36e231ed2571a4113a448d04d2987a91c97dd80d059285894c20",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/79b2b03978-2-5_co4th_degree.svg",
+      "sha256": "1a7bbf6c89aa577bbd89b2c7e9d3394d1ce8cfee7fb45b3ac61f9d63e7dda226",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/862e22cdd9-c1-RNA-uniforms-abstract_ja.svg",
+      "sha256": "7350a89bba6b47d1d4b25488f6d5af10f738617ee9d77525e7363d2c35a284cc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/952bc58544-2-5_co4th_E.svg",
+      "sha256": "a34d9a6d06eced1be500533e8614e734ce45579a34cf28c596468899b79a7a6c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/98ea264192-degreename-prime-cases.svg",
+      "sha256": "6e22e9311b6d187e6cc49d55a58e33486d460da05a60c7fc74286baa71a14aed",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/9d3eb10745-c1-nashville-in-text.svg",
+      "sha256": "ec9115769e5d8b5833c962b43dcad9226d17659ca3e72dd095187f0538b429eb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/a4bc2db6a5-2-4_key_amajor.svg",
+      "sha256": "0daeb2af448781e370232f9bdf474be5067a240852141fc6be844dab8ee0821e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/ab09790a0b-c1-RNA-relativize-scale.svg",
+      "sha256": "d96546c553eb5dfa8f5388622a70c31f8383f4b179ce40cb422f1d4c8c895fd1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/cecabb8733-c1-RNA-LMT-6141-anyway.svg",
+      "sha256": "6dee5878983433ad92e082b64d6bcc689f90f78b4b32816a5e149c14496fce65",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/cf733e09d3-2-5_E2.svg",
+      "sha256": "b1c68cedd787dc6ece100f030890815a13b84efefdb305268e25808f1b1229df",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/08/images/e9413bcedf-c1-RNA-chordname-aboslute.svg",
+      "sha256": "6cd1dbf70d4f2e037f8ae508fccfa086ca666d9877846db6345c64fd16ce2d11",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/09/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/09/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/09/images/563fe896c1-c1-cycle-lyrics-and-prog-2_ja.svg",
+      "sha256": "708aad519ecf92a1bb02248ab1248d1938ab4dabd60cd16f8bc5bc5e8378f4a3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/09/images/d6a045cb6a-c1-cycle-lyrics-and-prog-1_ja.svg",
+      "sha256": "13c2404ac3e261a0034a12ba88365ceb09e2b2fdca3fb9138a882d5cb8ab7325",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/2f2ecbe33e-c1-primechords-degree.svg",
+      "sha256": "08511b6b8bdd7ddffadafd8e0e40e86464aa1b2afcc5b0431b6bd1b7d849fcc7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/3060e9a3a8-c1-relative-mirror.svg",
+      "sha256": "2c80f884abf2c00ed69c6b7cf1e9c9d62c62464500c5d26ee8905a5f20da3dee",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/53484a81e9-c1-relative-mirror-1451.svg",
+      "sha256": "0f6961a0cf5c839eea979378b86ed3e233e0839c3425197fb15d3db3888b724f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/56158d6f00-c1-major-minor-group.svg",
+      "sha256": "7ad0bd3c9dea90fa4c938a53667cc6ae40223231f76acafeaa5f886cbe0aa30d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/8b464835fb-c1-popular-monism-resolution.svg",
+      "sha256": "4c0ca83d9a40a6fb26ac3786acc13ad218170c44a3023a05ecfd3e252605e515",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/9498fc8f82-co5th_nakayoshi.svg",
+      "sha256": "35a6a3b3584abe78afd2e609cd8debe4f71abd2ca82c56f3f9fc9108e59a36bb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/c1f8c9900d-c1-major-minor-relation.svg",
+      "sha256": "16b583b4102cff9640b8f2dd854aca50b66399e8f7bdfdc88ae46ba86859d4ba",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/10/images/c4360b373b-c1-relative-mirror-6451.svg",
+      "sha256": "09092f04d5ecb3cda58e30c8bdaaf94d5b0c218e3eeacac0e36d40af05d21ce5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "prior_prose_recovered_exactly": true,
+    "unrelated_published_units_unchanged": true,
+    "duplicate_annotations": 0
+  },
+  "limits": [
+    "助理目視核對，非獨立人工審校。",
+    "未在 Obsidian 實際逐頁檢視。"
+  ]
+}

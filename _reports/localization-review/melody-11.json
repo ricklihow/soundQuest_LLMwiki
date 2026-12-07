@@ -1,0 +1,1240 @@
+{
+  "section": "melody",
+  "unit": 11,
+  "review_notes": [
+    "逐段確認 Kernel 的完整定義、Curwen 手勢／形容詞、七音性質表、各音副歌最高音所有歌曲、大小調角色、主觀限制及兩則註腳。",
+    "拆回被合併的 Do、Re 歌例及 Fa 與不協和論述；補回所有最高音短句／音節位置、Bubble Gum 完整唱名線與浮力比喻、三首 La–Si–La–Sol 定位。",
+    "完整重譯頻率比解釋安定排序的假說註腳，保留一百多年歷史與未能涵蓋所有現象的界限。",
+    "2026-12-01：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/11-body.md": "1b82ba5a145d9f7fb509c099d8810c0560a9b2b5cfbd55367d176778dbbdec59",
+    "_sources/melody/11-translation-template.md": "8e52d178a7fd1ea2613c3133e258371c8395c2559449b93ba6a5b16f3d917769",
+    "_sources/melody/11-zh-draft.md": "515fb0e78750cc69256b08d1c866d55e3101572b3454e8edfc67518d713ed102",
+    "03-旋律篇/01-結構拆解/zh-TW/11-調性引力論③Kernel.md": "464ea5b16dacc6ae7393d381a1ca998b23aa3dae90e7e6a2c5c993232728d83e"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.574617+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/11-body.md",
+      "sha256": "1b82ba5a145d9f7fb509c099d8810c0560a9b2b5cfbd55367d176778dbbdec59"
+    },
+    "template": {
+      "path": "_sources/melody/11-translation-template.md",
+      "sha256": "8e52d178a7fd1ea2613c3133e258371c8395c2559449b93ba6a5b16f3d917769"
+    },
+    "draft": {
+      "path": "_sources/melody/11-zh-draft.md",
+      "sha256": "515fb0e78750cc69256b08d1c866d55e3101572b3454e8edfc67518d713ed102"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/11-調性引力論③Kernel.md",
+      "sha256": "464ea5b16dacc6ae7393d381a1ca998b23aa3dae90e7e6a2c5c993232728d83e"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. カーネル",
+      "translation": "## 1. Kernel",
+      "source_sha256": "5c84f75d5b69ea22e4c5f8ef8dde61f24ebfea4298baa404470ccda8eb49e37f",
+      "translation_sha256": "dcd8a77809eb4377a21bba8c3f65403c162543b693e05b45992f6460dfbaee49"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "各音の「傾性」についてしっかりと掘り下げたことで、だんだんメロディの仕組みがくっきりと見えてきました。ドレミファソラシドの７音は、ある調の中で「*決まった役割*」「*固有の特質*」を備えるという風に考えてしまってよいでしょう。",
+      "translation": "深入傾向性後，旋律機制越來越清楚。可以把七個音理解為在某個調裡，各有*角色與特質*。",
+      "source_sha256": "f3e7b008e54f29779095c67e8ba4184ceddc1d90967ea8b7f5166cf24bbcc037",
+      "translation_sha256": "fdc5a7fbf808d6e4c594a5db85e664bab423428fcaf5aeab37d75cc86f92d9d1"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "コード編を学ぶと、コードにもそれぞれの役割があるということを知ることになります。  \nメロディも同じで、調の中でドにはリーダーとしての務めがあり、シはドに寄り添う引き立て役。ファはミへと流れる傾性音…。そのような、「*音階の中の相対的な位置関係から生まれる、各音がもつ固有の特質*」に対する感性を磨くことは、それすなわちメロディメイクのセンスを磨くということなのです。",
+      "translation": "和弦有不同角色，旋律也一樣：Do 當中心、Si 襯托並靠向 Do、Fa 容易流向 Mi。培養對這些*由音階相對位置形成的性格*的感受，也就是磨練寫旋律的能力。  ",
+      "source_sha256": "81d5de066b77e002103773f8ebd507553f452ae3ea0c94bb9dc7b34368ebfdff",
+      "translation_sha256": "3f91e89c714e92d67ea14eb82e369ec8e3ab46401a558de838f1c22ba2e2c487"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "#### 名前をつける",
+      "translation": "#### 為它命名",
+      "source_sha256": "f5da52589e2e6ed23b16c812aad181b4c8e268ca33b067d754bd2a07f73ee5ab",
+      "translation_sha256": "1b421e3e27aceffa877c523d69bd2a06c40847de5a7394d6c828ea1670ae63b2"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "しかし一般音楽理論では、このメロディの「役割」だとか「性質」を指す言葉というのが存在していません。やっぱり用語がないと、論を展開していくには不便です。そこで、「キーの中の相対的な位置関係から生まれる、各音がもつ固有の特質」のことを、**原質<sub class=\"eng\">Kernel/カーネル</sub>**と呼ぶことにします。一応和名と英語名を用意しましたが、このサイトでは英語名の方を採用していきます。",
+      "translation": "一般樂理沒有一個統一詞，涵蓋這些角色、性格。自由派因此稱它為**原質（Kernel）**，原網站主要用英文 Kernel，本譯文也沿用。",
+      "source_sha256": "f1173d2d2be08fe20e92d29aa292d981829ee2c474cf85a9039a8dc1bff399a9",
+      "translation_sha256": "f976d220a0dea9eaee6d5c52a41190ba3ac1b0c7df47c4cca8b191d2f92c9ce9"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "カーネル <sub>(Kernel)</sub>",
+      "translation": "Kernel（原質）",
+      "source_sha256": "443f0af0c42874510a06a1883c7579169ecf24da48da13305fb4c54f080637cf",
+      "translation_sha256": "9bd6753bcab95a0203cc992b44380e2f445dec36e38ce5b20b9096afd258a04a"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "キー内の相対的な位置関係から生まれる、各音がもつ固有の特質。中心音からの距離、周囲との全音/半音関係や、これらに伴って生じる傾性、また音が持つサウンドの印象などもこれに含むものとする。",
+      "translation": "某音在調內的相對位置所形成的固有特質，包括到中心的距離、周圍全半音關係、傾向性，以及聲音印象。",
+      "source_sha256": "321d510cf274a1f78323c61e862e11981ce151d94a457abf2a8a0cdaf136bd2c",
+      "translation_sha256": "d905424628ddcc423df8d520fe2f55e3af79c6730973b36d627e9ac4a03d73e6"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "この「カーネル」という言葉が指す中身の代表が「傾性」ですが、そのほか音楽的性質を全てひっくるめたものを指す言葉だと思ってください。",
+      "translation": "傾向性是代表內容，但 Kernel 指的是這些音樂性質的整體。",
+      "source_sha256": "a6d1c6c098a39c7c49008866d74454f1cc6bc48707459b46aaf921b3de68472d",
+      "translation_sha256": "9dad6b8db5cd613bf5183d67fb4d61dbe18f5af4a884e889c4e0e0d60dc9e78d"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "### 歴史上の音個性論",
+      "translation": "### 歷史上的音個性觀",
+      "source_sha256": "0fcf98995b8b29fa4c26c9654950f4c901e3cb1262db61b163f21ae52274ae4d",
+      "translation_sha256": "03992a61a707e580fc56bc470254628bbd065188038baf5353172323f8a911d9"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "音階の一音一音が固有のキャラクターを持っているという発想自体は、決して新奇なものではありません。例えば19世紀イギリスで階名システムの発展・普及に努めたジョン・カーウェンは、**ドレミの特徴を手で表すための手記号**を考案しています。",
+      "translation": "認為每個音有性格，並非新想法。19 世紀英國推廣首調唱名的 John Curwen，就設計了**用手勢表示各音特徵**的方法。",
+      "source_sha256": "d3d0cc1ce2f3bca2633cb15fc2b3a87901ddab590577ea53b492d34f6ab8819b",
+      "translation_sha256": "e324bc4e55d47d38aea621b95f92da262403f17d41fa9919ae026d3d83f91c60"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11,
+        12,
+        13
+      ],
+      "source": "SQPROTECTED001TOKENCurwen, John. The Standard Course of Lessons and Exercises in the Tonic Sol-Fa Method of Teaching Music. 1901 (第６版). iv.",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜調內各音的手勢與性格\n> 這張英文史料的頁首為「標準課程」，標題為「調內各音的手勢」。說明提醒：手勢是從教師左側觀看的樣子，不是從正面看；教師尤其要注意這點。\n> | 原圖唱名 | 常用唱名 | 圖中對聲音性格的描述 |\n> | --- | --- | --- |\n> | soh | Sol | 宏偉或明亮 |\n> | te | Si | 尖銳或敏感 |\n> | me | Mi | 穩定或平靜 |\n> | doh | Do | 強壯或堅定 |\n> | ray | Re | 振奮或充滿希望 |\n> | lah | La | 悲傷或哭泣般 |\n> | fah | Fa | 淒涼或令人敬畏 |\n> 頁尾：fe 的手勢，教師把食指水平指向左方；ta 則同樣指向右方。學生所見方向與教師相反，並與 Modulator（唱名音高圖）的方向一致。se 的手勢則把食指直接指向全班。fe、ta、se 保留史料原來的唱名拼法；表中性格描述為該史料的說法。\n> <!-- sq-image-note: melody-11-001 -->\n\nJohn Curwen，《The Standard Course of Lessons and Exercises in the Tonic Sol-Fa Method of Teaching Music》，1901 年第六版，iv",
+      "source_sha256": "e538bd5cbdb56a581e3d5712de420baed9521f424e78363ac3eadc8b7f96d241",
+      "translation_sha256": "05f135fd19a52e794aa43114414a34418fe1fd09001903e39efda33341fa76e9"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "安定音であるド・ミ・ソがみな横一直線であるのに対し、不安定音のレ・ファ・ラ・シはそれぞれの傾性方向に向かって指先が傾いている[^sq-1]ほか、カーウェンなりの音響イメージが手の形に反映されています。",
+      "translation": "安定的 Do、Mi、Sol 手勢平直，Re、Fa、La、Si 則朝傾向方向傾斜[^sq-1]，也融入他對音的感覺。",
+      "source_sha256": "6cfc89586f5fc81d35b7a736e7da8533b5c8e1e2dbb1529699a8058c78961336",
+      "translation_sha256": "bab948e4b7f45fad326a4a0f2929befea23c36800ca212b756830cda464af52f"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "また興味深いのは、ソは“*GRAND(壮大)*”、ファは“*DESOLATE(寂しげ)*”など、感覚の言語化を試みていることです。どんな形容詞がしっくり来るかは個人差がありますし、曲の使われ方によっても印象は変わってくるし、そもそも音を単語へぴったりと変換するということは本質的には不可能です。ただ一方で、おおよそのイメージを掴むために音を言語化することには実践上の助けになります。  \nそのためこの記事でも、多少踏み込んでメロディ各音の特徴を言語化します。ただここはどうしても主観性を免れないので、あくまで一つの見解として受け取ってください。なお今回はドを中心音とするメジャーキー環境を前提とした解説をし、マイナーキー環境で起こる変化の詳細についてはまたIII章で取り扱うことにします。",
+      "translation": "他甚至以 GRAND（壯闊）形容 Sol，以 DESOLATE（寂寥）形容 Fa，嘗試把感覺說出來。形容詞因人、因情境而異，聲音本來也不能完全轉成文字，但有助建立印象。  \n所以這篇也會稍微深入描述各音，只是主觀性不可避免，請當作一種觀點。以下以 Do 為中心的大調為前提，小調變化留到第三章。",
+      "source_sha256": "6242617a22d4783b4f5d705a0b5e85a510bc83d439bd3272eb0224afffb26c0d",
+      "translation_sha256": "ae811e7257ff71cc26c022931b672d667c970ddbfccd5607eb25d2ed18145b62"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "## 2. 各音のカーネルをチェック",
+      "translation": "## 2. 檢視各音的 Kernel",
+      "source_sha256": "f05d0580706bf5c05577e375d81b16ecd5a384d35fe9ea8f6d72a5e41ea65a79",
+      "translation_sha256": "5326f8a54352bcff7348884ffa24122b639986af29b7857da7bcd2867d6a0b83"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "さて、各音がどんなカーネルを備えているかは、もう既におおよそ分かっていると思いますが、ここまでの内容を踏まえ、改めて「傾性」「役割」と「周囲の音に半音関係があるかどうか」について復習していきます。",
+      "translation": "各音具有什麼 Kernel，你應該已經大致了解；這裡綜合前面內容，重新複習傾向性、角色，以及周圍是否有半音關係。",
+      "source_sha256": "3ef3783337de2e3daad455240cd7f9910f2307a0d9d7aec1d5024a869e93b495",
+      "translation_sha256": "5c5ff1b5a0f452bf0931aff56329a6ed894010e68bd9531913126bf951a9ed99"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "ただ、新しい知識が何も無いではつまらないので、「*その音ばっかりを使ったメロディ*」を聴いてカーネルへの感覚を養ってもらうと共に、「*サビの最高音に使うとどうなるか*」というワンポイント・レッスンを付け加えることにします。",
+      "translation": "不過，完全沒有新知識也太無趣，所以也會聽聽「幾乎只用某個音的旋律」，培養對 Kernel 的感受，再加上一項小課題：「用它當副歌最高音，會怎麼樣？」",
+      "source_sha256": "260a7c461f289c3e46908348544ad9f8324dc6966411830608ccf622e63c3b50",
+      "translation_sha256": "1870d278494aefba5b80409aec03ee2bdad8dc2a39a100d739c097eb71f760a8"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "### ドの性質",
+      "translation": "### Do 的性質",
+      "source_sha256": "722af3118d56abd567a2e6c3c032990bcd08a5172625051eafc17b8d7f90e0c8",
+      "translation_sha256": "2156a3bebe54e59413237e78e1bf1263ab5e5492146d365edfac35d0fb787931"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜第一音\n> 圖中標示：主音。\n> <!-- sq-image-note: melody-11-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "e161cffe4207e6e0a8c8a98a20de54c15678438c7ef6e010e12a57aa935da076"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 無し |\n| 安定性 | 安定 |\n| 役割 | 調性の中心。着地・終止役 |\n| 半音関係 | 下にシ |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 無 |\n| 安定性 | 安定 |\n| 角色 | 調的中心，落地、終止 |\n| 半音鄰居 | 下方 Si |",
+      "source_sha256": "00eff38106c136e909beb8731bbd8c37767e10d3f193f40592d7e0a0d743a642",
+      "translation_sha256": "0ea5eebb0782fa1b5c0fa64b03e2e3692b5acf51213d8941f115f591ba716aa0"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "調の中心であり、全ての音の着地点として働くのがドで、7音の中で最も安定しています。",
+      "translation": "Do 是中心，也是各音的主要落點，在七音裡最安定。",
+      "source_sha256": "f28c3823d23882383aa9fb3ea8e3394b477d03e1e80437b338069862f96d2dd6",
+      "translation_sha256": "37531ebaad6eed48e3d673975e397858334e2c3c2df0ce5fcbdc0ca33792cc1d"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "どんな場所から終止しても「解決感」を得ることができますが、半音関係のある「シ」から解決するのが一番なめらか。同じ順次進行でも、上から「レ→ド」と降りると全音差なのでもう少し快活な感じになります。",
+      "translation": "各方向回到它都能有收束感，其中 Si 半音上行最平滑；Re 全音下行，則稍微更活潑。",
+      "source_sha256": "555b5d0aea48e2168766d055338af61d3a0a8f589b9073ebaf6a85cab5d8387e",
+      "translation_sha256": "de819dadf2c215e6d07070ea7b3d7614833139ab6def2038bf01ce3e104ef5ad"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "トーナル・センターへの解決は、メロディが完全に落ち着く終止の形です。その終止地点を最高音にするということで、到達感・達成感といった印象をリスナーに抱かせることが期待できます。",
+      "translation": "把最安穩的落點放在最高處，容易帶來抵達、完成的滿足感。",
+      "source_sha256": "f621de07336508b88d029d9454b0ea18ed14ae2bb7cff0d5993a24c5e5fb9cfc",
+      "translation_sha256": "a7de8230abd09a22f344506df580f94e306bded8c866982c27094ef5048959af"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "『アイデンティティ』や『バンザイ』はそれぞれ「どうして」「バンザイ」というフレーズの冒頭からいきなりドカンとドを用いて、そこにピークを持ってきています。",
+      "translation": "〈アイデンティティ〉與〈バンザイ〉，分別從「どうして」（為什麼）與「バンザイ」（萬歲）的開頭，就強力唱出 Do，直接將最高點放在這裡。",
+      "source_sha256": "6b0d21c1e9a4fc14494f7e4d333624986416a9cda3e555dd847c07ee1a9f5ec5",
+      "translation_sha256": "8a1600d9c0e8c82a9626fca5407f15e641a2c7c254d03bf73af618eaaaf2a07a"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "『ありふれたLove Story』は逆に滑らかな順次進行で「ドレミファソラシド」と上がっていってセンターに着地するようなパターン。センターに到達する満足感があるので、順次進行だけでも十分魅力的になります。",
+      "translation": "〈ありふれた Love Story〉則相反，沿「Do–Re–Mi–Fa–Sol–La–Si–Do」平順級進，到中心落地。因為有抵達中心的滿足感，光是級進就已經很迷人。",
+      "source_sha256": "8553213bf961dad25db649c1b2caa92a3e097d682667e987c1a7940feecb1aa1",
+      "translation_sha256": "86b3e20e20a998e8ea523e1a2cb0f1c20fb8f8cef4fe9b351b4ed7a193443193"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "『両成敗〜』はキーフレーズである「止まらない」のところが「ド-ミ-シ-ド」となっていて、「ミ-シ」の跳躍、「シ-ド」の半音解決という2つの技が仕込まれている、ハイブリッド的構造になっています。",
+      "translation": "〈両成敗〜〉的重要歌詞「止まらない」（停不下來），走「Do–Mi–Si–Do」，裡面同時安排了 Mi→Si 的跳進，以及 Si→Do 的半音解決，是混合兩種技巧的結構。",
+      "source_sha256": "f1fe2d7263dfdd5cd998cd68ab5c0e130a1558e99bda31a6e391a6e9b96cf221",
+      "translation_sha256": "27aabf955c4f819a9f635b495c964d31fea2ebe8323bfa5372f794091d309c21"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "### レの性質",
+      "translation": "### Re 的性質",
+      "source_sha256": "ad15c7d13a6efd3dcf5188c7bce40a0ddb51b83b355a1aee5a223ec64ba443bd",
+      "translation_sha256": "182233c0ae4061c87902c3fc70cf68d5b4679dc3a620f82d1afdf07fa8219bd7"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜第二音\n> 圖中標示：上主音（第二音級）。\n> <!-- sq-image-note: melody-11-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "4054c7f01132e12f119c44bdabb09e5f25c31e5991949a29328d4288d814ce89"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 中くらい(上行/下行の差なし) |\n| 安定性 | 不安定 |\n| 役割 | 中心音のひとつ上としての浮遊感、高揚感の演出 |\n| 半音関係 | なし |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 中等，上下差異小 |\n| 安定性 | 不安定 |\n| 角色 | 中心上方一格的懸浮、高昂 |\n| 半音鄰居 | 無 |",
+      "source_sha256": "e799769daf34744247ee26c083a44acb03a08654acfc9c8eb91d42e4785a1a81",
+      "translation_sha256": "cf6e8eb6ebf1fb9106358312d2ac70fa92422a37fddd397a325a27f591799201"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        37
+      ],
+      "source": "上下隣は共に安定音で、かつどちらも全音差。そのため、*上下どちらに進むかの期待度の差が最も少ない不安定音*と言えます。全音下がってトーナル・センターに着地するとスッキリしますが、活用法は他にもたくさん。このフワフワを活かすスキルは表現者としてとても重要になります。",
+      "translation": "上下都是安定音，而且都是全音，所以它是對方向期待差異最小的不安定音。向下到中心很清楚，但浮動本身也有許多用途。",
+      "source_sha256": "c71f54a263ac7aba857ea70e09400300cdfccd60548a12e2f0530c490c41bb96",
+      "translation_sha256": "30b447fd68b47db31ccd22fbe50277fde5b59204875d402ce7becb16042a818c"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        38
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        39
+      ],
+      "source": "「不安定音」の一種であるので、伸ばして使うよりかは「ドが最高音だと落ち着きすぎるから、もうひと押しボルテージを高めたい」という時に、短めの音で挿し込まれることがどちらかというと多いかな?という印象です。",
+      "translation": "比起一直拉長，常是覺得 Do 太穩、還想再推一下時，短暫加在上面。",
+      "source_sha256": "8b345035ef2298ad52503249550e66ebf29d4b5eb7195d66f670ea89ede35868",
+      "translation_sha256": "c1d2e92a2ed44a1ad6c9087e9686e94fc4f1b7f2af23ec35856e8a516bf4ca0b"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a",
+      "translation_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "『You Raise Me Up』や『青い光』では、「レ-ド」という動きが複数回見られます。センターに対し上から降りてくることによる高揚感というのがあります。",
+      "translation": "〈You Raise Me Up〉與〈青い光〉都多次使用 Re–Do。從上方降到中心，帶來一種高昂的感覺。",
+      "source_sha256": "7cb2e0aadc322d263557c14b6733d83b4a63a9ede8c7c1b49d72061db685d730",
+      "translation_sha256": "b54c124f0307c6ded30627e6d8f01b19350bebea1d3b822e254f59db65f56d22"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "『Wildstar』は逆に、後半の「La-la」とスキャットする部分で「ド-レ」という形で浮き上がって終わります。解決しないので、こちらはフワッと浮き上がったような余韻があります。",
+      "translation": "〈Wildstar〉則相反，在後半用「La-la」無詞演唱的地方，以 Do–Re 浮起後結束。因為沒有解決，留下了輕輕浮起的餘韻。",
+      "source_sha256": "fe9958a91106f937943da0e593ef675652910bb2f8c206812dcc526e7fa6615d",
+      "translation_sha256": "4fd0c5c796c90f2d95c8808b6a38955723cdc5590f8ad5a8764a8d658cd0e050"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "### ミの性質",
+      "translation": "### Mi 的性質",
+      "source_sha256": "998f3ba050238d66197b7c60cba5df25636673d229f873e7d6bbc4dbe9bd676c",
+      "translation_sha256": "d80e69f388cd35a83d4bfa0c1a1a176b8f977698515a2dd8efe548f070ef7813"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜第三音\n> 圖中標示：中音（第三音級）。\n> <!-- sq-image-note: melody-11-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "af60560989d2afe1864dccb4de9e4263d7a0fb801e3a3019e7391fc86fe41d5d"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 弱い |\n| 安定性 | 安定 |\n| 役割 | 安定感があり、ドよりも情感が強い |\n| 半音関係 | 上にファ |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 弱 |\n| 安定性 | 安定 |\n| 角色 | 穩定，情緒比 Do 更強 |\n| 半音鄰居 | 上方 Fa |",
+      "source_sha256": "5d2ea2e0658e15a77cbeaa7da5c03c7e58b0332d0efa296909872144c58497c1",
+      "translation_sha256": "87d0db693a7c949b528204c72248cf039bccee87f1e3ccebb01d4975b3f51790"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "ミは安定音のひとつ。上の音源も、全く違和感なく伸ばし続けられていますね。安定性という観点でいうとド・ソよりは劣って3番目であるとされます[^sq-2]。",
+      "translation": "Mi 可以自然拉長。安定度通常被排在 Do、Sol 之後[^sq-2]，但不代表差，而是有不同質地。",
+      "source_sha256": "e283499ea414141b1ba08f75b3cd6b5f222a9a4a50a396dd996fcda7ebb544c2",
+      "translation_sha256": "9616b49e0a4098237b66ac20f51491f347fbdc82124e69f5bcfbf6b192621cc2"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "「安定度が劣る」というのは決して悪い意味ではなく、ドが作る完全な安定性とは異なる質感を演出できることは武器です。相対的に中心音よりも上に位置していることからくる高揚の感覚と、その一方でレやファとは違い安定性があるということで、強い意志や感情をもって訴えるような表現などにはぴったりです。半音上にあるファとの連携プレイも含めて、曲の情感を形成するのに重要な音です。",
+      "translation": "它在中心上方，有高昂感，卻不像 Re、Fa 那麼不穩，很適合帶意志、情感地訴說。和上方 Fa 的互動，也很重要。",
+      "source_sha256": "47b0643795d48223f517f145288be0a4961f4da0df3e81b5062c28f44d0d2fbf",
+      "translation_sha256": "fda7697a715b2c11a593b2def2511f0e0d9f992f249ca44bc0afc02bf8b0b1dd"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "最高音に使う場合は、安定音というポジションながらも、ドに比べると不安定で高さがあるという点からくる情緒の強さを生かすことになります。安定音であるため動かずにひたすら連打するとか、前後を跳躍させるといった選択がとりやすいのも特徴です。",
+      "translation": "它兼有安定與較強情感，因此容易反覆同音，或讓前後跳進。",
+      "source_sha256": "dae9164e64706b4a69f894dc2e252768a9c3e4fa0bd774dc97166b5ab2b2d7c0",
+      "translation_sha256": "f986f8baaf564a292bf4ccff6ed344a24f8371b563529522fec4c850452be8ac"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        52
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "『リライト』のサビは、最高音を何度も何度も歌いますが、それがミの音です。『スパイダー』は「だから**も**っと」「奪って逃げ**る**」などに最高音のミをあてています。ドの「終止感」とはまた違った感情の高ぶりがありますよね。",
+      "translation": "〈リライト〉副歌反覆演唱的最高音，就是 Mi。〈スパイダー〉則把最高 Mi 放在「だからもっと」（所以更加……）的「も」，以及「奪って逃げる」（奪走後逃離）的「る」等位置。這與 Do 的終止感不同，帶來另一種情緒高漲。",
+      "source_sha256": "93f3fb275dd0be4186284e5fb187d652ffe11f93599bdece6ad59fcf47442f69",
+      "translation_sha256": "49ec1bc246dd4e2ac8fefbcf0f1a466a9f03ddc80346a6bcac8c331343bd0502"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "『天使にふれたよ』は、歌詞として重要なフレーズである「変わらないよ」の箇所が「レ-レ-ミ-レ-ド-ド」となっていて、これがサビ最高音です。ぜひ先ほどチェックした「レ-ド」の高揚と比べてほしくて、やはり「レ-ミ-レ-ド」とひとつ山が高いぶんエモーショナルさが際立ち、念押しをしているような情感に繋がっています。",
+      "translation": "〈天使にふれたよ〉把重要歌詞「変わらないよ」（不會改變喔）唱成「Re–Re–Mi–Re–Do–Do」，這也是副歌最高音。請和前面聽過的 Re–Do 高昂感比較：多了 Re–Mi–Re–Do 這個較高的小山，情緒便更加突出，形成像再次鄭重確認的感受。",
+      "source_sha256": "c4a49e412404be83635e111801a300b4084f8eec54462b8fdcc5e71f1d96e4d3",
+      "translation_sha256": "cca41ca9195746477a63792cf6d31cec0998f2a7ee2eae6078e142905798e569"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55
+      ],
+      "source": "### ファの性質",
+      "translation": "### Fa 的性質",
+      "source_sha256": "2389ad94e4bda54f632681a1221a5192e51a3220e97cc5d05ecb4df483386497",
+      "translation_sha256": "73074227066c68f1b00f7fbf7eb657b45d0cf9b3be5ab2c9d787ad7977f525eb"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56,
+        57
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜第四音\n> 圖中標示：下屬音（第四音級）。\n> <!-- sq-image-note: melody-11-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "3a36d0f8a42d734305c78cb67566a72870dc797b7f004da51e8a493531ce1aab"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 強い(下行) |\n| 安定性 | 不安定 |\n| 役割 | 不安定さの演出 |\n| 半音関係 | 下にミ |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 強，向下 |\n| 安定性 | 不安定 |\n| 角色 | 帶出不安定 |\n| 半音鄰居 | 下方 Mi |",
+      "source_sha256": "25608b4bb8009551860fa70a68ab35e9cb5b118757fdf2345b337929a70124ca",
+      "translation_sha256": "43d444e5ff1ac150d8811a828055fe873f0e11e2212404926e51c3a6db4cb91a"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "既に何度も述べているとおり、ファは強傾性音です。この音源だけは、何箇所か聴いてて気持ち悪い場所がありますね。今回は仕方なく作りましたが、こんな風にファを連発するメロディはあまりオススメできません。  \n実は**ファというのは基本的なコードたちとぶつかることが多く、不協和を生みやすい位置**に存在しています。この点において、同じ強傾性音のシと比べてファというのは単純な確率論としてより不安定なものとしてサウンドしがちです。コードとメロディの関わりを詳しく解説するのはII章以降になりますが、現段階でもファをより“危なっかしい”音だと認識しておくと実践上役立つでしょう。",
+      "translation": "如前面多次提到，Fa 是強傾向音。只有這段音源，有幾個地方聽起來不太舒服；這次為了示範才勉強寫出來，但並不太建議如此接連使用 Fa。  \n其實，**Fa 所處的位置常與基本和弦衝突，容易產生不協和**。因此同樣是強傾向音，從單純的機率來說，Fa 往往比 Si 更容易聽起來不安定。旋律與和弦的關係，第二章才會詳細說明；現階段先把 Fa 視為比較「危險」的音，實作上也很有幫助。",
+      "source_sha256": "154164e5ef09ad46d3b9e049a374a4984a96a0bb45efb36de0bd9b56655654b6",
+      "translation_sha256": "2afac9f7cb56438a51767e4ade4bf1a8ff3d178ee71111163954bebc252cdb10"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "その不協和はクラシックでもジャズでも重要な役割を果たしており、ファ→ミの解決が愛用されています。だからこそ逆に2000-2010年代にはこのファを抜いた「四抜き音階」がクールに感じられて流行したという話でした。",
+      "translation": "這種不協和在古典、爵士裡都很重要，也因此特別愛用 Fa→Mi 解決。反過來說，正因如此，2000～2010 年代避開 Fa 的去四音階，才會顯得酷而流行。",
+      "source_sha256": "941846ea5ade66d97fc9a0ea39f33ba044306d853770b663b7f76ebe8d7adaf5",
+      "translation_sha256": "489fcd3c1fa5d8a381b9e165ae2c9fb779f7f0e9bba3fd5fe35330082ead54e1"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "ファを無闇やたらに使ってしまうと、それは無駄に聴き手の不安を煽ることになりますので、どちらかというと曲想を“揺らす”意味のあるところに効果的に挿し込んであげる方が望ましいです。",
+      "translation": "不要無目的地一直放 Fa，可以在真正需要搖動情緒的地方使用。",
+      "source_sha256": "235a15e4bfeb20eb86d5fd3a23f36a751bdc52ed356513c888c3e5dc51ee4eac",
+      "translation_sha256": "8bdaf4fd6484db91ab70279c47210cfd14ab5a9419daccb489a48eafb435edfd"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        64
+      ],
+      "source": "この強傾性音を最高音に使うと、当然かなり強烈な「揺さぶり」を生みます。ですからその後は自然に半音下行して、スッキリ着地してあげる形が基本になります。",
+      "translation": "會有強烈刺激，基本處理是之後半音下行，安穩到 Mi。",
+      "source_sha256": "3843578df309725451bd8409c05d61fcde8270424e51706a72451cc32a5d8766",
+      "translation_sha256": "01868401b4adf43e6feb4e9bb705b9c01d6b639af539e9f38025f767c4b52f52"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66
+      ],
+      "source": "『旅立ちの唄』はファの効果的な使い方が最も分かりやすい、模範例です。サビの最後に「ファ-ミ」の動きが三連発されています。  \n『RPG』も似ていて、サビ終わり「僕らはもう ひとりじゃない」のところで「ファ-ミ-レ-ド」の反復が登場します。ファ→ミの解決は半音で下行して緊張を弛緩させるということで、とても*柔らかい印象*を与えることができますね。",
+      "translation": "〈旅立ちの唄〉是 Fa 用法很清楚的模範例子，副歌最後連續三次 Fa–Mi。〈RPG〉也相似，副歌尾端「僕らはもう ひとりじゃない」（我們已經不再孤單）反覆 Fa–Mi–Re–Do。Fa→Mi 透過半音下行放鬆張力，可以帶來很*柔和的印象*。",
+      "source_sha256": "d249411106de6f805c725a02aefd2d27bdd9451f0d5e5d9954528e024ba50ff7",
+      "translation_sha256": "5e58dc56ca33735946361b7866f7ed4c6c55bf70a269eb6d2450c02af622d800"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        67
+      ],
+      "source": "『キラーチューン』は、終わりじゃなく始まりにピークを持ってくるパターン。「空も・恋も・騙せ」の箇所が、「ファ-ミ-ミ」の三連打です。逆にサビ終わりはドレミだけのカラッとしたフレーズにすることで、明るくサビを終えていますね。",
+      "translation": "〈キラーチューン〉則把最高點放在開頭，而非結尾；「空も・恋も・騙せ」（連天空、連愛情，也一起欺瞞）的地方，連用三次 Fa–Mi–Mi。副歌結尾反而只用 Do、Re、Mi 的乾爽樂句，明亮地收尾。",
+      "source_sha256": "43c71a5a855685060bffc458ef62178b26ad6405e3f35a851a666d97df99b8d6",
+      "translation_sha256": "1eb0bc66ea150d87ef91b8f0e1eab0c12853e01ee37494f5d0c0aef3dceb6b64"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        68
+      ],
+      "source": "『明日への手紙』は少し毛色が違って、「(描)くことを」「温もり」の部分が「ミ-ファ-レ-ド」というラインで、ここが最高音となります。ファ→レと跳躍することで、ファは少しトゲのように飛び出た形になり、これがすごく切実で苦しい感じを生み出しているように思います。ですから、ファ→ミはあくまでも「基本の動き」であって、そうしないことにより生まれるサウンドもまた別の魅力を醸し出すという点は忘れないでください。",
+      "translation": "〈明日への手紙〉略有不同，「（描）くことを」（描繪這件事）與「温もり」（溫暖）走 Mi–Fa–Re–Do，這裡就是最高點。Fa 跳到 Re，讓 Fa 像一根刺突出，我覺得因此產生了很急切、苦楚的感受。請別忘記：Fa→Mi 只是基本動作，不那樣做，也能帶出另一種迷人聲響。",
+      "source_sha256": "2fb5f526134faf3cf0d4024984d737f478c96b238e5946c6e6933136ada9aacf",
+      "translation_sha256": "18e1136386c5b5003e9673949ed1d0ac5e2b2eeac4efd74227c859a46268f3d6"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "### ソの性質",
+      "translation": "### Sol 的性質",
+      "source_sha256": "1c460f2876d52b89b91b60ab340848d5294c9091231ef8ae710340d39baecca2",
+      "translation_sha256": "2c00159d3fc353352c19e398bf20ddbf074d76f16cd1160155dc4b7f9a0fca15"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70,
+        71
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜第五音\n> 圖中標示：屬音（第五音級）。\n> <!-- sq-image-note: melody-11-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "448500e08a782d519db25b74e26b1ff41c12f8fbe3cca04ade5a863dac13a1e7"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        72
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 弱い |\n| 安定性 | 安定 |\n| 役割 | 高揚感や力強さ |\n| 半音関係 | なし |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 弱 |\n| 安定性 | 安定 |\n| 角色 | 高昂、力量 |\n| 半音鄰居 | 無 |",
+      "source_sha256": "eb8dd5dc91d0aae5dfe9e8961477b290855a852f57500860051461878dc15008",
+      "translation_sha256": "47df1691fb810da273a7dce25ba99c283be1506e21be8d072ece2f621a055b68"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        73
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        74
+      ],
+      "source": "ドから離れた位置で安定的な二本目の“大黒柱”として機能するのが、ドに次ぐ安定音であるソです。カーウェンがGRANDでBRIGHTと表現したとおり、力強く明朗な表現をするのに適しています。",
+      "translation": "Sol 是遠離中心的第二根支柱，安定度次於 Do。Curwen 用壯闊、明亮形容，很適合有力、明快的表現。",
+      "source_sha256": "6dde8d50bed209605a63312087a47b6c7e13156fd2f387a4d02af351c70f8558",
+      "translation_sha256": "7fb02ce2ebb6a2cf3e15588edbfcbed39980e8dad8d0ae0fffec0d979bd85b8e"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        75
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        76
+      ],
+      "source": "同じ安定音であるミを最高音にした曲と比べるとさらに高さがあり、快活さがあるということで、そのような高揚感の演出にはぴったりです。",
+      "translation": "比 Mi 又更高、更活潑，適合推高情緒。",
+      "source_sha256": "7dca8f5d4efb5e50cf3f8b54e78ba78e9a2ad2728a7196f453c7021af484a28b",
+      "translation_sha256": "172fa98ccdaa03c732e1afb2135c24840eab9df1da54eb0f2a4b5cd96f780169"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        77
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        78
+      ],
+      "source": "『Chernobyl 2017』はTiktokで人気になったトラック。「やりら*ふぃー*」と一気に跳躍上行する箇所が最高音となるソの音で、跳躍によってサビを一発で印象づけています。『ファッションモンスター』は「モン」のところがソですね。これらがまさに元気で快活といった表現でのソの活用例です。  \n『You’re Beautiful』と『今、話したい誰かがいる』はフレーズ始まりにソが多用されている例です。どちらの曲もソのカーネルを清らかさや決然とした心情の演出に昇華させており、また歌詞のテーマもそこにマッチしています。",
+      "translation": "〈Chernobyl 2017〉是曾在 TikTok 流行的曲子，一口氣上跳的「やりらふぃー」，其「ふぃー」就是最高音 Sol，靠跳進立刻留下副歌印象。〈ファッションモンスター〉則在「モン」唱到 Sol，都是運用 Sol 表現元氣、活潑的例子。  \n〈You’re Beautiful〉與〈今、話したい誰かがいる〉，則是常在樂句開頭用 Sol 的例子。兩首都把 Sol 的 Kernel 轉化成清澈、堅定的心情，歌詞主題也與之相符。",
+      "source_sha256": "a73c28005f46a03044425d3bfbafe2ecd26aafb3d8de252edde7910a45e962d0",
+      "translation_sha256": "a9da1f7b7b923cc6a02cb377ffaf179c2b46334abd6148724c18a2116b836b18"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        79
+      ],
+      "source": "### ラの性質",
+      "translation": "### La 的性質",
+      "source_sha256": "b9a83e93ec341fa487e2831d5db4fc9eb0a891b9f312f9f3723003dee9f69695",
+      "translation_sha256": "f537ee661e489abbf06b068b0b1783d59ec0ffff08eb3c988fa694ca062bd921"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        80,
+        81
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜第六音\n> 圖中標示：下中音（第六音級）。\n> <!-- sq-image-note: melody-11-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "6e5b7899b9ccf4aae7cfe11f227abb9e33a0621c25a4e106925ec4dd761aeac8"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        82
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 中くらい(下行) |\n| 安定性 | 不安定 |\n| 役割 | ソに向かう傾性音 / 短調ではボス役 |\n| 半音関係 | なし |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 中等，向下 |\n| 安定性 | 在大調裡不安定 |\n| 角色 | 走向 Sol；小調裡則是中心 |\n| 半音鄰居 | 無 |",
+      "source_sha256": "6a480705572c2d0dd20bc4801d1e19ab44b686c278e593fbfbd064fbd67f505f",
+      "translation_sha256": "823fcef7d7712ac3f0cd79da21b3c95e019e0148ca6d80a1510f873ee1dcf31c"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        83
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        84
+      ],
+      "source": "メジャーキーではソに向かう中傾性音であるラ。ただしマイナーキーでは中心を担うボス役ということで、傾性は生じません。キーの長短によって最も役割が変わる音です。したがってその使い方も、どちらのキーに寄っているかによって変わってきます。",
+      "translation": "大調裡向 Sol 的傾向，在小調卻變成中心、沒有同樣的不安定。它是隨大小調而角色變化最大的音，用法也取決於整體偏哪一邊。",
+      "source_sha256": "abe8a46e7d2095ce8545986ba29b75e98a30453048043b3b775102a185904247",
+      "translation_sha256": "9de82e5e92ee98f18fc4832fdff88f281c5366fd0a8fc4fe5cecfb968d350efb"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        85
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        86
+      ],
+      "source": "マイナーキー系ではボス役として、ドに代わって「*中心に到達した達成感*」を演出します。一方メジャーキー系での定番パターンの一つは、ソが最高音かと見せかけて「もうひと押し」ということで「*ラソ*」と短く挿入される形です。これは「レド」や「ファミ」の動きと同じ意味合いで、安定音に対し上方からアプローチすることで「揺さぶり役」として使うのです。",
+      "translation": "小調裡，La 可表現抵達中心的成就感。大調常則是本以為 Sol 已最高，再短短加一個 La–Sol，像 Re–Do、Fa–Mi，由安定音上方輕推一下。",
+      "source_sha256": "e2cd6d23e9469c2d02514e27c1c34aae4f8201c05b35c6c646645f76b80f132e",
+      "translation_sha256": "9ac20461d40e775b460477a1100426779b14bc5701b0847c48b2e752d97f1d9f"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        87
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "source_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7",
+      "translation_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        88
+      ],
+      "source": "『兵、走る』『ultra soul』と『千本桜』はサビのラストで、『Adventure〜』は中間の折り返し地点で、ラを着地点として活用しています。いずれもここぞという場所で用いることで、到達感を際立たせています。",
+      "translation": "〈兵、走る〉、〈ultra soul〉、〈千本桜〉在副歌末，〈Adventure〜〉在中間折返處，以 La 作落點，強調抵達。",
+      "source_sha256": "8f5916fb04d4b673951c0bf6b04aac0d86d1acf05a6fcd4b600307bc2c901de4",
+      "translation_sha256": "10418b15539ecdc685d79b2165fdba3353b93a519fb7af54cb87311d4c904b68"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        89
+      ],
+      "source": "『ないものねだり』『ソラニン』は比較的メジャーキーよりの曲調で、どちらも「ラ→ソ」の傾性解決を最高音で行うことでサビのフックとしています。",
+      "translation": "〈ないものねだり〉、〈ソラニン〉較偏大調，用最高音的 La→Sol 解決形成亮點。",
+      "source_sha256": "e28d104f42cb112029f33611ce0883b43b173afc25020fb25044c9c6521866c1",
+      "translation_sha256": "614a9fd05323f22966bbc3d67cfe412ef5a174323326f6b4483cf42aae0850d6"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        90
+      ],
+      "source": "### シの性質",
+      "translation": "### Si 的性質",
+      "source_sha256": "29a46cc4e919803fa35ed1df5439ab876409df86d8a3a451582d209ccbab2e48",
+      "translation_sha256": "257a5eef4a1f687cea2df1cf506eeeeba4db5f1a528c410c3cda423bbc925f57"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        91,
+        92
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜第七音\n> 圖中標示：導音（第七音級）。\n> <!-- sq-image-note: melody-11-014 -->",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "c11ef6b7744694ca2be5c68a3c8c40164a62a671ffa530164057cdd51d283597"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        93
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 傾性 | 強い(上行) |\n| 安定性 | 不安定 |\n| 役割 | 不安定さの演出 |\n| 半音関係 | 上にド |",
+      "translation": "| 項目 | 內容 |\n| --- | --- |\n| 傾向性 | 強，向上 |\n| 安定性 | 不安定 |\n| 角色 | 帶出不安定 |\n| 半音鄰居 | 上方 Do |",
+      "source_sha256": "2f8783c2c46dbb80a5f6dd03a124608219f11a6244525e100eceba3b2937af03",
+      "translation_sha256": "7ee4ea45f977767c4c1a1ec9bca85de476d7521693da8674c802908def78b87c"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        94
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        95
+      ],
+      "source": "前の「傾性」の時にだいぶ特集したので、記憶に残っているかと思います。トーナル・センターに唯一半音で解決する大切な存在であると共に、あえて解決しない「シ伸ばし」も、割り切れない大人な雰囲気を演出するのに使えるということでした。上の音源は、その「シ伸ばし」をずっと行なっているため、かなり落ち着かない感じがしますね。",
+      "translation": "它是唯一以半音解決到大調中心的音，也能故意拉長、不解決，做出難以釋懷、成熟的氣氛。這個音源一直這樣使用，所以很不安定。",
+      "source_sha256": "2ea83ca050ead2965822f284649b5b558ad718a86a2fe7d7d47ec0ccacbe69ef",
+      "translation_sha256": "a0b3d9301b0042e35621494f8a3fee04792916034094a213845a55cdfddf7ddc"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        96
+      ],
+      "source": "#### サビの最高音に使うと?",
+      "translation": "#### 當副歌最高音呢？",
+      "source_sha256": "745eed9494989be117dd37baeac449f1c07fd6254ca416616155cf7f61a0f483",
+      "translation_sha256": "fa0687d15176d9f3d0b374adf58cf109c5032a4167b724ba50cdbd811a6454c9"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        97
+      ],
+      "source": "この音が最高音になるということは、このシが引力に沿ってドへとゴールせずに落ちるか、さもなくばシで伸ばして終わるということなので、どちらにしてもあまり多用される類のものではないかと思います。ひとつ定番形としてあり得るのは、マイナーキーにおいてリーダーのラに対する揺さぶりとして上からアプローチしていく形です。",
+      "translation": "最高音若是 Si，就代表不往上到 Do，而是往下或停留，因此不是最常見的選擇。一種用法是在小調裡，從上方 Si 接近中心 La。",
+      "source_sha256": "a86de653b2fbdef5e1f6351f0c1faa8024e1f4d421f1322ee22f089426c3396d",
+      "translation_sha256": "291a49c6ef03643c891fb6df2b2058c9922891cb47717fc1bed6eb4b20585185"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        98
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        99
+      ],
+      "source": "こちら、サビ始めが「*シ→ラ*」の動きになっています。「シ→ド」と上行終止するパターンと比べると、明らかにダークな雰囲気が漂います。",
+      "translation": "這些例子副歌開頭是 Si→La，比 Si→Do 明顯陰暗。",
+      "source_sha256": "0083106e9799383384c5edf0b03e87de9a569a38b098112ce657bed1101865da",
+      "translation_sha256": "233e46d53d396807e7b17e4889dbab88286c534c0b44185128978d1fea1a4dc9"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        100
+      ],
+      "source": "またドへとあえて到達しないことが曲想に大きく貢献しているケースもあります。",
+      "translation": "也有不抵達 Do，恰好最能表現主題的作品。",
+      "source_sha256": "a1567226cc1359cb9f49769d9ba4b1442b50baaf7f500410fb378f1dfd774dff",
+      "translation_sha256": "76c23f4ca05dba06ce498089540ac13dfa9fd1614975e03fc54f1395bb6a63c1"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        101
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        102
+      ],
+      "source": "NewJeansの『Bubble Gum』のサビはメジャーキーともマイナーキーとも言い切れないアンニュイな空気を漂わせていますが、最高音シの使い方がなかなか特徴的です。”away”のところで「レ⤴︎シ-ソ-ソ-ミ」というふうに大きく跳躍してシへ進み、そこからドへ上がるでもラに落ち着くでもなく、ソへと再跳躍します。この塩梅が絶妙で、傾性音が順行で解決しない不安定な動きは、この曲の儚げなテーマ性をよく表現しています。  \n“fly away”や”far away”と歌詞では言いつつも、メロディはドへと到達せずに落ちていく。ちょっと浮力の足りない風船のような弱々しさがこの曲の強烈な魅力になっていますね。",
+      "translation": "NewJeans〈Bubble Gum〉副歌有難以判定大小調的慵懶氣息，最高音 Si 的用法很有特色。在「away」（遠方）的地方，旋律走「Re⤴Si–Sol–Sol–Mi」，大跳到 Si，接著既不上 Do，也不落在 La，而是再次跳到 Sol。這個分寸很精巧：傾向音沒有依自然方向解決的不安定動作，很能表現歌曲縹緲的主題。  \n歌詞唱著「fly away」（飛向遠方）、「far away」（遙遠之處），旋律卻沒有抵達 Do，反而落下，像浮力不足的氣球，這種脆弱感成了歌曲強烈的魅力。",
+      "source_sha256": "837a09f1d31cc8d4e15cc6b3e4e098229edb56e21a508897c801d1b46ede4f74",
+      "translation_sha256": "616925e5094dcea9d8044dcfb9e11cef3a3ebb1a3079bd9bb168a201d008beb4"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        103
+      ],
+      "source": "他ちょっとしたところでは、「四抜き音階」の節回しの一つとして、短めに「ラ-シ-ラ-ソ」というラインを辿ることがしばしばあります。",
+      "translation": "另外，去四音階常有短短的 La–Si–La–Sol。",
+      "source_sha256": "3e87f80f7a1a72ef0bddb2fa2dde1eebaadf6cd53e86282b3e00cb6e53f82527",
+      "translation_sha256": "95a0fbdf32475f96a8c09cc6c79e93ef17d4c65aecb81efac1ca84c0a0778768"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        104
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        105
+      ],
+      "source": "こちらの3曲はいずれもサビが「四抜き音階」で、耳を引くフックとして「ラ-シ-ラ-ソ」が現れ、それがサビの最高音となっています。『TOKYO GIRL』は「メリーゴー(ランド)」、『恋する〜』は「も良くし(よう)」、『Life in〜』は「(Won’t you) take me where the」の部分ですね。",
+      "translation": "這三首副歌都採去四音階，以 La–Si–La–Sol 作為吸引耳朵的亮點，也正是副歌最高音。〈TOKYO GIRL〉在「メリーゴー（ランド）」（旋轉木馬），〈恋する〜〉在「も良くし（よう）」（也讓它變好吧），〈Life in〜〉則在「（Won’t you）take me where the」（帶我去那……）的部分。",
+      "source_sha256": "292d3b13b7ca1759dd246e16cb81b6af470265944cbf3b7650197b13bffed63c",
+      "translation_sha256": "6f868fa738d8fb8ecf96c3324ba106772aa05c2e535a464c7d704b0c5ddd9d0e"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        106
+      ],
+      "source": "これらはみな、該当箇所の手前にはちょうど先ほど紹介した*「ラ-ソ」の傾性解決ラインが含まれている*という共通項もあります。  \n「ラ-ソ」のカードを切ってしまっているので、その一段階上の盛り上がりを行くラインとして、「ラ-ソ」を装飾したような存在として「ラ-シ-ラ-ソ」を使うといった配分感覚でしょうか。",
+      "translation": "它們前面都已出現 La–Sol 解決，因此再以多一級裝飾的 La–Si–La–Sol，形成更高一階的發展。",
+      "source_sha256": "0b910524971bc99a8b0ea52d5e25f7ec90566c2293810e5f9ed9fee0caae6d60",
+      "translation_sha256": "19a59183eceb449185405f5e8f6a3e56a965d5e3d9c57e707921813f36260b6d"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        107
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        108
+      ],
+      "source": "## 3. カーネルの重み",
+      "translation": "## 3. Kernel 的份量",
+      "source_sha256": "74cc0080d408ff1d040334877c2f4ff7d59263116d8e1a618031e76522e52459",
+      "translation_sha256": "5da9938dd0861513082b2af6e2fd545e87714f013c9e9fe43cf4535b67604dbe"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        109
+      ],
+      "source": "さて、実際の曲例をたくさん参照することで、「カーネル」への理解が深まったとともに、名曲たちのメロディがいかに巧みに構成されているかも分かりました。彼らがメロディ各音の役割を理論的に計算して配置しているかといったら、きっとそうではないでしょう。やはり各音の質感というのを経験から体得していて、気持ちいいメロディラインの“ビジョン”が自ずと浮かんでくるのでしょう。でもそれは、理論が無意味ということではありません。まずこうやってカーネルの存在をハッキリ知覚したことで、体得への道はグッと近づいたはずです。",
+      "translation": "大量實例讓我們更理解 Kernel，也看見名曲安排多巧妙。作者未必逐項計算，而是靠經驗內化，讓好旋律自然浮現。但理論不是無用：明確認識它，就更接近內化。",
+      "source_sha256": "0533ef14d4e7ce31db490626f65362f498c45b532ce3cde13cb24c1824ab7151",
+      "translation_sha256": "d5f376f83e4fb96cb38d6d98d745ddf871f0f40b4e75ca73f5ee1fb92611b612"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        110
+      ],
+      "source": "なお今回説明のしやすさから歌詞のある歌モノのメロディを題材に選びましたが、音の安定性や位置の高低からくる高揚感といった性質は、他の楽器のメロディにおいても何ら変わるものではありません。むしろ歌詞という明快な表現媒体のない楽器でこそ、こういったカーネルによる表現力というのはより一層重要になるでしょう。",
+      "translation": "這次為容易說明，多選歌曲，但安定、相對高度帶來的情緒，也適用器樂。沒有歌詞幫忙，這類表現甚至更重要。",
+      "source_sha256": "b43609362e25424f34645cb39e713f3be6728f46fff34d67ada84dcc2a428658",
+      "translation_sha256": "76ac55426901a87cd966d820ecad80e6e4b2e9fade452b2474fd84fd0ffca34e"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        111
+      ],
+      "source": "また見ていって分かったとおり、7音のうちどれが優れているということはなく、どれかが“正解”ということもなく、あくまでも**表現したい内容や演出したい雰囲気にピッタリなものはどれか**という点からメロディを評価をしていくことになります。  \n逆に言うと、特に表現/演出するものが決まっていなかったら何が良いかも定まらないわけで、それがいわゆる「理論だけでは名曲は作れない」といった手の話ですね。理論とは表現したいものを損なうことなく形にするためのサポート役、*感性を形にするための理性*であるわけです。",
+      "translation": "七音沒有誰比較好，也沒有唯一正解，要問的是：**哪個最適合想表達的內容與氣氛**。  \n若根本沒有想表達的方向，就難判斷什麼好，這也就是理論不能獨自寫出名曲的意思。它是支援感性成形的理性。",
+      "source_sha256": "73d0dfe5b502ed8189e0637d11ffb8ef42001a640c62a7823bdd359dcc63fcfe",
+      "translation_sha256": "ccc5a06c37e70ad4bec44ed26ccf17b8c26c6bd6856b65e6f14de8abea74755f"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        112
+      ],
+      "source": "今回解説した「カーネル」は、ここまでの内容を総括する重要な知識です。体得できるのはまだ先かもしれませんが、分析にはすぐ活用することができます。自分の好きなメロディを分析してみれば、きっと発見があるでしょう。",
+      "translation": "Kernel 是前面內容的重要總結。內化需要時間，但分析現在就能開始，試著研究喜歡的旋律吧。",
+      "source_sha256": "4ac031f594f35acb026e9de14bd846504997e0ff2c28357ead05842ca961dafc",
+      "translation_sha256": "24724cf8bc6b3b695860d1e5a098e5a0f70a7a62795cab336e8ba2f9aaee9899"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        113
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        114
+      ],
+      "source": "- 調の中で各音は固有の性質や役割を持ち、これを自由派音楽理論では「カーネル」と呼びます。\n- それぞれの性質を曲調や歌詞などと合わせてうまく生かすことが重要になります。",
+      "translation": "- 自由派把各音在調內的性質與角色，統稱 Kernel。\n- 要配合曲風、歌詞、情境，活用每個音。",
+      "source_sha256": "fb616fe92c4f7f1827c7a034da0b78262e5e92049946a43bfd29e52e3b5dd1f3",
+      "translation_sha256": "653b4230bbc9246c47be8e86f12cd852c7cc725c916f88f0313ad92a6c3602f4"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        115
+      ],
+      "source": "[^sq-1]: 傾性が上下ほぼイコールとされるレが上を向いているのは、ラとの混同を防ぐという実践上の都合があったのでしょう。",
+      "translation": "[^sq-1]: Re 兩方向的傾向接近，手勢卻朝上，原作者推測可能是為了避免與 La 混淆。",
+      "source_sha256": "00a20c18e470419c9beb156f9b64ad47f2833bf2ebdfabfda979760059794fd8",
+      "translation_sha256": "34fcad08953463f2c8e4388bb157036a58ee4d3506c3e27209f6541bf1824126"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        116
+      ],
+      "source": "[^sq-2]: Perricone, Jack. Great Songwriting Techniques (p.53). Oxford University Press. Kindle 版. / 清水響. コード理論大全 (p.47)\n    \n    \\*この安定度の序列の根拠については、「倍音」と呼ばれる音響学の観点から、言い換えるとキーの中心音との周波数比がその決定要因となっているという仮説が100年以上前から唱えられています(Perricone, Jack. Great Songwriting Techniques や Goetschius, Percy. Material Used in Musical Compositionsなど参照)。この種の論理はコードの安定性に関する根拠としてもたびたび用いられる有名なものですが、その論拠だけでは説明できない事象がいくつかあり、包括的説明として完結はできない、仮説の段階にとどまっています。",
+      "translation": "[^sq-2]: Jack Perricone，《Great Songwriting Techniques》，第 53 頁，Oxford University Press，Kindle 版；清水響，《コード理論大全》，第 47 頁。\n    \n    關於安定度排序的根據，一百多年前就有人從「倍音／諧波」的聲學觀點，提出決定因素是與調的中心音之間頻率比的假說，參見 Perricone《Great Songwriting Techniques》與 Percy Goetschius《Material Used in Musical Compositions》等。這套著名論述也經常被拿來解釋和弦的安定性；但有些現象單憑這個根據無法說明，仍無法形成完整、涵蓋各種情況的解釋，目前停留在假說階段。",
+      "source_sha256": "d4c433579340fbcbae39ae875813aab52a29c32b5eaa01205738ca935301c0a2",
+      "translation_sha256": "e8f0791a72c58a1dee9277bba916adc7f8ee78dba0b276d514f15789d4651689"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

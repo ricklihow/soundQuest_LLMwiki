@@ -1,0 +1,947 @@
+{
+  "section": "melody",
+  "unit": 50,
+  "review_notes": [
+    "逐段比對日文全文與台灣華語譯文，確認全部案例、音程、和弦、三步流程、作者評價、配置限制與註腳。",
+    "修正正拍／強拍及和弦性質用語，補回實作流程條件與數學定義；詳見 melody-review-batch14.json。",
+    "2026-12-03：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/50-body.md": "8591056edcbbf503bb284e52b1532decf4640b427ecbbc71d65735d95fed744e",
+    "_sources/melody/50-translation-template.md": "e4f019023837269e04d37219c9c666064f57f61633eff428af3ecd62042144e5",
+    "_sources/melody/50-zh-draft.md": "672249186a318c87eabb0cc94c723dd20ea53e76738434ad24ebcdb22f9feb22",
+    "03-旋律篇/05-和聲配置解析/zh-TW/50-和聲配置③和弦性質的變化.md": "4b7c205f062fbd74005fc01bb3fd82dd466d406176ca85e9a045301aeb8d062a"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.981806+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/50-body.md",
+      "sha256": "8591056edcbbf503bb284e52b1532decf4640b427ecbbc71d65735d95fed744e"
+    },
+    "template": {
+      "path": "_sources/melody/50-translation-template.md",
+      "sha256": "e4f019023837269e04d37219c9c666064f57f61633eff428af3ecd62042144e5"
+    },
+    "draft": {
+      "path": "_sources/melody/50-zh-draft.md",
+      "sha256": "672249186a318c87eabb0cc94c723dd20ea53e76738434ad24ebcdb22f9feb22"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/50-和聲配置③和弦性質的變化.md",
+      "sha256": "4b7c205f062fbd74005fc01bb3fd82dd466d406176ca85e9a045301aeb8d062a"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "前2回で述べたのは、わりとスタンダードなハーモナイズの方法論です。工程を3つのプロセスに分けて、判断基準や注意点を確認してきましたね。",
+      "translation": "前兩回把一般配和聲，拆成三個過程：",
+      "source_sha256": "3aefa6723d7471fac62e7eeafa51507bd59489e428b1aa8f19327f3d3437993b",
+      "translation_sha256": "6b2cb074ef3523422faa438437c09282a7575697a78f5de84dc4a19815776477"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "- ❶ パリティの優先度設定\n- ❷ ルートの設定\n- ❸ 残りの音の設定",
+      "translation": "1. 決定奇偶優先順序。\n2. 選根音。\n3. 補其他音。",
+      "source_sha256": "71b75f853d57ad4d6e9ac065cb3954d6368fa3d89f7ba589dd7630de1af4c746",
+      "translation_sha256": "a0f2e73c69fd21e723b6cc18bda360d708b0090125ba08b818b22a15f9001c4f"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2,
+        3
+      ],
+      "source": "ですが正直、これくらいであれば感覚で十分補える範囲でもあります。せっかくなので、*理論を学んだからこそできるような強烈なハーモナイズ*も使いこなしたいですよね。今回はそこを掘り下げていきます。もはやメロディ理論というよりコード理論に近づいて来ていますが、最終的に音楽というのは全ての要素が一体になって鳴り響くものですから、分野がクロスオーバーしているのはそれだけレベルが上がってきた証拠、悪いことではありません。",
+      "translation": "不過，這些基本例子也可能靠直覺完成。既然學了理論，還想進一步做出*靠系統思考才能找到的大膽配置*。這次就深入探索。\n\n內容越來越接近和弦理論，但音樂本來就是所有要素一起發聲；跨領域，也代表理解正在加深。",
+      "source_sha256": "602553a5fc9bb8a722d08400e13ce436d944cffbd32828c296a2669e03f2cfa1",
+      "translation_sha256": "8f5b31724ae67f558768bea739635bae4a58371eb1f51205cd5e25d3faf3713e"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "## 1. 注意音",
+      "translation": "## 1. 注意音",
+      "source_sha256": "f3cf891413ed3ce81c62031dba9f346932b3da3e8413980c7e10b1334841362d",
+      "translation_sha256": "f3cf891413ed3ce81c62031dba9f346932b3da3e8413980c7e10b1334841362d"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "創造的なハーモナイズをするにあたっては、まず要注意の音を押さえておくことは大切。コード編IV章で、アヴォイドについて学んだのと同じことです。",
+      "translation": "想大膽配和聲，先掌握需要小心的音，和和弦篇第四章理解避免音一樣。",
+      "source_sha256": "8f3bfdd84dc703c08c51dcc8e2591140c55c749d0753a0300f428f50cbd6daf5",
+      "translation_sha256": "f88bbd081a2d6ff11ae38ea8d94ff611c4e7a65ad5edeb5ac05702cdf586c2c6"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "コードオーダーの思考法においては、「*コードトーンに対し*半音上*の度数関係となる音は、コードの響きを阻害するのでアヴォイド*」といった風の考え方でしたね。しかしメロディオーダーの思考はコードオーダーと上下逆さまですから、これも次のように捉えることとなります。",
+      "translation": "和弦主導會說：*和弦音上方半音，可能干擾和弦*。旋律主導則反過來：",
+      "source_sha256": "b8a867b420329d72704879bbcc93f76db94d206e918d55c086107d4f4fe400b1",
+      "translation_sha256": "a5f70fc2fb7e96554804a6c1de393faca3f9c18271bf3217b623d4d5f6b907e6"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "> メロディに対し*半音下*の度数関係となる音は、メロディの響きを阻害する可能性が高いので、注意して取り扱う必要がある。",
+      "translation": "> *旋律下方半音*的音，可能干擾旋律，需要細心處理。",
+      "source_sha256": "3251d00350d0dbc293d95308c7595efa83002552be69ec3e1332a86f0b9e8198",
+      "translation_sha256": "e1316a03fa096597cb50d3a81d4151981c9360fd453dbb8727babef23b0e3959"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "例えばドをメロディとする場合、いちばん取扱注意なのはシの音。これは前回までの内容で既に理解していることだと思います。まずこの点を押さえて、使うときにはその濁りを理解して効果的に使うことが重要になってきます。ここでは便宜上、この取扱注意の音を**注意音<sub class=\"eng\">Marked Note</sub>**と呼ぶことにします。",
+      "translation": "例如旋律 Do，最要留意的是 Si。自由派暫稱這類音為**注意音（Marked Note）**。",
+      "source_sha256": "b926129f51b2c4d42ca6c6bc5f34ed32eae7582f4adea11a70ef229bf7159f43",
+      "translation_sha256": "b7652375e6a682b73063d3ad995d4f99f16cec573ef209d29731de5edd2fdbe0"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "### アヴォイド論とは別思考",
+      "translation": "### 與避免音不同的思考",
+      "source_sha256": "6b1114122cb241e367201aaf521e7ff46a3538dd1587bce28b56218ce26a5632",
+      "translation_sha256": "ab33850ac3bd6400063b3e362e20e4ed2ce2fafb533381fcb75bed45eb6d884b"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "これを言うのはもう何度目かという感じですが、完全メロディオーダーのハーモナイズを論じるにあたっては、**従来のアヴェイラブル/アヴォイドのくくりは本当に関係ありません**。ハーモナイズの理論は*単音と単音の調和の理論*であって、注意音はどんな時にも注意を要します。",
+      "translation": "完全以旋律為主討論和聲化時，**傳統可用音／避免音的分類，確實與這裡的判斷無關**。和聲化理論是單音與單音相互協調的理論，注意音在任何情況下都需要留意。",
+      "source_sha256": "67faea9f7417d8577df285046f8555971dba6c8d08e7a83f2943bd6de819d3a9",
+      "translation_sha256": "717318c37680f669b924ff8c753c41333674827653a3bdedd8287d0440390a79"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V <sub class=\"symbol-quality\">6</sub> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "IVΔ7 → V6 → IΔ7",
+      "source_sha256": "1684bc7ef2473d5b85c44adb7e693a898c67075a1d55131029ec269a7b8055ba",
+      "translation_sha256": "d71292978214483a81214ce2a12e78e857c6e5d7414d2c7698b1b7deecaca9a7"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "こちらは4-5-1の進行に、メロはずっとド、そしてハーモナイズの際に「注意音」であるシの音を、ダイレクトに半音下のピッチで鳴らした例。お聴きのとおり、どのコード上でもメロディは阻害されていて、聴き心地はよくないですね。",
+      "translation": "旋律持續 Do，伴奏把 Si 緊貼在下方，每個和弦都會干擾，聽感不佳。",
+      "source_sha256": "b222d0a4d9851605d30ce24b5195d9c2081846fcda5311eb8455620e13ee9fb0",
+      "translation_sha256": "73bbe43ab245857ffdc324a3625a80ccbe9f460cdda59c079538949de611d7bd"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V <sub class=\"symbol-quality\">6sus4</sub> I",
+      "translation": "IVΔ7 → V6sus4 → I",
+      "source_sha256": "b4e3518387473b09add6a1bcc65f44ad47984f8b219d9186f95054487ba1dfe5",
+      "translation_sha256": "d255984e5fe0794da55fc54f81647e5de0f2511e1583d5b2d0357c2031573102"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "こちらはシを取り除いたバージョン。この方が、メロディがきちんと立っていて音響としての成立度は上です。",
+      "translation": "移除 Si，旋律就清楚多了。",
+      "source_sha256": "ac44f116de6b2c85dd4939796cb87e4cc643d93cedee896a6f36eabae494853a",
+      "translation_sha256": "d7084c3f6849010d037968f27caaaa574a7f9b34439dbcd6b16e7d074e3fbc1b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "ドとシの組み合わせに注意。これについては、Vの時であれば「ドがアヴォイドだから」と従来の理論で考えても同じ結論が導き出されますが、注目すべきはIVとIの時ですね。",
+      "translation": "V 時可用傳統「Do 是避免音」得到近似結論；但更值得注意 I、IV。",
+      "source_sha256": "ba8d06cbc97ec1f877af0159d7eb997ff22889e8e7bd5f4cdd1b6b337d4354b4",
+      "translation_sha256": "f43c1671b486f2db44d8ff09bbb8fe55c226d47da6ccd010f1f152127890b0a0"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜和弦音、延伸音與避免音\n> 左例：Do 是和弦音，Si 是延伸音。中例：Do 是避免音，Si 是和弦音。右例：Do、Si 都是和弦音。\n> <!-- sq-image-note: melody-50-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "87a5cd1181de64be65b880f3d00f01c15245975f3dea1aef1dbbb60111f0f5c7"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "このように、IVとIの時にはシはアヴォイドではありませんが、それでも**メロディの響きを阻害している事実に変わりはありません**。半音差でぶつかるのだから、当然ですよね。",
+      "translation": "在 IV、I 上，Si 並不是避免音，卻**仍然干擾了主旋律 Do 的聲響**。既然兩音以半音碰撞，這個結果也很自然。",
+      "source_sha256": "48c2f45afc78f18fb59cb32eccdce187084e4e2db535e098c15a41a7a3e7fa1f",
+      "translation_sha256": "77bf60dbd4861a6ddda26fbddce31887d4e41b299a0bd1a37b7fcaedfc495a73"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "アヴォイド論は下から上へのコード・オーダー、そして判断基準は「*コードの機能を阻害してしまわないか否か*」。対するハーモナイズ論は上から下へのメロディ・オーダー、そして判断基準は「*メロディを阻害してしまわないか否か*」。判断基準が異なれば、すべからく判断結果も変わるということなのである。ですので改めて、アヴェイラブル/アヴォイド理論の思考はここでキッパリと捨ててから先へ進んでください。",
+      "translation": "避免音理論由下往上，以和弦為主，問的是「是否破壞和弦功能」；和聲化理論由上往下，以旋律為主，問的是「是否干擾旋律」。判斷標準不同，結果也會改變。因此，接下來請先徹底放下可用音／避免音的思考，改以旋律為出發點。",
+      "source_sha256": "04fb3aa52cde0f5c8ddc6905025293aefb2af2c461ab39020438ddfa6568bde8",
+      "translation_sha256": "0a4d7022f765829277d92ff4a8f1cef701278f327fe234f46b574444f15e9370"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "### 配置で注意音を処理する",
+      "translation": "### 用配置處理注意音",
+      "source_sha256": "5e72f7955ab2473fc81f3dadbcc8271a399b02f1332cbdd9c695ed12025bd4bb",
+      "translation_sha256": "19ec0cd895b7a5048aa6f66b36f7e4b1fcd99d46f834bd65c75828508148eb8d"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "この濁りは、オクターブ下げて距離を離してあげることで、いくぶんか緩和させることができます。",
+      "translation": "把 Si 再降一個八度、拉遠，也能減弱摩擦。",
+      "source_sha256": "1aa8b231b56fd60f1b5ad3befe0c4640842c4f4e74ba1dfb48b831f1a6c6b371",
+      "translation_sha256": "68f2deaa1fc9f171cd21d4bc46141cadf3438dc5ffee63ea521f60f5ed73dce7"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V <sub class=\"symbol-quality\">6</sub> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "IVΔ7 → V6 → IΔ7",
+      "source_sha256": "1684bc7ef2473d5b85c44adb7e693a898c67075a1d55131029ec269a7b8055ba",
+      "translation_sha256": "d71292978214483a81214ce2a12e78e857c6e5d7414d2c7698b1b7deecaca9a7"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "特にラストのI<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>は、こうやって下方にシの音を混ぜ込むことで、渾然とした美しいサウンドになりました。一方でIV<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>の方は依然として、響きをひそかに脅かしている感じはあります。このIVについてはやっぱり、シは入れない方がよいでしょうね。",
+      "translation": "尤其 IΔ7，低處混入 Si，能形成融合的美感；IVΔ7 上的 Si 仍可能暗中牽動，這個例子也許不加入更好。",
+      "source_sha256": "cc745b4c2dd732cb31d76cd08f3164ace13aece947eed36fc7c359809d0cd50d",
+      "translation_sha256": "ecc86c4a8b659953570a4030709af1082c331150d3ce74facac7b06237d994d3"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "### メジャーセブンスの注意音",
+      "translation": "### 大七和弦的注意音",
+      "source_sha256": "0581ff6122cdbd5befc91762c26f4def88b2ce004784ac0d4311cc39a41121a7",
+      "translation_sha256": "571ecba681c755dde66b8fb4044e54712375d9e1e2f083d783f5d9274f03e35d"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "そんなわけでメジャーセブンス系コードでRtシェルを選んだ場合、大事なセブンスの音が注意音となってしまうんですね。ここは重要な部分なので、ちょっと補足しましょう。",
+      "translation": "大七和弦若旋律唱根音，重要七音恰好就是注意音，值得特別補充。",
+      "source_sha256": "200aa6aa3aca04354299701cb796fbef0ed05b244e07d2d267332033765ba8a7",
+      "translation_sha256": "7db3ba5621fcff6f469aec880fb8ea3f174e474bed19699740706a8fd5618836"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "もしメロはRtでガツンといきたいけど、メジャーセブンスのオシャレな香りも含ませたいという時には、音量、音高、サウンド等から総合的に調整してミックスすれば、音響的に美しく成立させることがでいます。",
+      "translation": "若想根音直接有力，又保留大七的精緻，可以透過音量、音域、音色與混音平衡，讓兩者成立。",
+      "source_sha256": "7104f43ecaf537aa3d55affcaade531ba5aa8a094f5471c6df0aef94bfefbd21",
+      "translation_sha256": "3dc063f3efb63b3641229722e6f7d51d3f615f1860fed1e44557162dacd69bfc"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "こちらは宇多田ヒカルの代表曲のひとつ「道」で、サビのコード進行はIVVI<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>VI<sub class=\"symbol-quality\">m</sub>です。伴奏はメジャーセブンスのとき、トップノートでしっかりシを鳴らしているのに対し、メロディはドを鳴らしまくるという構図を取っていますが、お聴きのとおり、音響として何ら問題なく成立しています。",
+      "translation": "宇多田光〈道〉副歌走 IV→V→IΔ7→VIm。到大七和弦，鍵盤頂音明確有 Si，人聲則大量唱 Do，仍然成立。",
+      "source_sha256": "543e686f0ea6a3e5793fa6bf1c4b895e00210754c267a82ac9cd7f1b6fdc06a7",
+      "translation_sha256": "f2b565d902f0073ec28b296a710709ee6b99116a23466e288fcad67d2dd04ec7"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "この場合まず音量比でメロディが明らかに勝っているのがひとつ、それからシを鳴らしている*キーボードが比較的こもり気味の目立たない音になっている*ため、メロディを邪魔するほどに主張してきません。メロディを伴奏が脅かすことのないよう、良いバランスを保っているわけですね!  \nやはり両方ともが奇数パリティのコードトーンであるということで、理論上「注意音」であるとはいっても、音響としての成立させやすさは高めです。",
+      "translation": "首先人聲音量明顯較高；其次*鍵盤音色較悶、不突出*，不足以搶走旋律。兩者又都是和弦音，因此即使屬注意音，仍有較高的整合可能。",
+      "source_sha256": "7fc2aa64ebd799ca916063d338e1e68e01dbca23e1276ff78de0f4b0c80e0bc7",
+      "translation_sha256": "efd7920ec8e2676779ed93cff0fa2ae84647cdf7d580893857288ecba694c247"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "**「注意音」は、決して「使えない音」ではありません**。VIIø7にドを乗せるという例だってありました。スラッシュコードの結束力を利用したり、「*上方避難*」を使ったりといったテクニックも既に紹介済みです。常に「何だって可能である」というマインドは忘れないでください。",
+      "translation": "**注意音不是不能用的音。**先前也在 VIIø7 上延長 Do，並介紹斜線和弦、向上避讓等方式。始終保留探索可能。",
+      "source_sha256": "2196c43256aefe872bb1975fdbaae063ccfb739ebbe4aadcd2cb5c974cc8595e",
+      "translation_sha256": "018d271d2110fa0a4758987f9d03895a34431544137dfb1d72244ed905422b7a"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "### 上方注意音",
+      "translation": "### 旋律上方的注意事項",
+      "source_sha256": "338070da146c5af54881ea54781ddc91f0ad2779a2d60aa1abf5bb146c304b65",
+      "translation_sha256": "7a2645a1ef5f96d062bbcaa4539fabac1b35eb17b9f2ed857779998912073afa"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36
+      ],
+      "source": "むろん、メロディに対して半音上の位置に来る音も、メロディの邪魔にはなります。例えばメロディがシの時に、ちょうど半音上のドを伴奏がガッツリ鳴らしたら、それは当然サウンドとして衝突が起きますよね。",
+      "translation": "旋律上方半音也會干擾。例如唱 Si，伴奏緊貼高半音的 Do：",
+      "source_sha256": "4413523ee136dcff2f7a5952a27c6916aa2e0fefb00f3320c2b1d2b4f6e1b3be",
+      "translation_sha256": "560b964f2fab8dc9c191f98b9a7a6ec3c6cc51e9a5adcb3149197e42df2595cb"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        37
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m9</sub> V <sup>(11)</sup> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "VIm9 → V(11) → IΔ7",
+      "source_sha256": "8b1a5fab3b55fb136beb5d68fcdcec3582ff3971309d86d0ca6c7d3ae298c0a4",
+      "translation_sha256": "1adb5109f3f316955ee4ced2297665ec511c7b216861d8016cac1292a31c6fb2"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        39
+      ],
+      "source": "特に冒頭VIm9のところで阻害が顕著です。ただこれに関しては、*邪魔している音をオクターブ下へ下方避難すればいい*だけの話です。普通に編曲していたらこんな配置はしないでしょうから、さほど特筆すべきものとはせず、名前もつけないでおきます。",
+      "translation": "開頭 VIm9 尤其明顯。但只要把干擾的 Do 降低八度，作向下避讓，就容易處理，因此原文沒有再另訂專名。",
+      "source_sha256": "2a94619162a1570a39c0383bab8f79b55f61105a72ecb6dca55fdc0e5eecb97f",
+      "translation_sha256": "56161534c8ec7121786db7b3a4fb35298c5e2a379ffa999455b59a3311564eb5"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        40
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m9</sub> V <sup>(11)</sup> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "VIm9 → V(11) → IΔ7",
+      "source_sha256": "8b1a5fab3b55fb136beb5d68fcdcec3582ff3971309d86d0ca6c7d3ae298c0a4",
+      "translation_sha256": "1adb5109f3f316955ee4ced2297665ec511c7b216861d8016cac1292a31c6fb2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        41
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        42
+      ],
+      "source": "ストリングス、ピアノのドの音をオクターブ下げるとこのとおり、スッキリしました。",
+      "translation": "弦樂、鋼琴 Do 降低後，便清楚多了。",
+      "source_sha256": "1d4a764143502b740ae42ac5398bd458ccb57fe3aea2d2cb0b12098b7cfe1a3d",
+      "translation_sha256": "ba2b00d77977dcb10c761d475f3386b72a6fe649c08a6ac35f41e3446c8dff81"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        43
+      ],
+      "source": "## 2. 応用的クオリティチェンジ",
+      "translation": "## 2. 進階和弦性質改變",
+      "source_sha256": "8a0ae32ce67598b117add85e4c60cdfa9d15e528134035bc9aa903e7a88436a2",
+      "translation_sha256": "45e6f930351357011b7444ed1d7f71f25d3eee1cc54f1a38c16f2172cb6b4dcc"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        44
+      ],
+      "source": "さて、ここからはこの記事の本題である、より創造的なハーモナイズを行なっていきます。注意音にさえ気をつければ、攻めたハーモナイズも成立させやすいです。",
+      "translation": "現在進入創意配法。只要照顧注意音，大膽聲響也比較容易成立。",
+      "source_sha256": "87b958f11f7e0fe94a77bca09d0cfb51712997e264d8a9fccea8a3daa4b6ac48",
+      "translation_sha256": "16a686d1403080688597ba4073d86078308cff4fdd7681eeb9442e82532a2473"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        45
+      ],
+      "source": "創造的なハーモナイズの絶好のチャンスは、ルートを決め終わった後の「❸ 残りの音の設定」です。*メロとベースの構造がしっかりしていれば、残りの音に関しては遊んでも案外なんとかなります*。それをうまく利用して、創造的なサウンドに挑戦していきましょう!",
+      "translation": "最好的探索機會，是定完低音後的第三步：*旋律與低音骨架穩固，剩餘成員就能更自由嘗試*。",
+      "source_sha256": "99986b00c4adb971d9e4b4c62ff209139f3148be4c26f88a02b85d91e5ec789d",
+      "translation_sha256": "51cbb6cdd1cceec70fcf0029814ccbc9ba45c72d0e5eca5bb7da6a1f471a88f3"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        46
+      ],
+      "source": "SQPROTECTED007TOKEN  \nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "source_sha256": "fb929e6a14f0072ea7ff397dcfacaf67721ec9fb6e25da385835aa7e2e3ecc95",
+      "translation_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        47
+      ],
+      "source": "今回スタート地点となる題材はこんな感じ。前の2つの題材とまた違って静かなBGMで、既にルートを設定しています。コードクオリティで遊べるように、あえて偶数シェル多めの構成にしました。歌モノだとここまで偶数寄りの構成はしづらいですが、器楽曲では十分ありえる範囲です。",
+      "translation": "這次是安靜背景音樂，低音已定，旋律刻意多用偶數 Shell，讓品質仍有可調空間。人聲較少這麼集中，器樂則可能。",
+      "source_sha256": "8c3a3111e5f65780a187c475e8def4186355a098a4662289aeab21a5b20ca864",
+      "translation_sha256": "07efa1e36fd84b86971d26c0f904ce5a98656b5006cb65995746a85716f86ba7"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        48
+      ],
+      "source": "#### 普通にハーモナイズ",
+      "translation": "#### 一般配法",
+      "source_sha256": "934bfd7269569551e257548c3aae40f021d0fd8162a86a82ea033475c02bb92d",
+      "translation_sha256": "ee1825fd7b2c2a9d2c0e40271c990b6376c456726542fc9fef0de3bae2e9cd54"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        49
+      ],
+      "source": "この題材に、臨時記号なしでノーマルな和音付けをすると、例えば次のようになります。",
+      "translation": "不加臨時記號，可以這樣：",
+      "source_sha256": "f3be622142cccc19bc2c988a3c92c07d8ca075a3f5afb3d704861315a0fbb764",
+      "translation_sha256": "bb74f317c429cf4d03ca784fce5ffa03fafcad41af570de0321aadec9b7e6519"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        50
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m7</sub> V IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> I <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>",
+      "translation": "VIm7 → V → IVΔ7 → IΔ7",
+      "source_sha256": "078dff5a8ab0e8060ebb2337efb7ec564d8e97dbb694c3581e051559b72d77ee",
+      "translation_sha256": "9468c10e3b9ddb1ee125cd2c6edb2ba01c348dd9d8e23aa7d262d8d4fc7e6408"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        51
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        52
+      ],
+      "source": "当然ながら、面白みはありません。そこで、ノンダイアトニックな音を入れこんで、サウンドをアレンジしていきます。特にVI,IV,Iのところは3rdや7thが決まっていませんから、クオリティ・チェンジの余地が大いに残っています。",
+      "translation": "很自然，但不太特殊。VI、IV、I 的三、七音還沒被旋律限定，有很大變化空間。",
+      "source_sha256": "ebd07443973f118ad788325ced3e0f54906aecca3d809ade235a1a2abec35b97",
+      "translation_sha256": "8eeeb2a0fdace34dc92be2daed16bb59d7a0e93635ff259085227acf819dfb05"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        53
+      ],
+      "source": "#### 普通じゃなくハーモナイズ",
+      "translation": "#### 不一般的配法",
+      "source_sha256": "e8cac7378f0e44ac5105be77042064e3fa5750cfcfd00b56a9c6d48e1c645d36",
+      "translation_sha256": "5a728a078d942344e678fb4b8f9a72b8cc817dbd164a85709bff274c55eb338b"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        54
+      ],
+      "source": "それでは、とことんクリエイティブにやってやりましょう!",
+      "translation": "現在大膽一點。",
+      "source_sha256": "7c99cd5a30ba3740c7f9acd01a5c0bae03bd81169c0f734cd2503a0647ed2cd6",
+      "translation_sha256": "e0063401fcf31540e6a09b93727880221d0e93665cc2b837d065156f413b505f"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        55
+      ],
+      "source": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "source_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177",
+      "translation_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        56
+      ],
+      "source": "ドドン! *怒涛のマイナーメジャーセブンス推し*にしてみました。全てがノンダイアトニックコードで、他調のカラーによって本来の調性を塗りつぶす、「骨組み」と「肉付け」でカラーのコントラストを作るような構成法になっています。",
+      "translation": "大量改成*小大七和弦*，所有和弦都使用調外材料，以其他調的色彩覆在原本骨架上，讓骨架與內部形成對比。",
+      "source_sha256": "faf8562f2566495088df142f90173590a65480c939e5dea7de1c3589b58fad31",
+      "translation_sha256": "c8948f00be9356824fb4236988845663e3aad675e40acd7761abf0dd270d46c8"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        57
+      ],
+      "source": "ポイントがいくつかあるので、箇条書きにしますね。",
+      "translation": "幾個重點：",
+      "source_sha256": "6e51f59be3d235a09bd936a54934f0ca6656a586b1cec41734a1245f9f53f4b9",
+      "translation_sha256": "90d235a879d9b07a8b8b5435b157cc7ac63013c830c1252e4c57bcc820a0e50a"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        58
+      ],
+      "source": "- 内部が色々濁ってるけど、ベースラインはシンプルだしメロディも同じ形のリピートなので、聴いていて安心感がある。\n- メロディの「レシ」を綺麗に響かせるため、“注意音”であるド<sup class=\"symbol-accidental\">♯</sup>・ラ<sup class=\"symbol-accidental\">♯</sup>はこのたび一切不使用。\n- 全コードが「ド」を構成音に含んでおり、3拍目に必ず鳴らしている。",
+      "translation": "- 內部雖複雜，低音簡單、旋律同形反覆，仍讓人安心。\n- 為清楚保留 Re、Si，完全避開它們的注意音 Do♯、La♯。\n- 每個和弦都有 Do，並在第三拍出現，形成共同線索。",
+      "source_sha256": "847a166cb8be3bf8223eb932955219fbe3f9c94852455e856358702f913d3a31",
+      "translation_sha256": "fec1e5932a3aee4d70f3443415445c01c86e24119d67e8401d393dacfa7ade40"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        59
+      ],
+      "source": "2小節目なんかは、「勝手にVをメジャーセブンスに変えていいの?」とか「シとド、いっぺんに鳴らしていいの?」とか疑問が湧くかもしれませんが、全く問題ありません。前後の流れや高低の配置をきちんと調整すれば、綺麗になるコンビネーションというのが見つかります。",
+      "translation": "第二小節可能讓人疑惑：V 可以變大七嗎？Si、Do 可以一起嗎？只要前後與音域配置合適，就可能找到好聽組合。",
+      "source_sha256": "59a97924bf363ca329eb440d3db98429a243545a4bb5e8d2a02833620287af94",
+      "translation_sha256": "e47b19a9338ece3d6c349240556a8308f536f9cdc91b86867ea9dfdc651b0c67"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        60
+      ],
+      "source": "コード理論から物事を考えるときはどうしても「○○からの借用」みたいな理由がないと使うのを臆してしまいがちですが、実際にはタテ(=音の配置)とヨコ(=声部連結)がしっかりしていれば何でも健全にサウンドします。",
+      "translation": "從和弦理論出發，容易非得有借用來源才敢使用；但只要垂直配置、水平連接都穩固，也能先從聲音本身探索。",
+      "source_sha256": "f9fedbeef459a43d85bb1c23376d4bab38fc505bd91fdb62bba51ad278d1ea47",
+      "translation_sha256": "affc94f2e180f17b4f31c6684aec1f97b6ccdac3ee93ce9b87fd5d72374449a1"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        61
+      ],
+      "source": "「マイナーメジャーセブンス」はなかなか使いどころの難しいコードクオリティですが、こうやって*メロとベースだけでしっかり流れが完結している状態からクオリティチェンジで導入してあげる*と、音楽としての成立度を損なうことなく入れ込むことができます。",
+      "translation": "小大七不好隨意放，但先讓旋律與低音的流動完整，再改內部品質，就容易保留音樂的成立感。",
+      "source_sha256": "f99108017a13635414cebdc336a92586188b9589db06a73c989ebbcef66051ce",
+      "translation_sha256": "2608480518502885fc6806df113519e817924098599c3daf894e3f1a0b088c4a"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        62
+      ],
+      "source": "### カーネル的な意味を考える",
+      "translation": "### 從 Kernel 理解意義",
+      "source_sha256": "10d7ad511b7ea5f7f48ca6ac9a4e309fae3aef6b48fe27b86288809df208b11c",
+      "translation_sha256": "d4f5d22962448fadf6b1db1462b1533da4e28a21b7574f36ebc3bb8e300feaa6"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        63
+      ],
+      "source": "こうした特殊な音あてをする時には、その音の意味を考えることも重要です。例えば上例最初の、VImに対してソ<sup class=\"symbol-accidental\">♯</sup>をあてるという発想は、実はIII章でもう紹介済みなのです。そう、「[三つの短音階](SQPROTECTED017TOKEN)」で紹介した「*旋律的短音階・和声的短音階*」の音楽観です。",
+      "translation": "特殊選音也值得想它的意味。第一個 VIm 加 Sol♯，其實是[〈三種小音階〉](SQPROTECTED017TOKEN)的和聲、旋律小音階材料。",
+      "source_sha256": "6e23821708b1e223a791ad88c5970a1cea0d1722af3f703ba5c76186342ad447",
+      "translation_sha256": "b5f05da5960dd513cda5e57382271997c36e4e92cdda5114a4f073b840a064a7"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        64
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        65
+      ],
+      "source": "だからここはナチュラルマイナースケールの香りを消し、クラシカルな短調の情緒を持ち込んでいる行為と言えます。  \nそして2小節目、Vにミ<sup class=\"symbol-accidental\">♭</sup>を乗せるという発想もやっぱりIII章、「*ブルーノート*」に通じるところがありますね。",
+      "translation": "它減弱自然小音階，帶入古典小調氣質。第二小節 V 上加入 Mi♭，也和藍調音有相通之處。",
+      "source_sha256": "a8086cf86240fa54b0399e98a0071b2be5c57b353f62623603ad54a776ef7814",
+      "translation_sha256": "8cdc9cb62824084b5622545735a5bf4cc9822560b5dc4a2eb9c1431d4e9e28f6"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        66
+      ],
+      "source": "各変位音が想起させうる主な音階やコードは、Cメジャーキー/Aマイナーキーを基準にすると、以下のとおりです。",
+      "translation": "以 C 大調、A 小調為參照，可整理如下：",
+      "source_sha256": "f834fc2824dfa8c0c162c947438d89bae61e98743a5262931603a9a9997342bc",
+      "translation_sha256": "546e7e242e6f4743d977a3d1b4166be6d2670e8f409c5b9aa57029a3ac2db5a5"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        67
+      ],
+      "source": "| 音 | 想起させるもの |\n| --- | --- |\n| ド<sup class=\"symbol-accidental\">♯</sup> | VIの和音(Aメジャーキー / Dマイナーキー) |\n| レ<sup class=\"symbol-accidental\">♭</sup> | Cフリジア旋法、Vのトライトーン代理 |\n| ミ<sup class=\"symbol-accidental\">♭</sup> | Cマイナーキー、ブルーノート |\n| ファ<sup class=\"symbol-accidental\">♯</sup> | IIの和音(Gメジャーキー)、Cリディア/Aドリア旋法、Aメロマイ |\n| ソ<sup class=\"symbol-accidental\">♯</sup> | Aハモマイ、Aメロマイ |\n| ラ<sup class=\"symbol-accidental\">♭</sup> | Cマイナーキー、IVm系の和音全般 |\n| シ<sup class=\"symbol-accidental\">♭</sup> | Cミクソリディア/Aフリジア旋法、Cマイナーキー、Fメジャーキー |",
+      "translation": "| 變化音 | 可能聯想到的材料 |\n| --- | --- |\n| Do♯ | VI，A 大調或 D 小調脈絡 |\n| Re♭ | C 弗里吉安、V 的三全音替代 |\n| Mi♭ | C 小調、藍調音 |\n| Fa♯ | II、G 大調、C 利底安、A 多利安、A 旋律小音階 |\n| Sol♯ | A 和聲、旋律小音階 |\n| La♭ | C 小調、IVm 類和弦 |\n| Si♭ | C 混合利底安、A 弗里吉安、C 小調、F 大調 |",
+      "source_sha256": "8f9f7387a0bdfb5a1caa9fd51c04fde9eb8024c1e3a8d8a735388bcacaecfe86",
+      "translation_sha256": "88621a60fae9e60b993fc4ab6c3c4ba0ca1607bb9fa5b06aa2713498c2de96fa"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        68
+      ],
+      "source": "シ<sup class=\"symbol-accidental\">♭</sup>のように複数の意味合いを持ちうる音がどのように感じられるかは、前後関係次第ですね。こうしてみるとレ<sup class=\"symbol-accidental\">♯</sup>・ラ<sup class=\"symbol-accidental\">♯</sup>・ソ<sup class=\"symbol-accidental\">♭</sup>は身近なところにはいない音なので、混ぜ込むことが難しいという予測も立ちます。",
+      "translation": "像 Si♭ 有多種可能，實際解讀靠脈絡。Re♯、La♯、Sol♭ 在前面熟悉材料較少，也可能更難自然加入。",
+      "source_sha256": "adc94b930fb795392d9f498906bc9f72dffa9dc44e0a05b7aa8b0c01071434f4",
+      "translation_sha256": "3abeb21e9b139dd2937006e66dda900ab550e1e6d3a44f3170c369eecc8245f2"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        69
+      ],
+      "source": "この「意味」を把握するには別に理論的な言葉じゃなくて、「重たい」「暗い」みたいな形容詞でもいいし、言語的でなくてもいいし、何にしても自分の中で単音に対しイメージを持っていると音の整理がしやすいですよ。こうした「各音の音楽的特色」を把握していると、応用的な和音付けをする際にも、その音付けによって得られる聴覚印象をあらかじめ想像しながら進められるので、効率的です。",
+      "translation": "不一定要用理論名詞理解；沉重、陰暗等形容，甚至非語言的意象也可以。對單音有自己的印象，就更容易預想複雜配法的效果。",
+      "source_sha256": "a0acb1223992c5e828bda1c0ed8a09a9e5fef18e6e07db8616f14268b478d803",
+      "translation_sha256": "49782e9950d55450374dc66991766ad4c7e0d1895a4ba6ffa089484b39ff4313"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        70
+      ],
+      "source": "### 実際の例",
+      "translation": "### 實際作品",
+      "source_sha256": "6ea111b0e9a3e639248710f6f1535f5d70088108ca65237114384fc165eb820e",
+      "translation_sha256": "850e6d121596a65fc250f033a132409ea28584a3a1696d3a7c531c3961a3bb67"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        71
+      ],
+      "source": "こうした「クオリティの遊び」は、100年以上前の音楽からも見つけることができます。",
+      "translation": "這種品質遊戲，一百多年前也已有例子。",
+      "source_sha256": "6cbf6430e8549c963755a26131a247f3275a51a0f4ca4aa77900e216d3269447",
+      "translation_sha256": "694a31c84bfa79328b5694b84298eb2568dd915aeba890268874189e9ec29b38"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        72
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        73
+      ],
+      "source": "こちらは20世紀の作曲家、モーリス・ラヴェルの『クープランの墓 – 4.リゴドン』からの抜粋。2・4小節目では、上の例と同じように本来メジャーセブンスが入るべき文脈のところで、ミの音がメロディに含まれていないのをいいことに、和音を*マイナーメジャーセブンスに差し替えています*。",
+      "translation": "這是拉威爾《庫普蘭之墓》第四曲〈黎戈東舞曲〉節錄。第二、四小節，在原本可預期大七和弦的地方，利用旋律沒有 Mi 的空間，改成*小大七和弦*。",
+      "source_sha256": "cc1e14af1d8e4bfe8ffda9fffe70aa352bc3fb47d75dbc7ef0d86fd9daf28c85",
+      "translation_sha256": "fcefaf0e356e26fe89a02dcfcab3b204269ea9182dffffc5e2faad393de3ad0d"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        74
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        75
+      ],
+      "source": "その結果、メロディやリズムは明るく元気な感じであるにもかかわらず、マイナーメジャーセブンスの響きが“毒”を楽曲に与えていて、圧倒的な個性を放っていますね。",
+      "translation": "旋律、節奏仍明亮活潑，和聲卻多一點刺激，形成鮮明個性。",
+      "source_sha256": "da8ee6e984fb913800b21b97b501f29e92d0ad44843631c16248bbdbecab11f7",
+      "translation_sha256": "48e94c229fb206573c4c79252cc6af32b278d6c3b613c71de3aa347d9bb63e2f"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        76
+      ],
+      "source": "でもこれはもちろん、感性だけで為せるワザではありません。理論を「ルール」ではなく「ツール」として体得しているからこそ、こんな発想が飛び出してくるのでしょう。このタイプの和音付けは、以前も話題に上がった「*リシェルのないリハモ*」というやつです。",
+      "translation": "把理論當工具而非規則，才能如此操作。這也就是先前說過的*沒有 Reshell 的重新和聲化*。",
+      "source_sha256": "b65fa8d3d8140d9be44de2675fa02f2bd923eb810e2a59460259c0eec55c27f0",
+      "translation_sha256": "fd4e0afec4e239b237850e211935d033c9217f50305bfd7fa74e8077cbbdb611"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        77
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "メロとベースという、*音楽の骨格とでも呼ぶべき部分が「普段どおり」の顔をしているので、濁りも自然に聴こえる*。これは「変位のキャンセル」と似たところがありますね。  \nよりポップなジャンルや歌モノなどになっていくと、リスナーが求める「聴きやすさ」のハードルがドンドン上がっていくため、こうした“応用的クオリティ・チェンジ”を行うのは難しくなっていきますが…。それでもこの技法、知っておいて損はないところです。",
+      "translation": "旋律與低音骨架仍熟悉，複雜內部便容易自然出現，與變位抵銷有相近道理。\n\n更大眾、人聲取向的曲風，對易聽性的要求較高，未必適合如此強烈，但值得知道這個選項。",
+      "source_sha256": "db966a2aa8ec944ccf389fd6aea41173ea25eec699f02fd3079235df643dcec6",
+      "translation_sha256": "6f29e72fc85dbf1768053c5aa05b52e7f27e837db7067be6f8cafdb79a903a70"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        80
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        81
+      ],
+      "source": "ソリッドなメロ・ベース関係を原型にして、注意音をケアしつつ音を加える。たったこれだけで、コード理論の思考では導きづらかったハーモナイズを簡単に達成することができました! ここまできてようやく、ハーモナイズを理論化してきたことの「うまみ」が出てきたかという感じです。",
+      "translation": "以穩固的旋律、低音為骨架，照顧注意音後補內部，就能找到傳統和弦分類不容易直接帶出的答案。配和聲理論的價值，也逐漸顯現。",
+      "source_sha256": "f85c933856203b0a0273d964c3079dd80766b1fe1d0d2ca710a406ab6ced626b",
+      "translation_sha256": "21303ab3172cba94f697e13eafd2ed1956cf0e1d67dfcaf66d8960965c8ac8f6"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        82
+      ],
+      "source": "とはいえこれだとまだ、肝心のハーモナイズ作業がセンス頼みになってしまっている感もありますね。次回はさらにこの「肉付け」工程を解剖して、センスほぼなし、ひとえに*理論的思考だけ*でもっと複雑なハーモナイズを行なっていきます。",
+      "translation": "不過，這次仍有不少直覺成分。下一回會再拆解內聲部，靠更明確的理論探索複雜配置。",
+      "source_sha256": "58325e94ec8cfc6b826326c936cd2ad9fde10d7c33468bfc7e42e29dfc020b9a",
+      "translation_sha256": "a3cc75d72741beeebf55e1153e50005c4cd1b4553579fbdad031b3b90cf61acc"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        83
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        84
+      ],
+      "source": "- メロディに対して半音下の度数関係となる音を用いてハーモナイズする際には注意が必要で、これを注意音と呼びます。\n- 注意音はオクターブ離すことでも濁りを緩和できるし、他にもメロディより上に「上方避難」する等、複数の対処法が考えられます。\n- メロとベースのラインがしっかりしている状況であれば、他の音を自由においても高いサウンドの成立度を保つことができ、「マイナーメジャーセブンス」のようなクオリティへのクオリティ・チェンジも十分に可能です。",
+      "translation": "- 旋律下方半音容易干擾，稱為注意音。\n- 拉開八度、移到旋律上方等，都可能減輕碰撞。\n- 旋律與低音流動穩固時，可以更自由地改變內部品質，包括小大七等特殊和弦。",
+      "source_sha256": "b02f77abc9ab71a2b2511928414d0f2f7a12fcbce8c40f88368e24e9a68130a9",
+      "translation_sha256": "908b1c00fc762411c71ebb00d1afb1135dcda546961a0df34aaa068d9baa8619"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

@@ -1,0 +1,784 @@
+{
+  "section": "melody",
+  "unit": 49,
+  "review_notes": [
+    "逐段比對日文全文與台灣華語譯文，確認全部案例、音程、和弦、三步流程、作者評價、配置限制與註腳。",
+    "修正正拍／強拍及和弦性質用語，補回實作流程條件與數學定義；詳見 melody-review-batch14.json。",
+    "2026-12-03：目視核對原圖，新增 4 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/49-body.md": "50710fa16d896616dfda117996e38c221e6a3c7ee42d06e7468faa5e07bec266",
+    "_sources/melody/49-translation-template.md": "c3d7f7886d339f93161dae8c735cdd9a102239b42bbc9480446e62881340bd67",
+    "_sources/melody/49-zh-draft.md": "f14764679519f766d3609a6192a660d25c86c6e5d2383fd92a36254430b71b19",
+    "03-旋律篇/05-和聲配置解析/zh-TW/49-和聲配置②考慮脈絡.md": "a1d5d563d928d6d9f39512f1534b5b0ccdb3acdde84ca19b07ac3cf4300ec469"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.969099+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/49-body.md",
+      "sha256": "50710fa16d896616dfda117996e38c221e6a3c7ee42d06e7468faa5e07bec266"
+    },
+    "template": {
+      "path": "_sources/melody/49-translation-template.md",
+      "sha256": "c3d7f7886d339f93161dae8c735cdd9a102239b42bbc9480446e62881340bd67"
+    },
+    "draft": {
+      "path": "_sources/melody/49-zh-draft.md",
+      "sha256": "f14764679519f766d3609a6192a660d25c86c6e5d2383fd92a36254430b71b19"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/49-和聲配置②考慮脈絡.md",
+      "sha256": "a1d5d563d928d6d9f39512f1534b5b0ccdb3acdde84ca19b07ac3cf4300ec469"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "[前回](SQPROTECTED018TOKEN)は「4小節目」という比較的自由な環境をケースにとり、ハーモナイズのプロセスを「パリティ設定」「ルート設定」「他の音の設定」という形で3段階に形式化しました。今回はもう少し複雑な状況を想定してのケーススタディを進めていきます。",
+      "translation": "[上一回](SQPROTECTED018TOKEN)以較自由的第四小節為例，把流程分成奇偶安排、根音選擇、其他音設定。這次進入更複雜的情境。",
+      "source_sha256": "d64ef27f00d3c05a61481564f92985694fc5b506f1a37d4d145a1d5da9048322",
+      "translation_sha256": "7d4923891c84024944cda169114592b4a6a19885037b69b868765b9cadba0f44"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. スラッシュコードによるリシェル",
+      "translation": "## 1. 用斜線和弦重新配置 Shell",
+      "source_sha256": "b97009c39cbe5cbea9c0d32d72c21fb6f1a1997866712e2e6744d7f7cce6c369",
+      "translation_sha256": "122facea4b2e352d698640c96472fbdc63457d6959692d7217336cfea17302ca"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "今回の題材は前回よりレベルアップします。ハーモナイズするのは3小節目で、メロディも8音に増やしました。",
+      "translation": "這次處理第三小節，旋律增加為八音。",
+      "source_sha256": "98c7bd0a40de6214171beaab1608df7b8330807ca1de6cef25f83b39638de2fa",
+      "translation_sha256": "3a7f4b479e48dfec7de753fa4618f5e8a2e3840c7ab6e012ff58a5511106e3a3"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "題材②-1 : IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V ??? VI <sub class=\"symbol-quality\">m7</sub>",
+      "translation": "題目②–1：IVΔ7 → V → ？ → VIm7",
+      "source_sha256": "1e533d3589901bcd6b8e4513d2694440ddef145d20eb8b4f5ec561d72a98f9b7",
+      "translation_sha256": "81a5660919cd1fcacc6e6394b12f2082ee7becb3593825042599c77d6159025e"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "メロディは「ドシドシドレファミ」となっています。",
+      "translation": "旋律是 Do、Si、Do、Si、Do、Re、Fa、Mi。",
+      "source_sha256": "066c69ed63eb1b4cb5e0f3246edd726402e2f835fb30e4a677c50b0a09f1ef56",
+      "translation_sha256": "93c1eb16257fa8e06be801491b13d7579ba519545bd7804c786b39d44586f831"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "### ❶ パリティ設定",
+      "translation": "### ❶ 安排 Parity",
+      "source_sha256": "1e5dd61e73f2f4af85797b12ad76dca78edf2e62ce6852d2ec105b6e58280b24",
+      "translation_sha256": "606ec1ced527c5cbd7c2c4ebd88f5cf6fa3145e57b779057408962ba9029480d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "前回のプロセスに従って、まずはパリティの優先度設定です。今回の題材は順次進行や傾性音が目立つので、まず素直にそれを活かすことを考えれば、以下のような形が考えられます。",
+      "translation": "旋律以級進、傾向音為重點，先順著它們的特性設計。",
+      "source_sha256": "45ef77b3837900b3e9ebb0b0ddbe520d60433b9aa25bc666ca99d2f14f23a6fe",
+      "translation_sha256": "f405b8f8c00df5d71f66fb62bec341d092aff526ab5400a2ac4dfab7610094c7"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9,
+        10
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜預期的傾向性\n> 「傾性想定」＝預期傾向性。\n> <!-- sq-image-note: melody-49-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "3fc7351130666f7e5d6bad6361b65313139ed384a1d75c77b95e246c6eebced8"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "「シ→ド」「ファ→ミ」というカーネルの解決をジャマしない、競合しないようなパリティにして、表拍でしっかり着地するという基本方針です。より厳密には、シやファが奇数になるぶんには別に問題なくて、*とにかくドとミを奇数にしてしっかり着地したい*ということですね。",
+      "translation": "基本方針是不妨礙 Si→Do、Fa→Mi 的 Kernel 解決，讓正拍穩穩落地。更精確說，Si、Fa 若是奇數也沒關係，*主要是讓 Do、Mi 成為奇數、穩穩落下*。",
+      "source_sha256": "09d27709db357b71bc78d729ed985d17e22e7b7fb65c39357899580a1d296198",
+      "translation_sha256": "5dbf37d98cfdce0f1a4093110d2e8fdc46aae0c452e328bad3ad17499044b9f9"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "### ❷ ルート設定",
+      "translation": "### ❷ 選根音",
+      "source_sha256": "aa07220cd3a1bc961edab47e8bfba1bffb3c7d1d311b7b937edcb4321903006f",
+      "translation_sha256": "2c6f29e0ff7c06f5cec100c0f00020744c34478f4ecd6af3555c04bb664cd78c"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "それを踏まえてルートを設定していきますが、前回ほどの好き勝手はできません。Vから入ってVI<sub class=\"symbol-quality\">m</sub>に抜けるというコースが決まっているので、選べるコードが自ずと絞られてくるわけです。この状況で代表的なベースラインの選択肢といえば、「4-5-1-6」か「4-5-3-6」が思い浮かびますよね。",
+      "translation": "前面 V、後面 VIm 已固定，不像上次自由。典型選項會想到 4–5–1–6，或 4–5–3–6。",
+      "source_sha256": "4e8a932de8ef32cfd6cf8f705a4df335bb1bd0f1c3767397fbfbb5c111ad5f34",
+      "translation_sha256": "ea86b04af2d9970df6fa13234a1afbaebd876f1cb30f21013277adf4fd305f1a"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "#### Iでハーモナイズ",
+      "translation": "#### 配 I",
+      "source_sha256": "fca054b509dbbd5519500593a26bae243c93c989c9ada91a112b2464d7dec59c",
+      "translation_sha256": "6d151fa195547a8462b0c8d4209c3312da6b4ae06f98e0455ed06e88cc65b39a"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "ただIだと、Rtが多すぎてあまり聴き映えがよくないことは想像に難くありません。",
+      "translation": "但 I 會有很多根音，可能不夠多彩。",
+      "source_sha256": "b067b4adf78d28a60822188d8d9f0aecdf05b422abf64561a4739fec9e6158ef",
+      "translation_sha256": "e0131c12d4e980e18d84b67e3157cb2061f962ad5d24eee3e7f021c740f69e8c"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "SQPROTECTED003TOKEN  \nSQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED003TOKEN\nSQPROTECTED004TOKEN",
+      "source_sha256": "17818791fe89864eb42f6d5663a9146abbc688708bbd5af01d7d2c22e817da53",
+      "translation_sha256": "bb50d51b1c5965f0539ff303331cdef306e7456072c560b05289ea026d48a6e7"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "試しにハーモナイズしてみましたが、やっぱり面白みに欠けますね。ではIII系のコードが最適なのでしょうか?",
+      "translation": "實際聽，確實較缺乏趣味。那 III 類是否更好？",
+      "source_sha256": "9f00d4435081eb9029eebb38f89a3c55280d1bdad667095eb9fa49b3b86dd6ce",
+      "translation_sha256": "fd16e9e9389a7be50c6b85cf682571dc9d183f1831fa4eb1cc9d371853ea00f0"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "#### IIImでハーモナイズ",
+      "translation": "#### 配 IIIm",
+      "source_sha256": "9aaf32e66f93a4830ec534bcf09cb395aa314ba772ad9604553b088c3db42211",
+      "translation_sha256": "1aabaf8708c3b5c72b031a1cffb6bf242baa6bbc230a257395c08385a078c9ae"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "ところがIII<sub class=\"symbol-quality\">m</sub>にすると、*先ほど想定していたパリティとの食い違い*が生じます。ドがm6シェルになり、「解決の競合」が発生してイマイチ落ち着かないのです。",
+      "translation": "IIIm 卻與原本期待的奇偶*不一致*。Do 成為 m6，發生解決衝突，不夠安定。",
+      "source_sha256": "1cfb24baeefde77a41925eb173200d6fb868ab74c22ab94cab4b46d067202619",
+      "translation_sha256": "461a8a9c7e13701b90f953c6624e59af85bd0f550723788e54ebeb9e656f567d"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "SQPROTECTED005TOKEN  \nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "source_sha256": "88bebba61428c356e23f31a5b9a8172fd67418dd6faad20046738777129a52f7",
+      "translation_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "コード進行自体が強力な王道の4-5-3-6になったので、一応ある程度の聴き映えはしますが…しかし、*メロディとコードが互いに互いの良さを殺し合っています*。この「解決の競合」は、今回は全く機能していないと言えます。",
+      "translation": "雖然進行本身成了強力的 4–5–3–6，仍有一定效果，但*旋律與和弦互相削弱*，這次的衝突沒有幫助。",
+      "source_sha256": "b3006cb7fa3a7a0f0f1f017c18532e09d8db6afbdcf63668976878443495eebc",
+      "translation_sha256": "5ec6beb15cab51ab35b610abbb813c30278f49a303bbb55e7a0c04d70848783d"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "そこでこういうときに、*スラッシュコード*という選択肢が重要になってくるわけですね。",
+      "translation": "這時，斜線和弦就很重要。",
+      "source_sha256": "c50415dadfa589fa8a49a4c49b9669e1dfec134dc8b1d72282d63e07ffb02a0b",
+      "translation_sha256": "017acbe3468373c8035727f2560435821339858f7b2594369e5324e16be5e334"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### I/IIIでハーモナイズ",
+      "translation": "#### 配 I/III",
+      "source_sha256": "8601495972265901fc93dbef89d5248bee86d6ce1a162792d44dc8c6eb14f6cf",
+      "translation_sha256": "437068fd6fa4cdcf23ebe68ff7d568c2e297bb49233e8cf80efe82e808713b4f"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24,
+        25
+      ],
+      "source": "SQPROTECTED007TOKEN  \nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜度數的簡寫\n> 附註：因為版面太擠，以簡略的度數方式記載。R＝根音；斜線上下的位置與原圖一致。\n> <!-- sq-image-note: melody-49-007 -->\nSQPROTECTED008TOKEN",
+      "source_sha256": "fb929e6a14f0072ea7ff397dcfacaf67721ec9fb6e25da385835aa7e2e3ecc95",
+      "translation_sha256": "7e6d5cdf9458a0e3566a358159c952e575625910172229d0a87de44231a1b7b5"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "Iのイチロク。ドには彩りが加わって、かつ解決の競合もなくなりました。両方の悪いところを解消し、良いとこだけをうまくゲットした形で、この状況では間違いなく「最適解」のひとつと言えるでしょう。今回はこの時点で「ドレミファソシ」が確定して、コードクオリティはいじりようがないような状態ですので、これでハーモナイズ完了となります。",
+      "translation": "I 的 R/6，既替 Do 增色，又消除解決衝突，取得兩邊優點，是這個情境很合適的答案之一。\n\n此時 Do、Re、Mi、Fa、Sol、Si 已由旋律與和弦關係決定，品質沒有太多可改，因此就完成了。",
+      "source_sha256": "efb78d87ca3c7717bb2a4090b0039df06c43d4b2564aa6a97e5bd021b0c19995",
+      "translation_sha256": "5d6d7605183fd99c0f5cda63175565eba587666abb4a2ce7b24b9651acddb340"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "### オーダーとプロセス",
+      "translation": "### Order 與思考過程",
+      "source_sha256": "ad9146765cbf8ddf68459ef62a57328004020eaa2e6d2fa55bb277db60144bdb",
+      "translation_sha256": "75c750b40d37778542a37d7e7a98033e9154675cf32a6f83670b57a5be32c09b"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "このI<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>という解に辿り着く思考プロセスは、厳密に言うと2とおり考えられます。",
+      "translation": "到 I/III，其實有兩條思路：",
+      "source_sha256": "afa56ffbcb73e422f873f7ce9ed31c1be72441556d1fb2fa1edc7b038c2c2b4f",
+      "translation_sha256": "d7e6cc1a9c433a4f00950b78b30ead5463ec91a2d2944a30488098478975603a"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "- *ファンクション・オーダーの思考*  \n  Iのトニック機能がもたらす安定感、それ自体は間違いなくフィットしているので、メロディの聴かせ方を変えるためにIを*転回形にした*。\n- *ルート・オーダーの思考*  \n  ベースがミというのは間違いなくフィットしているので、*邪魔しているシをドに変えた*ら、結果的にIIImからI/IIIにコードネームが変わった。",
+      "translation": "- *功能主導*：I 的主功能很合適，只為改變旋律質地，把它轉位。\n- *低音主導*：Mi 低音很適合，把干擾的 Si 改 Do，結果 IIIm 變成 I/III。",
+      "source_sha256": "7a27a6892a584a0b80ac3c745cf5d360d49e6bf193c48c540a27104f298f69dc",
+      "translation_sha256": "c5efd34263f09556840e75f06e5fcd1590179f56744ff96bafabd97b2b804a0a"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "数学とおんなじで、ある答えに行き着くプロセスは、ひとつではないのです。そして今回はどちらの思考でも同じ答えに辿り着きましたが、思考法によって見えてくるコードが変わることだってあります。常に「タグ思考」で、自由な組み合わせの「再検索」ができるのが理想状態です。",
+      "translation": "像數學，同一答案可以有不同解法；其他情境裡，不同思路也可能帶出不同候選。保持標籤式思考，自由重新搜尋，最有彈性。",
+      "source_sha256": "dbde8f4c1051dbeecf0439cc90452090b189d73de9322b0abcea3478fc0229ba",
+      "translation_sha256": "32b4596462de7cad59fbf58f09e98d001b595eb7b6373e135197837828d228e4"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "## 2. 前後関係によるパリティ予期",
+      "translation": "## 2. 前後脈絡造成的奇偶期待",
+      "source_sha256": "2bf3483b65a2b63e7b5cfe569992ab76b954306ce9208da45b0523174e5de9b6",
+      "translation_sha256": "9789266b54cc15ba96da9dce31015d09bb9061b1bbe4a68131bc30cab355c0b8"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "ここまでの話を聞いて、こう思う人がいるかもしれません。",
+      "translation": "你也許會想：",
+      "source_sha256": "13cb43ec3184d65a257c2e4af00069aafefc6225765ae7d3ed3d859681aa150b",
+      "translation_sha256": "8507cc666f75df6854655d2094221e08552a37643edbe574c0cd3ece58e89cd2"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "やっぱりIIImだとドはアヴォイドだし、こうやって表拍にドがバンバン来てたら、I/IIIに変更するのが正解なんだなあ",
+      "translation": "「所以 IIIm 的 Do 是避免音，只要正拍常出現 Do，改 I/III 就對了？」",
+      "source_sha256": "c3bb64d691d1aee623c6a096e82e257a9d7f06cd802da77ff108dc348559790f",
+      "translation_sha256": "b36a393526d09b4c31815a6778ba8e2c98177ec23871c2470ac440ad9ed78843"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "確かに多くの場面でそうですが、これは必ずしも真ではない。ちょっと別の題材で、逆のパターンを紹介しましょう。",
+      "translation": "很多時候如此，卻不一定。再看相反的例子。",
+      "source_sha256": "b96050af9d16cab3b24bf8a08bdb2fe066314b943534abbae9a08013cb1b9e6e",
+      "translation_sha256": "7d4a6b2f84302ce56ad8bb2e51b27fa1b6bc2735c883bbe5278cc62e4b9e53a9"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "題材②-2 : IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V ??? VI <sub class=\"symbol-quality\">m7</sub>",
+      "translation": "題目②–2：IVΔ7 → V → ？ → VIm7",
+      "source_sha256": "94b2f79bc77427aeaaadcf9f33e6c2dd78b721e6208315f8a3cd0b971911a936",
+      "translation_sha256": "8698b4a00aa9f1801dd4f3bbc9b8133f6b8366b3e7358e5178691e48c7e62594"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "3小節目で、VとVImの間で、メロディはまたしても「ドシドシドレファミ」の8音です。",
+      "translation": "第三小節仍是同樣八音。",
+      "source_sha256": "51c98dc2ba60df1536ccf0b7c9e5f5bd61a9cd69c7f5c6be15058cc020ae1a30",
+      "translation_sha256": "d487f77b098aa801c97f15790d5cb7a7b9912d107ec65644b5109fd40a51c1df"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "前後のコードが同じ、メロディも同じということで一見さっきの題材②-1とほとんど同一なのですが、少しだけ違っていて、それは*1小節目、2小節目に乗っているメロディ*です。",
+      "translation": "和弦前後、目標旋律都相同，只有*前兩小節的旋律*略不同。",
+      "source_sha256": "3a81d2b06c69b12cdc9d2edb2d75bef027e4b7b5d8c7b9f30fb783987e447ced",
+      "translation_sha256": "cbe44813772858a88f4eb2f34fd3f1ea09bf29645cd516c65b05c340ba97d263"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜題材編號\n> 「題材②-1」＝素材②-1。\n> <!-- sq-image-note: melody-49-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "4fce0d59700b0860b1d103ab554876fcfbce8f89ca9d59b61c1ff56fe2582c1f"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜題材編號\n> 「題材②-2」＝素材②-2。\n> <!-- sq-image-note: melody-49-013 -->",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "a0be927258b482c1f445ab4f3a3c8347e4bb2218ae0d1417baf744d335d89470"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "ご覧のとおり。ほんのちょっとの違いに見えますが、しかし**パリティが反転していて、実はこのことが3小節目のあり方に甚大な影響を及ぼす**のです。",
+      "translation": "看似微小，卻讓**前面的奇偶反轉，深刻影響第三小節的期待**。",
+      "source_sha256": "7e1dc315b1fcb22bd0bfab3f8601d82b44edfd1fef29041c18b090ff318344be",
+      "translation_sha256": "16747e2ed74e9302625d2bfb6bb484e88486bbe77a9a209ba867e50a6e42b555"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "#### I/IIIでハーモナイズ",
+      "translation": "#### 配 I/III",
+      "source_sha256": "8601495972265901fc93dbef89d5248bee86d6ce1a162792d44dc8c6eb14f6cf",
+      "translation_sha256": "437068fd6fa4cdcf23ebe68ff7d568c2e297bb49233e8cf80efe82e808713b4f"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "その「影響」に気づかないままI<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>でハーモナイズすると・・・",
+      "translation": "如果沒注意，仍選 I/III：",
+      "source_sha256": "b45d75d911dd5ea0eeb9b6156f34275756686b491ffa8d57a853d3b1bee4deee",
+      "translation_sha256": "bf55cd58abdc1dbbb21e7d43d701e1922855ca2ab457fdc8eda5ca133a54ca7b"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V I <sub class=\"symbol-denomi\">/</sub> <sub class=\"symbol-quality\">III</sub> VI <sub class=\"symbol-quality\">m7</sub>",
+      "translation": "IVΔ7 → V → I/III → VIm7",
+      "source_sha256": "d55189835f30acc389de8e51c5b3e5f9a0efa908b35d940c3d78cdde619db0e8",
+      "translation_sha256": "1750b67e9f7c7e487b1f515976ec3996affacbb824c710e5106a8f528366887f"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "わずかな違和感を生じていることに気がつきますか? 感性を研ぎ澄ませないと見逃してしまいそうな差ですが、1・2小節目と3小節目とでパリティが逆さまになっているせいで、**緊張・弛緩のリズムが統一されておらず収まりが悪い**のです。",
+      "translation": "能否聽出一點不順？第三小節的奇偶與前面相反，**張力、放鬆的節奏失去一致**。",
+      "source_sha256": "d963023c62ade8a5ab4cd9cbd7910ca7c67779c2bb6eb4ab1da3bef3d55429e9",
+      "translation_sha256": "ddb2b4ceb5d208614d506c2046c885c70e8c52285442e9a6cd1332b2c3130d7e"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "最初の2小節は一貫して「*表拍でタメて、裏拍でオトす*」という構造で来ているのだから、**聴き手は無意識に3小節目も同じ構造が続くことを予期します**。ましてや3小節目をそこまでと同じモチーフの展開で行くならなおさらです。",
+      "translation": "前兩小節始終是*正拍蓄勢、反拍落地*，因此**聽眾會無意識地期待第三小節也維持這個結構**，尤其第三小節又是相同動機的延伸。",
+      "source_sha256": "dd08a6ee97bfade1d08062cd4425613618000b626cd67e76088ef2ec45af1b0a",
+      "translation_sha256": "197fc4f228b3ff5183298af9f994089ad4feb6974d7aa8070f787ff1d1749d20"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "だから今回I<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>というハーモナイズは、3小節目だけを見れば美しくサウンドしていますが、1・2小節目で積み上げて来たものをぶち壊してしまっているという点では、とても最適解とは言えない選択だったのです。",
+      "translation": "所以，I/III 單看第三小節很美，放回前面，卻打斷已建立的流動，未必是最好答案。",
+      "source_sha256": "c0137aefd80acc30fc56f8e2ac17de8f305864ac9fdcd43d5f5484d0152b3d6b",
+      "translation_sha256": "3a56de3ce147386d8d65a7f253dd18f6dd1ab134001502662c856762867781a1"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55
+      ],
+      "source": "#### IIImとIII7でハーモナイズ",
+      "translation": "#### 配 IIIm 或 III7",
+      "source_sha256": "0949bad78e14a843f2da24f9285be437fb202fc750e516001aac90f1027f6a7c",
+      "translation_sha256": "00198883ac7a140df9b9b30352f17632ab979d751ac39e7665f05134654a7f03"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56
+      ],
+      "source": "そんなわけで、今回はたとえ「解決の競合」を起こしていようと、パリティの統一感を重視してIII系のコードで行くべき。それが最適解です。",
+      "translation": "這次即使發生解決衝突，也應優先維持整體奇偶節奏，選 III 類更合適。",
+      "source_sha256": "ccf70ee4a152d8cba98819eada65582e7393009036e44d5a5e5d50405b85557a",
+      "translation_sha256": "32dedd39f5c3c89361486b12fdf715d263314693b8721301858e57d5102d2f32"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED016TOKEN  \nSQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED016TOKEN\nSQPROTECTED017TOKEN",
+      "source_sha256": "ff46625a50544eb050c191373d5e08782a01a9ffb2fb5610a67a3448608405df",
+      "translation_sha256": "5da8c392442846f3198209389fa220d6fec7ac91312451f05a0d71cec2227988"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        58
+      ],
+      "source": "特に今回は、こうすることでパリティどころか「6565」というインターバルを完全にキープした状態で3回リピートすることになりますから、構造として非常にソリッドで、聴き心地の良いハーモニーを作ることができています。「1小節目からの流れがあるおかげで、聴き手はドが脇役でシが主役だと自然に理解できる」ということです。",
+      "translation": "不只奇偶，連 6–5–6–5 的間距都完整重複三次，結構很紮實。前面已引導聽眾把 Do 當蓄勢、Si 當重點，於是這樣反而自然。",
+      "source_sha256": "b6e969a3c1c8a5320436c39194c7da3c933d63c695f9f1291feb5950dbf68dbf",
+      "translation_sha256": "6f3c42dca358b70631170938e9db5be3bf542ae4032a34888f1d272cec9fbc30"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        59
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 檢查重點",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "de7d39a15bbf6f0d60801d20357a19e0d86b9dbe678c3115ec8c32df33dd207f"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        60
+      ],
+      "source": "たとえメロディとルートが決まっていても、スラッシュコードにリハーモナイズすることで(分子とのシェルに関して)逆のパリティを選択することもできる。そのメロディにとってふさわしいシェルは常に前後関係をふまえたうえで決定されるべきものであって、その旋律単独では最適解は判断できない。",
+      "translation": "即使旋律與低音已固定，也能用斜線和弦反轉分子側 Parity。但適合的 Shell，必須連同前後脈絡判斷，不能只看孤立的一句。",
+      "source_sha256": "5c3d822bb13c9ff544c7d264bfa8bcd2dc49b3c00a996d771d9867733cfe0382",
+      "translation_sha256": "3635c915837b341c2c4e0657621e19733c18cf1d8fcfa2fdbb6add2a6b1a80b9"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        61
+      ],
+      "source": "今、音楽のすごく奥深い部分を垣間見ていると言えます。ただ1小節だけを切り取ったり、あるいは単にコードや音階を観念的に切り取っただけの理論では見えてこない、実存する音楽そのものの姿を観察しています。今回ハーモナイズを学ぶにあたって抽象論ではなくケーススタディを選んだのは、こういった深い部分を覗くためだったのです。",
+      "translation": "這些細節，是只分析單一小節、和弦或音階時看不到的。選實例而非純抽象規則，正是為了觀察實際音樂的深層結構。",
+      "source_sha256": "122b6ff958be6d1f9d26066c6d7a79aa39e1fb54f27bd5566c38a3f7b26e266c",
+      "translation_sha256": "c48f46536fe03b4c439ed835db995c0088a4fe5bed56e562867ca93993ba097a"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        62
+      ],
+      "source": "### 水平指向も忘れずに",
+      "translation": "### 別忘記水平取向",
+      "source_sha256": "8014c5f6b902b3358eb4dc4d9e30c084d2ea0d2f1f507ce0071f59395d4ec5bb",
+      "translation_sha256": "b78ec50c2088d641ffbd0ff5de3b5ca36d071ee4d4d5d2b660e8cefad5b5007c"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        63
+      ],
+      "source": "ただし、念のため補足すると、各小節頭のパリティを「揃えればいい」とか「揃えるのが正しい」とかいうことではありません。2章では、シェル編成よりもメロディ自体の反復やカーネルを中心にした「*水平指向のメロディメイク*」の話もありましたよね。そのような作曲スタイル下では、今回の内容は当てはまりません。",
+      "translation": "不過，不是說所有小節奇偶都必須一致。第二章也介紹過優先保留動機與 Kernel 的*水平型寫法*，那就未必適用這裡的期待。",
+      "source_sha256": "1001f40b2cc5ffce8f056c23365279efcbb22feae32d5f87b630298803daa8ec",
+      "translation_sha256": "d7e54dca37028dfecd3441bb7b18db34f9c3d3be404767fbc5d69ce2cabd93bf"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        64
+      ],
+      "source": "今回はあくまでも「IVVという上行型のコード進行に合わせてメロディのモチーフも上に動いている」という*明らかに垂直指向な構造*があったからこそ、3小節にも自ずとその期待が生ずるという、そういう話ですからね。",
+      "translation": "這次是旋律明顯隨 IV、V 上移、屬於垂直動機的情境，因此第三小節才自然產生類似期待。",
+      "source_sha256": "f86a488fb485611f1caa924c0157309209a985924bac2e636b02fb070ac234f0",
+      "translation_sha256": "f7c780faa4a32eb9a1df3fce224b09d2de52a4e8ba82bc92e4f7b21f9b8f998d"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        65
+      ],
+      "source": "## 3. プロセスのおさらい",
+      "translation": "## 3. 回顧流程",
+      "source_sha256": "0dc51623d14b87bac96b60d44147649d8a99c74a345e275fb226e544a4088503",
+      "translation_sha256": "138672f1dddc8978aa47738262e098c945ea418a82199eca523f79a5921d5ad1"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        66
+      ],
+      "source": "前回ハーモナイズのプロセスを3段階にまとめましたが、今回やった内容を補足してもう一度まとめなおします。",
+      "translation": "補上這次觀察，再整理三步：",
+      "source_sha256": "528aed22129892ad17bf1df627d5c472b1892b6d09846eede87bb5851ce61f9a",
+      "translation_sha256": "6db0a42c857f2ec7ebcde9d3448795d684291214de6a879c5061016f661e08ef"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        67
+      ],
+      "source": "- ❶ パリティの優先度設定\n\n  緊張と弛緩の流れ、カーネル、小節上の位置、音の長さ、音の高さなどから、パリティを奇数にすべき音、その優先順位を決めてハーモナイズの焦点を絞る。このとき、**前後数小節の流れもふまえながら考える必要がある**。\n- ❷ ルートの設定\n\n  優先度をもとにルートを決定する。この段階で、メロディ各音のシェルを確認すると同時に、コード進行の方も前後との接続をチェックして、この時点で問題があれば再考する。このとき、**スラッシュコードも視野に入れることで、希望するパリティでの選択肢が広がる**。\n- ❸ 残りの音の設定\n\n  メロディにもルートにも使われていない音は、まだ選択の余地がある。特に3rd/7thが未確定の場合、コードクオリティを自由に変更できる。サウンドと前後関係の両面から考えつつ、音を埋めていく。",
+      "translation": "1. **安排奇偶重點**：依張力與放鬆的流動、Kernel、拍點、音值、高度，決定應為奇數 Shell 的音及優先順序，並且**一起看前後幾小節**。\n2. **選根音**：依優先順序決定根音，確認各音 Shell 與和弦的前後連接；若有問題，就重選。也要**納入斜線和弦，擴大符合所需 Parity 的選項**。\n3. **補其他音**：旋律與根音尚未使用的音，仍有選擇空間。尤其三音、七音未固定時，可自由調整和弦品質，一邊考量聲響與前後關係，一邊補上內聲部。",
+      "source_sha256": "e295898f9968f7f6d8c52ff99f59e57a63f78cf64e2d310ca6d283a8c9b08876",
+      "translation_sha256": "f70e1b530e9316e752540003ed1c0faf09b9691c66f0313f5f4d0a1bff6a3b6f"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68
+      ],
+      "source": "注意書きが加わりました。オーダーも状況によって違うし、前後関係の影響も強いし、工程を何度もループしたりするしで、こうやって見ると、ハーモナイズのプロセスがさほど理論化されていない理由も分かります。ただ今回のような非常に繊細なケースに触れることで、ハーモナイズの勘所がつかめてきたのではないかと思います。",
+      "translation": "不同情境的 Order 不同，流程可能反覆，也受脈絡影響，難怪不容易用一條公式概括。但透過這些細膩案例，應更能掌握判斷要點。",
+      "source_sha256": "c7fbb0b35b3f57ed4a5269cef2d6ab36314b602722e24d33b66966dedf0ead1d",
+      "translation_sha256": "4220cad9be0481fea25e046cca58456a3c3136666c96af31dfe1a35e3e43b2c4"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        69
+      ],
+      "source": "次回は、プロセス❸のところ、クオリティを決める段階でよりクリエイティヴな選択が可能なケースを学びます。",
+      "translation": "下一回會在第三步，探索更有創意的品質選擇。",
+      "source_sha256": "88637a8021e1198552b9769c5b83ff448d68b7e9ef91c54d36ce12edf07bdae6",
+      "translation_sha256": "e07d45df0140f1c8a01e08b6dc7b73947f5d1127201bc215c07a592563eb4c48"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        70
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        71
+      ],
+      "source": "- ハーモナイズにおいては、コード進行の前後関係を踏まえなくてはいけないのと同様に、メロディラインの前後関係も考慮しなくてはなりません。垂直思考の作曲においては、各小節のパリティのリズムを統一することが多くは良い結果を生みます。\n- スラッシュコードを活用することで、ルートを決めた後でもパリティを反転させることができます。",
+      "translation": "- 配和聲要同時考慮和弦、旋律的前後脈絡。垂直取向的作品，奇偶節奏保持一致，往往較有效。\n- 決定低音後，仍可透過斜線和弦改變分子側奇偶。",
+      "source_sha256": "ec8914d42465e4336a9470a19a63eb08cec3ff12b944b18d86352163cd813612",
+      "translation_sha256": "00a807fa50a97798176a17754d80924f125553b0f3a44e94deaf9e71f98cda1f"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

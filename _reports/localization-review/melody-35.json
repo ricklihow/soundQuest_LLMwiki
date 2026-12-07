@@ -1,0 +1,803 @@
+{
+  "section": "melody",
+  "unit": 35,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/35-body.md": "fb40877790100f80b2c7546d18c86520cfc08ecbafff866121b08fed7f048ce2",
+    "_sources/melody/35-translation-template.md": "802b5591d697ce5cbfab1449422b45b768f605430cd21cf8573379a34a2f4e29",
+    "_sources/melody/35-zh-draft.md": "44868e0af2e008d206f9019aee30bbdc17e0f2ce5a8e7a6da9d612db90c2e216",
+    "03-旋律篇/04-Shell研究/zh-TW/35-2nd Shell的用法.md": "815fd12e482426e6b98e031b970c89617d90ddd95761acf5265cfe95cde7786b"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.796870+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/35-body.md",
+      "sha256": "fb40877790100f80b2c7546d18c86520cfc08ecbafff866121b08fed7f048ce2"
+    },
+    "template": {
+      "path": "_sources/melody/35-translation-template.md",
+      "sha256": "802b5591d697ce5cbfab1449422b45b768f605430cd21cf8573379a34a2f4e29"
+    },
+    "draft": {
+      "path": "_sources/melody/35-zh-draft.md",
+      "sha256": "44868e0af2e008d206f9019aee30bbdc17e0f2ce5a8e7a6da9d612db90c2e216"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/35-2nd Shell的用法.md",
+      "sha256": "815fd12e482426e6b98e031b970c89617d90ddd95761acf5265cfe95cde7786b"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "この記事以降「ドレミ」のシラブルを用いた説明が多く登場しますが、常にキーに対して相対的な「階名」としてこれを用います。",
+      "translation": "從這篇起，會經常使用 Do、Re、Mi 等唱名；它們始終是相對於調性的階名，不代表固定音名。",
+      "source_sha256": "26050758f49ac9129bd5aa6857bd5639dcb8b6a3acc896ccc20385c872e2808e",
+      "translation_sha256": "308d7918a616b4cf0aa90f6a57cc0926b3f7bb6dfe6819b2499f11d423b67e61"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "さて、今回以降は、２・４・６各度数の用法を個別に見ていきます。まずやっぱり最重要である、*六つの基調和音*における各シェルの用法をマスターしていきましょう。そこで考え方を理解すれば、それを基調外和音に応用することだってできるはずですからね。今回はまず、**2度**からです。",
+      "translation": "接下來逐一看二、四、六度。先掌握*六個基本和弦*上的 Shell，再把觀念延伸到調外和弦。這次從**二度**開始。",
+      "source_sha256": "ee2d1bb801e3d69fbcbf68336dd6c67e6aa61533207e807529e2a20922f5fcd2",
+      "translation_sha256": "e8747dac19054d6246b4e19f99bd9fe3eacdd62d3d0df8f69e7980ae7d0fc7f4"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "## 1. 詳細度数を確認する",
+      "translation": "## 1. 確認完整音程",
+      "source_sha256": "7752a2d94f954ab15338a6d3aaba2dedcd70b9f03e92c806e7d401494e6ac875",
+      "translation_sha256": "6a084c6051f5965c0dd6292af3d4f112458b9e367feafca55d440dda031998b2"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "偶数シェルについては、**全て詳細度数で解説を進めます**。やはりこれくらい上級レベルになると、簡易度数で済ませてはダメなのです。六つの基調和音に対して、音階に沿って「2度」でメロディをとった場合、以下のようになります。",
+      "translation": "偶數度 Shell，**一律區分音程品質來說明**。到了這個層次，不能只用簡略度數。六個基本和弦上，沿著音階取二音，結果如下。",
+      "source_sha256": "1f8797b3de9fa71a64bdb19597bccb2dbee730896bd142845a9cf2fd47960604",
+      "translation_sha256": "892f50209f831ea9ae1d26064ac236bb9952e070fef2c622ffd287309f7c8436"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜二度的完整音程\n> 「長2」＝大二度；「短2」＝小二度。I、IIm、IV、V、VIm 上為大二度；IIIm 上為小二度。\n> <!-- sq-image-note: melody-35-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "2139594212d4be709519a14e45bec302021fe2a556e64b3eab74cf69ce069ee9"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "**IIImだけ短2度、すなわちルートと半音差になっている**ことが分かります。当然これは、響きに重大な違いをもたらします。コレが偶数シェルの難しいところで、「3<sup>rd</sup>と言えば(長3度も短3度も)色彩を強調する働き」なんていう風に一言で片付けられないのです。",
+      "translation": "**只有 IIIm 是小二度，與根音相距半音。**這會帶來很大差異。不能像三音那樣，把大三度、小三度一起概括為凸顯色彩。",
+      "source_sha256": "6664a21834fcffb182456833beefcaeb99f0956c708bf1b1a673ad622c2faae0",
+      "translation_sha256": "be4da211542fb9635f9b5db18e76dd6cb76f13be765fa8b1e3db5480a75c86e8"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "ですからここから先は、長2度と短2度を別々に分けて考えていきます。シェルの場合もやはり「Quantity(量)」と「Quality(質)」という言葉を用いて、「長2度シェルと短2度シェルは、Quantityは一緒だがQualityは違う」などと説明することにします。",
+      "translation": "因此，接下來把大二度、小二度分開。沿用 Quantity（度數）與 Quality（品質）的說法：兩者度數相同，品質不同。",
+      "source_sha256": "552657ce169bc719d4e74c221eab17ec7134209aef05f0ec94a85170f19a009c",
+      "translation_sha256": "8f68f2a92ee0351a074b204d6aeed64ae08be5ae22a41e0b24cdb5efe2afff59"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "## 2. M2 Shellの用法",
+      "translation": "## 2. M2 Shell 的用法",
+      "source_sha256": "d72a389f52904204999d6be70d38aeaa99cc84e491c0e566fcec9143df2e980b",
+      "translation_sha256": "64fdafbf995e20be874f35a6d70dbcff0bea7bb5dc494f997af6058d89778b29"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "長2度は英語でMajor 2ndなので、「M2 Shell」などと言い表してみました。六つの基調和音においては、III<sub class=\"symbol-quality\">m</sub>を除く5つのコードはみな、メジャースケール上で普通にメロディを構成するのであれば、M2 Shellを保有することになります。",
+      "translation": "大二度英文 Major 2nd，簡稱 **M2 Shell**。以大音階內音寫旋律時，六個基本和弦除了 IIIm，其餘五個都會得到 M2。",
+      "source_sha256": "471a96762f78e6bb00e5758cdb5f10ad3487684a2528808a1b64df04209dc42e",
+      "translation_sha256": "a66293f9db4f18e0a3be45fdb3f8c866f460efefea8cd2bfc9e0593ab55b8785"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜大二度 Shell 的音程標記\n> M2＝大二度；Root＝根音；3rd＝三度。和弦代號及箭頭方向依原圖保留。\n> <!-- sq-image-note: melody-35-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "a01551fe7cf7d0763bf49c9bb67ce3e90d2a4629223b9bafc4f9a317cb82ff2a"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "長2度はオクターブ上げれば長9度ですから、この音の並びは、*コード編の「9thコード」の時に紹介したものと実質的に同じ*です。ですから、生み出されるサウンドも同じ。**鋭く、高らかで、浮遊感がある**。それがM2 Shellの本質です。",
+      "translation": "大二度提高八度，就是大九度，因此本質上與和弦篇的九和弦材料相同。核心聲響是**銳利、高昂、帶有漂浮感**。",
+      "source_sha256": "5747ce96f1c5a2cffdb3dce3b08b4ff88eb4904a2c7bee14ebc86fbd5387228b",
+      "translation_sha256": "eb3f9ce1624429e74caaa9c2c5b56ffd639dfdbb72d2936a09e855d748a6622f"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "### M2 Shellの傾性",
+      "translation": "### M2 Shell 的傾向性",
+      "source_sha256": "455ce6af3c93dd0579d5c88d6e8af01ce725167ab1d04628f8328e0e963c685e",
+      "translation_sha256": "9e257d4146f41099f2f682ead82cafc1cc647cb78cebcb363817d412025f97ed"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "M2は、音程それ自体で言うと、偶数度の中では**さほど傾性が強くない**部類です。そのため元々のカーネルが中程度以下の傾性であれば、長く伸ばしたり跳躍したりといった動作も行いやすいです。",
+      "translation": "在偶數度裡，M2 本身**不算傾向性很強**。若 Kernel 原本的傾向性不超過中等，通常也容易延長或跳進。",
+      "source_sha256": "673f6859310a2dcead5f0b8cc2946111616037b8aa171135148ea7f789977e00",
+      "translation_sha256": "fd1342b0fceb1e3c0ab2a03cf282e0cb1314d47e747e5996cb25de6c07732ef5"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "#### IとM2の組み合わせ",
+      "translation": "#### I 搭配 M2",
+      "source_sha256": "ed43421e725a92a1edb84f7fd96090a918ae41ae182648ae67784251c816358f",
+      "translation_sha256": "d199d17cda63ef75b9c5d89c0c19a7a41485a8b25f32250500cc894a1e8f814b"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "こちらはIでM2を伸ばしっぱなしにしている例です。「Someone whose **smile**」の部分。ここはまだ語り始めなので、解決せずにあえて浮かせているという感じ。その次の「makes me feel **I’ve been holding back**」のところでは、基本に忠実に順次下行解決をしています。",
+      "translation": "這裡在 I 上延長 M2，位置是「Someone whose **smile**」（某個人的微笑）。還在敘述的開頭，刻意懸著不解決；後面的「makes me feel **I’ve been holding back**」（讓我覺得自己一直有所保留），則按基本方式，逐級下行解決。",
+      "source_sha256": "6314ca56d551eae288678932bb58f418007dfb3bd93d51eb39e54ae60830a3f3",
+      "translation_sha256": "94cd25395950c4b98c371626648121b28909ab2cd6b5566171d6c51c2d4d5535"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "解決した時としない時で生まれる曲想の差と、メロディのストーリーが噛み合った、とても良い例ですね。",
+      "translation": "是否解決帶來的表情差異，與旋律敘事正好配合，是很好的例子。",
+      "source_sha256": "abb693d12a148e82dcbe8bc7fb82e61ae5af9385f888ab6055f21785bb8d2514",
+      "translation_sha256": "56db3d92d4561cdc92b326014f7971ec57c3617890298c27d06d2ab8465d433e"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "こちらも地味ながら、非常に面白い。始まり方は、嵐のデビュー曲「A・RA・SHI」や、「残酷な天使のテーゼ」を思わせるようなメロディラインで、コードもよくあるJ-Popのマイナー調。  \nしかしフレーズの終わりが面白く、「青空のせいじゃ**ない**」のところで、*I上のM2を伸ばして解決しません。*90年代のJ-Popセオリーならココは全音上行して解決しちゃうところですが、そうしないというのがLate 2010’sの感性なのです。その後の「ずっと見上げてた*わけじゃない*」のところは上行解決してスッキリするのもバランスとして良いですね。",
+      "translation": "這個例子也很有趣。開頭旋律讓作者聯想到〈A・RA・SHI〉或〈殘酷天使的行動綱領〉，和弦也是常見的 J-Pop 小調形式。\n\n但在「青空のせいじゃ**ない**」（不是因為藍天）句尾，*在 I 上延長 M2，不解決*。作者認為，若是九〇年代常見寫法，這裡可能就上行全音解決；刻意不走，則反映二〇一〇年代後期的感性。之後「ずっと見上げてた*わけじゃない*」（並不是一直抬頭仰望）又改以上行解決，取得平衡。",
+      "source_sha256": "9254ccd5300672864e255a2b023fb7a7784b1c234bec747cc2e4a03cd66b0752",
+      "translation_sha256": "bae20dba9f60389d076c7424f5b88a1b6c8175e0f6779c281122e9f30dfc7a10"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "この“未解決”のメロディによって、この曲のテーマである疾走感や力強さ、流されない心といったものが際立って表現されています。",
+      "translation": "這種未解決狀態，能凸顯歌曲的疾走、力量與不隨波逐流的意志。",
+      "source_sha256": "d8ead3db4059038bc5580ead671790cb055078d3249531c9ca091f7f43d44ce8",
+      "translation_sha256": "f5b4c5fb3a019fb2d2d6815a99bf5f439c6fddb6b65b9d20f29465e97de08cef"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### IImとM2の組み合わせ",
+      "translation": "#### IIm 搭配 M2",
+      "source_sha256": "79139c6f68a347990816a41accf083a33b5ce5c3cc9fea58a7b1189568b253b8",
+      "translation_sha256": "db65a71c818f72feb3e3b10408218b5319171391c722a4e798c7297b09354ab8"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "ec13693b78b1f3e00efee262e3405f2cd217bddc17df8bba6d25d23856f1a2ce",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "「Her **heart is** breaking」のところが、II<sub class=\"symbol-quality\">m</sub>上のM2になっています。II<sub class=\"symbol-quality\">m</sub>のM2は、要するにミの音。半音上にファが控えているのでややそちらに引っ張られる感覚はあるのですが、何せミ自体が安定音であるので、無視して留まることも十分可能です。",
+      "translation": "「Her **heart is** breaking」（她的心正碎裂）標出的地方，是 IIm 上的 M2，也就是 Mi。上方半音的 Fa 雖有吸引，但 Mi 本身是穩定音，因此也可以不理會這股吸引，繼續停留。",
+      "source_sha256": "2f265d80d81641e2fbe9e942d9e493f778a215ecfccd0d86e6d717548d84fc46",
+      "translation_sha256": "fbb69fd13541b21c634ff33fcd2dd4d11582115846290899dcac00d12102c613"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜〈This Love〉的譜例\n> 出處：Maroon 5〈This Love〉（原圖標示 2002）；作曲：Adam Levine、Jesse Carmichael。ICD＝和弦內音級，上方數字是旋律相對和弦根音的度數。年份依原圖保留。\n> <!-- sq-image-note: melody-35-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "0bb8786bf189b8920b94d88c01c6ff991a8f8d354847d0bbf9296a77600da547"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "非解決でも全く嫌な感じはなく、むしろ強さや、やはり突き刺さるような質感が強く現れていて、曲のテーマとマッチしています。",
+      "translation": "不解決並不難受，反而增加強度與刺入般的質地，很符合主題。",
+      "source_sha256": "9a788822e3a1acf350fdc8320b36f5698cde3ac9ac68d8359c9d61f9aac6eb03",
+      "translation_sha256": "e577426b037a73be74dc371cce26029822b65e24b72c15e28ba25ea6a04bdba4"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "#### IVとM2の組み合わせ",
+      "translation": "#### IV 搭配 M2",
+      "source_sha256": "0c398f5c61ee89d8f7829b03cf55c4786f82f85225c18be539c67780f9c90874",
+      "translation_sha256": "2f08552930a4190ba341da801f3b88387007c1822ec645b29547925315c1a3b3"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "ca6d451ab3941a91767b73f14bf4c5732d7fa1775ba730a3a45e8844f2907e5b",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "上はサビ頭、「いつまでも」の「も」がIV上のM2ですが、特に解決する気もなく伸ばしっぱなしで次のコードへ進んでいます。あえてしっかり解決しないことで、M2の突き刺さるような質感が存分に発揮されています。  \nIVにおけるM2はソですから、力強く芯があって、高らかな響きをカーネルとして備えています。それがIVのメロウな感じと合わさると、いい具合に混ざって、失恋ソングにぴったりの熱情的なサウンドになるわけですね。これも実に巧い活用例です。",
+      "translation": "副歌開頭「いつまでも」（無論到何時）最後的「も」，是 IV 上的 M2，沒有特別解決就換到下一和弦。正因沒有收穩，M2 的銳利感能充分呈現。\n\nIV 上的 M2 是 Sol，本來就有力量、核心與高昂的 Kernel；再與 IV 柔和的氣質結合，就能形成很適合失戀歌的熱情。",
+      "source_sha256": "dfe721fb1c48bf2dcef51421cb1eb6888155119a372950e2d981c846b55e53ff",
+      "translation_sha256": "7f18c3b7f1592a64dfea9f351246ea85f5a784db613de3955d786abbde468ff4"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "だんだん見えてきたと思いますが、こんな風にカーネルも考慮に入れたうえで、そこにシェルが重なって最終的な質感がどうなるかというのを考えると、曲想との関連がよく見えてきます。",
+      "translation": "把 Kernel 與 Shell 一起想，便能更清楚看見音高配置與音樂表情的關係。",
+      "source_sha256": "d9ec28e109aba678724b9246dad35af66e15f3e6e1ae61244c813c5870a66a2a",
+      "translation_sha256": "964b6325170ffe28cce38dcf30b4f2f5d7f9de4bc333d7dc2088bdd5039a81af"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "#### VとM2の組み合わせ",
+      "translation": "#### V 搭配 M2",
+      "source_sha256": "7a43a6a5cec44809c9fe9d0a4c60a15e54333fda36a2f468fc4f50e5862615d1",
+      "translation_sha256": "378564956aa95ef610342a644011b9948c5d8fe4087d16dd6b4febb57859e919"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "実はこの組み合わせ、なかなか珍しいのではないかと思います。Vはドミナントで高揚を掻き立てるべきコードなのですが、そこにM2で乗っかる音は、いわゆる「ラ」の音です。こいつは本質的に短調のボスであって、どっしりと落ち着いていますから、*どこかドミナントの高揚をかき消してしまう感じがあります*。その曲想を欲する場面というのがそう多くないのであまり見かけないのかなと推察します。",
+      "translation": "作者認為，這個組合比較少見。V 通常要提高情緒，M2 卻是 La；La 又有小調中心的穩重，因此*可能抵銷一部分屬和弦的高昂*。需要這種表情的場合或許較少。",
+      "source_sha256": "c601d8e07dfe4fb338e22cb395134b5e461238cfc644ef5b342d02aaab712dd8",
+      "translation_sha256": "6fba91414c6816af3a3e2e63f68e8b5fbf4989eb251150c79db456a906635bc9"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "そんな中レアな使用例がこちら。3:20のアウトロから、IVVVI<sub class=\"symbol-quality\">m</sub>というおなじみのコード進行が始まるのですが、3:37のボーカル歌い出し、「’Cause you’re a **sky**」のところで、解決しないVとM2の組み合わせが発生しています。",
+      "translation": "這是少見例子。3:20 尾奏開始 IV→V→VIm，3:37 人聲進入，唱「’Cause you’re a **sky**」（因為你是一片天空）的「sky」，便是未解決的 V 搭配 M2。",
+      "source_sha256": "d9dc9a47d8ce63fb682630561c21c0acfefe070c144c36cc2c027e686da49510",
+      "translation_sha256": "fe331064c18a001d4aa87e67469f8728579ba89171625ef4981a43fd661dd557"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "この曲は、静けさと情熱、暗闇と輝きが共存するような、不思議なテーマの曲です。そこへ来てこの組み合わせは絶妙。ドミナントのコードで浮上感、高鳴りを表現しながらも、そのコード感をかき消す「ラ」の音が重なることで、まさに光と影がせめぎ合うようなサウンドが生まれています。",
+      "translation": "歌曲同時具有寧靜、熱情、暗處與光芒。屬和弦提供上浮與悸動，La 又拉住它，彷彿光與影角力，效果很細膩。",
+      "source_sha256": "c2d4ede1ea8b4a30903af417e853592b0fff34006d57a344eee46913258c254f",
+      "translation_sha256": "4307048ba0d4e0b994d3ab975cf9a3895c3ec120e26ff58253c7381ae90e1d94"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39
+      ],
+      "source": "#### VImとM2の組み合わせ",
+      "translation": "#### VIm 搭配 M2",
+      "source_sha256": "c37b1b5696086de7d7505edfe7cad6ddfb995b9176d0579c76c43c495d2f2cf3",
+      "translation_sha256": "5b004c535c13db201ea6445e5640b8bcd09c5cb12e43270f4cfe20e8edcba1cd"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        40
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "このVI<sub class=\"symbol-quality\">m</sub>上のM2と言えば「導音」ですから、これまで何度も「導音伸ばしは大人っぽさを演出する方法としてアリ」と紹介してきましたね。「開花す*る*」のところの伸ばしや、最後の「救助し*て*」のところです。もう今更言うことはないので、割愛します。",
+      "translation": "VIm 上的 M2 就是 Si，也就是大調導音。先前多次提過，延長導音能呈現成熟感；這裡「開花す*る*」（綻放）的「る」，以及最後「救助し*て*」（請救援）的「て」，都是延長的位置，就不重複說明。",
+      "source_sha256": "d500c00c44d033df0df2121a58bfd987b59ebb6612cd6a06ea5d1c2747630c48",
+      "translation_sha256": "6a744e0d275491640787e0393c98677c9541ff0b82523900cb3dfd7442524744"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "### M2 Shellと解決",
+      "translation": "### M2 Shell 的解決",
+      "source_sha256": "5ed4f504b3eacba3e016fdcea403e213102cb1c60e743d22a11318e9573ad7ee",
+      "translation_sha256": "080a947591fb83578b84e28d70190a7b45a808e7acb3bc6c19aadf15ea861c18"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "ここまでは、シェルの質感を理解するために「解決せず伸ばすパターン」を紹介しましたが、もちろんよくある使い方は、**順次進行で解決する**ことです。M2の場合は、上下どちらともに安定した解決先があるので、上行も下行も両方容易に行えます。",
+      "translation": "前面特地挑延長不解決的例子，幫助辨認質地；最常見的仍是**逐級解決**。M2 上下都有穩定落點，因此兩邊都容易走。",
+      "source_sha256": "9127360f4d328dc818ff4e8e5bb976b6c6e620daaa046448dd9cac2f192c826e",
+      "translation_sha256": "3aa987b5f08560e2e79f3136aff38950193e97ffd972d0a350125a136b07060c"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜大二度 Shell 的音程標記\n> M2＝大二度；Root＝根音；3rd＝三度。和弦代號及箭頭方向依原圖保留。\n> <!-- sq-image-note: melody-35-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "7df848e4aae5ea38f0d197361d5cc604fc81bc994ced62d2b7f0867f6a8485f7"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "下行すれば行き着く先はルートですから、*非常にどっしりと力強い解決*の仕方になります。逆に上行すれば3rdに行きますから、「上行」の華やかさと「3rd」の彩りが合わさって、かなり*鮮やかに感じられる展開*となります。どちらにすべきかは、完全に表現したいもの次第ですね。  \nまたVI<sub class=\"symbol-quality\">m</sub>やII<sub class=\"symbol-quality\">m</sub>におけるM2の場合、**上方向が半音差**になっています。ですからこういう場合、上行の方が滑らかさにおいて勝ります。",
+      "translation": "下行到根音，會*穩重、有力*；上行到三音，則結合上行的華麗與三音色彩，形成*鮮明豐富的展開*。選哪一種，完全看想表達什麼。\n\nVIm、IIm 的 M2，**上方正好是半音**，所以向上更平順。",
+      "source_sha256": "3546d3c0b8280bd24235d84ba763ec9eebf969b80d51f6e7306b2dd8ffb1ff1b",
+      "translation_sha256": "343ce284655ccb7c3437c2a3f6a6fcf96ed78ae21d4223bac717c6f3f3c6bb0f"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜大二度 Shell 的音程標記\n> M2＝大二度；Root＝根音；3rd＝三度。和弦代號及箭頭方向依原圖保留。\n> <!-- sq-image-note: melody-35-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "51967b5ae83d4503ac6b3d68f63082f8b87f64b308cbe0bf8ee3bdaf2ca8fabf"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        50
+      ],
+      "source": "逆に下行する場合は、その半音差の魅力に逆らって力強いルートへと進むことになるので、やや*パワーを感じさせる*ことになります。",
+      "translation": "向下則等於放下半音的吸引，改走有力根音，因此力量感較強。",
+      "source_sha256": "e04450089bc3ad83d900351ee588e06ca00b6ca3982d47fa5414a9eeb8a9cec2",
+      "translation_sha256": "9095e3af421820a884d548fba6ef25d455262f195970b385327afa342865d14c"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        51
+      ],
+      "source": "こうして見ていくと、偶数シェルの用法というのは、Ⅰ章・Ⅱ章でやってきたことの集大成であると言えますし、逆に言えば、*新しいことは何もありません*。順次跳躍、収束発散、傾性といった根本のコンセプトを理解していれば、こうやって一つ一つ説明を聞かなくたって理解することは可能です。このウェブ上で全てのパターンを説明するというのはさすがに難しいですから、これ以上の詳細は、各自で考えて頂きたいと思います。",
+      "translation": "偶數度 Shell 的運用，其實是前兩章觀念的整合：級進、跳進、收束、發散與傾向性。掌握根本後，不必等每一種排列都有人講解，也能自己理解。網站無法列完所有可能，其他細節就留給實作探索。",
+      "source_sha256": "05ed2fe46bafdd9c96124f5999340e8fbdc7ae30a87cd12efddf14e3e8a2b80e",
+      "translation_sha256": "9d329cb88ed673a477164d35153a2ba2c4877c61494e75c7652fd90e8dbd9cae"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        52
+      ],
+      "source": "## 3. m2 Shellの用法",
+      "translation": "## 3. m2 Shell 的用法",
+      "source_sha256": "43adc70c04c8324d2a22064791491fa1bf006791907c335546b0ef3b8ed29a8c",
+      "translation_sha256": "84140f67744609f0f23bbc43d6e03b9976d64a8252b26409e27f71d1c7a54548"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "短2度の方は英語でminor 2ndですから、ここでは「m2 Shell」と略記することにします。  \n基調和音の中でm2 Shellを保有することになるのは、III<sub class=\"symbol-quality\">m</sub>だけ。ルートの半音上にメロディが乗っかるというのは、ものすごい不協和になりますから、**傾性が非常に高まります**。そしてその解決先としては、当然ながら半音下のRtが第一に指向されることになります。",
+      "translation": "小二度英文 Minor 2nd，這裡記為 **m2 Shell**。六個基本和弦裡，只有 IIIm 的音階內二音是 m2。\n\n旋律放在根音上方半音，摩擦很強，**傾向性會大幅增加**，首要解決方向自然是下方半音的根音。",
+      "source_sha256": "a00a451d1e82264e7f8e9eb49bb27272c68a0d7e7d564c528e702cf6354a62a7",
+      "translation_sha256": "a2cf292122b70eeda370640555195bbdcab92bbac6ceda7aacec8c01c3344e8f"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        55
+      ],
+      "source": "「コードの構成音に、半音上で乗っかると音が強烈に濁る」という話は、コード編のI章の「セブンスやテンション」の回にて既にしていますね。ですからこのシェルについては、注意して編曲に臨む必要があります。",
+      "translation": "和弦篇第一章已提過，和弦音上方半音容易強烈碰撞，因此需要仔細編曲：",
+      "source_sha256": "e646ba8b8828c0d42884013a7457e7b983671b4ed013dccfa24952ac4cfb3faf",
+      "translation_sha256": "4752068bd3fdda63bad56575ef6712fbe3e5fda9ab8020f7bcadd4325d75e91c"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        56
+      ],
+      "source": "- m2 Shellは傾性が高く、半音下行してRootに下りるとスッキリする。\n- ただしコード、カーネル、メロディラインなどの関係次第では、伸ばすことも十分に可能。\n- m2とRtが同オクターブ内で鳴る(=半音で隣り合う)と、その強すぎる濁りが不快に感じられる可能性がある。m2を**離して上方に**置いた方がよい。",
+      "translation": "- m2 傾向性強，半音下行到根音，容易得到清楚解決。\n- 不過，依和弦、Kernel 與旋律線的關係，也仍可能延長。\n- 如果與根音緊貼在同一音域，半音摩擦可能過強；通常把 m2 **放到更高、拉開距離**會較好。",
+      "source_sha256": "faa7a63e973538f026638413405436e110944fccf4e931beda5a212f7667cdfc",
+      "translation_sha256": "b5cb531f31bbfaf8ea448f8b2964c6e77dd5d520ec3dc4a44229af9e82942a85"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57
+      ],
+      "source": "周りの音が、m2 Shellが“美味しく”聴こえるように、うまく引き立ててあげることが必要になります。",
+      "translation": "要讓周圍聲部一起支持，才更容易把 m2 的摩擦變成風味。",
+      "source_sha256": "a29b4caa304c84a888100923347e503691de89707fc118b34279d7b3c19c9b5d",
+      "translation_sha256": "6dfb8814629ca9ce15e9cf98f57f3fee817e23670128a5d1240b7d815c7d128b"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        58
+      ],
+      "source": "### カーネルとの兼ね合い",
+      "translation": "### 配合 Kernel 判斷",
+      "source_sha256": "539d3a103becc23d1e55cb2be2888541e6e8d24c9703102ede9283d31e320a29",
+      "translation_sha256": "a49fbfee6f28598281357176286f2b4817741ffd91f25ce411a909cef7abb29f"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        59
+      ],
+      "source": "カーネルについて考えると、III<sub class=\"symbol-quality\">m</sub>の場合m2 Shellの音は「ファ」、**最も強い傾性音**です。",
+      "translation": "IIIm 的 m2 是 Fa，也是**最強的傾向音之一**。",
+      "source_sha256": "434c498d3c4575aedf920ea34cee9e4213d23f0ea2315354e4dcd3adaf77e23b",
+      "translation_sha256": "afc0516e30345fe6959d06155a08f7ed56ac547b6e64d00fe54785e7703b611a"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        60,
+        61
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜二度 Shell 的傾向性\n> 「長2」＝大二度；「短2」＝小二度。依圖中 I、IIm、IIIm、IV、V、VIm 的順序，傾向性標為「中等、微弱、最強、微弱、（中等）、強」。\n> <!-- sq-image-note: melody-35-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "670908153383935fff2b4018c13efce030e5002e7db95b20b486ce2219aff2fb"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        62
+      ],
+      "source": "ですから、III<sub class=\"symbol-quality\">m</sub>のコード上でメロディが「ファ」を取っているときは、極めて不安定な状態になっているってことですね。こういう場合は**大人しく解決するのが基本**となります。「内部解決」であれ「後続解決」であれ、とにかく解決させてあげれば、不安を煽ることも効果的に働くので良い。",
+      "translation": "所以，IIIm 上唱 Fa 非常不穩，**基本上先考慮解決**。無論內部或後續解決，只要妥善安排，前面的不安也能成為有效表達。",
+      "source_sha256": "f2aeeb099bb55c851d1d92b7b0fea1890b64f48462aab9e35589ea9aeeafee09",
+      "translation_sha256": "229f2087e2c041ae418dea1d5ae18928144151fbfd3aa96c06fcfe2f169c6938"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        63
+      ],
+      "source": "#### IIIm上のm2の内部解決",
+      "translation": "#### IIIm 上 m2 的內部解決",
+      "source_sha256": "646aefa9003485f74a61c8274a246d71d324a2687e0da51f87fb333e77af08fe",
+      "translation_sha256": "6af3dc29a4c47f1a94727aaaee107b960e66f99eeaced9bf84c60a4fb2d9f71a"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        64,
+        65
+      ],
+      "source": "SQPROTECTED006TOKEN  ",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜譜例中的 ICD\n> ICD＝和弦內音級。數字表示旋律相對當下和弦根音的度數；表情與箭頭依原圖保留。\n> <!-- sq-image-note: melody-35-006 -->",
+      "source_sha256": "bc5307e34e2fe2d48de5155a2165d799d8c0bd27d87ec572641a153cd28cb123",
+      "translation_sha256": "b4949da097d47e2635099af9c919bfde190050d54fe9884fd8c62b22a6536156"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        67,
+        68
+      ],
+      "source": "こちらは典型的な内部解決の例です。左側が模範中の模範、半音下がってルートに落ち着くというパターンです。メロの流れとしては綺麗なのですが、メロがルートに着地することで、力強さが出てしまうのが玉に瑕。III<sub class=\"symbol-quality\">m</sub>って、基本的には切なさを出したいところですからね。  \nだから右のように、ちょっと跳躍して7thへ行くというのもアリです。そうすると、m2の濁りは解消しつつも、まだ7thという緊張感が残る状態が続く。そうであればIII<sub class=\"symbol-quality\">m</sub>はドミナントとしての役目をしっかり全うでき、そのあとのVIの着地が活きます。",
+      "translation": "左邊是最典型的半音下行到根音。旋律很自然，但落到根音也會增加力量；IIIm 常希望表現惆悵，因此未必總是理想。\n\n右邊則跳到七音，消除 m2 摩擦，卻保留七音的張力。這樣 IIIm 仍維持屬功能，後面 VI 的落地也更有效。",
+      "source_sha256": "d7d310d2dbfa6c90a6e301ba18ac611ea4347117ac635ec747597f0ffb548ec4",
+      "translation_sha256": "440b64cc56d586d2694a99eee02f5afe899675b3ea3a0c37a53dd678ddb4c97a"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        69
+      ],
+      "source": "#### IIIm上のm2の後続解決",
+      "translation": "#### IIIm 上 m2 的後續解決",
+      "source_sha256": "85388a7dad59b1a7a4d42c1bfaf58a478fabef18f8ac21f0fd5d317de3b74f06",
+      "translation_sha256": "8eab993dc7bab1d5fb714555ced123578697fdcb2f7993892464a88b3f55cf37"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        70
+      ],
+      "source": "しかし、せっかくの強烈な不安定さですから、解決しないままトニックのVIへと流れ込み、そこで満をじして解決するというのもよい。前回説明した*後続解決*ですね。",
+      "translation": "也可以保留這股強烈不安，等進到主功能 VI 後，再正式解決，就是上一回的*後續解決*。",
+      "source_sha256": "b5f01a5dd076f25aec95ad110299d10e765d5a685a917398f9de9a67c8dd4730",
+      "translation_sha256": "7f74dbe8bce2b96d099f57f87328a684b21101a11252f0f781b4bccfc36acf19"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        71,
+        72
+      ],
+      "source": "SQPROTECTED008TOKEN  \nSQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜譜例中的 ICD\n> ICD＝和弦內音級。數字表示旋律相對當下和弦根音的度數；表情與箭頭依原圖保留。\n> <!-- sq-image-note: melody-35-008 -->\nSQPROTECTED009TOKEN",
+      "source_sha256": "f5942fad88cf459a915a77ecbecef52a93d6f0618f35a9dac33548654facbc79",
+      "translation_sha256": "16c8820509fcc41d563455f4dc217bd178a5a2b83ab6904b5d1ead24f7d6d9b1"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        73
+      ],
+      "source": "これも、タメにタメて、コードが解決した後にメロディが追いかけてくるという構成ですから、感情的なバラードなんかではとても映えるでしょう。ですから、こういうちょっとした違いであっても、それが何をもたらすのかというのを理論的に考察してみるとよいです。例えばこの2パターンの後続解決でも、右と左で何がどう異なりますか？",
+      "translation": "和弦先解決，旋律再跟上，蓄勢更久，特別適合情感強烈的抒情曲。即使兩個版本只差一點，也值得從理論想想差異帶來什麼。例如，這兩個後續解決的版本，左右究竟差在哪裡？",
+      "source_sha256": "ce8447c534dc43fd19eb35e38713498b37649dc4cafd1d19ee542226ed42c5d5",
+      "translation_sha256": "1fb3455b04bc9ca87456db8706ec51b37ca313731b35b7647c5f61b8fc6056c1"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        74
+      ],
+      "source": "右のパターンは、ファが*本来持つ半音下行の欲求に逆らっています*よね。ICDで見ても、上方向は「7度」だから、さほど解決感はない。ですから、自然に降りていった左のパターンと比べると、圧倒的にパワフルで、「譲れないものがある」とでも言うような、芯の強さを感じさせるメロディになっています。こういうキャラクターの強いシェルは、前後関係というのがすごく大切になりますね。",
+      "translation": "右邊違反 Fa 本來的半音下行需求；從 ICD 看，又上行到七度，解決感不強。因此，比起左邊自然下行，右邊更有力量，彷彿有不願讓步的堅持。個性強的 Shell，更需要顧到前後脈絡。",
+      "source_sha256": "de378111fc7a43e844c210097781c3ab56a628a5eac1e9d04c45b8517f1d42a8",
+      "translation_sha256": "e831e0d45ef720cb6ae085d392e15f16034a1beb8ab5621bf13634ddd538568f"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        75
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        76
+      ],
+      "source": "こちらは貴重な、IIIm上でm2 Shellを多用している例。サビ途中の、「**ね** **決**定**か**ら**の**」の部分です。かなり不安定で、ロックという文脈があってどうにか成立しているサウンドかなという印象です。",
+      "translation": "這是較少見、在 IIIm 上多次使用 m2 的例子，位置在副歌中段的「**ね** **決**定**か**ら**の**」，請對照標出的音節。聲響相當不穩，作者的印象是，因為有搖滾這個風格脈絡，才勉強能成立。",
+      "source_sha256": "828b2d5c753aca8fa39d80d8ec39395457a20118194ad2652533e1b0e201ac4d",
+      "translation_sha256": "da1074077b186256a98564c26cf4bc1e4fc8c250aa6829781b9eff0731014c38"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        77
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        78
+      ],
+      "source": "そんなわけで、具体例と共に確認したことで、コードに対する2度の音がどのように活用されているか、ぼんやり見えてきたと思います。ここから先はとにかく実践です。実際の作曲や、楽曲の分析。その中で偶然見つけた「いいもの」をコレクションしていけば、それが確実にセンスへと繋がっていくはずです。",
+      "translation": "透過實例，二度的用法應該逐漸清楚。接下來要靠創作與分析，把偶然找到的好聲音收集起來，慢慢累積成自己的敏銳度。",
+      "source_sha256": "32bf1b4f12fe7ab55f2b0243f6c9f453f35f02ab630a9b959738f21ed617666e",
+      "translation_sha256": "afddb3c1be8404ee290fe8d0479278ab8616c2f1cc407aae0e2c24f8cc50f3e7"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        79
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        80
+      ],
+      "source": "- 2nd Shellは長2度か短2度かで全く性質が異なるため、区別して考える必要があります。\n- M2 Shellは、鋭く高らかなサウンドを基本的に有しており、基本的に解決させず伸ばすことが可能です。\n- M2を解決する場合、下行だとRootにどっしり落ち着くことになり、上行すると彩り豊かな3rdに到達します。\n- m2 Shellは、強烈な不協和を生むため、常に解決が期待されます。また、同じオクターブ内でRtとぶつかると嫌な響きになりやすいので、注意が必要です。\n- m2のような強い不協和をあえて引き伸ばし、後続解決するのも技法として効果的です。",
+      "translation": "- 大二度與小二度的性質差很多，必須分開看。\n- M2 銳利、高昂，通常也可以不解決地延長。\n- M2 下行到根音較穩重，上行到三音較多彩。\n- m2 摩擦強、解決需求高，與根音太緊密時尤其要留意。\n- 刻意延長 m2，再作後續解決，也是有效手法。",
+      "source_sha256": "6fd0d89521bb74613f0e17d9248a19bda60032e908864a0251ca672874bb9fd6",
+      "translation_sha256": "e105c93a23733a9dc310d5c0c7d72b89befabd47133daaa40980ce0f3853a136"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

@@ -1,0 +1,318 @@
+{
+  "schema_version": 3,
+  "unit": 61,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv5/give-chords-good-names/",
+    "https://soundquest.jp/quest/chord/chord-mv5/give-chords-good-names/2/",
+    "https://soundquest.jp/quest/chord/chord-mv5/give-chords-good-names/3/"
+  ],
+  "counts": {
+    "img": 38,
+    "audio": 12,
+    "iframe": 0,
+    "video": 0
+  },
+  "footnotes": 1,
+  "headings": 29,
+  "text_fragments_checked": 291,
+  "missing_text_fragments": [],
+  "external_media": [],
+  "assets": {
+    "https://soundquest.jp/files/svg/c1-music-to-chordname.svg": {
+      "path": "_assets/chord/61/images/a1bf20f0ef-c1-music-to-chordname.svg",
+      "relative": "../../../_assets/chord/61/images/a1bf20f0ef-c1-music-to-chordname.svg",
+      "bytes": 21261,
+      "sha256": "383b96494c1f563cdd5118cd49423553239cf328db4ee7d4b393123c021aa9b6"
+    },
+    "https://soundquest.jp/files/svg/c4-key-9th-differences.svg": {
+      "path": "_assets/chord/61/images/10b251cec6-c4-key-9th-differences.svg",
+      "relative": "../../../_assets/chord/61/images/10b251cec6-c4-key-9th-differences.svg",
+      "bytes": 26443,
+      "sha256": "600e3cdd9b7db4bd62da078db9a275395324faa71b2b5f3570bd005d9b4e7e54"
+    },
+    "https://soundquest.jp/files/svg/c4-chord-encode-decode.svg": {
+      "path": "_assets/chord/61/images/5ae7627432-c4-chord-encode-decode.svg",
+      "relative": "../../../_assets/chord/61/images/5ae7627432-c4-chord-encode-decode.svg",
+      "bytes": 25519,
+      "sha256": "7a651fa06f68bc08f2f75b1abdb0b721c9aada34b7fa22407c785a8eb6951e29"
+    },
+    "https://soundquest.jp/files/svg/ttj-bracket-arrow.svg": {
+      "path": "_assets/chord/61/images/e16686c66e-ttj-bracket-arrow.svg",
+      "relative": "../../../_assets/chord/61/images/e16686c66e-ttj-bracket-arrow.svg",
+      "bytes": 26625,
+      "sha256": "c915703e4104ba3722d2140c3a9e093068154ef98a201332f0ee4022cbc8c3bb"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-purpose.svg": {
+      "path": "_assets/chord/61/images/4f65db029c-c4-chordname-purpose.svg",
+      "relative": "../../../_assets/chord/61/images/4f65db029c-c4-chordname-purpose.svg",
+      "bytes": 143847,
+      "sha256": "64b5b819eff065db3f208affd8f3c1fb91c6e14584e6b3fd51eb25bf9c310842"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-include-melody.svg": {
+      "path": "_assets/chord/61/images/72f85a7dcf-c4-chordname-include-melody.svg",
+      "relative": "../../../_assets/chord/61/images/72f85a7dcf-c4-chordname-include-melody.svg",
+      "bytes": 33775,
+      "sha256": "1b43b97ec1dbed555a5951942970212f5464aebb327ef0a8990e8cd5e0af3f69"
+    },
+    "https://soundquest.jp/files/svg/c4-IIIm9-senbatsu.svg": {
+      "path": "_assets/chord/61/images/8971ccbb4d-c4-IIIm9-senbatsu.svg",
+      "relative": "../../../_assets/chord/61/images/8971ccbb4d-c4-IIIm9-senbatsu.svg",
+      "bytes": 16375,
+      "sha256": "3262ececcbe5eaac2f65ba0fbb8c6bc9630f365bc2d9e0b40b1a6e47cddc9b91"
+    },
+    "https://soundquest.jp/files/svg/c4-IIIm9-senbatsu-scale.svg": {
+      "path": "_assets/chord/61/images/b9eb26a830-c4-IIIm9-senbatsu-scale.svg",
+      "relative": "../../../_assets/chord/61/images/b9eb26a830-c4-IIIm9-senbatsu-scale.svg",
+      "bytes": 27274,
+      "sha256": "904de217c63846c9d1290690a29e200aa0b196deaa7a4aa26c729e918227f1b7"
+    },
+    "https://soundquest.jp/files/svg/c4-isu-kyouzon.svg": {
+      "path": "_assets/chord/61/images/42c25b76b5-c4-isu-kyouzon.svg",
+      "relative": "../../../_assets/chord/61/images/42c25b76b5-c4-isu-kyouzon.svg",
+      "bytes": 33948,
+      "sha256": "4efc46b186b91a3e809fc8c7f2a1f5dc24d58bc6763505002fbad093136d3056"
+    },
+    "https://soundquest.jp/files/plugins/speech-bubble/img/coltrane.png": {
+      "path": "_assets/chord/61/images/0c3bc7a033-coltrane.png",
+      "relative": "../../../_assets/chord/61/images/0c3bc7a033-coltrane.png",
+      "bytes": 3099,
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-include-melody.mp3": {
+      "path": "_assets/chord/61/audio/1d240005aa-c4-chordname-include-melody.mp3",
+      "relative": "../../../_assets/chord/61/audio/1d240005aa-c4-chordname-include-melody.mp3",
+      "bytes": 189125,
+      "sha256": "f0abc86d71fbb24558f7497934fe5c339df076917d6824992339e14b82bd0b50"
+    },
+    "https://soundquest.jp/files/svg/c4-III5-empty.svg": {
+      "path": "_assets/chord/61/images/8677f39e85-c4-III5-empty.svg",
+      "relative": "../../../_assets/chord/61/images/8677f39e85-c4-III5-empty.svg",
+      "bytes": 22793,
+      "sha256": "3e9cd845e96476ae3d865e5ec398c992a742a89e558827777dd5d4be6057378e"
+    },
+    "https://soundquest.jp/files/svg/c4-III5-forbidden.svg": {
+      "path": "_assets/chord/61/images/f178362021-c4-III5-forbidden.svg",
+      "relative": "../../../_assets/chord/61/images/f178362021-c4-III5-forbidden.svg",
+      "bytes": 22184,
+      "sha256": "9f79b376f01ce17933d4fce18046ff6b1b1bfdc13e8f753665f4be3bad879153"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-Am-pedalpoint.svg": {
+      "path": "_assets/chord/61/images/18928bdf1e-c4-chordname-Am-pedalpoint.svg",
+      "relative": "../../../_assets/chord/61/images/18928bdf1e-c4-chordname-Am-pedalpoint.svg",
+      "bytes": 39896,
+      "sha256": "c54315b3858c4389c8f3b9e7f299559aab6f168434ace60375378b4d84e6ecdc"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-Am-cliche.svg": {
+      "path": "_assets/chord/61/images/c3ccd320bd-c4-chordname-Am-cliche.svg",
+      "relative": "../../../_assets/chord/61/images/c3ccd320bd-c4-chordname-Am-cliche.svg",
+      "bytes": 44331,
+      "sha256": "2f504184d978ecd50e8958f07a3faa43bee902410af54de6186f3a894f015dac"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-Am-cliche-or-pedalpoint.svg": {
+      "path": "_assets/chord/61/images/fffbf3b619-c4-chordname-Am-cliche-or-pedalpoint.svg",
+      "relative": "../../../_assets/chord/61/images/fffbf3b619-c4-chordname-Am-cliche-or-pedalpoint.svg",
+      "bytes": 77767,
+      "sha256": "17ff6fcc57aef0e2d28dfa973188c72ae7bcb92098161e7a3c0eea9efa228253"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-slash-or-tension.svg": {
+      "path": "_assets/chord/61/images/22c5a1ece9-c4-chordname-slash-or-tension.svg",
+      "relative": "../../../_assets/chord/61/images/22c5a1ece9-c4-chordname-slash-or-tension.svg",
+      "bytes": 28651,
+      "sha256": "b3b5df48ed3d906c9447e3f20d9f618aa82a6e84ca3895866c975f0a55d5b084"
+    },
+    "https://soundquest.jp/files/audio2/2-10_punk_power1.mp3": {
+      "path": "_assets/chord/61/audio/861d6d6822-2-10_punk_power1.mp3",
+      "relative": "../../../_assets/chord/61/audio/861d6d6822-2-10_punk_power1.mp3",
+      "bytes": 262186,
+      "sha256": "f95a0b831e788ffe7863a50b6847cd35b694309f760ba0a3fc841f12002bea73"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-omit5.mp3": {
+      "path": "_assets/chord/61/audio/136e105b06-c4-chordname-omit5.mp3",
+      "relative": "../../../_assets/chord/61/audio/136e105b06-c4-chordname-omit5.mp3",
+      "bytes": 640521,
+      "sha256": "e8261fc890c4fae538615c93d6b7593a26fd2f2f76f28d4778eeeef57f10d068"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-Am-pedalpoint.mp3": {
+      "path": "_assets/chord/61/audio/d68e05f1a5-c4-chordname-Am-pedalpoint.mp3",
+      "relative": "../../../_assets/chord/61/audio/d68e05f1a5-c4-chordname-Am-pedalpoint.mp3",
+      "bytes": 640521,
+      "sha256": "46eb04014689246e9e6fa94e189e2bdfaa0aae2d4ffc53b4e441fb73fafb3f51"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-Am-cliche.mp3": {
+      "path": "_assets/chord/61/audio/fe1043f488-c4-chordname-Am-cliche.mp3",
+      "relative": "../../../_assets/chord/61/audio/fe1043f488-c4-chordname-Am-cliche.mp3",
+      "bytes": 640521,
+      "sha256": "805e886678117e60d6d4eac5e3f2bd0c72e6e1699038a210322e12dcbcd828a1"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-slash-IIm7onV.mp3": {
+      "path": "_assets/chord/61/audio/084d73703d-c4-chordname-slash-IIm7onV.mp3",
+      "relative": "../../../_assets/chord/61/audio/084d73703d-c4-chordname-slash-IIm7onV.mp3",
+      "bytes": 392880,
+      "sha256": "b9c56b8993a68e8700e72f83ee9e6c2bfc14d003ecb6ca3d4ce26a042abbad40"
+    },
+    "https://soundquest.jp/files/audio2/c4-chordname-slash-V9sus4.mp3": {
+      "path": "_assets/chord/61/audio/e5e243b01e-c4-chordname-slash-V9sus4.mp3",
+      "relative": "../../../_assets/chord/61/audio/e5e243b01e-c4-chordname-slash-V9sus4.mp3",
+      "bytes": 396015,
+      "sha256": "a8ef392fd04c184f901694bae2be868b7bf16dd10f22107a7482b73d20caff07"
+    },
+    "https://soundquest.jp/files/svg/c4-key-enharmonic-spelling.svg": {
+      "path": "_assets/chord/61/images/330b903f4f-c4-key-enharmonic-spelling.svg",
+      "relative": "../../../_assets/chord/61/images/330b903f4f-c4-key-enharmonic-spelling.svg",
+      "bytes": 3557,
+      "sha256": "b43446e6224de5b653f53c9612ad60798ccba6ec4a15366e8bb0c88b15dc29da"
+    },
+    "https://soundquest.jp/files/svg/c4-Cis7-E-sharp.svg": {
+      "path": "_assets/chord/61/images/c8f218aaa9-c4-Cis7-E-sharp.svg",
+      "relative": "../../../_assets/chord/61/images/c8f218aaa9-c4-Cis7-E-sharp.svg",
+      "bytes": 43141,
+      "sha256": "8ff9cea437152e72bfc8ebab8f8ebd86723b90623d4da9c214b7a8838165c0ce"
+    },
+    "https://soundquest.jp/files/svg/key-f-or-e-sharp.svg": {
+      "path": "_assets/chord/61/images/e2440db299-key-f-or-e-sharp.svg",
+      "relative": "../../../_assets/chord/61/images/e2440db299-key-f-or-e-sharp.svg",
+      "bytes": 5758,
+      "sha256": "8753e6166c2af3273bbab129513b73739568a0c58ced35199146e3d32dd7231d"
+    },
+    "https://soundquest.jp/files/svg/c4-member-Cis7.svg": {
+      "path": "_assets/chord/61/images/4a072fbcdb-c4-member-Cis7.svg",
+      "relative": "../../../_assets/chord/61/images/4a072fbcdb-c4-member-Cis7.svg",
+      "bytes": 27731,
+      "sha256": "52c81d7b6382eba33aec2a428d3c7613f0aa5a7a6ae2d258b0d47f04d8178a07"
+    },
+    "https://soundquest.jp/files/svg/c4-Cis7-E-sharp-1stinv.svg": {
+      "path": "_assets/chord/61/images/66f9daa061-c4-Cis7-E-sharp-1stinv.svg",
+      "relative": "../../../_assets/chord/61/images/66f9daa061-c4-Cis7-E-sharp-1stinv.svg",
+      "bytes": 45927,
+      "sha256": "15092e88de6f5ae7f3ebf8a1871343222ae81e67fd51e75febc7bee21c234d41"
+    },
+    "https://soundquest.jp/files/uploads2/c4-Caug-enharmonic.jpg": {
+      "path": "_assets/chord/61/images/1fa68aa079-c4-Caug-enharmonic.jpg",
+      "relative": "../../../_assets/chord/61/images/1fa68aa079-c4-Caug-enharmonic.jpg",
+      "bytes": 232520,
+      "sha256": "76c4f7770830fad87dce219cdda8a60e23728ea1ea9758ee2d8c595ddb5baf53"
+    },
+    "https://soundquest.jp/files/svg/c4-key-enharmonic-spelling-aug.svg": {
+      "path": "_assets/chord/61/images/96191ef8eb-c4-key-enharmonic-spelling-aug.svg",
+      "relative": "../../../_assets/chord/61/images/96191ef8eb-c4-key-enharmonic-spelling-aug.svg",
+      "bytes": 3397,
+      "sha256": "425f809f40e88c604291c4adecd16ec4ee149f99def00b1566d554298db1a692"
+    },
+    "https://soundquest.jp/files/svg/c4-Fm-key-progression.svg": {
+      "path": "_assets/chord/61/images/dba81b71a0-c4-Fm-key-progression.svg",
+      "relative": "../../../_assets/chord/61/images/dba81b71a0-c4-Fm-key-progression.svg",
+      "bytes": 52324,
+      "sha256": "9118c2a0ecb01d8574d630702e033a23a9b5676cb54c28470713f2d7e8ce9ff4"
+    },
+    "https://soundquest.jp/files/svg/c4-Caug-members.svg": {
+      "path": "_assets/chord/61/images/5700cac493-c4-Caug-members.svg",
+      "relative": "../../../_assets/chord/61/images/5700cac493-c4-Caug-members.svg",
+      "bytes": 26492,
+      "sha256": "a42ccbe3aa9c4285d5ffa4885481f5c4a0469825f0cbb76f8ffb846efd0d896b"
+    },
+    "https://soundquest.jp/files/uploads2/c4-Caug-enharmonic-truth.jpg": {
+      "path": "_assets/chord/61/images/d67ea059a7-c4-Caug-enharmonic-truth.jpg",
+      "relative": "../../../_assets/chord/61/images/d67ea059a7-c4-Caug-enharmonic-truth.jpg",
+      "bytes": 234369,
+      "sha256": "1ef5ae175ca0d7b944f9ff9d2cada102508a6dfdb366807ecc4c44db242e7863"
+    },
+    "https://soundquest.jp/files/svg/c4-C-flat13th.svg": {
+      "path": "_assets/chord/61/images/bda6adeb0f-c4-C-flat13th.svg",
+      "relative": "../../../_assets/chord/61/images/bda6adeb0f-c4-C-flat13th.svg",
+      "bytes": 29751,
+      "sha256": "16f07cb01b6bf76c04da10a48e310b35148b249c3633ea7a98fcde912cb07c9e"
+    },
+    "https://soundquest.jp/files/uploads2/c4-pianoroll-dim7-enharmonic.jpg": {
+      "path": "_assets/chord/61/images/9a236230c6-c4-pianoroll-dim7-enharmonic.jpg",
+      "relative": "../../../_assets/chord/61/images/9a236230c6-c4-pianoroll-dim7-enharmonic.jpg",
+      "bytes": 333954,
+      "sha256": "eb30aa7b8571a768c9c505b80ddfc4dcbc9a3d58775aeb639d339adb026a16dc"
+    },
+    "https://soundquest.jp/files/svg/c4-key-Gis-dim7.svg": {
+      "path": "_assets/chord/61/images/1c5b894bc6-c4-key-Gis-dim7.svg",
+      "relative": "../../../_assets/chord/61/images/1c5b894bc6-c4-key-Gis-dim7.svg",
+      "bytes": 4611,
+      "sha256": "4c7a3c823935341e1d298556d4178e9137424c93162ebce498c458a685fee3e6"
+    },
+    "https://soundquest.jp/files/svg/c4-Gis-dim7.svg": {
+      "path": "_assets/chord/61/images/02095550c3-c4-Gis-dim7.svg",
+      "relative": "../../../_assets/chord/61/images/02095550c3-c4-Gis-dim7.svg",
+      "bytes": 24678,
+      "sha256": "daef13aec4e4acc223da3f8dda0ad705343f376045747da15914f88be7e835a9"
+    },
+    "https://soundquest.jp/files/svg/c4-B-dim7.svg": {
+      "path": "_assets/chord/61/images/c56c574289-c4-B-dim7.svg",
+      "relative": "../../../_assets/chord/61/images/c56c574289-c4-B-dim7.svg",
+      "bytes": 25483,
+      "sha256": "3bb3910dbdd7ab0a771603a99ae310aace7e5dc6684b19c83a3f11c103bcb65d"
+    },
+    "https://soundquest.jp/files/svg/c4-B-dim7-umeru.svg": {
+      "path": "_assets/chord/61/images/03fa4fac9e-c4-B-dim7-umeru.svg",
+      "relative": "../../../_assets/chord/61/images/03fa4fac9e-c4-B-dim7-umeru.svg",
+      "bytes": 25712,
+      "sha256": "0fb322149c4eb483f18700f6ec81cfe14e23e22a0890f3d895ee494aaa416914"
+    },
+    "https://soundquest.jp/files/svg/c4-Gis-dim7-1stinv.svg": {
+      "path": "_assets/chord/61/images/3532565fb1-c4-Gis-dim7-1stinv.svg",
+      "relative": "../../../_assets/chord/61/images/3532565fb1-c4-Gis-dim7-1stinv.svg",
+      "bytes": 26188,
+      "sha256": "bd47b9c15548f1a8d9e0e7e1aa0c799d6c3f8823ebe77f82d4f6213789c11cb4"
+    },
+    "https://soundquest.jp/files/svg/c4-c-flat13-omit5.svg": {
+      "path": "_assets/chord/61/images/8b2a1ae475-c4-c-flat13-omit5.svg",
+      "relative": "../../../_assets/chord/61/images/8b2a1ae475-c4-c-flat13-omit5.svg",
+      "bytes": 73928,
+      "sha256": "3d1332835a58b28aa7bc3ac34795a0a73316be5079957f179da5cf7ec00540a4"
+    },
+    "https://soundquest.jp/files/svg/c4-Fm-key-conflict.svg": {
+      "path": "_assets/chord/61/images/690a504296-c4-Fm-key-conflict.svg",
+      "relative": "../../../_assets/chord/61/images/690a504296-c4-Fm-key-conflict.svg",
+      "bytes": 51457,
+      "sha256": "15d2fa2967c8b50d46875a6a3ea22125a3555bcb5e985eef572c17145638d4c9"
+    },
+    "https://soundquest.jp/files/svg/c4-chordnames-precise-or-simple.svg": {
+      "path": "_assets/chord/61/images/883d57f5d2-c4-chordnames-precise-or-simple.svg",
+      "relative": "../../../_assets/chord/61/images/883d57f5d2-c4-chordnames-precise-or-simple.svg",
+      "bytes": 67289,
+      "sha256": "dd201e314e02a29784e738f414d7fb9fa7d446e8c34d76911af842c7044cb192"
+    },
+    "https://soundquest.jp/files/svg/c4-chordname-deeper.svg": {
+      "path": "_assets/chord/61/images/006aa847c6-c4-chordname-deeper.svg",
+      "relative": "../../../_assets/chord/61/images/006aa847c6-c4-chordname-deeper.svg",
+      "bytes": 49492,
+      "sha256": "39e6bb4e4322746e4a2c46d9a3d4864e6c52441032cc8bf64bcb843c042a2047"
+    },
+    "https://soundquest.jp/files/plugins/speech-bubble/img/momo.png": {
+      "path": "_assets/chord/61/images/00584ae428-momo.png",
+      "relative": "../../../_assets/chord/61/images/00584ae428-momo.png",
+      "bytes": 3935,
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d"
+    },
+    "https://soundquest.jp/files/audio2/c4-Cis7-E-sharp.mp3": {
+      "path": "_assets/chord/61/audio/90effbeabc-c4-Cis7-E-sharp.mp3",
+      "relative": "../../../_assets/chord/61/audio/90effbeabc-c4-Cis7-E-sharp.mp3",
+      "bytes": 320782,
+      "sha256": "2870ae75970295c1add3a33d1cafc60d6bb3146095306555827af4271cb83093"
+    },
+    "https://soundquest.jp/files/audio2/c4-Cis7-E-sharp-1stinv.mp3": {
+      "path": "_assets/chord/61/audio/e04c347269-c4-Cis7-E-sharp-1stinv.mp3",
+      "relative": "../../../_assets/chord/61/audio/e04c347269-c4-Cis7-E-sharp-1stinv.mp3",
+      "bytes": 320782,
+      "sha256": "5241dfeec248f9f6abf33aedb4a05dacd598d8342d5e5d5f5046480929d4ef01"
+    },
+    "https://soundquest.jp/files/audio2/c4-Caug-enharmonic.mp3": {
+      "path": "_assets/chord/61/audio/b3eac4906a-c4-Caug-enharmonic.mp3",
+      "relative": "../../../_assets/chord/61/audio/b3eac4906a-c4-Caug-enharmonic.mp3",
+      "bytes": 640521,
+      "sha256": "159aa77b4a21900d61930d5cfcbf2774da57298bfa8074d1906785ba24bc331d"
+    },
+    "https://soundquest.jp/files/audio2/c4-pianoroll-dim7-enharmonic.mp3": {
+      "path": "_assets/chord/61/audio/46d857cbe1-c4-pianoroll-dim7-enharmonic.mp3",
+      "relative": "../../../_assets/chord/61/audio/46d857cbe1-c4-pianoroll-dim7-enharmonic.mp3",
+      "bytes": 200619,
+      "sha256": "6ff2c097f878bc25523c74908741b5249047d0ca364c361c42a3b0d7e0a87a72"
+    }
+  },
+  "failures": [],
+  "chord_pipeline_version": 1
+}

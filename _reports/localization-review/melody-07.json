@@ -1,0 +1,626 @@
+{
+  "section": "melody",
+  "unit": 7,
+  "review_notes": [
+    "逐段確認去四、去四六、去二六（琉球）、甘美朗、十二音之外及 EDM／maqam 全部例子。",
+    "將 Fa 位置表由內容概述改回六首歌的原文短句及中文意思，補回五／六聲時代三種唱名樂句。",
+    "保留作者對甘美朗、中心音及非西方音階的論述與推測，標明十二音近似說明的譯註，不以改寫替代來源。",
+    "2026-11-29：目視核對原圖，新增 0 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/07-body.md": "20f49e91892f089f05d4a012fedca3c61ea7c468a4e6407cc346f06f1a48f6da",
+    "_sources/melody/07-translation-template.md": "e62de94221d86bd9593fddcc1187c2edfba333d8076adf8aead68198a576eb00",
+    "_sources/melody/07-zh-draft.md": "67171744f819a6cb5624fa4acf2dca5424e795c100da1a4f3fca2780911d2ad4",
+    "03-旋律篇/01-結構拆解/zh-TW/07-幾種五聲與六聲音階.md": "e8e6163305dc4b7d9f0fd42ac2e474b37a8b3ca31e7beb53d12ea197c8b41363"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.520659+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/07-body.md",
+      "sha256": "20f49e91892f089f05d4a012fedca3c61ea7c468a4e6407cc346f06f1a48f6da"
+    },
+    "template": {
+      "path": "_sources/melody/07-translation-template.md",
+      "sha256": "e62de94221d86bd9593fddcc1187c2edfba333d8076adf8aead68198a576eb00"
+    },
+    "draft": {
+      "path": "_sources/melody/07-zh-draft.md",
+      "sha256": "67171744f819a6cb5624fa4acf2dca5424e795c100da1a4f3fca2780911d2ad4"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/07-幾種五聲與六聲音階.md",
+      "sha256": "e8e6163305dc4b7d9f0fd42ac2e474b37a8b3ca31e7beb53d12ea197c8b41363"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、前回までで基本的なメロディのポイントは分かってきました。前回は「四七抜き音階」を紹介しましたが、もう少し色んな音階のバリエーションを紹介したいと思います。",
+      "translation": "前面已逐漸掌握旋律基本概念。上一單元介紹去四、七音階，接著再看其他變化。",
+      "source_sha256": "2995487d8c999f41184de065a03508cf6d7f7e6268499680a2df8c71b1404aae",
+      "translation_sha256": "a0120b896faeb9d97c74240dfcb598f17ff4206f733d4e81750efcddc74bb261"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 四抜き音階",
+      "translation": "## 1. 去四音階",
+      "source_sha256": "e7ad42ecc5f143bdbbe3895d0914a403b2ea6cb83ead2c254a43fd8a8f3b26de",
+      "translation_sha256": "cef33ce31563dbeb03f5c2099c2addee4ea78a45e1cbcc33c22e0f848d340756"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "まずは前に紹介した「四七抜き音階」の応用から。",
+      "translation": "先從前一種音階延伸。",
+      "source_sha256": "16e267a1e63cfe2c7680dcd3b3b71413f3725a2ece2b0886d5b123d5c4734617",
+      "translation_sha256": "c1caafed0b5553f4334cee38dda9e045de517539e2b718348e8033dee62620fa"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "「四七抜き」は、半音差の段差を全く使わないことで曲の情緒、柔らかさをなくし、力強い曲想を生み出す音階でした。日本人にとっては、和風を感じさせる親しみやすい音階のひとつでもあります。しかし、半音関係を完全に排除してしまうというのは、*メロディのカラーがかなり限定されてしまいます*。半音進行をいつ・どこに組み込むかはセンスの見せどころでもあるわけで、全く使わないのはもったいない。そこで、「ファ」は使わないけど、「シ」は適度に使おうというパターンも存在するのです。",
+      "translation": "去四、七消除半音帶來的細膩感，較有力量，日本讀者也容易聯想到熟悉的和風。但完全排除半音，*旋律色彩也受到限制*。何時加入半音，本來就是創意所在，全部不用有點可惜。於是，也可以只避開 Fa，適度使用 Si。",
+      "source_sha256": "1e22ca4df3c55bac2507f2dd9efe7ed1ef6f32bc1c27e9700156cfa02a991fb6",
+      "translation_sha256": "d2b9185873442a95b23facba6de4be92d30cda01f98c6fceec8de68edbff7b62"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN\nSQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED000TOKEN\nSQPROTECTED001TOKEN",
+      "source_sha256": "7f3a9a25f2af2361daee34e8dd4f54014beff5c28ef759110e2e3ce9c0e71919",
+      "translation_sha256": "7f3a9a25f2af2361daee34e8dd4f54014beff5c28ef759110e2e3ce9c0e71919"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "四七抜きに比べると知名度が低く、これといった名称もないのですが、名付けるなら「**四抜き音階**」でしょう。",
+      "translation": "它沒有像前者那麼普遍的固定名稱，本文稱作**去四音階**。",
+      "source_sha256": "30cdab65def7cc4606e29826308d0a197128b072d5a1d4568ed4a684bd7525de",
+      "translation_sha256": "e558b68940c3aff63bc724ee2c36be2094736037d6b7cb4b12961d5f1f3d553e"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "四七抜きは、半音関係が全くなくなるため表情が一辺倒になってしまってそこからの**個性や曲想を出しにくい**という決定的な弱みがありました。しかしそこで「シ」の音を解禁すれば、要所になめらかなメロディを作ることが可能になります。どこにどんな形で「シ」を入れるかで、作曲者が個性を出すことができるようになったのです。",
+      "translation": "原本完全沒有半音，容易較難再做出情緒變化；解禁 Si，就能在要點加入平順動作。在哪裡、怎麼放 Si，也成為展現個性的機會。",
+      "source_sha256": "7e52d75033cabbf8a325ed510d011ad0db91d887742ea3cef002c795b4ba49f4",
+      "translation_sha256": "aaa62e7d8c0ffb44c9ea85ee915da4c6a459b98a2cb55732be8bc4c23c679fa4"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "### 実際の曲例",
+      "translation": "### 歌曲實例",
+      "source_sha256": "1b8f4da5fb3e29cba5fdaacbc28303854706e6365e8d38bbfa8fc40f4fd26fa5",
+      "translation_sha256": "d4fb49044e0664bbedf0995c3e36fac2becba52cc1a59cb012bb31cfed543f41"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "四抜き音階を活かした名曲はたくさんあります。",
+      "translation": "運用這種音階的名曲很多。",
+      "source_sha256": "0cde89e67a498719d0e3fd8f15175f32fbd0a0d25fd895dca7646db1ff83bcf0",
+      "translation_sha256": "a45e0cdf851eb228c0dc6744c833061750208b6e12bb3f2c3f613b7fbf45aee6"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "source_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94",
+      "translation_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "枚挙にいとまがないとはこのこと。みんな面白いくらいに「ファ」の音を避けてメロディが進んでいきます。基本的には四七抜きソックリですが、ところどころに「シ」を入れることで曲想に彩りを加えています。",
+      "translation": "旋律都很明顯避開 Fa，大致像大調五聲，卻偶爾用 Si 添色。",
+      "source_sha256": "dbc47d34a975d332bd5c60ad61dd0010315c580561170de9761a60b5d0addcd5",
+      "translation_sha256": "595679f61a338b8c82a7a2541d61379d766462e77dcddb5dbd75d787f6b778d6"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "なおこれらはメロディの使用音だけで見ればみな同一の「四抜き」ですが、節回しなどには違いがあります。大きく分ければ「メジャースケールからファが抜けた」ようなタイプと「四七抜きにシが加わった」ようなタイプがあり、シが登場する頻度やシ→ドという西洋的解決をする頻度、さらにはシが不在の間の残りの五音が作るメロディなどによって西洋っぽさ・東洋っぽさのブレンド具合が変わるようなイメージです。ここは本当に奥深いところで、例えば和風を感じるようなメロディがあったとしたら、単に全部の音を集計して音階として記憶するのではなく、より具体的にどのフレーズの時にそれを強く感じるかまで注目すると、得られる情報の質がかなり高いものになります。",
+      "translation": "但同樣六個音，句法仍不同。有些像一般大音階少了 Fa，有些則像五聲音階多了 Si。Si 的頻率、Si→Do 的解決次數，以及其他五音的句法，都改變東西方風格的比例。若聽出某句特別有和風，不要只記全曲音階，也要觀察具體是哪一個樂句造成，資訊才更精確。",
+      "source_sha256": "79d20e549f92ceefad3a5dda032e8c76c22a26d0bc10eb514b58b67199db24f9",
+      "translation_sha256": "53b1cd06c3daa4e77aea37bc6938456a5050405f983d841a27e6be1f279fc6c2"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "四七抜き音階と同じくらいキャッチーなメロディを作るのに向いていて、かつ四七抜き音階よりも表現の幅が広い。「四抜き」は、本当にハイブリッドという言葉が似合う音階です。",
+      "translation": "同樣容易記，又比只用五音多一點表現空間，確實是一種混合型音階。",
+      "source_sha256": "01a9d467633aa040ba156d7e35dbc1cdd7b4ac334094527ba3bf11d151410c3b",
+      "translation_sha256": "80424d4e728baa5911f30fab67a104ad2c2bd4a1c7e649994e41369709140af0"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "#### 戦略的な傾性音の使用",
+      "translation": "#### 策略性使用傾向音",
+      "source_sha256": "05529b784634ab28405967427cc3cbf2a747d2b5db1c1d81200868c96b3dce21",
+      "translation_sha256": "a958356c6a8a61cda7b49fd10b2c9070718f3dd5e97062838906eb83b01bc52b"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "その便利さから使い出すとついクセになってしまいがちな四七抜き・四抜き音階ですが、ファが持つ情緒というのもやはり大切です。2010年代後半以降は、再び7音を全て用いたスタンダードへ回帰してきている風潮を感じます。",
+      "translation": "這些選音太方便，可能變成習慣，但 Fa 的情感作用仍重要。原作者感覺，2010 年代後半起，一些歌曲重新傾向使用完整七音。",
+      "source_sha256": "cb2f90443f3d79614b3e04c51d79da5744825557a3742a8dc47b41a6c02f709c",
+      "translation_sha256": "282365a8c725d11a954b1b801c4d9c22c085136b4185c1b956ae688ab3719f69"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "ただその内容は90年代以前とは少し違っていて、四七抜き・四抜き時代に発掘された「ミソラ」「レミソミ」「ドシソラ」のような名フレーズを“資産”として活用しつつ、「ファミ」「ミファソ」「ミファレ」のようなファの基本フレーズを対比的に少しだけ混ぜ込むことで、**メロディの“押しの強弱”をコントロールしているかのようなメロディ**がヒット曲に目立ちます。上のプレビュー音源たちの範囲で言うと…",
+      "translation": "不過，這與 1990 年代以前略有不同：近年的熱門歌曲，常把去四、七與去四時期累積的「Mi–Sol–La」「Re–Mi–Sol–Mi」「Do–Si–Sol–La」等出色樂句當成資產，再對比性地少量摻入「Fa–Mi」「Mi–Fa–Sol」「Mi–Fa–Re」等 Fa 的基本樂句，彷彿在**控制旋律推進力的強弱**。上方預覽範圍內，Fa 出現的位置如下。",
+      "source_sha256": "36ef8e6027ef961654d1ef64fdcbd981e4c1e7c7ccab21ed4c603c0a221ff3de",
+      "translation_sha256": "05a754751e8a2330f09545be8f25b65461b1c5b1f71e22a56dfb7777216866e1"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "| 曲 | ファを差している箇所 |\n| --- | --- |\n| アイドル | アイドル |\n| 晴る | 遠くまだ |\n| 紅蓮華 | 美しい / 現れるから |\n| Lemon | 忘れて/ 私の(光) |\n| 打上花火 | 静かに / このままで |\n| TIME | 抱きしめて 言いたかった / 戻す |",
+      "translation": "| 歌曲 | 插入 Fa 的原文短句與意思 |\n| --- | --- |\n| アイドル | アイドル（偶像） |\n| 晴る | 遠くまだ（遠方仍然……） |\n| 紅蓮華 | 美しい（美麗）／現れるから（因為會出現） |\n| Lemon | 忘れて（忘卻）／私の（光）（我的光） |\n| 打上花火 | 静かに（靜靜地）／このままで（就這樣） |\n| TIME | 抱きしめて 言いたかった（想抱緊你，告訴你）／戻す（使之回復） |",
+      "source_sha256": "5c1c3b154b9274ed6fddc1012d478f36d86a8b3ab18f794b027aa07938946cdd",
+      "translation_sha256": "6c11eca88371011abb8f9801f8eb2f843bb643ba3f81a4097a31452a2cae1f03"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "「アイドル」は本当に分かりやすく、サビでは最高音で決めるところにだけファが登場します。曲全体で見ても、ファが他に登場するのはサビ直前だけです。また「晴る」や「紅蓮華」のようなアップテンポで激しめの曲では、バックの演奏の熱量に対して全編ファ抜きだと暑苦しくなってしまうところを、“差し水”のように中盤でファを投入することで緩急を設けているような感じがしますね。",
+      "translation": "〈アイドル〉尤其明顯，副歌只有最高點用 Fa，全曲其他位置主要在副歌前。〈晴る〉、〈紅蓮華〉等快歌，若伴奏熱烈、旋律又全不帶 Fa，可能太燥；中間加入一點，就像加水降溫，形成緩急。",
+      "source_sha256": "78db824243a8eb1b9a07cfe90002bb555b244cffee239fca6a19d647dd9eb13f",
+      "translation_sha256": "936f988398721b422b3b390ae497f57fba0993c3430b49ea6d86f15df751c006"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "### 四六抜き",
+      "translation": "### 去四、六音階",
+      "source_sha256": "f9caf0020b964a6f2f194ee08db69881e8d19d798f5d618ed9b14cd0dbd4942a",
+      "translation_sha256": "b7e9403b52767a739fe200c78f2c933845efac0e4efe78d509bcb7d9767a1bbf"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "定番として知られているのは「四七抜き」「四抜き」ですが、他に例えば「四六抜き」のようなフォーメーションも考えられます。",
+      "translation": "也可以省略 Fa、La。",
+      "source_sha256": "d7b1bdf13b88e485597e910b065b130935f8e2fca3c3deca33bbc0a390ff63e9",
+      "translation_sha256": "4afa71877db19441605f3fca4f944475a516ebe33cec7b0a85e75ba1298bd123"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "ラというと、ドと「中心音」の権利を争う立場にあるマイナーキーの象徴たる音。コレが抜けることでまず「ドとラでの“中心”の揺れ動き」がなくなり、キッパリとした情感が生まれます。  \n「四七抜き」同様に強さやパワフルさを感じられる音階ですが、「四七抜き」が東洋やスコットランド・アイルランド系の民族音楽と結びついているのに対して「四六抜き」にはそういうものがないので、曲の印象が限定されることがないのは強みでもあります。",
+      "translation": "La 是與 Do 競爭中心的小調象徵，去掉後，中心較不在兩者間擺動，感覺更明快。  \n同樣有力，但與大調五聲不同，原作者認為它沒有那麼強的東方、蘇格蘭、愛爾蘭聯想，因此風格限制也較少。",
+      "source_sha256": "e3c03b3770314dd3394e6a84e7869a45a5e7fbce82782761db1ac1c0f2601ed9",
+      "translation_sha256": "7be01154787da210111342d1e8cc665cb75802372e7c22c7bc8e01c885867609"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "乃木坂46の「帰り道は遠回りしたくなる」ではCメロ以外のパートで、カンザキイオリの「命に嫌われている。」では全編を通して、ファ・ラが使われない「四六抜き」の音階でメロディが作られています。",
+      "translation": "乃木坂 46〈帰り道は遠回りしたくなる〉除 C 段外，以及カンザキイオリ〈命に嫌われている。〉全曲，旋律都避開 Fa、La。",
+      "source_sha256": "5dac914e076a454fcc012a8c2a35de6f2458b6e10b64925b34ec75db95559356",
+      "translation_sha256": "08fe49ce3ead1be052b6710eab1a2d4de6466f6bfa3eaa0511579413bf1793b1"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "前者はまさに「力強く前向きな意志」みたいなテーマ性を四六抜きが支えています。これは卒業ソングですが、もしラの音が入っていたらもう少し湿っぽい感じになっていたでしょう。",
+      "translation": "前者是畢業歌，這個音階支持堅定、向前的意志；若加入 La，或許會更感傷。",
+      "source_sha256": "ce0858ba332de1925d63e784c67678afdf1c92d195aaabd1610e837dfacab5d9",
+      "translation_sha256": "eebce49f85466bbf1b7e483572387cc734b81ae03a593ffa3dad8bb901588b86"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "後者は伴奏が暗くてラの音もよく使っているのにメロディはラを歌わないということで、伴奏と歌とで乖離しているのが特徴です。これもやはり、歌がラを使ってしまったらいよいよ鬱々としそうな歌詞やテーマであるところを、「四六抜き」がギリギリのところで堰き止めて、「強さ」を感じさせる方向にうまく曲想をまとめあげている感じがします。",
+      "translation": "後者伴奏陰暗，常有 La，歌唱卻不用，形成差異。原本可能非常憂鬱的題材，被這種選音拉住，整理成帶力量的表現。",
+      "source_sha256": "a35ad1ac52ce38946ed4ecd61008ab43f1ab5534e3d5f9a91e25f140c53f39b0",
+      "translation_sha256": "dfdb9ef66741944a880955632973482cd71f23edbadf45f0335068d368279862"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "## 2. 傾性音を持つ五音音階",
+      "translation": "## 2. 保留傾向音的五聲音階",
+      "source_sha256": "bc22b5b5222760a6f9181c04c7710244825da20216cf5fb775429e487e829b22",
+      "translation_sha256": "948172b354cc8836b428067c5c2260cc89ad4df9058e74b64e9b1f278cc8952d"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "ではでは、正反対のパターンはどうでしょうか？ つまり、*半音進行をさらに強調するとどうなるのか*。",
+      "translation": "反過來，*強化半音關係*會怎樣？",
+      "source_sha256": "fd8f70a403d848a846167d1a3892b653767c4213fb959621abd2b40bc6c7838f",
+      "translation_sha256": "6f9bee502e3efa55f10c34ec0a892e0af3e886dacddbfeda97f372f5563cdf20"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31
+      ],
+      "source": "### 二六抜き(琉球音階)",
+      "translation": "### 去二、六音階：琉球音階",
+      "source_sha256": "21a14b52b646214f263bf49c3936d38149af68c5ade1b80d936e40f0aca99d6c",
+      "translation_sha256": "b815780c18a02f854c86c9c4c3f11d37b87a42c17f6379756bd4fa667b7e4b6e"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        32
+      ],
+      "source": "ポピュラー音楽では聴きませんが、民族音楽の中には「レ」と「ラ」を抜くことで半音進行を格段に多くした五音階もあります。",
+      "translation": "在流行音樂裡不太會聽到，但有些民族音樂，會省略 Re、La，形成半音進行顯著增多的五聲音階。",
+      "source_sha256": "406a618486efe5ceab86f84f33d3cb8806bd2a1732028bc9e96972009a18c165",
+      "translation_sha256": "6cb1a081bf07c6040e3bdb000369ecfe1a4ee106c044bb5118072eaad2354d79"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        33
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        34
+      ],
+      "source": "レとラは両隣が全音差ですから、これを抜いてしまえば必然、半音進行の登場率が急上昇しますね。このような音階は、「**二六抜き(にろぬき)音階**」と呼ばれたりします。",
+      "translation": "Re、La 兩側本來都是全音，拿掉後，半音動作的比例就增加。這可稱為**去二、六音階**。",
+      "source_sha256": "28fadfe67d2a92a0bc58d5748b5d0493898dcc141df5a58de8db88a6513c9b7c",
+      "translation_sha256": "bfd21bfd023435d68c8ba8889331cd70fd2da7dd269d4c52fa7508f52783e474"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        35
+      ],
+      "source": "#### 沖縄の音楽",
+      "translation": "#### 沖繩音樂",
+      "source_sha256": "c2ad6e44216a334e5109a83e7195284e2894823347129d5bdc0a4d65afe4376b",
+      "translation_sha256": "d06ed6d922a7c4cfac403e827013c550f03a082c148dd05915bbb8b0635407be"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        36
+      ],
+      "source": "*沖縄の民謡*はかなりラ・レが抜ける傾向にあって、この二六抜きは「琉球音階」とも呼ばれます。",
+      "translation": "沖繩民謠常避開 La、Re，因此它也被稱為*琉球音階*。",
+      "source_sha256": "c2342ba48c497bb5963e2691e65211f7d5f04b79ff12c22af388afaf3f03fb5c",
+      "translation_sha256": "5b14bbe675546a1a85dc5b2866ba44a62bce035d8551b6d7b2258e50e6c8b110"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        37
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        38
+      ],
+      "source": "「ソシソ」や「ソファミファソ」のような節回しが目立ちます。また沖縄ではラだけを抜いた六音音階も伝統的に存在していて、沖縄の伝統音楽の中には「ラ抜き」と「レ・ラ抜き」が混在しているようです。",
+      "translation": "Sol–Si–Sol、Sol–Fa–Mi–Fa–Sol 等句法很突出。沖繩也有只去掉 La 的六聲傳統，所以六聲與五聲用法會並存。",
+      "source_sha256": "75c96ff815ce6e0ffb5ac3ebd2c142187cf6c4101257cd6122181231a02cad55",
+      "translation_sha256": "12199f525099f93230499428ab1f01770b966c8b2e357a769e701dea0d9af3a1"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        39
+      ],
+      "source": "#### インドネシアの音楽",
+      "translation": "#### 印尼音樂",
+      "source_sha256": "40f933e1dc831ad48a642f93b7eb0fbe18c7d8ed76a4989018e64170d2a1e4ab",
+      "translation_sha256": "51e24f40ffa233ee9bfa714952c141e7f38c69c752e71ef67dde2f9a821eeb8c"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        40
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        41
+      ],
+      "source": "二六抜きの音階を使う音楽ジャンルのひとつにインドネシアの*ガムラン*があります。こちらは半音進行の多さが神秘的な雰囲気を演出していますね。そしてこれはガムランに限らず各地の民族音楽に見られることですが、**音楽の中心音がイマイチ西洋音楽ほどハッキリしません**。どちらかというと、箇所によってはドではなくミを中心としているようにも見受けられます。同じ音階なのに沖縄音楽とずいぶん雰囲気が違って感じられるのは、そうした中心性の違いもあるかもしれません。",
+      "translation": "使用去二、六音階的音樂類型之一，是印尼的*甘美朗*。大量半音進行營造了神祕氣氛。另外，不只甘美朗，各地民族音樂也常有一項特徵：**中心音不像西方音樂那樣清楚**。有些地方看來不是以 Do、而是以 Mi 為中心。明明音階相同，與沖繩音樂的氣氛卻差很多，也可能與這種中心性差異有關。〔此處依作者用十二音及唱名近似說明的方式翻譯。〕",
+      "source_sha256": "399039f74f609ad8a05a288e96c2db8832fddae03913265f8f9c06d05b2aad67",
+      "translation_sha256": "122ab60fb4c5d298511349ff9938e8f62a8e252cb75f4c9befe55f31ad387806"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        42
+      ],
+      "source": "## 3. 12音より外の世界",
+      "translation": "## 3. 十二音之外",
+      "source_sha256": "40ed1787d7544b65fa402f077a6fea566bb3310203c3dc1678041b956f819b04",
+      "translation_sha256": "3b4bbd063f3c382bb993b1ae4f40c0b062ff54d846ad7c6d9b92e05d97e08075"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        43
+      ],
+      "source": "さて、このように音階のバリエーションはかなりたくさんあります。西洋の音楽理論は基本的に長音階・短音階が中心になりますから、他の音階というと民族的な何かを想起させるようなものが多いです。特にアラブの音楽なんかは「*半音の半音*」なんて音程も出てきて、かなり多種の音階を使いこなして曲想を表現しています。",
+      "translation": "音階有很多變化。西方教材以大、小音階為主，因此其他音階常讓人聯想到民族風格。阿拉伯音樂甚至使用*半音的一半*等間隔，透過多種音階形成表現。",
+      "source_sha256": "f9709623783681c78e49d975ece4c6461b6153d2ca3044613c207f1fcf8cafa0",
+      "translation_sha256": "674f30aaded063d383d04d7fd066aad0ebe022e9ea441c39a961002bdb0db3ef"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        44
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        45
+      ],
+      "source": "こうした雰囲気の音階も聴き覚えがあるかと思います。アラブでは「マカーム」と呼ばれる多種多様な音階があり、それを使い分けて曲想を表現するそうです。普通の長音階や短音階では、こういう雰囲気は出せませんね。",
+      "translation": "這類音階的氣氛，大家或許也聽過。阿拉伯有多種稱為「maqam（馬卡姆）」的音階，據說會藉由切換使用來表達不同樂曲氛圍。一般的大音階、小音階，無法創造這樣的氣氛。",
+      "source_sha256": "20f2fe379a374592c4f981fbe9df82e918e0eb66797506ba431d085bf92e9ab7",
+      "translation_sha256": "86550ef3f23fe37b730cbdfb91e5bb8a78dda621f610b8c7983b89e29ec93f05"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        46
+      ],
+      "source": "#### EDMとマカーム",
+      "translation": "#### EDM 與 Maqam",
+      "source_sha256": "663774705d95eb6c0a41b265fb65b6c1a7cb746a691e4365b97e483837642cf5",
+      "translation_sha256": "40733aa422f6e991bfa6f21fab397085a826b16ff4e21c347f30bd1d873d2ade"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        47
+      ],
+      "source": "昨今のEDMでは、このマカームとの融合がよくなされています。不気味な響きが生み出せるので、特にトラップ系との相性がバツグン。ピッチベンドを多用するEDMにおいては、「半音の半音」のようなアイデアも受け入れやすいのかもしれません。",
+      "translation": "原作者也指出，EDM 常與這些聲響融合，尤其 trap 很適合較陰暗、奇異的氣氛。EDM 常用滑音、pitch bend，也比較容易接受微分音的想法。",
+      "source_sha256": "d45fa0c3c6910957ccd1f4a83aceb2e6c6a65e3c1e23e6d7e0e26b7c1320b0eb",
+      "translation_sha256": "25f97ce7b05d1df646aa1e92bdc39058c0301d6de2ff53a9d31ba97e3e18f168"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        48
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        49
+      ],
+      "source": "アラブに限らずたいていの民族音楽にはその民族の音階があり、また理論として体系立てられているものもあります。そうした民族音楽の個別理論は自由派が扱う範囲外になってしまうので、普通と違った曲調を作りたいときにはそういったところを別個で調べて作ってみると良いでしょう。",
+      "translation": "不只阿拉伯，各文化都有自己的音階，有些也形成完整理論。這些個別體系超出自由派範圍，若想做不同風格，可以另外深入研究。",
+      "source_sha256": "7e37a56645de8f3d3bae5bb4a81b6755882a2fd6d39aca4fdb495e72d00f9321",
+      "translation_sha256": "52ad5fd61b5d7d3aa07fffe7578c5079538f6d88b4be6f829000118e970a6463"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        50
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        51
+      ],
+      "source": "- 「四抜き」は、ハイブリッドな存在で、キャッチーなメロディを作るのに最適です。\n- 逆に「レ・ラ」を抜いて半音関係を増やした音階もあり、民族音楽で使用されています。\n- 音階は無尽蔵に存在します。普通と違った曲想を作りたい時には、違った音階を試してみるといいでしょう。",
+      "translation": "- 去四音階兼具五聲的親切感與半音的表現空間。\n- 也有去 Re、La、提高半音關係比例的音階，常見於某些民族音樂。\n- 音階非常多，想要不同氣氛，不妨研究不同系統。",
+      "source_sha256": "d9aa804e3ba8e3065a4e22c0562685be4b7b71b60f366a6e786e4ed718fd2377",
+      "translation_sha256": "f9f6ab88108f88fd383737353c108a82fd499f637e8f6804847c91fab5849c73"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        52
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

@@ -1,0 +1,888 @@
+{
+  "section": "melody",
+  "unit": 37,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 9 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/37-body.md": "a26e750d2c4833ed0a4a9153a2a7381e46d69d195c3e6f3fbf0269e414b8db65",
+    "_sources/melody/37-translation-template.md": "69f3666eb9526e69a2081b4c29c6598f37edcc525769e8dc9245092268229778",
+    "_sources/melody/37-zh-draft.md": "24c19a9b8b1d1fe6964de2844968b0db0d7e5be55b31f87b65b1eb5827b1cef5",
+    "03-旋律篇/04-Shell研究/zh-TW/37-6th Shell的用法.md": "ec14c22ba70df4af63b5315abf9b096acc7fd73b1b2305f9a9c05706c96030d6"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.823824+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/37-body.md",
+      "sha256": "a26e750d2c4833ed0a4a9153a2a7381e46d69d195c3e6f3fbf0269e414b8db65"
+    },
+    "template": {
+      "path": "_sources/melody/37-translation-template.md",
+      "sha256": "69f3666eb9526e69a2081b4c29c6598f37edcc525769e8dc9245092268229778"
+    },
+    "draft": {
+      "path": "_sources/melody/37-zh-draft.md",
+      "sha256": "24c19a9b8b1d1fe6964de2844968b0db0d7e5be55b31f87b65b1eb5827b1cef5"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/37-6th Shell的用法.md",
+      "sha256": "ec14c22ba70df4af63b5315abf9b096acc7fd73b1b2305f9a9c05706c96030d6"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "2nd,4thと来てついに最後のシェルが6thです。シェルマスターを目指して頑張りましょう。",
+      "translation": "介紹過二度、四度，最後來到六度。繼續朝熟悉各種 Shell 的目標前進吧。",
+      "source_sha256": "eafeeb57d246ab93ee86c684d8d91938496431585d28dd352754d4bf3ff86037",
+      "translation_sha256": "58fa1c052eed7cbb89c3920fb5b5c68845873054a7466a1ec96874688cf697c4"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 詳細度数を確認する",
+      "translation": "## 1. 確認完整音程",
+      "source_sha256": "7752a2d94f954ab15338a6d3aaba2dedcd70b9f03e92c806e7d401494e6ac875",
+      "translation_sha256": "6a084c6051f5965c0dd6292af3d4f112458b9e367feafca55d440dda031998b2"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "6thについても、長6度なのか短6度なのかで話は大きく変わりますので、やっぱりまずは度数の確認から。",
+      "translation": "大六度與小六度差很多，仍先確認音程品質。",
+      "source_sha256": "6df316f3ee4e950cc5ffc6df8fa880d4e5080e736ca9771fd213bb4ddc60bb40",
+      "translation_sha256": "3c9040d4315a2d20ab6351ba4b3291592a9b18c8b20bb89d3088626b1cc9e59c"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3,
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "53115f589594519ecd40c84a2d57642906e26c5796ea320817e7c2533cbe668e"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "大文字の「M6」が長6度で、小文字の「m6」が短６度です。今回は、III<sub class=\"symbol-quality\">m</sub>とVI<sub class=\"symbol-quality\">m</sub>が仲間はずれってことですね。この2人については後回しにして、他の4つを見ていきましょう。",
+      "translation": "大寫 M6 代表大六度，小寫 m6 代表小六度。IIIm、VIm 屬於後者，先放到後面，從其餘四個開始。",
+      "source_sha256": "5a5b8d0d083ee686379310d83861c0c85b6b9f65da0ccd50481c565b329830c3",
+      "translation_sha256": "db37453ee412afeff8cddb1bcb44fe9881715d40cdde7c5d26a0c3ded9f539c6"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 2. メジャーコードとM6 Shell",
+      "translation": "## 2. 大三和弦與 M6 Shell",
+      "source_sha256": "95ecd35c116330e607038880837487b8ec329c27d7bec6ae5c8e2421d1d7fa3b",
+      "translation_sha256": "b2fec147f8f3c61ca066c9656cbf756a3be9beb8932d356c14d6677066198d8c"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "メジャーコードでのM6 Shellについては、コード編の「シックスコード」の話とかなり共通するところがあります。メロディとコードを重ね合わせると、シックスコードの構成音そのものですからね。",
+      "translation": "這和和弦篇的六和弦有很多共通處，因為旋律與和弦合起來，就是六和弦的成員。",
+      "source_sha256": "bb6b7ba64d32b2d8c2cee0c2c379dc4d1994566bef914d3ed00d0398e81c29c7",
+      "translation_sha256": "77aa7834ddd6d64088cf0a721db4c11855429a910aa153d70da4a0a51c53612d"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "ですから、シックスコードの話を思い出しながら振り返っていきましょう。",
+      "translation": "可以一邊回想六和弦，一邊看下面的用法。",
+      "source_sha256": "ccc735332679ed4248f5c2a90a014fdb81e16bcdfb86e2b0f52084f770f970b0",
+      "translation_sha256": "9fce3908184e1488c18ddf0b828eef023b587856c2d601d7b212c46ca42d12b1"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "### IVとM6",
+      "translation": "### IV 搭配 M6",
+      "source_sha256": "9ad59ebe91ea633b261a37feb771fc946c296810e84c2daae662d0b0b0ba08ab",
+      "translation_sha256": "26a5a55be11a2af16829a2d9818128dfcc0666b0c21243066272fafefd60f9bb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "上の3つのコードでいうと、M6 Shellが特に使いやすいのはIVのコードです。IV<sub class=\"symbol-quality\">6</sub>が適度な哀愁を持ち込んでくれて非常に便利だったのと全く同じ要領でM6を活用することができます。IV上のM6は「レ」の音ですから、そもそものカーネルがフワフワしています。そこにIVの浮遊感がよくマッチするのです。",
+      "translation": "三個大三和弦裡，IV 的 M6 特別容易運用，和 IV6 能加入適度哀愁一樣。旋律音是 Re，Kernel 原本就漂浮，正好與 IV 的浮動感搭配。",
+      "source_sha256": "cc2e150ad763ae2d425439d1385861c6badd3c07167eb471cdb00cb4a0e81ea6",
+      "translation_sha256": "262fb6004d6af8d7919fe9e9eaebe9965bf0f1b3d28fb330d1c44f8c6891cb68"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "7e2c46cbf769db898174cfe9f37fefcc6786ce1f146f4e27cd3ed5f68e9194a6",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "「春よ、来い」は、その典型例ですね。サビ歌い出しの、「春**よ**」のところの伸ばしが、M6 Shellです。IV6は、どことなく和風な哀愁が漂うので、日本人にとってはすごく重要な表現材料です。",
+      "translation": "〈春よ、来い〉是典型例子，副歌開頭「春**よ**」（春天啊）的「よ」，延長音就是 M6。IV6 略帶日式哀愁，對日本聽眾而言，是非常重要的表達材料。",
+      "source_sha256": "b4a2aa6764aac2e6c4ddd08c79afb63a81f9468bc11e8556749f9d484989d14a",
+      "translation_sha256": "71bd421ae30c8f04ddc8fcf67db4bcb54ec9f3e065976f385125b3b9916ef306"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "00年代の日本ロック史のアンセムのひとつ、フジファブリックの代表曲ですが、「夕**がた**」のところがM6 Shellです。夕方らしい哀愁がシェルによってバッチリ作り出されています。また「春よ、来い」と同じく、コード内部で解決しないことがまた切なさに拍車をかけていますね。",
+      "translation": "這是二〇〇〇年代日本搖滾代表性歌曲之一、Fujifabric 的代表作。「夕**がた**」（黃昏）標出的部分，是 M6，很貼近黃昏的惆悵。和〈春よ、来い〉一樣，不在同一和弦內解決，也加深了眷戀。",
+      "source_sha256": "5dc6c023a8dfc37bae73e3f86e55a0083a27cdac5224b7694a45ee5e7357ff90",
+      "translation_sha256": "b846e29ec74efb2cc31486f1f8e41c6f6bb8b4f371189bcf098c18668072f305"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED017TOKEN)",
+      "source_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a",
+      "translation_sha256": "d46f4e67898a9ffdf1216df853408b34f29c6b4b1acbac2ae81cbec66067c41a"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "もちろんIV×M6を愛するのは日本だけではありません。こちらは洋楽ですが、サビの「Sky **per**fect **form**, I love it when she **moves** like **that**」のところ。あえてしっかり解決しないのが魅力。こういうアンニュイな雰囲気を出す時には、IVのM6はかなり適任です。",
+      "translation": "喜愛 IV×M6 的當然不只日本。這首西洋歌曲的副歌「Sky **per**fect **form**, I love it when she **moves** like **that**」，標出的幾處就是 IV、M6。刻意不完全收穩，正適合帶有慵懶、倦意的氛圍。",
+      "source_sha256": "85490c42f36c09f25bce6468883c30a17607596b8fcc0394b8c5ca3d534b3279",
+      "translation_sha256": "7eaa9f61587fef168b9492b6397169c7a80dcadefa4f88f705a0769cd407c2e8"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "### VとM6",
+      "translation": "### V 搭配 M6",
+      "source_sha256": "32806c477566c75e13fe00f06e5003dab3d5639e60e5431a39bdc760cae984f7",
+      "translation_sha256": "674d5fbd6611366e3ba81ae132c730c387b4d468bcc7a3f39a67766d2cf7acda"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "コードがVの場合、伸ばすか解決させるかで方向性が変わります。解決させるのが普通のパターンで、行き先としては5thへ順次下降か、もっと下がって3rdまで行くのが一般的。順次上行の場合、不安を煽る7thの音に進むので、かなり強烈な情緒を出したいのであれば、それもアリですね。",
+      "translation": "V 上延長或解決，方向很不同。一般會解決，常見是逐級下降到五音，或再往下到三音；上行則進到不安的七音，適合更強烈的情緒。",
+      "source_sha256": "eff3f1a04d3588790f2fe66910a46aa06190147640a4a950a07d033e80d0264f",
+      "translation_sha256": "a17b2c4155cd50fbe735ec00fc49fdd3e6cae962e23a4b0ee42697ad620fa1eb"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜V 和弦上六度的三種走法\n> 由左至右：「平緩地落地」「適度的感傷」「帶有情感的上升」。音程標記 M6＝大六度、P5＝完全五度、M3＝大三度、m7＝小七度。\n> <!-- sq-image-note: melody-37-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "ef2a8f87969843fbe7e62d179aeed0ee77259f1951f231e7d8eb2621af3b4836"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "傾性の微弱な安定音の「ミ」ですから、解決させないことも可能です。その場合は、**Vが元来持つドミナントの効果を打ち消すような形**になります。4th Shellの時と同じ話ですね。ですからモーダルな曲や、あまりVをドミナントらしく盛り上げたくないような場面では効果的です。",
+      "translation": "因為這個音是傾向性很弱的穩定音 Mi，也能不解決。但這會**抵銷 V 原本的屬功能**，和四度時類似。調式作品，或不希望 V 太高昂的場合，就可能有效。",
+      "source_sha256": "f029a6834a151eff962d15c4e723140ebacbd40c5335e307f62d4b44fa5be46b",
+      "translation_sha256": "77eb15ddd5b71d1580247c08840d7040647f3af39e58042f91db09f5049094d6"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "### IとM6",
+      "translation": "### I 搭配 M6",
+      "source_sha256": "77ce445570c0b350f72cf9e29f06afab534d32aa30ff5abf1e5a2d6af4a5813c",
+      "translation_sha256": "14594348dae8769051ac157ce052dc0f6a6b80f30e4f62c42fc79570575d97ef"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "Iには明るい主和音としての役目がありますから、短調のボスである「ラ」を解決せずに仲良くやっちゃうのはよくありません。あくまでも「サスペンド系」として使い、順次下行してあげるのが基本です。",
+      "translation": "I 要呈現明亮主和弦；小調中心 La 若始終不動，就可能改變這個角色。因此，基本先作為懸留式張力，逐級下降。",
+      "source_sha256": "6f7973fe7e6e6dc5baa25e863709206cd9d9f5afe943bd2f44580a1a8ca4d737",
+      "translation_sha256": "17f5f971d912a8bbb7f163ddbb940f5c3c484a9caecac5db99ae479219de9959"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "f5efb07166c998c77150b9e4f505b5519cb8bea9b7328586789a677d1c96ea6a",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "こちらは、M6からの順次下行が何度も使われている例。P4-3rdのような感情的なサスペンドとは違い、すでに高らかで力強いP5を、さらに全音で上に吊る形になるので、とてもエネルギッシュに感じられます。",
+      "translation": "這個例子多次使用 M6 下行。與情緒性的 P4→3rd 不同，它把原本已高昂、有力的五音，再向上懸一個全音，因此很有能量。",
+      "source_sha256": "3c7b8af7a2e1bb0a2c1004f4d08ba857e1dd158c339069d81ca0c363e5b5b93a",
+      "translation_sha256": "c2243ea9f0547179314c45ae1254f98fb76ae59dd5a6e02be56959d3b6b205cf"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)\n",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "611354ae3624344069c062d4be411326d1eb9a0f28087a23c02f524c8031528b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "もう少し親しみやすい例。「**真**っ赤な**リ**ンゴを**ほ**お**ば**る」のところがM6ですね。やはり下行することでスッキリ着地します。",
+      "translation": "這是較熟悉的例子，「**真**っ赤な**リ**ンゴを**ほ**お**ば**る」（大口咬著鮮紅的蘋果）標出的音節，都是 M6，往下走後清楚落地。",
+      "source_sha256": "d4744aa5692b4ae97cd6c99afbdc2c94fd3a2b816a7091fb9b8177e8834da03a",
+      "translation_sha256": "a46d0578b49875af6b05342aaa60016711fa4935f1e4c34527bef64946d741aa"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "逆に解決しなければ、短調のボスが居座ることを許可する形になりますから、調性が短調サイドへ傾き、陰を帯びて暗くなる効果が期待されます。構成音もVI<sub class=\"symbol-quality\">m</sub>に近くなりますからね。",
+      "translation": "若不解決，就讓小調中心持續存在，整體可能往小調傾斜，增加陰影；音組也更接近 VIm。",
+      "source_sha256": "813f2462656025f3fa01071bd0a39de2d58c8378f61753a24c39456105f1f0b0",
+      "translation_sha256": "978e5b81777726a49b416b168e25dac1a3b48eb473bcc7dd03511259c267a1c5"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> V I6 II <sub class=\"symbol-quality\">m6</sub> IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> V I6",
+      "translation": "VIm → V → I6 → IIm6 → IVΔ7 → V → I6",
+      "source_sha256": "219d0bab23324eaaa40966a858a6cc4735be6f3b1998d8c5140c90ac7ad3653e",
+      "translation_sha256": "a25e8c0783f80233b65f5aaa96ec52b0ad9e4b8487488f0e9a3af87ade2d7ff6"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "ダークな楽曲では、こんな風にあえてラの音を伸ばしてあげることも効果的です。",
+      "translation": "偏暗的作品，也能刻意延長 La，取得這種效果。",
+      "source_sha256": "2fd99c5ce886ce71be75ee4e800840dfa28694af241253e00c47ebc87193feca",
+      "translation_sha256": "8e31c8c4090288bb376eaa8234049fb6e8bd0a611fa453a2b57d2fa6ab3533a9"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 3. IImとM6 Shell",
+      "translation": "## 3. IIm 與 M6 Shell",
+      "source_sha256": "a7dc3b9ed91e583168f433bc27fb464a3a8b99d3cf6b7163a9bf864d40be88bf",
+      "translation_sha256": "c18b12654090137b5f4932d93c1daecc5abd1de88cf822c8cf81ae6d739b97dc"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "さて、六つの基調和音の中では、マイナーコードとM6の組み合わせが生じるのは、IImの時だけ。次はこの特別なパターンを観察しましょう。",
+      "translation": "六個基本和弦裡，只有 IIm 是小三和弦搭配 M6，接著看這個特殊組合。",
+      "source_sha256": "2102c49b899c4a2e0fbfd7d98e1a1c08b76a130f791569d8da62a4d3295b7c86",
+      "translation_sha256": "c2d3aed4a81aaccbb010414b90c7524941d9c1539c017b8e9749159d91a84750"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜小和弦上的大六度\n> M6＝大六度；「マイナーコード」＝小和弦。\n> <!-- sq-image-note: melody-37-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "1fb7c232dcfbfe5e8650b13277d7ab09cdcb675ab10763bcaecb610bb3f30101"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "実はこれ、とても特徴のある組み合わせで、**コードの3rdとメロディとの間に増4度の関係が生じています**。",
+      "translation": "它有一個鮮明特色：**和弦三音與旋律之間形成增四度**。",
+      "source_sha256": "c7127eab576bb2e634d022ad876aad18bf1c25485947335e800bbbc6dacadd72",
+      "translation_sha256": "ca2f2ce122b22361c17bc3c4323d659f7e3b0c154cc36d1ad7bed91157f7acf4"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "998d626e84746ced59260b7a25936ad408c20f71a787fcd843f1e14a4c61e595"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        40
+      ],
+      "source": "これは割と珍しいパターン。そのため、*どこか不安定で落ち着かない感じがします*。カーネル自体も「導音」ですから、ここは素直に**順次進行で解決するというのが基本**です。",
+      "translation": "因此有些不穩、無法安定。Kernel 又是導音 Si，所以**基本先以級進解決**。",
+      "source_sha256": "54038a0aa0c94d6a467fc2e192abaf2df9b9a4c383cfd3186fdff4cc6f4d8095",
+      "translation_sha256": "468c24b6556066224d30a979c5559e69e89adf866fcdaf8d579524de146e22f5"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41,
+        42
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "670e52d971db6e192bcb56533fb5da09c2a1ed6a2e818be2c8ade2ade99e5301"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "上行した場合は、カーネルとしては綺麗に主音に終止します。下行の場合、かなり暗さが際立つ形になりますね。",
+      "translation": "上行能在 Kernel 上終止於主音；下行則更突出暗色。",
+      "source_sha256": "dac9b3cb719cee35bc9b7315bf140da3ea4c188c05efe32cc75bae6323513364",
+      "translation_sha256": "8416bd65023050533ad1f647b433b841e9757d84187f63b6c3cb07f452247ef7"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "#### IIm×M6の独特なサウンド",
+      "translation": "#### IIm×M6 的獨特聲響",
+      "source_sha256": "727de808a6a567d501b69a208eaf1fb04f844c9d8f443e07cd658f38705eaa24",
+      "translation_sha256": "a3dd676520e22a92a5e47c1370b4392ddf66ede12df44cb6c24906369ebffeb5"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "IIm上のM6 Shellは、どこか演歌的な情緒を持っているユニークな存在です。",
+      "translation": "這個組合帶有某種類似演歌的情緒。",
+      "source_sha256": "8c61e4c6e3388690fe98b19ac6a9333bc8527338097509e294f7254cf0d994a9",
+      "translation_sha256": "5fba9e49f38a64d3923057445861817f34e399c7e6f98d25af636e8f3eed54a4"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED007TOKEN\nSQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-007 -->\nSQPROTECTED008TOKEN",
+      "source_sha256": "7998f794598b8474a3bf4743366c21c02dcbd71450d84902085cfd945b6d4b89",
+      "translation_sha256": "526d760dd5c2630ff37a9c5e4ed583cf47f2f508d48d41f2baadffc93d02dfb9"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48
+      ],
+      "source": "こちらは、偶数シェルだけで構成してみたフレーズの例。II章でやったような奇数シェルと比べると格段にサウンドが複雑で、霞がかかったような感じですね。特にやっぱり冒頭のIImのところ。何とも言えず和風な情緒があり、とても魅力的。選択肢として持っていると、強みになります。",
+      "translation": "這段只用偶數度 Shell。比起第二章的奇數度範例，聲響複雜得多，像蒙著霧。開頭 IIm 尤其帶有難以言喻的日式氣質，值得收入選項。",
+      "source_sha256": "ee2f1f2d84284cae7303849bbef070c856931c64321a5cabfcdc6118c797346e",
+      "translation_sha256": "c93d6f58189c3918a4cc9ce57a83e754022e09c49e8e2f9b3e1de5a9201ad4a2"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        49
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "実際の楽曲での使用例。サビ冒頭の「手を**繋い**でいて」のところが、IIm上でM6 Shellを構築しています。和風な情緒と張り詰めたような緊迫感が絶妙に表現されています。この曲は他の箇所でも、偶数シェルの伸ばしや解決がバランスよく散りばめられていて、お手本のような楽曲になっていますよ。",
+      "translation": "副歌開頭「手を**繋い**でいて」（請牽著我的手）標出的部分，就在 IIm 上形成 M6，日式情緒與繃緊張力搭得很好。其他地方也平衡地安排偶數度的延長與解決，是很好的參考。",
+      "source_sha256": "9421d142fa1882c5073fb09c8f7f983ff4a97bd05ed23fe095ea91b1910114dd",
+      "translation_sha256": "9e6a81e72880172d8fafcf178efb4da93c6af324cc4e74aae39eb9a70cd4a67a"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "source_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7",
+      "translation_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "もう一曲。公式な音源がなかったので、カバーバージョンでご紹介します。3:11からのCメロに注目。「がく**せいが**いのこの店に ふた**りでよ**く来たけれど」のところが、IImとM6のコンビです。  \nまさに“昭和的”というか、古めかしい情緒あふれるフォークソングで、こういう雰囲気にIImのM6は最高にマッチします。",
+      "translation": "這首因缺少官方音源，原文以翻唱版示範。注意 3:11 起的 C 段：「がく**せいが**いのこの店に ふた**りでよ**く来たけれど」（學生街裡的這家店，我倆以前常來），標出的音節是 IIm、M6 的組合。帶著昭和年代感的懷舊民謠，與這種質地非常合拍。",
+      "source_sha256": "af58429ce513b14948afccee842146387d9a672ea6b0ae8f1c0ec4399ee75ec0",
+      "translation_sha256": "04ffec289d2a562d31952617b334edd74e68466506ecc60096cd6ede2215d514"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "また2曲とも、順次下行で解決している点も見逃せませんね。この哀愁をそのまま活かすのであれば、上より下の方が憂いがあってずっと良いです。",
+      "translation": "兩首都以逐級下行解決，也值得注意。若想保留哀愁，下行比上行更有憂鬱感。",
+      "source_sha256": "11350bdcfb48407ed2d2cef9084b581c8f91ab954e3b4e769940345b97f5a954",
+      "translation_sha256": "3ddd31ada93980728bb1d26943ca0800c7f45d49cbc9e2856ece4934351bd196"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "## 4. m6 Shell",
+      "translation": "## 4. m6 Shell",
+      "source_sha256": "213e65ed7cf52b4a40b3ca8323bbdffe1c4e030943bbbb620b19096abe535688",
+      "translation_sha256": "213e65ed7cf52b4a40b3ca8323bbdffe1c4e030943bbbb620b19096abe535688"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55
+      ],
+      "source": "一方でIII<sub class=\"symbol-quality\">m</sub>とVI<sub class=\"symbol-quality\">m</sub>の場合は、**短6度**が構成されます。",
+      "translation": "IIIm、VIm 則形成**小六度**。",
+      "source_sha256": "a7bf22525b554bd76d9da6a963018e73bf990dad8938022d6327db3ac57097c6",
+      "translation_sha256": "ba1a520328fd374319e88c1ca906a57721c565d72b919ccb8e588203da8e669c"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        56,
+        57
+      ],
+      "source": "SQPROTECTED009TOKEN\nSQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-009 -->\nSQPROTECTED010TOKEN",
+      "source_sha256": "5da8e549778ba630c64bc5da98e598cf1556cf5deff6f1954e99910d845ac50a",
+      "translation_sha256": "7f690eb31ca71f746c15f73596fdcc2365c8a3379f71798c67b020f1ff5115c4"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        58
+      ],
+      "source": "これは**構成音に半音上で乗るパターン**ですから、傾性がかなり強まり、解決の欲求を引き起こします。使うときはまず5thの音を抑えめにするか抜くかして過度な濁りを避け、その上で解決させてあげるのが基本形と言えます。",
+      "translation": "它會**位在和弦五音上方半音**，因此傾向性強、期待解決。基本上，先弱化或省略五音，避免過度碰撞，再安排解決。",
+      "source_sha256": "21d051b455678a90a8fb4e31ea378ff5fce19309a174e71c00d81e8a8c4e7f04",
+      "translation_sha256": "24d98ffa55105d428453272e667d597e439b7c5dbf34c7e091112dc45926168b"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        59
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        60
+      ],
+      "source": "こちらが半拍だけ伸ばして順次下行解決した例です。いい具合の「感情の揺れ」ていどに収まっていて、聴き心地も良いですね。m6 Shellの場合、下方が半音差なので、下行解決の方が圧倒的に滑らかで聴きやすいです。",
+      "translation": "這是只延長半拍，再逐級下降的例子。情緒擺動適中，聽來舒服。m6 下方就是半音，因此下行特別平順。",
+      "source_sha256": "57d0c1ad335f9a725157539875ba7add1c5f48b474e67e8ae32f92d9ae2d303f",
+      "translation_sha256": "1f693aa2b81077b81d112dfa17622f9813a720a2831a4a521f1a895d060f9299"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        61
+      ],
+      "source": "### メロディ優先型で考える",
+      "translation": "### 從旋律優先思考",
+      "source_sha256": "6627de12a0a8da2991623d03c5e4106d78168e83dd570dbb19ff8800d129db47",
+      "translation_sha256": "ccde008334c34d7076a942ab64a33d0043e44f44f9567d0701fd371acafb6d86"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        62
+      ],
+      "source": "しかしながら実際の作曲においては、IIImの上でドを「伸ばしたい」と感じるとき、あるいは「伸ばしても特に解決の欲求が生じない」という時があります。その場合、メロディを基準にしてもう一度考え直してみましょう。そこによく当てはまるコードは、**IIImじゃなくI/IIIの可能性があります**。",
+      "translation": "實際寫歌，有時會想在 IIIm 上延長 Do，甚至覺得不需要解決。這時可以重新想：**真正合適的，也許是 I/III，而不是 IIIm**。",
+      "source_sha256": "8893bd8d07b2ed6cac741c67ce3cd3548b4d85fddb1fae5fd9b6ffab8810305b",
+      "translation_sha256": "d0ca44a42c54205d4709e49bd65f090fd8de39c6991ae21dba1b4703e5bda3b8"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        63,
+        64
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜R/6 與小六度的區別\n> 左側 R/6＝相對和弦本體為根音、相對低音為六度；右側 m6＝小六度。兩者標記不能混為一談。\n> <!-- sq-image-note: melody-37-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "fbee80a85b0eea84306cf837f303944d5d66962d5ef025cefdff4f4bb9903dfd"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        65
+      ],
+      "source": "コードをI/IIIと考え直せば、ドの音は落ち着きのある「R/6 Shell」になります。コード理論では、コード進行が優先なので「ドは伸ばせない」などと説明されますが、実際の作曲ではこうやってフレキシブルにメロディ優先思考に切り替えて、コードの方を微調整するという選択も十分あり得るわけです[^sq-1]。",
+      "translation": "改以 I/III 理解，Do 就成為安定的 R/6 Shell。和弦優先的模型可能說不能延長 Do，但創作時也能換個角度，微調和弦、保留旋律[^sq-1]。",
+      "source_sha256": "5a509a0ef73dd0113c6385fc82f1f364d086a887025c367536f0d9fc48b92f78",
+      "translation_sha256": "2d0815f517c2fadd284939d2de7f38962bd6f21a168d4a41c25e68141089ad87"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        66
+      ],
+      "source": "こういった「傾性」や「濁り」に敏感になって、自分が求めるサウンドをしっかりアウトプット出来るようにするための過程が今ですね。",
+      "translation": "現在的練習，就是培養對傾向性與摩擦的敏感度，讓自己能明確做出想要的聲響。",
+      "source_sha256": "99491d759192ac0a84deb16bafde52b6d14b16411a04c4087abd85f63947253e",
+      "translation_sha256": "1989e4541c99f7dd484369300e357a355644100874dda44d43b6fce5e6a838fd"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "### m6シェルを後続解決で使う",
+      "translation": "### m6 的後續解決",
+      "source_sha256": "c6ac6980d9bca9162ae5a12c2c114650ce3232ba7a60ec01c2043eb3f8757878",
+      "translation_sha256": "790243fd3c07824757621893affc38d150ce4b720e2661463ababd7b00a3191f"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "ただし、解決しないm6シェルを用いた場合も、それをスラッシュコードと見るのではなく、あくまでも刺激物たるm6だと解釈した方が自然だという場合もあります。**後続解決を使った場合**にはそれが十分起こりえます。",
+      "translation": "有時，即使延長 m6，也應理解為刻意的張力，而不是改看成斜線和弦。**後續解決**就可能如此。",
+      "source_sha256": "0dbe86fedb39f0c1be78f9ac2b909543aa2f1512ba79e783dbf2a229a1959ea2",
+      "translation_sha256": "4604ee12c0a71bd3e0c80f22e27797b69d76de08cc3aff05c80302c83a7451bb"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69,
+        70
+      ],
+      "source": "SQPROTECTED013TOKEN\nSQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜六度相關音程標記\n> M6＝大六度；m6＝小六度；M7＝大七度；m7＝小七度；M3＝大三度；M2＝大二度；P5＝完全五度；+4＝增四度。ICD（若有標示）＝和弦內音級；各圖採用其中相應的標記。\n> <!-- sq-image-note: melody-37-013 -->\nSQPROTECTED014TOKEN",
+      "source_sha256": "3addb1ddd958aa2eff19b0ba7b52a37cbfd34a8233c3a561dbb4a793ec209288",
+      "translation_sha256": "528eb59104386dd90916ec43026c3edc927fae54fde85ca122c73f6c0b93d820"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        71
+      ],
+      "source": "こんな風に、IV<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>V<sub class=\"symbol-quality\">7</sub>VI<sub class=\"symbol-quality\">m</sub>Iと進んでいきます。m6 Shellの不安定さをしばらく放置して、Iに着地すると同時に解決するというシステムです。不安定ではありますが、意図していることが分かるので、聴いているうちにむしろこの独特さがクセになるという感じ[^sq-2]。",
+      "translation": "進行是 IVΔ7→V7→VIm→I。先保留 m6 的不安，等到 I 才一起解決。雖不穩，意圖卻清楚，聽久了甚至會被這種獨特性吸引[^sq-2]。",
+      "source_sha256": "6f58edaa580c4a5336d3abc484d53eba9627e697796dfbbca3ed3425d5025eae",
+      "translation_sha256": "bd53afb4cc5aa203afdb29a42ebdb37474ec4d9dc0c66b2e48bcaa8751b11797"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        72
+      ],
+      "source": "「後続解決」は、今回のように一般的に「伸ばせない」とされている音を強引に伸ばす方法として非常に汎用性が高いです。ユニークな曲想を求める時には便利ですよ。",
+      "translation": "想延長一般被認為不能久留的音，後續解決是很實用的方法，適合追求特別表情。",
+      "source_sha256": "dfb10c838715e82688e3d641a6f1235b0c7b2a1069bed25339bbe74f8e9160a6",
+      "translation_sha256": "5680861581c4f34f7dd8aa1cc7c2414ff07e313e061c190f63454973bc68c67f"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        73
+      ],
+      "source": "### m6シェルをあえて解決しない",
+      "translation": "### 刻意不解決 m6",
+      "source_sha256": "6a5dbaef3abc2c42eaebd706ed53c878149f04569fc94b70fdadeaae0933c734",
+      "translation_sha256": "d2eec16a02d8e69bc85d6687229d944f6f4c66c070c11aea387eccaf748f3509"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        74
+      ],
+      "source": "かなり前衛的ではありますが、この不安定なVIm上のm6シェルを解決しないまま放置する実例もあります。",
+      "translation": "也有較前衛的作品，讓 VIm 上的不穩定 m6 一直存在。",
+      "source_sha256": "5b9082756c73008a606435e38a5f4a108dc3027efd69941683e3236a0bd01690",
+      "translation_sha256": "ff4ebb82d69acb69c012a2503a905905f171ef734a53cd0461f748566600187e"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        75
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        76,
+        77
+      ],
+      "source": "こちらは不気味な雰囲気で芒洋とVI<sub class=\"symbol-quality\">m</sub>とIV<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>のようなコードを繰り返す曲ですが、2:35から右側に加わるメロディに注目してください。メインメロディとは別に「first, and children…」と繰り返すサブメロディのような立ち位置の音ですが、これがひたすらファを反復しています。  \nそこまでのパートでは一応VI<sub class=\"symbol-quality\">m</sub>に着地する箇所があったのですが、ここでは常にファが鳴ることできちんと解決ができず、結果として異様な雰囲気がより強固に演出されています。これはm6 Shellの不安定さを逆手にとった表現法と言えるでしょう。",
+      "translation": "這首以詭異、迷濛的氛圍，反覆類似 VIm、IVΔ7 的和弦。注意 2:35 起右側加入的副旋律，和主旋律分開，反覆唱「first, and children…」；這個聲部一直重複 Fa。\n\n前面還有明確落到 VIm 的位置，這裡卻因 Fa 持續存在，無法完全解決，讓異樣氣氛更強。這就是反過來利用 m6 不穩定性的做法。",
+      "source_sha256": "9f4672963e26b8298c227f0a6b4529f61c4eef777b301b5b98bcf3858baf0c8d",
+      "translation_sha256": "16161c08ccaafe09a4285c5bc019dbc9cd1d4e5aec2b3ec31f475d57a5e2a1f5"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        78
+      ],
+      "source": "そんなわけで、6th Shellというのはそれぞれに特徴があり、扱いが複雑です。ですが、こういう難しいシェルを使いこなす技能もメロディメイカーとしては重要になります。",
+      "translation": "六度各有特色，用法也複雜；能處理這些材料，是旋律創作者重要的能力。",
+      "source_sha256": "d96c68cf0323a431d8197e42212ef312d3648fc7df6b5865d74693f459b68743",
+      "translation_sha256": "ba32c090f55fdded20f6c60090e3a71a144bc244d8ec122b78b46aafeaeae2a8"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        79
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        80
+      ],
+      "source": "さて、この3回で「偶数シェル」の解説は基本的に修了です。メロディの世界を構築している論理が、よりクッキリと見えてきたと思います。  \nⅡ章の段階では、1・3・5・7度の「奇数シェル」それぞれの差異を感じられるようになるというのが最重要課題でした。今後はこの偶数シェルそれぞれの質感、そしてそれらを各方向へ解決させた時の曲想の差異を体得していくことが課題になります。",
+      "translation": "這三回完成了偶數度 Shell 的基本介紹。第二章先學分辨一、三、五、七度；現在要再熟悉各種偶數度，以及往不同方向解決的表情差異。",
+      "source_sha256": "37b0577ba3f01eb34685a030bc9b430565eb15e062e7e258952b173e3411dac1",
+      "translation_sha256": "0aad5f454ed5bb512d18935f22b300e4f12b8ecaed726e6897265dc8526c19da"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        81
+      ],
+      "source": "シェルの体得に近道はありません。耳で覚えながら、ひとつずつ覚えていくことですね。",
+      "translation": "內化沒有捷徑，只能一邊聽，一邊逐步累積。",
+      "source_sha256": "ca498fc87dff99baff2a3e3357540b8f3a5f67f591170b8b78e33a85ba50f8bf",
+      "translation_sha256": "68ebb236c4ff594c045b91f48b421cb890f3d8f3e64bcd2dbb1e396ea420958f"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        82
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        83
+      ],
+      "source": "- 6th Shellは、偶数シェルの中でも最も用法が多岐に渡ります。\n- IV上では最も伸ばしやすく、VやIの上では若干の「サスペンド感」が生じ、無視して伸ばすと曲想が短調に近づきます。\n- IIm上では、増4度の関係が生まれることで非常にユニークな情感を作り出します。\n- IIIm,VIm上ではm6が乗ることになり、これは強い傾性音です。順次進行で解決することが基本的に望まれます。\n- 作曲においてIIIm,VIm上でm6を伸ばしたいと感じる場合には、そのコードはスラッシュコードだと解釈し直すと自然になる可能性が高いです。",
+      "translation": "- 六度在偶數度 Shell 中，用法特別多樣。\n- IV 上最容易延長；I、V 上較有懸留感，不解決時可能往小調色彩靠近。\n- IIm 上與和弦三音形成增四度，帶來特殊情緒。\n- IIIm、VIm 上是 m6，傾向性強，通常以級進解決。\n- 若想長久延伸這些音，也可重新思考是否更適合斜線和弦。",
+      "source_sha256": "47c940abafc31818a6858790dc5b4b14f9bc860ccd9c83fb635bbf43bc79b2f1",
+      "translation_sha256": "f342962e65c25c987baf637b0db29b99c6cea29ad43bfb32f56f6c82fc0fa992"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        84
+      ],
+      "source": "[^sq-1]: もちろん、あえてIIImの上にドを伸ばして、シとドの半音差が生み出す不穏な濁りを表現として活かすというパターンも考えられます。",
+      "translation": "[^sq-1]: 當然，也可以保留 IIIm，刻意利用 Si、Do 半音碰撞的不安作為表達。",
+      "source_sha256": "abd8601b760a29c12148486ddc75d091f232519fad7ebd0c3976cd384a6a3b17",
+      "translation_sha256": "fea5dafbdc5838ef5986c485104bf422f876f05a3df1f8fb854441522833b177"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        85
+      ],
+      "source": "[^sq-2]: ちなみにこのときのVImを「m6を乗せたVIm」と捉えるか「IV/VI」と捉えるかは難しいところです。状況によっては理論的に明確にする術がなく「どちらを意図しているか」という観点から判断するしかないということもありえます。",
+      "translation": "[^sq-2]: 這時究竟是「VIm 加上 m6」，還是「IV/VI」，有時很難客觀劃清，只能連同編曲、脈絡與創作意圖判斷。",
+      "source_sha256": "28a9e22173f4807e00431843b0c66510bfe976e0dbef4745991c5eb1f4913750",
+      "translation_sha256": "a4f16f72cb875c66cdbf535dec989b4609545ba78cdc5cf9f425a65e64339524"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

@@ -1,0 +1,2102 @@
+{
+  "section": "melody",
+  "unit": 13,
+  "review_notes": [
+    "逐段比對全文，補回饒舌音高分析所依據的歌詞片段、押韻位置與中文語意。",
+    "確認各瞄準音、時間點、調性、穩定與不穩定音、作者推測及三則註腳，保留原文論證。",
+    "2026-11-29：核對原 SVG 的 Q1～Q4、YES／NO 分支及五種結果，僅在圖下新增完整台灣華語譯註。既有正文／原圖不變；此為增補內容校訂，不是重新核定其他段落。",
+    "2026-12-01：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/13-body.md": "8254f3ceb81cddf5e931bbb866989e287f565b0a6099f6594387f7381dbe04f4",
+    "_sources/melody/13-translation-template.md": "25af2aeac3b4ff84f9dd646dfe2f2d37e48bddb89917edbc0e0e916f56580bca",
+    "_sources/melody/13-zh-draft.md": "92a6e55c0df29a2e546ac043b383d141eaba69be551d4bc35db042f187bdacf2",
+    "03-旋律篇/01-結構拆解/zh-TW/13-饒舌音高與調的關係.md": "affa08d81161935bf0ae5892ac363b211665b2da96b6c2da5e17408388d903a5"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.602240+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/13-body.md",
+      "sha256": "8254f3ceb81cddf5e931bbb866989e287f565b0a6099f6594387f7381dbe04f4"
+    },
+    "template": {
+      "path": "_sources/melody/13-translation-template.md",
+      "sha256": "25af2aeac3b4ff84f9dd646dfe2f2d37e48bddb89917edbc0e0e916f56580bca"
+    },
+    "draft": {
+      "path": "_sources/melody/13-zh-draft.md",
+      "sha256": "92a6e55c0df29a2e546ac043b383d141eaba69be551d4bc35db042f187bdacf2"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/13-饒舌音高與調的關係.md",
+      "sha256": "affa08d81161935bf0ae5892ac363b211665b2da96b6c2da5e17408388d903a5"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "この記事は、「[調性引力論 ❸ カーネルについて](SQPROTECTED017TOKEN)」までの内容を踏まえたうえで、これを歌モノのメロディではなくラップを素材にして論じるものです。ラップと関わりのない方は全く読まずに先へ進んでもなんら問題ありません。",
+      "translation": "這篇以先前[調性引力論③：Kernel](SQPROTECTED017TOKEN)的內容為基礎，但分析素材改成饒舌，而不是一般歌唱旋律。如果你不接觸饒舌音樂，可以直接跳到後面的單元，不影響學習。",
+      "source_sha256": "5344034d83054a754a44dde64db8a1c1ad5abf553ebfd54a72754c901107f578",
+      "translation_sha256": "8d951a2dac1fe0ae8f698569d0d420f2eba6e8ff8516e8a149ab5c173d9bc0e2"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. ラップとピッチ感",
+      "translation": "## 1. 饒舌與音高感",
+      "source_sha256": "25c6da419e8f784f5fa55276699157ec168fd81eb419b2599ac9991d919805f7",
+      "translation_sha256": "c1b0041056bb5031677f6c2b8214c16b2a15bb472095810271e782a63c294922"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ラップというのはそのフロウのバリエーションが非常に広く、ピアノの鍵盤で表現できるような“音階感”が全く想起されないような、言わば「喋り」に近いトーンでのラップもあれば、ほぼ歌モノと同じようなメロディラインを有しているものもありますね。それから本来は音階関係なしにラップしているのをオートチューンで音階状に均す場合もある。",
+      "translation": "饒舌的 flow 變化非常廣。有些接近說話，幾乎讓人聯想不到鋼琴鍵所代表的音階；有些則具有近似一般歌曲的旋律線。也有原本不依音階演唱，再透過 Auto-Tune 把音高修整成音階的做法。",
+      "source_sha256": "14db34e40d4049ac928881e01568cd6ff66b2186ab4d454a6822b90611da5ed7",
+      "translation_sha256": "4ade73acc4a11ac29a172d737c9762596ed0dc244d064524c2a30f9bf9aed9cf"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "#### 基準となるピッチが見えるラップ",
+      "translation": "#### 能聽出基準音高的饒舌",
+      "source_sha256": "1e0c4985314ca6a9cb319bd8feffae42716e24bb605760322fc97d03e91c4fb6",
+      "translation_sha256": "0101b3617fb5e0ce721321b7dd242a77d38ebff3ff37489480ab56f097815b15"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "中には、“音階を見据えて歌っている感”をさほどリスナーには感じさせないけども、実際にはあるピッチを中心にフロウが動いているということがあります。いくつか実例で確認しますね。",
+      "translation": "有些饒舌不太會讓聽眾覺得「這是在按照音階唱」，實際上卻圍繞某個音高來發展 flow。先聽幾個例子。",
+      "source_sha256": "c51042d45e1d891bf57ee6e6839a73cfce4c7a45b34d23bfc838c7a55eb21b7e",
+      "translation_sha256": "a4b66d632d9502c084b0ba3c188cd4bc3c05a82dbb738ca7f0cdefdd293e7f67"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "##### BUDDHA BRAND – 人間発電所",
+      "translation": "##### BUDDHA BRAND – 人間発電所",
+      "source_sha256": "f3126aa44165e26ab77a2c761cad8e528440be58401ff11e31ba45d29d980af9",
+      "translation_sha256": "f3126aa44165e26ab77a2c761cad8e528440be58401ff11e31ba45d29d980af9"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "例えばこちらの冒頭のCQとDEV-LARGEのバースは、*B<sup class=\"symbol-accidental\">♭</sup>の音*が中心的な照準としています。「**照準**」というのは、言葉にアクセントをつける時にはそれより高い位置、語尾が落ちる時はそれより低い位置に行くけども、平均地点を測るとココというようなニュアンスです。",
+      "translation": "開頭 CQ 與 DEV-LARGE 的 verse，以 *B♭* 作為主要的音高瞄準點。這裡所說的**瞄準點**，並不是每個字都固定唱在那個高度：重音可能更高，句尾可能下降，但把起伏平均起來，大致就落在這裡。",
+      "source_sha256": "dfad5ede35127b15905adcee26cf07caa05bf712e8de7fe0cce2cf55a34b9884",
+      "translation_sha256": "fe9462cfd9b4b869a4fa112c92a4b64b62820181357cf5cbc9f22f6270f51b65"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "揺れ動きを取り除いていって平均地点を見定めるとこの音を基準にしているなというのが十分感じ取れます。特に「遠い国からはるばる殺しに」の部分が安定していて分かりやすいかと思います。",
+      "translation": "暫時忽略細小的波動，就能明顯感覺出它以這個音為基準。尤其是「遠い国からはるばる殺しに」（從遙遠國度遠道而來殺人）這一段，音高相當穩定，很容易辨認。",
+      "source_sha256": "06f0c458586ec9e0e718c3f8f06da7bb375a592ac9901ad9b5438eae9599ac29",
+      "translation_sha256": "a1f6bc0a4617ddee06cdad15165cb9c43ce8b8d7d7a0f89adc86b3ea5d2aac6f"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "##### NAS – Represent",
+      "translation": "##### NAS – Represent",
+      "source_sha256": "001fcdc350532565fbe9f481d92b6a383d5e5027ba7c70cc8bdbe2bca655a6fc",
+      "translation_sha256": "001fcdc350532565fbe9f481d92b6a383d5e5027ba7c70cc8bdbe2bca655a6fc"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "東のレジェンドNASの一曲、バース序盤がこちらは*下がり気味のB音*を照準にしています。",
+      "translation": "這首東岸傳奇 NAS 的作品，verse 前段瞄準的是*略低於標準 B 的位置*。",
+      "source_sha256": "ef01f4996c3ab21183e966742299918ecf8a2d32f4f1eca2253f5c25f8e82e01",
+      "translation_sha256": "7f9eb913078a98a51431776fed0696bb0c983dcc6c35d6e35a83246a59945d85"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "曲が進んでいくにつれ、ちょっとずつ照準ピッチも高まっていきます。そういう点で照準ピッチというのは、バイブスをコントロールする一要素という風にも言えます。",
+      "translation": "隨著歌曲前進，瞄準音高也逐漸上升。從這個角度看，它也是控制整體氣勢與氛圍的要素之一。",
+      "source_sha256": "bf570dd818a19bd63037b5ff23b85766fb814a1ac2b06d51aeaac449cacad4f1",
+      "translation_sha256": "02754e62735bca86b99b2c5f99f26e6fbb5ea604c079567ace305995dd46938e"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "##### Awich – WHORU? feat. ANARCHY (Prod. Chaki Zulu)",
+      "translation": "##### Awich – WHORU? feat. ANARCHY (Prod. Chaki Zulu)",
+      "source_sha256": "a4d39e4fc428974795c48cffff6bf9d6633a4ebd5af81b8097e8e963e98eb19f",
+      "translation_sha256": "a4d39e4fc428974795c48cffff6bf9d6633a4ebd5af81b8097e8e963e98eb19f"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "こちらのAwichの1stバースでは、かなりハッキリとB音を中心に据えてその周辺の音でラップをしています。「買う」で伸ばしているところが、一番分かりやすいですね。",
+      "translation": "Awich 的第一段 verse，很明確地以 B 為中心，在周圍的音高活動；其中「買う」拉長的地方最容易聽出來。",
+      "source_sha256": "e368365176942aeee0399f03f27d1aa0a8b4e39e36ae8cd70aa05d8d685e6b10",
+      "translation_sha256": "6f46459af447a3151f0ee232f5688f9ee6f73cda244d117ffbe131830c8ded3f"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "照準を持ちつつ、「マフィア」「キャリア」のような語尾は*その語本来の抑揚にしたがって発音する*ことで、“歌”と“喋り”の均衡がコントロールされています。",
+      "translation": "她一方面維持瞄準點，一方面讓「マフィア」（黑手黨）、「キャリア」（職涯）等部分句尾*遵循詞語原本的語調*，藉此調整「唱歌」與「說話」之間的平衡。",
+      "source_sha256": "b36d31f0ef9f9de763abc0c1c3468680662393f7e2acbbb72a9eba239aeddc3a",
+      "translation_sha256": "70bfc477a1edd5d11c6828590da9d08cf2068316b561096f5d610b86dcf5a248"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED003TOKEN(※ピッチはおよその位置、精密な測定ではありません)",
+      "translation": "SQPROTECTED003TOKEN（圖中只標示大致音高，並非精密測量結果。）\n\n> [!note] 圖內文字譯註｜詞語與瞄準音高\n> 「照準」＝瞄準的音高。「マフィア」＝黑手黨；「キャリア」＝經歷／資歷。原圖把這兩個詞分音節放在音高線旁。\n> <!-- sq-image-note: melody-13-003 -->",
+      "source_sha256": "1483f06f509e4861deb3cec7a17cc26c93e27e281ec101ebf8f693a7591f09cf",
+      "translation_sha256": "79093f43c31597a3e82e58cea9ab902ed726e683917da1679509e34e5866de89"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "対してANARCHYの方は、ぼんやりとD〜E音あたりに照準が見えますが、ピッチの曲がりくねりが大きく、半音刻みのピアノの鍵盤では出せない音領域の表現が際立っています。音楽的にも文字どおりアナーキーという感じです。",
+      "translation": "相較之下，ANARCHY 的瞄準點約略落在 D～E，但音高的彎曲變化更大，充分展現了半音一格的鋼琴鍵所無法表現的區域。在音樂上，也很有他名字所暗示的無拘無束感。",
+      "source_sha256": "7048ebfedc9c1bd5d403019723348c950e68d837ce70acf90ad2e52288fdf5af",
+      "translation_sha256": "1c1b7f16bc42d4d6e0cf1b864dd3a7417026044a03dfec1684b5ca9c73be3019"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### 局所的にピッチが安定するラップ",
+      "translation": "#### 局部音高穩定的饒舌",
+      "source_sha256": "e889f4ec466c06b6f4d169f33d80eda5412a489603d03f405f97be7dbd29fb4f",
+      "translation_sha256": "1ca7a62ef4ba6ad9a3620f0e1ce59815f9f5d1a04122f4965d4f69c3c466ac0e"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "また、ひとつの曲の中でピッチフリーな部分とピッチが安定した部分がうまく入り混じっているようなものも当然あります。特に、*その曲にとって重要な部分にメロディ感を持たせる*ことで、リリック自体のパワーに歌のパワー、メロディのパワーを上乗せしているような例も見られます。",
+      "translation": "當然，同一首歌也可以混合音高自由與音高穩定的片段。尤其是在*重要位置加入旋律感*，就能在歌詞本身的力量之外，再疊加歌唱與旋律的力量。",
+      "source_sha256": "204e70865faafb776ae183b34303b8274cdd16365084bdec380363bb710b9f84",
+      "translation_sha256": "7b7bd99da648d1ad6dc7222107374da6b8c9da7d398c5a10891596df0e275ddb"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "source_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7",
+      "translation_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "こちらははじめのバースは比較的ピッチ感が自由で、フックから次第にピッチの照準として*D音*が見えはじめ、「永遠に消えない謝罪の気持ち」がかなりクッキリとDの音をとっています。",
+      "translation": "這個例子的第一段 verse，音高較自由；進入 hook 後，逐漸能聽出以 *D* 為瞄準點，其中「永遠に消えない謝罪の気持ち」（永不消逝的歉意）這句，D 的音高尤其清楚。",
+      "source_sha256": "d9957b3271ab44ad017d70210ba5f4a8de633fb844c6b1beccbdc171b15a0ce1",
+      "translation_sha256": "1051899d6989d9f6e16279c232af359d106f88dc0b096a9f38832541fcc57f45"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "2バース目も、バースを進んでいくにつれてD音に的が絞られていきますね。",
+      "translation": "第二段 verse 也隨著推進，漸漸把瞄準點集中到 D。",
+      "source_sha256": "2b85250679f69bf604d49dfdfc7d9a7cc0d658bf291aa096ba288f76c974a9b4",
+      "translation_sha256": "781de7fa3eedd3cc00f7babe5af26738572f06719de3ccb245296e1df0e3f505"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "この曲の場合、心情をポツポツと独白するようなバース部分では喋り調で自由なピッチ、聴き手にメッセージを伝えるようなフック部分はどことなくメロディ感のある安定したピッチという、パート間のコントラストのようなものも意識されているように思います。",
+      "translation": "在這首歌裡，像獨白般零星吐露心情的 verse，採用接近說話的自由音高；向聽眾傳達訊息的 hook，則採用帶有旋律感的穩定音高。作者認為，這可能也是刻意經營的段落對比。",
+      "source_sha256": "5680903bf945ef98e40e88ff97eb9ce115faa5d2270bda4eefa2468ee77400ad",
+      "translation_sha256": "9a088e426d086daf5a292ed6cc0562f4814d876d824b73bcbacf95c7c6d4ccb8"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "##### GOMESS – フリースタイル 2017.9.4 下北沢THREE",
+      "translation": "##### GOMESS – フリースタイル 2017.9.4 下北沢THREE",
+      "source_sha256": "770bc95b567e0fb0b70ddaaa3b8faebcdbf48b97abe72f79327815d628b19af9",
+      "translation_sha256": "770bc95b567e0fb0b70ddaaa3b8faebcdbf48b97abe72f79327815d628b19af9"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "こちら、語りかけるような口調で全体を通してピッチはかなり柔軟なんですけども、2:05から繰り返される「HipHopっていうのは」というフレーズは、よく聴くと4回ともほとんど同じピッチをとっていることが分かります。鍵盤上で近いところに当てはめると、HipHopのヒがF音、それ以降が下がってD音です。",
+      "translation": "這段演出整體接近對人說話，音高很有彈性。不過，仔細聽 2:05 起重複的「HipHopっていうのは」，會發現四次幾乎都用相同的音高。若對應到最接近的琴鍵，開頭的「ヒ」約為 F，後面降到 D。",
+      "source_sha256": "1355416b95101017706c9ec6cef72805b82d88e70ef888bd219ff329691be64e",
+      "translation_sha256": "625f27199d9f550dc5b6580a3014ae00f0beaa0e9bcb14d4d34b605663ad5654"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "このあたりが本当に、「一見ピッチなどなく叫んでいるように聴こえるが、実はピッチがちゃんとある」という形のギリギリのラインかなと思います。喋りの体をしているのだけども、その奥には歌心もある、というラップミュージックの奥深さが顔を覗かせるワンシーンです。",
+      "translation": "這大概就在「乍聽只是沒有音高地吶喊，細聽卻有明確音高」的交界。外表像說話，內裡卻藏著歌唱的心意，正好展現了饒舌音樂的深度。",
+      "source_sha256": "0c605d1d8ecfd9429791ba5fae7798ae99817db60779bd4a5e8f846dd26e0bda",
+      "translation_sha256": "67622067a61cbad3b2ba19be3de4cffe548f831f2a2e54e1569297fe2092b768"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "### ピッチの曲線・直線",
+      "translation": "### 音高的曲線與直線",
+      "source_sha256": "bd526fecc6231418f6b5fd158d066c374460118ca0a605fc19ba2a54d596fc6a",
+      "translation_sha256": "83c1baff4fef88c898e1b63b422a53332f146729db15ed2ecc7146ec2b91c9be"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "こんな風に、ラップはピッチが「かなり揺れ動く」ものから「かなり一定」なものまでグラデーション状に存在し、それがひとつのバースの中で多様に変化することで音楽を彩っています。",
+      "translation": "饒舌的音高，從劇烈波動到相當固定，形成連續的光譜；而且這些狀態能在同一段 verse 中不斷切換，豐富音樂的色彩。",
+      "source_sha256": "935156695db81b8eeae4a09b1ee50869e0c1e4d5075674c7a4a606d4b1e61a51",
+      "translation_sha256": "08617f6a5466050f239f37a4c136a4c5427e494f6122b683d2c15de2df524d56"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "こんなイメージで、鍵盤楽器だと決まったところのピッチを直線的にしか奏でられませんが、ラップならグネグネと複雑な曲線を描くことが容易にでき、かつその中に照準とするピッチが存在する場合(としない場合と)があるということですね。",
+      "translation": "鍵盤樂器通常只能奏出固定音高，呈現一條條直線；饒舌卻很容易畫出彎曲複雜的音高線條。這些曲線之中，有時存在瞄準音高，有時沒有。",
+      "source_sha256": "1dcc6c6b6b833a69295276a280f9d24ee08d648449af9b17dd426868c5308873",
+      "translation_sha256": "a895b57e8467e83d11da2588e68f78b888914cef562a4b7b36fa0d3e016f4157"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "そして「照準」が存在する場合でも決してそのピッチにピタッと固定されているわけではなく、単語の抑揚にしたがった変動や、逆に本来の単語の発音とは異なるアクセントをつけたりして、それがフロウの一構成要素となる。",
+      "translation": "即使有瞄準點，也不代表每個字都緊貼它。音高可以隨語調變化，也能刻意偏離詞語原本的重音；這些都是 flow 的構成要素。",
+      "source_sha256": "b9d1724ddf46fed31c44b4b290dbe0a7c72685191386dfda7051ad18f0547c25",
+      "translation_sha256": "e7fffa2207b416bca4c3b8d97c8833495cd8e2c3017f9c22a1821eba0c76c4eb"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "#### 照準の上か下か",
+      "translation": "#### 放在瞄準點上方，還是下方？",
+      "source_sha256": "32beb9aa2bca826e3f0bcb05adc6cd2cbb9b9920ccc5543d70563f78af699652",
+      "translation_sha256": "067a7ba1d21f1501f2a1b21e10a2e1524bf94f691e701ab3b9f03de13708dbed"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "また、照準を決めたとして、言葉の抑揚をその照準に対してどうあてていくかの選択があります。例えば「冷たい」という言葉は、真ん中の「めた」が高めで、端っこの「つ」「い」が低めというのが語本来の抑揚ですが…",
+      "translation": "決定瞄準點之後，還得選擇如何把語言的高低起伏放上去。例如日文「冷たい」的語調，中間「めた」較高，兩端的「つ」「い」較低。",
+      "source_sha256": "993ec2398f6d55946376a3a893269e6e34de6af02a656c13900945540cebf28f",
+      "translation_sha256": "51067ed85fd52ff8822a91b203a395845e0a920e6a944682f77f278dca4f9d67"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜語音的高低\n> 「高」「低」分別為較高、較低的音高。「つめたい」意為「冰冷的」：圖中「つ、い」在低處，「め、た」在高處。保留假名與語音音高的對位。\n> <!-- sq-image-note: melody-13-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "92e3ddc0740e4f0939025297507a4bd67edc05f7750145c2dbfb052042772378"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        44
+      ],
+      "source": "もしこの抑揚をキープしたままラップに乗せる時には、大別して次の2とおりが考えられます。",
+      "translation": "如果保留原本語調，再放進饒舌裡，大致可以有兩種方式。",
+      "source_sha256": "19ebe27cf2ab3ec9dcc9035b7813faeb1f66de15551dbb7d9c2a68eaa5358121",
+      "translation_sha256": "6771f8d6cef44d20595acc770ba6195f72bd4e6b994d21d8a80c3bacadf580f5"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        45,
+        46
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜兩種「つめたい」的音高輪廓\n> 「照準」＝瞄準的音高；「つめたい」意為「冰冷的」。①橘色例子以黃色基準音高為起終點，中間「めた」較高；②藍色例子整體較低，尾音「い」再向下。\n> <!-- sq-image-note: melody-13-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "9f5744f5f2e12cd7004f8268624386df4e8fc3968db08251f39a57a1ddf56a06"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "①の方は出だしがすでに照準のピッチで、アクセントはそれよりも高くなるという形。②の方は、アクセントである「めた」が照準ピッチに来るように、他が低くなっている形。やはり前者の方が*アッパー*、後者が*ダウナー*な印象に結びつけやすいはずです。",
+      "translation": "①一開始就位於瞄準音高，重音再往上抬。②則把重音「めた」放在瞄準點，其他部分降到下方。前者比較容易形成*向上、亢奮*的印象，後者則比較容易形成*向下、低迴*的印象。",
+      "source_sha256": "3b9da74808f2d5ae34a96ae7aeba7914980b180d14ef9ee47841d75cb368066c",
+      "translation_sha256": "7c478e763650e892ed7104683afaf68b2fa4c35d178e38a731cb8a65623dde36"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "したがって例えば「基本的にはダウナーなあて方をしつつ、強調したいところはアッパーなあて方をする」といった方法で、「安定したピッチの供給」「自然な抑揚」「バイブスの表現」を全て成立させることもできます。",
+      "translation": "因此，也能以「大部分放在下方，想強調時才抬到上方」等方式，同時兼顧穩定的基準音高、自然語調，以及情緒與氣勢的表現。",
+      "source_sha256": "f08d486031fcfdbfe1b26c399091a2298bb575a5e038ec0eb549a565ef7f32dd",
+      "translation_sha256": "d1368142b7cdf895d9035766079a899d24bece89a87041abe5226a35fad4b68e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49,
+        50
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜饒舌的瞄準音高與詞句\n> 「照準」＝瞄準的音高。詞句「今日は何もいいことがない」＝「今天什麼好事都沒有」。原圖用假名及漢字標示各音節的音高輪廓，保留其位置。\n> <!-- sq-image-note: melody-13-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "f50688a038ca55fd6f92fc8e3de0d0ae348c38c074c09499b99f847941784f30"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "#### オートチューン",
+      "translation": "#### Auto-Tune",
+      "source_sha256": "cbc5f0c997b077905ec4bc3485bab154eaf1353a095ef4603899f22abdf6af01",
+      "translation_sha256": "20c1c5bba91d703d3aefd97b14bfe5abee0737f57025a4d21a49c9e03f7b83ba"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "ちなみにラップにオートチューンのエフェクタをかける行為は、こうした曲線状のピッチを強制的に階段状に均すことを意味します。",
+      "translation": "對饒舌施加 Auto-Tune 效果，可以理解成把原本連續彎曲的音高，強制修整成階梯狀。",
+      "source_sha256": "2309b709fdfc46807df0035be4fe502169ebdc4dc709d136ba5daa284b7f580a",
+      "translation_sha256": "926cdb775ff06974964e5df02c5decbe7b280061dc12f5352f5f33629276ed66"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54
+      ],
+      "source": "そして階段になっている箇所が、いわゆる「ケロケロボイス」として聴こえてくる部分というわけです。",
+      "translation": "那些明顯的階梯轉折，正是俗稱電音修音聲、機械化人聲的聽覺效果來源。",
+      "source_sha256": "28555014c5f71f50ab0b49d6a03b1399899dbe59e1ec5ca9ad374e42cfd7539e",
+      "translation_sha256": "9bf6d3e1ea98db0bdbb35322cf2a35bc216ab3db60d77c77e1d99307ea64aeec"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        55
+      ],
+      "source": "### トラックとの調和・不調和",
+      "translation": "### 與伴奏的協調或衝突",
+      "source_sha256": "8523a8e2b9f3d5c2743cb3d0bb1356a7e75dae01b4e2a578ee5824e4122a89bc",
+      "translation_sha256": "4b9ac4190eb7cec7fca2e676f8294c3d8099a4ae08618ecbd6b9f62fcadabc33"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        56
+      ],
+      "source": "面白いことに、上で挙げた5つの例ではみな、MCたちが選んだ基準ピッチというのは**トラックのキーと非常によく調和する音**になっています。つまり、トラックが鳴らしている音階に含まれる音で、かつ連打しても安定する音が選ばれているのです。きっと経験の中で、*トラックに対して気持ちの良い音の位置でラップをする音感や技術*を会得しているのではないでしょうか。",
+      "translation": "有趣的是，上述五個例子中，MC 選擇的基準音高，都是**非常貼合伴奏調性的音**：不只屬於伴奏的音階，而且反覆使用也能保持穩定。作者推測，他們可能是在經驗累積中，掌握了*找到貼合伴奏、聽起來舒服的音高位置*的耳力與技巧。",
+      "source_sha256": "4a7c3ddcdfe2b87ad6c484ffa613a878ed766faba1dbf9b8f83ab9ebb1aa692b",
+      "translation_sha256": "060258ca8305886342215b1e0d6c9fb43dc389f29d2b8fd0e020d5ee43d3dcc4"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "仮にオートチューンでピッチを均すにしても、均したそのピッチがトラックとゴリゴリに不協和となるような音の場合、どうしてもリスナーが違和感を生じる可能性は高まります。あるフロウが心地良い/心地良くないという印象があった場合に、そこにトラックのキーとラップのピッチの関係性が要因として絡んでいる可能性は十分考えられます。",
+      "translation": "即使透過 Auto-Tune 把音高修整整齊，如果修整後的音仍和伴奏強烈衝突，聽眾感到不協調的可能性還是會提高。當我們覺得某種 flow 舒服或不舒服時，伴奏調性與饒舌音高的關係，也可能是原因之一。",
+      "source_sha256": "65cfddbdead1481a565579fe61be27f592aa5557ddd4ca84840801c1e42e00ae",
+      "translation_sha256": "65365212f36912ad13e3ded6d0f93ea71c674f42b3edce0f4549102f0d13fba9"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "そこでこの記事では、トラックに対するラップのピッチの位置取りとそれがもたらす聴覚印象の関係性について論じていきます。",
+      "translation": "因此，這一篇要討論的，就是饒舌相對於伴奏的音高位置，以及它帶來的聽覺印象。",
+      "source_sha256": "707f2c51b8b7833e8ecb7386f3f628a1d648603f606afa0641c9482163f07e9f",
+      "translation_sha256": "8efd6c81016afb0b520bdd1224592fc03768d7e8ff59d5276dad5b6bb9b00139"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 2. ラップとメロディ理論",
+      "translation": "## 2. 饒舌與旋律理論",
+      "source_sha256": "b7429ceb1ebb3b4203a0d8cdb66dbe1ca8ce0d0eacddda1a63516d811e28a03c",
+      "translation_sha256": "91c0904f386318acf6b4e03867ee0d39c810a2d000bbf8f3b369e85e1f6d7aa6"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "まず、これまでの音楽理論の内容の中から特に今回の話と関わってくる部分を雑におさらいしていくと…",
+      "translation": "先簡單回顧先前理論中，和這次主題最相關的內容。",
+      "source_sha256": "bf0755aaaf8d3d9a08f586c4c73e37fec82fd909d21640d3c334086118b7dfc8",
+      "translation_sha256": "48cbce61461bc77db1a23f26a30be5343a593661010a5a6b0e5d935daed010f8"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "### メジャーキーとマイナーキー",
+      "translation": "### 大調與小調",
+      "source_sha256": "c0ecb027d95f519b5cd3cc3a4667e1036cc426d86b95fb248a6ee260ab1eef84",
+      "translation_sha256": "43c9619b5bfb5aee5337b4f42fc5f4759e3620052012d5f98ac9a75cce4b2ed0"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "ポピュラー音楽の基本は「メジャースケール」と「マイナースケール」の2つである。あるメジャースケールには、必ず“親戚”となるマイナースケールがいて、親戚関係のふたりは音階を構成するメンバーが同じである。",
+      "translation": "流行音樂的基本材料包括大音階與小音階。每個大音階都有一個像親戚般的小音階，兩者使用完全相同的音。",
+      "source_sha256": "abde4bd458ef3e335685690de5d85f988476650e93c9705bc3ef3d67c11e1616",
+      "translation_sha256": "199979ce6c8adf1fbd2cd4d3f82c8e0008d94e0559d013090c447970e6f14ea0"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        64
+      ],
+      "source": "このペア関係を「レラティヴ」と言うのでした。2人の違いは単にドとラのどっちが中心に感じられるかという認知の差だけです。  \nドが中心としてふるまった場合には曲の印象はおおむね明るくなり、その曲は「メジャーキー」であるという。一方ラが中心としてふるまった場合には曲の印象はおおむね暗くなり、その曲は「マイナーキー」であるという。",
+      "translation": "這種配對稱為 relative，也就是關係大小調。差別在於聽覺上把 Do 還是 La 當成中心。以 Do 為中心時，整體通常較明亮，稱為大調；以 La 為中心時，整體通常較陰暗，稱為小調。",
+      "source_sha256": "f9aa9dda48a83eee2ae25f358e6c4e7c200ec0c62ea95ad61ba980c75c16f72b",
+      "translation_sha256": "2a1182a8eccbfbe2faffe358d1dae896604c609066de88d3326f5e144e3c17f6"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        65
+      ],
+      "source": "「階名」のシステムにおいては、キーの高さがどこであろうとキーの中心をド(マイナーキーならラ)と呼んでドレミを振っていく。",
+      "translation": "在本教材的階名系統裡，不論調的絕對高度在哪裡，都把大調中心稱為 Do、小調中心稱為 La，再依序標示其他階名。",
+      "source_sha256": "373b0cbbf1e4a1a538277bba320a5720c94000390d1eb134d1f671b645d04a05",
+      "translation_sha256": "b686039993de5bbb9b04fccc741cf6bbb47ed69ad28d507f4bd89871ce3aea79"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "SQPROTECTED012TOKENEメジャーキーの各音を「階名」で読む場合",
+      "translation": "SQPROTECTED012TOKEN以階名讀取 E 大調的各音\n\n> [!note] 圖內文字譯註｜音名與唱名\n> 「音名」由左至右是 Mi、Fa♯、Sol♯、La、Si、Do♯、Re♯、Mi；「階名」＝相對唱名，依序為 Do、Re、Mi、Fa、Sol、La、Si、Do。\n> <!-- sq-image-note: melody-13-012 -->",
+      "source_sha256": "9426ddd9a495685f174f94574ed4bdee2ca64090c3585fcbfcf74c6148d6a37b",
+      "translation_sha256": "bbe49a52ec789ed9bda7e7ad228b1a6a4964931d209c96e2199e7c0b67e64184"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68
+      ],
+      "source": "こうすることで、異なるキーの曲もみな同じ「ドレミファ…」で論じることができるようになる。",
+      "translation": "如此一來，不同調的歌曲，都能用同一套 Do、Re、Mi、Fa 等名稱來討論。",
+      "source_sha256": "3f7edf1b172991cd8385358b819ae302a804675211c2ec53881d5422b8d22dcb",
+      "translation_sha256": "f496f8f221a394be4238ee8ef322067b6e1494ec6afa9f3e2643c55a649b4b98"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        69
+      ],
+      "source": "### キーと安定音",
+      "translation": "### 調性與穩定音",
+      "source_sha256": "96314860add9077e2e8e5f94bf80406cc81975ef0923480a1cb850033c6b34f8",
+      "translation_sha256": "4680fff33b5a9583e8edf065f1a75f9f39aa562f2cd3115e02ba09b12bf5522c"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        70
+      ],
+      "source": "キーの中で音階の各音には安定性の差があって、メジャーキーにおいては*ド・ミ・ソの3音が安定している*。",
+      "translation": "音階中的各音，穩定程度不同。在大調中，*Do、Mi、Sol 是三個穩定音*。",
+      "source_sha256": "8cd56310171d8b436485033a628dc23983369e70743d1893a34927915e69ed1b",
+      "translation_sha256": "23235363d13aa0fe0fca236d6fd589db1ec8c916816d587f36f6f115cd61d5ae"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        71
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        72
+      ],
+      "source": "上の楽譜はCメジャーキーの例ですが、どのキーにおいてもi・iii・v番目の音が安定音になるのは同じです。",
+      "translation": "圖中雖以 C 大調為例，但換到其他大調，仍然是音階第一、第三、第五音具有穩定性。",
+      "source_sha256": "924ea083c2c558c35cca280bc3346bd1679d08ff1cab38671bf2fad0cf08301d",
+      "translation_sha256": "dcacae73db797824057f4f19f104d6102185573530a8fb3d783dc56618b99d67"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        73
+      ],
+      "source": "そしてこれはIII章になってから詳しく述べられることですが、マイナーキーにおいては**ラ・ド・ミの3音が安定し、ソの安定感は落ちます**。",
+      "translation": "第三章會進一步說明：在小調中，**穩定音變成 La、Do、Mi，Sol 的穩定程度則下降**。",
+      "source_sha256": "0e3afe98f5aaefe001568e1cbe1b627b7c3edf37bc37bd3ce9cebb75c417a8fb",
+      "translation_sha256": "9d43a621734e425af35c37b5f9e405438b47142c5626ddc1195ec0d9ba924e1b"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        74
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        75
+      ],
+      "source": "#### 安定音/不安定音とラップ",
+      "translation": "#### 穩定音、不穩定音與饒舌",
+      "source_sha256": "12ed25740018342493a9ef96cc564ebf104aa4b0c2ea61f43fef054cb0bff05c",
+      "translation_sha256": "c95c9ce8060d647b1d2a052c875173cc57b1d4a35680992e2286df4704982704"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        76
+      ],
+      "source": "この安定音/不安定音の概念がラップのピッチ取りにおいては重要で、基準として据える音とし*て安定音を選べば文字どおり音響的に安定感のあるラップ*になり、*不安定音を選べば何らかの形でリスナーに揺さぶりをかける*ことになります。上の5例では、選ばれたのはいずれも安定音でした。",
+      "translation": "這個區別，對饒舌的音高選擇很重要。*以穩定音為基準，能帶來聲響上的安定感；以不穩定音為基準，則會以某種方式牽動聽眾*。前面五個例子，選的都是穩定音。",
+      "source_sha256": "3c1365a30f1f766f8b2150b069f7a010c4ed5ed79917a7ccf40ac936a0323a3b",
+      "translation_sha256": "935b876ed27e1726a699f842888a96dd8b155df785952c84ff0427364628675e"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        77
+      ],
+      "source": "| 曲 | キー | 照準ピッチ | 階名 |\n| --- | --- | --- | --- |\n| 人間発電所 | B<sup class=\"symbol-accidental\">♭</sup>メジャー | B<sup class=\"symbol-accidental\">♭</sup> | ド |\n| Represent | Eマイナー | B | ミ |\n| WHORU? | Bマイナー | B | ラ |\n| 漢 back | Bマイナー | D | ド |\n| GOMESSのフリースタイル | Gマイナー | D | ミ |",
+      "translation": "| 歌曲 | 調性 | 瞄準音高 | 階名 |\n| --- | --- | --- | --- |\n| 人間発電所 | B♭ 大調 | B♭ | Do |\n| Represent | E 小調 | B | Mi |\n| WHORU? | B 小調 | B | La |\n| 漢 back | B 小調 | D | Do |\n| GOMESS 的即興演出 | G 小調 | D | Mi |",
+      "source_sha256": "40d3a013b4c96ad457bcd94c821232965526b681ee69535ba60d7074ee0f4178",
+      "translation_sha256": "501781d02801808b7c2467f4f9eb1598186b080b52a7ff35d7f7308109dcc00e"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        78
+      ],
+      "source": "ものの見事に、ラ・ド・ミのどれかです。これは決してそういう例を頑張って引っ張り出してきたわけではなく、本当に安定音の方が多数派なはずです。根本としてラップを音階に沿わせるかどうか自体は自由なわけですが、いざ沿わせるとなった場合には、安定音を選ぶ方が(良くも悪くも)ベタな選択であると言えます。",
+      "translation": "恰好全是 La、Do、Mi 其中之一。作者強調，這並非刻意挑選才湊出的結果；實際上，使用穩定音的情況應該本來就比較多。饒舌要不要配合音階，當然完全自由；但一旦要配合，選穩定音就是較常見、也較典型的做法，好壞兩面皆然。",
+      "source_sha256": "fb0b099a9ee897cc7150ce58abce81d67880779f2e5d4e5ae1b262e95c88d5d1",
+      "translation_sha256": "c9a2463296fb7f7f90deb72372f5de8072078973f1a9f45de04b88632b6c1275"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        79,
+        80
+      ],
+      "source": "特に興味深いのはNASのRepesentで、この曲はチューニングがやや特殊、通常のEよりもだいぶ低め、なんならE<sup class=\"symbol-accidental\">♭</sup>とEの中間くらいの位置にチューニングされています[^sq-1]。 するとNASのラップもまた*そのチューニングにぴったり沿うように通常のBよりも少し低い位置に照準を合わせている*のです。  \nこれはやはり、体感でピッチを合わせているからこそ、トラックのチューニングが落ちていればそれに応じてラップのピッチも半音未満の微細な次元で調整されているということだと思います。",
+      "translation": "NAS〈Represent〉尤其值得注意。伴奏的定音較特殊，比標準 E 低不少，甚至接近 E♭ 與 E 的中間[^sq-1]；NAS 也把瞄準點放在略低於標準 B 的位置，*剛好配合這個定音*。\n\n作者認為，正因他靠身體與聽覺感受來對準音高，當伴奏整體降低時，饒舌也跟著做出小於半音的細微調整。",
+      "source_sha256": "7e67f23286278978040d1d40bcfe96db0f57ad228d1ed53b12fc9c6ce906a41d",
+      "translation_sha256": "f0ffd4d700fb098fea8d46fe3dade5a03b50ed79260dfe0568199207cd50c74a"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        81
+      ],
+      "source": "さて、カーネル論で述べられたように、「安定音」「不安定音」と括られるものの中でもさらに各音には各音の個性があり、その選択次第で曲想に変化をつけることができます。ここからはそういったピッチごとの個性について見ていきます。",
+      "translation": "而且，正如 Kernel 理論所說，即使同屬穩定音或不穩定音，各音仍有自己的性格；選擇不同的音，也就能改變音樂表情。接著逐一比較。",
+      "source_sha256": "b68f69965be78c9caa97c6c64e7afb676fb2ba442677e19e7b01308ab6f10802",
+      "translation_sha256": "acc7ec6de31b27c04e27dedd48d36ded88ed098224c0adae234b6e596c069c75"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        82
+      ],
+      "source": "## 3. マイナーキー上でのラップ",
+      "translation": "## 3. 小調伴奏上的饒舌",
+      "source_sha256": "6ba9cbe0b4e41212e3e480a08f434758cdcd1875663f612bc82e2503f6d8f999",
+      "translation_sha256": "6b5e5e9765e087504db269eb1a1dba4cfeffc182251680b7ed8076302da17e17"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        83
+      ],
+      "source": "まずはマイナーキー系統のトラック上で異なった音取りをしている曲を聴きながら、違いを聴き比べていきます。",
+      "translation": "先聽在小調伴奏中，採用不同音高位置的作品。",
+      "source_sha256": "edfbddec2424c28651605cdb3943b4fac10edb7f097e28b0d28a0692e1e19407",
+      "translation_sha256": "64fee87d7d3b343b31e2365bcd94cf9e26f9cb14ab08c985c379867c22892f76"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        84
+      ],
+      "source": "### ラを照準にしたラップ",
+      "translation": "### 以 La 為瞄準點",
+      "source_sha256": "138f15d3fc56ea8da2725fa298f2375dbeb2af9ac6057d12b9cb54d8ab16ae6b",
+      "translation_sha256": "48cdb19076e0d7429e0ddde4ecb626d959f686376828f12f4fb4be71f07a685d"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        85
+      ],
+      "source": "マイナーキーの音階の中心、リーダーであるラの音は、最も音楽を安定させる働きに長けています。",
+      "translation": "La 是小調音階的中心與領導者，最擅長讓音樂安定下來。",
+      "source_sha256": "f753c66d71f0a946effaae31d0826dd8e7302cc1ee1a85f00358170452815887",
+      "translation_sha256": "2a1c01a35c2d2c4454abd5fc025dffe0ae6b158358b3e0fe795012b66c80cf4a"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        86
+      ],
+      "source": "##### BAD HOP – Kawasaki Drift",
+      "translation": "##### BAD HOP – Kawasaki Drift",
+      "source_sha256": "8b87589fe31ff54b84901a09131ff3cea91f710cf9ca707694f5c21726563150",
+      "translation_sha256": "8b87589fe31ff54b84901a09131ff3cea91f710cf9ca707694f5c21726563150"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        87
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)キー：D<sup class=\"symbol-accidental\">♯</sup>マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)調性：D♯ 小調",
+      "source_sha256": "688c5b8302d359628f4d6c8e16a5e3f571caf0ed65c47e2f658cde4bfa4583e4",
+      "translation_sha256": "d1628b46b28ce85bff9d6af3df6fadbb53afe4cd686a2fa7c1943b63ccbba211"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        88
+      ],
+      "source": "こちらはフック部分が、やはりラの音が中心ピッチになっています。オートチューンがかかっているので、ピッチ感が非常に分かりやすいはずです。ラは音響として非常に安定しているため、曲想としては堂々と物怖じしないような印象、*セルフボースト*の感を生み出しやすい音だと思います。",
+      "translation": "hook 的中心音高就是 La。由於使用了 Auto-Tune，應該很容易辨認。La 在聲響上非常穩定，容易形成堂堂正正、毫不畏縮的氣勢，也很適合展現自信與自我誇耀。",
+      "source_sha256": "84a3c2c072940b052924566eff1051a7ad93276a53870dd2a2c3f189ba576112",
+      "translation_sha256": "3f1d0e9133a7f7fb51012aeb40cff1f96a9e91b382f0d31a494de7faee12aebb"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        89
+      ],
+      "source": "一方のバースでは各人が各人のフロウを披露し、間に何度も挟まるフックでは安定した中心音でのオートチューンという交互交互の順番になっていて、構成としても非常に巧みです。例えば印象的な「Skrr, skrr」のピッチは*不安定音のソ*で、フックで一旦落ち着いた場を荒らすのにはバッチリの選択です。",
+      "translation": "verse 中，各人展示自己的 flow；反覆插入的 hook，則以 Auto-Tune 穩穩落在中心音。兩種狀態交替，結構也很巧妙。例如令人印象深刻的「Skrr, skrr」，音高是*不穩定的 Sol*，正適合打破 hook 剛建立的安定。",
+      "source_sha256": "63629613d2e2d1c4dcbebb22c036f075d1e91e9dfa5bd693bb7d2a9c30a01337",
+      "translation_sha256": "9c31e2cdcce6ce6b549e1553da84bdf4d5c3444f39373ecf8a69a44256265d75"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        90
+      ],
+      "source": "これはラ単独の性質というより編曲状の組み合わせ論ですが、特にこういったトラップ系のビートではベースが同じくラの音にどっしりと居座っている比率が高いため、ラを照準にラップをするというのはそのベースとユニゾンで共鳴することを意味し、それだけ重さを感じさせることになります。",
+      "translation": "這不完全是 La 單獨的性質，也和編曲有關。這類 trap 節拍的低音，經常長時間停在 La；饒舌也以 La 為瞄準點，就會和低音形成同音呼應，讓聲響顯得更有重量。",
+      "source_sha256": "b7b09e24c3643c4793f362eb8df1fbf9e3fbe0cf57837871cd864c95988fbe61",
+      "translation_sha256": "95b54a72e4198c52ea9efceff8afd6956bf84e9f5d2ee368c4d63b85cb746c2e"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        91
+      ],
+      "source": "##### The Notorious B.I.G. – Suicidal Thoughts",
+      "translation": "##### The Notorious B.I.G. – Suicidal Thoughts",
+      "source_sha256": "785acaf7923466757152baf448c6d62ce1522b87a360378d9b5c0f5d59076176",
+      "translation_sha256": "785acaf7923466757152baf448c6d62ce1522b87a360378d9b5c0f5d59076176"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        92
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)キー：Gマイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)調性：G 小調",
+      "source_sha256": "0cb8a3552ca84327abe210bcd1c1085f44c03ecf226e1a8f45d1ebf22b5eda20",
+      "translation_sha256": "3b3174eec6072848a46ae37cad333419061cafafc25efe70d64ec5bf7dd52ee5"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        93,
+        94
+      ],
+      "source": "ビギーのファーストアルバム「Ready to Die」のラストトラック。こちらまず0:43~あたりの序盤からラを照準にしています。ビートが入ってからはピッチ変動が多少激しくなりますが、それでも”worst/purse”のように肝心のライム箇所ではラが照準になっており、そのような状態が続いて2分過ぎの”People at the funeral”などはまたラに落ち着いているのが分かります。結局上下への揺れ動きはありつつも、一貫して照準はラにあります。  \nこの曲もまたベースがひたすらラを伸ばし続けているので、そこに対してラ照準のラップはなんら新しいカラーをもたらさないという意味で、モノトーンな印象を与えうる選択です。同アルバムの他の曲では多種多様なフロウが繰り広げられるなか、中心からさほど動かないモノトーンなラップは際立って見えます。心音で始まり心音で終わるストーリー性の強いコンセプトアルバムである本作品の最後の一曲、「自殺願望」でこの静かで高揚感のないピッチを照準に選んだところは実にハイセンスです。",
+      "translation": "這是 Biggie 首張專輯《Ready to Die》的最後一曲。約從 0:43 起，便以 La 為瞄準點。節拍進來後，音高起伏較大，但「worst」（最糟）、「purse」（錢包）等重要的押韻位置仍然瞄準 La；到兩分多鐘的「People at the funeral」（喪禮上的人們）一段，也能聽見他再次穩定在 La。雖然上下波動，基準始終沒有改變。\n\n低音也一直延長 La，因此饒舌沒有替它加入新的音高色彩，可能形成單色般的印象。相較於專輯其他曲目多變的 flow，這種不太離開中心的表現更顯突出。這張敘事性很強、以心跳開場也以心跳結束的概念專輯，最後以〈Suicidal Thoughts〉收尾；作者認為，選用如此安靜、沒有高昂感的瞄準音高，十分有品味。",
+      "source_sha256": "274abab6226fed696763f65ebf8b224b5c930a26ebd5542540bb3b4de972e3ea",
+      "translation_sha256": "6beddecac3cd0ce3e3a59d8a7da4cc91e71cfd4f2387a3c22f65587de42164e7"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        95
+      ],
+      "source": "#### ライムとの連携",
+      "translation": "#### 與押韻的配合",
+      "source_sha256": "e7a5fc86d354b8692de97e33c12e041873ede591aae91ce47c3d19987ea86e97",
+      "translation_sha256": "f26fbfba630f5117845e6d9b4c86f48722a5b70d8141d850f0ee776253cff120"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        96
+      ],
+      "source": "基本的には自由なピッチでラップをしつつも、ライムの部分だけは一定の安定音を叩くことでこれを際立たせるというテクニックもあります。",
+      "translation": "也可以讓大部分音高保持自由，只在押韻處打到固定的穩定音，藉此凸顯韻腳。",
+      "source_sha256": "4711444560c94521016087d612c00cc43a72cd505be29839510b7a285d13fff6",
+      "translation_sha256": "345a6d529ddca7ca3baaa5c9d25708cdf0f01b8e79d7bed1e5c5a30db97b67b9"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        97
+      ],
+      "source": "##### Gottz & MUD – Cook Good",
+      "translation": "##### Gottz & MUD – Cook Good",
+      "source_sha256": "c296567f38d8b56742ccccf846abeadb53bfced32583b756a5cae642f623699f",
+      "translation_sha256": "c296567f38d8b56742ccccf846abeadb53bfced32583b756a5cae642f623699f"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        98
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)キー：F<sup class=\"symbol-accidental\">♯</sup>マイナー(下がり気味)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)調性：F♯ 小調，整體略偏低",
+      "source_sha256": "9a5c5e8472405250b82e89ebbb82dbcfb2728932fae0cd0b3d258fedb1003cfb",
+      "translation_sha256": "d0f2d2165b94558ec23e462e0e2935370874caedb7f984a6624de0af7697c172"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        99
+      ],
+      "source": "こちらは2ndバースに注目。「シューズ」「結ぶ」「ブンブン」といったライム部分でピッチが上にジャンプしますが、それが安定してラの音になっています。「中心音への到達」は聴き手にある種の満足感を与える効果がありますから、ライムがハマる気持ちよさと中心音に至る気持ちよさによるダブルパンチです。",
+      "translation": "注意第二段 verse：「シューズ」（鞋子）、「結ぶ」（綁起）、「ブンブン」（轟轟）這幾個押韻位置會往上跳，並且穩定落在 La。抵達中心音，能給聽眾某種滿足感；把它放在韻腳上，就能同時享受押韻契合與音高抵達中心的雙重快感。",
+      "source_sha256": "5c8e231a5c8c85b5bcb3a7257d29c508ab7994b30eb09c9a0c62509eaa1ec2ca",
+      "translation_sha256": "db2e3c2ca1229578c4651206ac734d5e288c79822e73932b97ea50f5d7fdbeab"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        100
+      ],
+      "source": "### ドを照準にしたラップ",
+      "translation": "### 以 Do 為瞄準點",
+      "source_sha256": "50805879d2ae59b21ef9de4a08d96380c46ab9f81806b02019f41cd0d4fc7eb0",
+      "translation_sha256": "df4836739599f7acf0a79f2a07f5d32bf54bfa56a17c240c612d0e52ff9a2ec2"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        101
+      ],
+      "source": "マイナーキーにおいてドを照準にラップをすることには、2つの大きな意味があります。1つ目は、単に中心より数段高い位置をとるので、比べると少し*軽さのある*印象になること。2つ目は、メジャーキーのリーダーであるドを鳴らすことで、全体のサウンド印象が少しだけ*メジャーキーに寄る*ということです。",
+      "translation": "小調中，選 Do 有兩個主要意義。第一，它比中心高幾級，因而相對帶有*輕盈感*；第二，Do 同時是關係大調的中心，強調它會讓整體聲響稍微*往大調靠近*。",
+      "source_sha256": "b479ecf71afd4aac9409b0875e8cedfd2a0f644051ab4476ea3c8e3caecfe505",
+      "translation_sha256": "b04c240a1f5c17abd3becd78f1b9b80830681818c217d87448bb3371dd6cb3e3"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        102
+      ],
+      "source": "##### JJJ – STRAND feat. KEIJU (Prod by KM)",
+      "translation": "##### JJJ – STRAND feat. KEIJU (Prod by KM)",
+      "source_sha256": "be00732ba7b79353432b7af369477f1629e800c5e6d084cbf71c4211ff9abcfb",
+      "translation_sha256": "be00732ba7b79353432b7af369477f1629e800c5e6d084cbf71c4211ff9abcfb"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        103
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)キー：Dマイナー(下がり気味)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)調性：D 小調，整體略偏低",
+      "source_sha256": "113d149e51524aa607a552252e9e5deea90f26eb8b9f5a6824de1b22c27b22af",
+      "translation_sha256": "200900170d4c7e65af8473e996e96d56b134777624312273aaf2eff48cdf5da0"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        104
+      ],
+      "source": "こちらはバースがかなりドの音を照準にラップしています。上で示した「中心音でドッシリ」の例と比べるとちょっと浮上感があって明るさの断片を感じるのは、トラックや声質の差だけでなくラップのピッチの差も影響しているわけです。",
+      "translation": "verse 相當明確地以 Do 為瞄準點。和前面穩穩坐在中心音的例子相比，這裡多了些上浮感與明亮的片段；除了伴奏與音色，饒舌的音高選擇也有影響。",
+      "source_sha256": "fde2ecd85e5ffbcbde845622a2d19dc6a1d39817611de7c2c7d48c239da3bd6e",
+      "translation_sha256": "0ea052e73a9bb4e195f082f736678521da3611a727a2bc69e16ac710236ffbad"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        105
+      ],
+      "source": "##### ishDARR – Sugar",
+      "translation": "##### ishDARR – Sugar",
+      "source_sha256": "d0ac8254ea436dbafeb464609779d269a9aeaa9bdc8a6456f4dfb8353bc77e5d",
+      "translation_sha256": "d0ac8254ea436dbafeb464609779d269a9aeaa9bdc8a6456f4dfb8353bc77e5d"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        106
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED027TOKEN)キー：G<sup class=\"symbol-accidental\">♯</sup>マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED027TOKEN)調性：G♯ 小調",
+      "source_sha256": "4f4baa3b347f8d906d8cceb1a3591b07889667fbb9bb2203886599ed7fb6d5a0",
+      "translation_sha256": "627462dbd139b40ed625d869667680edcf6dcab9dd8f955970cb49229cd4ba69"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        107
+      ],
+      "source": "こちらは、初めはややピッチが分かりにくいですが、20秒あたりから次第に*ドとラを行き来する*ようなピッチ感に的が絞られていって、バースが進むにつれどんどんメロディのハッキリした歌モノへと変化していきます。こちらの場合はラも頻繁に鳴らしているということで、なおさらドが中心よりも高いところにいるというその*上下関係*が分かりやすいと思います。",
+      "translation": "一開始不太容易辨認音高，但約 20 秒起，逐漸集中成*Do 與 La 之間的往返*。隨著 verse 推進，旋律越來越明確，也越接近歌唱。因為 La 也經常出現，更容易感覺到 Do 位在中心上方的高低關係。",
+      "source_sha256": "d6d837dd02e34a16cf5ae5a0133818310bdf8ebbdba19e6d7e50285a5358964f",
+      "translation_sha256": "c8ff2d847e96052271980be8a25b9b5a38bd44caec5b971160ed70dafe92543f"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        108
+      ],
+      "source": "この曲はラブソングの類ですので、中心音で王様のように構えるというよりは、相手に訴えかけるような対外性があった方が説得力があります。その点においてこのドという照準は、ぴったりだと言えます。",
+      "translation": "這是一首情歌。與其像君王般坐鎮中心，更需要向對方訴說、朝外表達的感覺；從這個角度看，Do 是很貼切的選擇。",
+      "source_sha256": "22e844f6a6f0cc2b67d95308485b501eb69a218b2758997a3abe87fc733a53f7",
+      "translation_sha256": "487bce885018a86df9b6c4bf9b22929f7921f3f7cfd4d8497afabd2077988cb3"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        109
+      ],
+      "source": "### ミを照準にしたラップ",
+      "translation": "### 以 Mi 為瞄準點",
+      "source_sha256": "9f9b80cf20bccfcedce72984dcd0345ba336d167fa9aba1f02ad7250e82361e7",
+      "translation_sha256": "035bb82bb3c0acb6b2a5be64a2f4340ad1b3804c38c2e171bb6808779f58d689"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        110
+      ],
+      "source": "ミはドと同様に、中心音から離れたことによる高揚感のようなものが表現できますが、当然ドよりも高い位置の音のためその高揚の度合いは高く、その一方ドと違って「メジャーキーに寄せる」働きはありません。",
+      "translation": "Mi 和 Do 一樣，能表現離開中心所帶來的高昂感；位置比 Do 更高，程度也更強。但它不像 Do，沒有把整體往關係大調拉近的作用。",
+      "source_sha256": "d9d6514ce06b8c2f62e36b7c7d47ca3fbe411b8cf175909105e19a0c47418b64",
+      "translation_sha256": "dd7d64e9bc14bf97e9bd631decaef8b90d2a9a4e2272d1a81d0a50c43db4160c"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        111
+      ],
+      "source": "##### Jinmenusagi & DOT.KAI & ghostpops – Itchy/Tasty",
+      "translation": "##### Jinmenusagi & DOT.KAI & ghostpops – Itchy/Tasty",
+      "source_sha256": "0cb2f67b2ccc5bdd2926cc2a9a0f5e62d8179252e7399d2181e3a826ad63fba3",
+      "translation_sha256": "0cb2f67b2ccc5bdd2926cc2a9a0f5e62d8179252e7399d2181e3a826ad63fba3"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        112
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED028TOKEN)キー：Bマイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED028TOKEN)調性：B 小調",
+      "source_sha256": "976d02e2bb1d897752ff66a4eb25e5be61c32a08f9fc1d8446ee3a9d438cb7b1",
+      "translation_sha256": "0359045380a1d4abc4681289ffbe876588170a19d63f987f6a6e262378ec3ab0"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        113
+      ],
+      "source": "伊藤潤二のホラー漫画のキャラクター、不死身の女「富江」の絵と思しきジャケットに、ゾンビゲーム「バイオハザード」からのサンプリングフレーズ「かゆい うま」の連呼が非常に印象的ですが、この「かゆい うま」が*ミの音*になっています。そのあとバースもしばらくミを照準とし、進むにつれそれが少しずつ上がっていきます。1:09の「窮屈」あたりで、中心音のラ付近に到達していますね。",
+      "translation": "封面看起來像伊藤潤二筆下的不死女子「富江」，反覆出現的《惡靈古堡》取樣「かゆい うま」（好癢、好吃），也讓人印象深刻。這個反覆句落在 *Mi*；隨後的 verse 暫時也以 Mi 為準，再逐漸往上移，約 1:09 唱到「窮屈」（侷促、受拘束）時，抵達中心音 La 附近。",
+      "source_sha256": "8efdcfb998b52e7388f3e98bb87f855106c94333c143d3ba8a58923937f58005",
+      "translation_sha256": "341875e376ccc35a3ec7762f57a69130d4116b05f1b8e80efea5587a0c58676e"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        114
+      ],
+      "source": "これは非常にホラーを感じるトラックとリリックですから、もしこの「かゆい うま いったいおれ どうなって」を安定感抜群のラでラップしたらやっぱりミスマッチになってしまうはずです。「全然気持ちが落ち着かない感じ」を表すのにミはぴったりで、不気味な曲想に一役買っています。",
+      "translation": "伴奏與歌詞都帶有強烈恐怖感。如果把「かゆい うま いったいおれ どうなって」（好癢、好吃，我到底變得怎麼了）這些句子放在極度穩定的 La 上，反而可能不搭。Mi 恰好能表現心情無法安定的感覺，替詭異氛圍增加了一層效果。",
+      "source_sha256": "8a8a8b1dd4908df51b39dd9419bc0a9891a5b23c1f5fa79df936d8120e5a79d5",
+      "translation_sha256": "2b42202e5c930a91f09dc7968fb0ecb3a9d32d6d72724ac316a805de845c5242"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        115
+      ],
+      "source": "##### SALU – Tokyo Zombie",
+      "translation": "##### SALU – Tokyo Zombie",
+      "source_sha256": "2eb1c9d9fd88a46a700d8364b7b62b8a1969b3bb8e3cf194cc8acb2e8bd1dfd0",
+      "translation_sha256": "2eb1c9d9fd88a46a700d8364b7b62b8a1969b3bb8e3cf194cc8acb2e8bd1dfd0"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        116
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED029TOKEN)キー：Aマイナー[^sq-2]",
+      "translation": "[外部媒體（需連線）](SQPROTECTED029TOKEN)調性：A 小調[^sq-2]",
+      "source_sha256": "68e789b1848ad4bdcbcca76820cf93e19b703a1d3241ae48d545337f23667111",
+      "translation_sha256": "a5542b9e76815aae89e8c993eecee95d43b06ecbfa6b703b369c15cf8f395839"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        117
+      ],
+      "source": "まさかのゾンビかぶりですけども、こちらはバースが*ミ*、フックが*ラ*というパート間コントラストを明確に形成している一曲です。リリックの観点からすると、バースは「欲望・ウイルス・感染」といった不穏なワードが並び、一方フックはそのホラーを突き抜けて「神奈川ゾンビ 俺たちゾンビ」という異常なポップ性を帯びたパワーワードを打ち出していて、ここもコントラストが明確ですよね。そのそれぞれに対し緊張感のあるミ、安心感のあるラという配役は絶妙としか言いようがありません。",
+      "translation": "又是一首殭屍題材。這首歌的 verse 以 *Mi* 為準，hook 則改用 *La*，段落對比非常清楚。verse 裡排列著「欲望・ウイルス・感染」（欲望、病毒、感染）等不安的意象；hook 則以「神奈川ゾンビ 俺たちゾンビ」（神奈川殭屍，我們是殭屍）跨過恐怖感，帶出奇異的流行感。前者配上緊張的 Mi，後者配上安心的 La，角色分配十分精準。",
+      "source_sha256": "e3bc29fe8b6e4c41986d4d01315251c0a1a27daabb9ad5c2ae80dc441137e530",
+      "translation_sha256": "59cd49477b5a8a2f051188b6208ae96d428563e87ae2c16250f5dbb3a9254375"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        118
+      ],
+      "source": "##### STUTS – Mirrors feat. SUMIN, Daichi Yamamoto & 鎮座DOPENESS",
+      "translation": "##### STUTS – Mirrors feat. SUMIN, Daichi Yamamoto & 鎮座DOPENESS",
+      "source_sha256": "4c5a7e012bd15bce41e32dd3c1ceee5d2755b6e7c866dbc46d8d082dacea3960",
+      "translation_sha256": "4c5a7e012bd15bce41e32dd3c1ceee5d2755b6e7c866dbc46d8d082dacea3960"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        119
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED030TOKEN)キー：G<sup class=\"symbol-accidental\">♯</sup>マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED030TOKEN)調性：G♯ 小調",
+      "source_sha256": "c10e7615522188e107c6ab8a1d55a657b258ea36c710a014b5bdc71719cd1e8d",
+      "translation_sha256": "95ea5bb16d04ed1508c5dffdbafd165ddb5416bcc142d6bd2aeb0597da4b2689"
+    },
+    {
+      "source_block": 113,
+      "target_blocks": [
+        120
+      ],
+      "source": "こちらまずDaichi Yamamotoのバースは*ラ*を照準にドッシリ構えるタイプになっていて、34秒からの部分はそれが顕著。対してその後の鎮座DOPENESSのバースは*ミ*を照準に合わせつつ、時折ラやファで色を加えるような形になっています。まずこの2人のピッチの高低差のコントラストが面白いですし、やはり中心音から離脱している鎮座DOPENESSの方はどこか放浪感を醸し出しています。",
+      "translation": "Daichi Yamamoto 的 verse 屬於以 *La* 為準、穩穩坐鎮的類型，34 秒起尤其明顯。接著鎮座DOPENESS 的 verse 則以 *Mi* 為準，偶爾加入 La 或 Fa 增添色彩。兩人的音高位置形成有趣的對比；離開中心音的鎮座DOPENESS，也因此帶有某種漂泊感。",
+      "source_sha256": "48f60b38955706fbcd6830be1be22099c9ce04a7a55711e9e6f8afe28e7a6be2",
+      "translation_sha256": "e19ec9dedc4a389a1771e247f9fa5508507c1f6edeb4122d999045ce16387eff"
+    },
+    {
+      "source_block": 114,
+      "target_blocks": [
+        121
+      ],
+      "source": "### ソを照準にしたラップ",
+      "translation": "### 以 Sol 為瞄準點",
+      "source_sha256": "87745e9278d1444b8cb1d0f0c370eeece8bbc7cd84b92d2225447ce43ef63eea",
+      "translation_sha256": "2aead1d5242ce786ad03696f8ce8986b60e11264ae158939a551bdf04957251d"
+    },
+    {
+      "source_block": 115,
+      "target_blocks": [
+        122
+      ],
+      "source": "安定音であるラ・ド・ミ以外の音は不安定音です。不安定音を照準ピッチにしてラップをする場合、最終的には安定音に着地する方が「聴き手に優しい構成」であると言え、そうしない場合はある種のアバンギャルドな表現法ということになります。",
+      "translation": "小調中，除了 La、Do、Mi，其餘都是不穩定音。以不穩定音為基準時，最後回到穩定音，會是比較容易讓聽眾接受的結構；若始終不回去，就更接近某種前衛表現。",
+      "source_sha256": "bb5a7823ac83301e78ec340c8a1d52b9cab0f2265e9b4bff5e9694bfdd6c47e1",
+      "translation_sha256": "8ea542aefb4b6c0dbcfc759b25a8999eddedef32e8f4d0262f8fc46f3eb5989b"
+    },
+    {
+      "source_block": 116,
+      "target_blocks": [
+        123
+      ],
+      "source": "##### Jin Dogg – How High (feat. MonyHorse)",
+      "translation": "##### Jin Dogg – How High (feat. MonyHorse)",
+      "source_sha256": "bdaeca80359b1aa95207f5a7135edd626dc6f42d906fba6af49768940b5b514e",
+      "translation_sha256": "bdaeca80359b1aa95207f5a7135edd626dc6f42d906fba6af49768940b5b514e"
+    },
+    {
+      "source_block": 117,
+      "target_blocks": [
+        124
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED031TOKEN)キー：Aマイナー(下がり気味)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED031TOKEN)調性：A 小調，整體略偏低",
+      "source_sha256": "72c4701d8e6fff73ee21fe366f07d0b2db3f32383b4871ea792ae523e6348929",
+      "translation_sha256": "4bfc188bc9c5f10e1834400e1d3c43ac66db67d0a831b5ed5cf578e096bcb84f"
+    },
+    {
+      "source_block": 118,
+      "target_blocks": [
+        125
+      ],
+      "source": "こちら、0:32の「Excuse Me」から「白い玉」までのところで、「ソを照準にラップ→語尾でラに上がって解決」という、まさに「聴き手に優しい構成」になっています。全部をラで押し通した場合と比べると、大半がラよりも低い位置にいるわけですから、どこかアンニュイな雰囲気が醸し出されますね。",
+      "translation": "約 0:32 起，從「Excuse Me」（不好意思）到「白い玉」（白色球體）這一段，正好是「以 Sol 為準饒舌，再於句尾升到 La 解決」的結構。和整段都待在 La 相比，大部分時間都處在中心下方，因此多了些倦怠、慵懶的氣質。",
+      "source_sha256": "cc57ec01f7255b51430bc4d0152200fb893b12cd852d33cd45787364eaf2e0d3",
+      "translation_sha256": "08e2663bc459b31f19a7a6db3289c3ce7e22c98f7b1fb183a14ba95de79c99f4"
+    },
+    {
+      "source_block": 119,
+      "target_blocks": [
+        126
+      ],
+      "source": "#### 不安定音でライムを落とす",
+      "translation": "#### 把韻腳放在不穩定音",
+      "source_sha256": "02094f818479c9d61343e6353e321b9a3ac486f288175c82ca629f7d66f7b405",
+      "translation_sha256": "a98a6c64a27fefc1f0b2beecd0c76196e13d399f1a70a30df3acd27724b443dc"
+    },
+    {
+      "source_block": 120,
+      "target_blocks": [
+        127
+      ],
+      "source": "あるいは全く逆で考えて、*あえてライムをはめているところを不安定音にする*ことでライムを浮き立たせるという手法も考えられます。",
+      "translation": "也可以反過來，*刻意在押韻處使用不穩定音*，讓韻腳浮出來。",
+      "source_sha256": "f8ec1d7f6b24e1c7883a30a576fd16a122ec4942f35f1d602d1959f84e643123",
+      "translation_sha256": "f1dec65699a16efce86e41a7ab0e826049d6af26393f370ba7b3ecb24b6bd4ac"
+    },
+    {
+      "source_block": 121,
+      "target_blocks": [
+        128
+      ],
+      "source": "##### DDG – Moonwalking in Calabasas Remix (feat. Blueface)",
+      "translation": "##### DDG – Moonwalking in Calabasas Remix (feat. Blueface)",
+      "source_sha256": "85cc8753b6e233c204697021892fc3739350d83b3612a05ccabe496b816a493b",
+      "translation_sha256": "85cc8753b6e233c204697021892fc3739350d83b3612a05ccabe496b816a493b"
+    },
+    {
+      "source_block": 122,
+      "target_blocks": [
+        129
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED032TOKEN)キー：Eマイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED032TOKEN)調性：E 小調",
+      "source_sha256": "93a0891d9cbfeba3389084173a39cbf56c757970aa217caff785a876c2e8417e",
+      "translation_sha256": "cfa4f07666073ef32c810180e13e51b0e8125ee99f2fb8e9a79c6bb487197de6"
+    },
+    {
+      "source_block": 123,
+      "target_blocks": [
+        130
+      ],
+      "source": "こちらがその実例。ピッチの照準としては中心である*ラ*にあってドッシリ落ち着いているのですが、rich・bitch・shitなど語尾のライム部分だけクイッと*シの音*に上がっていて、その傾性が曲想に揺れをもたらし、ライムを放った後の余白の時間にはピンと張り詰めた緊張が残ります。そして、その緊張は次のフレーズでラに落ち着いた時に解消されるという構造になっています。",
+      "translation": "這就是實例。整體瞄準點在中心 *La*，相當安定，但「rich」（有錢）、「bitch」（婊子）、「shit」（屎）等句尾韻腳會稍微抬到 *Si*。Si 的傾向性讓音樂產生牽動，韻腳之後的留白也保有繃緊的張力；等下一句回到 La，才得到釋放。",
+      "source_sha256": "7608285deaf24f51d0573bc54ed6d290e1795d853ef45dc079accc505e1c0c96",
+      "translation_sha256": "0aabbbf3f5b4568d6d927cbc8a058145510f2f1a5d45484c193be11c88f3e40c"
+    },
+    {
+      "source_block": 124,
+      "target_blocks": [
+        131
+      ],
+      "source": "ちなみに1:25からの部分では、今度は不安定音の*レ*を基準に取り、ライムの落とし所で*ミ*に着地するという、安定/不安定が逆転したパターンがあったり、1:57からは珍しい*シ*が照準のフロウがあったりと、バリエーションに富んだ一曲です。",
+      "translation": "另外，1:25 起也有以不穩定的 *Re* 為基準、在押韻處落到 *Mi* 的相反配置；1:57 起，還出現少見的以 *Si* 為瞄準點的 flow，變化相當豐富。",
+      "source_sha256": "bd969f4b8a112ed4f77952b21f8b1b9517b7a16d9400392a04eb4184c5a6e103",
+      "translation_sha256": "ea22ea80f5821849b4caf7b5f71c000ba1813f0ef27c0b12fdb604bef66dfd07"
+    },
+    {
+      "source_block": 125,
+      "target_blocks": [
+        132
+      ],
+      "source": "### レを照準にしたラップ",
+      "translation": "### 以 Re 為瞄準點",
+      "source_sha256": "579df22822b581ce2bbd46387b302f5bb05660032905840f72950fa0a61b0635",
+      "translation_sha256": "6b7059822244f9fd9b5beda58449d91d616c9c535230fb1b33cb4c9a9677c04e"
+    },
+    {
+      "source_block": 126,
+      "target_blocks": [
+        133
+      ],
+      "source": "##### Awich, 唾奇, OZworld, CHICO CARLITO – RASEN in OKINAWA",
+      "translation": "##### Awich, 唾奇, OZworld, CHICO CARLITO – RASEN in OKINAWA",
+      "source_sha256": "049a922e8b6fe56b21091968020579b4f538b306f7a48f107999ea74a5212cd9",
+      "translation_sha256": "049a922e8b6fe56b21091968020579b4f538b306f7a48f107999ea74a5212cd9"
+    },
+    {
+      "source_block": 127,
+      "target_blocks": [
+        134
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED033TOKEN)キー：C♯マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED033TOKEN)調性：C♯ 小調",
+      "source_sha256": "25339a5ba3225075ac1bc0b41ff8f8b52e376f806228327f1017145ac91203e2",
+      "translation_sha256": "a69b0225a9e3ad60221bd68af17cb79766e6cb656f641e3a618a90bc6fc55759"
+    },
+    {
+      "source_block": 128,
+      "target_blocks": [
+        135
+      ],
+      "source": "こちらの唾奇のバースはまずド・ラを行き来するような安定的なピッチ取りからスタートします。そのあと三連のフロウに入ると同時にピッチを大きく揺らし、そしてその次「若さに任せ馬鹿騒ぎしていた」のところからがレを照準にしたパートになります。やはり不安定音ならではの浮ついて落ち着かない感じがあって、それがまた歌詞の内容ともどことなくマッチしている点も興味深いところです。",
+      "translation": "唾奇的 verse 一開始在 Do、La 之間來回，音高相當穩定。進入三連音 flow 時，音高大幅波動；再往後，到「若さに任せ馬鹿騒ぎしていた」（仗著年輕，盡情胡鬧）這一段，開始以 Re 為準。不穩定音特有的浮動與不安定感，也和歌詞內容隱約呼應，很值得留意。",
+      "source_sha256": "b04b2b91479877cc00b858eff08e6e28e674e50ac29860fd0cb1991c43570966",
+      "translation_sha256": "506e95f50fc8c2b4c72f3a5aec535b40bb47822dc1747216a556e189b9b6d84e"
+    },
+    {
+      "source_block": 129,
+      "target_blocks": [
+        136
+      ],
+      "source": "なおその後は「クイーン」のところでもうひとつ上がってミのエリアに入るという構成になっており、ド→レ→ミと順々にピッチの照準を高めていっています。これが計画的なものか感覚的なものかは分かりませんが、いずれにせよ1つのバースの中で音楽的な展開が構築されているのです。",
+      "translation": "後面提到「クイーン」時，又往上進入 Mi 的區域。整段瞄準點依序沿著 Do→Re→Mi 提高。作者無法判斷這是預先規劃還是直覺選擇，但無論如何，單一 verse 內已建立起音樂性的發展。",
+      "source_sha256": "61d1679f3105e22ba980750c3d15174e8a03af5c238d9fed3c417475895791ae",
+      "translation_sha256": "65f6892eceba031212d6ba9ff2695b731886ea7c0d6dce6a787ad52e66de2bc4"
+    },
+    {
+      "source_block": 130,
+      "target_blocks": [
+        137
+      ],
+      "source": "#### ひとつのビートで聴き比べ",
+      "translation": "#### 用同一個節拍比較",
+      "source_sha256": "706a86fa86cf535248a6024d1d826cb1e952bfcf7f0e0276df5471defb1e8ab1",
+      "translation_sha256": "28efafa62ba525924e5666ae99b47188dfef5ef872b8501bd833168a596232fb"
+    },
+    {
+      "source_block": 131,
+      "target_blocks": [
+        138
+      ],
+      "source": "さて、ここまで別々の曲を使って確認してきましたが、ひとつのビートの中でピッチが変化した方が、相対的な違いが分かりやすいかな? と思います。そこで、フリースタイルバトルでのバースをひとつ分析してみます。",
+      "translation": "前面比較的是不同歌曲。如果在同一個 beat 上觀察音高改變，相對差異應該更容易聽出來。因此，再分析一段 freestyle battle。",
+      "source_sha256": "07c36522e1c01a54b0f6c12f9a094663365d57d4aea5c790ba7e2373c3945129",
+      "translation_sha256": "63353e161eef6f7aa8b8bbf80736c1f9c3567a28069f2b083a1a92318d3f92f5"
+    },
+    {
+      "source_block": 132,
+      "target_blocks": [
+        139
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED034TOKEN)キー：Gマイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED034TOKEN)調性：G 小調",
+      "source_sha256": "e3748b65841b28d3655677cb26bd4d3771b76c8c787201ce0a7c3350eee79bfa",
+      "translation_sha256": "92da36873dd45f377d1f6d04864af44ef4c009534c6f7a579c7349b83ea74edb"
+    },
+    {
+      "source_block": 133,
+      "target_blocks": [
+        140
+      ],
+      "source": "後攻IDの1ターン目に注目してください。入りのピッチが妙に大人っぽくてカッコいいと思うんですけども、これが*ドの音*をビタッとあてたフロウになっています。中心より高い位置をあてていることが、この独特のフンワリ感の要因のひとつとして寄与しているはずです。  \nその後「つかつかつか」のところでピッチが上がりますが、今度は*ミ*のところにバチッとはまっています。そして「今やろ」でクッと上がったところは、*ソ*の音です。その後しばらくミとソの応酬が続いて前半8小節が終わります。",
+      "translation": "注意後攻 ID 的第一回合。開頭的音高帶有成熟、俐落的感覺，flow 很準確地落在 *Do*。位在中心上方，應該也是那種獨特輕浮感的來源之一。隨後音高上升，在「つかつかつか」處對準 *Mi*，再於「今やろ」（就是現在吧）抬到 *Sol*；接著 Mi 與 Sol 交替，完成前八小節。",
+      "source_sha256": "1141e2a0f56fc381aadfdd408d4effbfd19bdca440b59a4434815aa0671c8617",
+      "translation_sha256": "416d820f9c52195c7e5e4b76a6b266ac31214189c391e31f774244e4086bdeae"
+    },
+    {
+      "source_block": 134,
+      "target_blocks": [
+        141
+      ],
+      "source": "そして後半のスタート「ならばgoddamn」で一旦落ち着いたところのピッチは、面白くてまたも*ド*です。**再び1小節目のピッチにぴったりと回帰している**ということですね。16小節という長いスパンをダレずに運ぶために、ピッチの面でも前半/後半の配分意識を明確に持っていることが分かります。",
+      "translation": "後半從「ならば goddamn」（既然如此，該死）重新開始、氣勢暫時收穩時，有趣的是又回到 *Do*：**音高精準返回第一小節的位置**。為了讓長達十六小節的段落保持推進，他在音高上也展現了前後半段的分配意識。",
+      "source_sha256": "5bf71d0319a20052b318df0a72e5c550552f3fdfaf34c98dbaa49d87c9177a20",
+      "translation_sha256": "351e11b87c4c27193f7fb2f454464451c2a858548bd6a38b40cd46c357e18d4b"
+    },
+    {
+      "source_block": 135,
+      "target_blocks": [
+        142,
+        143
+      ],
+      "source": "さらに2ターン目では、さっきとはうってかわって頭からいきなり*高いソの音*を照準にとったフロウが始まります。この高い位置取りには、相手のバイブスに負けないようにという意識もあるかもしれません。  \nマイナーキーにおいてソは不安定音ですので、最終的には安定音に着地するのが「聴き手に優しい構成」です。続きを聴いてみると、ばつぐんの音ハメ「Le Let’s go」のところでパシッと*ドの音*に着地しているのが分かります。やはりこれだけ明確な「落とし所」には、安定音を持ってくる方が観客としてもアガりやすいでしょう。何といっても、これをフリースタイルでやっているというのがスゴいですね。",
+      "translation": "第二回合則完全不同，一開始就把瞄準點放在*高音 Sol*。作者推測，這個高位置可能也包含不想在氣勢上輸給對手的意識。\n\n小調的 Sol 是不穩定音，因此最後回到穩定音，會比較容易讓聽眾接受。繼續聽，就會發現他在「Le Let’s go」這個精準貼合節拍的落點，俐落地回到 *Do*。如此明確的收束位置，使用穩定音，也更容易讓觀眾感到暢快。更厲害的是，這是在即興中完成的。",
+      "source_sha256": "32adb40d54447b7094ccbb01deafcd109ae6d8f3b9aa8c75e5aa3fbfca98acba",
+      "translation_sha256": "0456ba5f1012424592b8fbd8b26fd3c396d241b665946ac4173370ec44079506"
+    },
+    {
+      "source_block": 136,
+      "target_blocks": [
+        144
+      ],
+      "source": "この2つのバースは、「安定音を基本に取りながら、その位置取りや不安定音の混ぜ込みによって表現のバリエーションをコントロールする」というテクニックをまさに体現したようなラップでした。",
+      "translation": "這兩段 verse，恰好示範了「以穩定音為基礎，透過位置變化與不穩定音的混入，控制表現層次」的技巧。",
+      "source_sha256": "b895f1fe8ccda1528a6a65fd27f6bf1b81698572f2920b55bfbe270cc95f584b",
+      "translation_sha256": "7e5f80becb2d9a999cafa7d73cc25cbc7c7bcf439bf4d9ff0fcc13075e51f2b7"
+    },
+    {
+      "source_block": 137,
+      "target_blocks": [
+        145
+      ],
+      "source": "## 4. メジャーキー上でのラップ",
+      "translation": "## 4. 大調伴奏上的饒舌",
+      "source_sha256": "9b04c41967b6be4c098782da7d75edf95ea18504b9bd7df91a2a45d95dc18fe8",
+      "translation_sha256": "19cf6eeb559afa93e79e68870d1b297ff54d9d7203654db20cff38d9a6e36762"
+    },
+    {
+      "source_block": 138,
+      "target_blocks": [
+        146
+      ],
+      "source": "ヒップホップというジャンルにおいては、明るいメジャーキーのトラックの方がマイノリティではないかなと思います。そのため、こちらは簡潔に紹介していきますね。",
+      "translation": "作者認為，嘻哈中明亮的大調伴奏相對較少，因此這部分簡要介紹。",
+      "source_sha256": "406ade455ca7bdb22789434cd20684e0f44eb1b1ba03607976e08c1ba14b0726",
+      "translation_sha256": "1170a790aef3c32d01f3f99eba5aae8068fc46369e994e0d0837d78508a6cf9a"
+    },
+    {
+      "source_block": 139,
+      "target_blocks": [
+        147
+      ],
+      "source": "### ドを照準にしたラップ",
+      "translation": "### 以 Do 為瞄準點",
+      "source_sha256": "50805879d2ae59b21ef9de4a08d96380c46ab9f81806b02019f41cd0d4fc7eb0",
+      "translation_sha256": "df4836739599f7acf0a79f2a07f5d32bf54bfa56a17c240c612d0e52ff9a2ec2"
+    },
+    {
+      "source_block": 140,
+      "target_blocks": [
+        148
+      ],
+      "source": "メジャーキーにおいては、ドが中心音であり最も安定する音となり、ラは暗さのある不安定音という風に立場が変わります。",
+      "translation": "在大調中，Do 成為中心與最穩定的音；La 則轉為帶有陰暗感的不穩定音。",
+      "source_sha256": "b9128a825ffca3707474b22acac1573bc57da5c22a47f5b12b1e764bb3cba7f6",
+      "translation_sha256": "0fc25cfaacbeb05439e24770bf23b6e93d36cba6c22865ddf272de265e8b5a32"
+    },
+    {
+      "source_block": 141,
+      "target_blocks": [
+        149
+      ],
+      "source": "##### 加山雄三 feat. PUNPEE – お嫁においで 2015",
+      "translation": "##### 加山雄三 feat. PUNPEE – お嫁においで 2015",
+      "source_sha256": "ea2c8e1dc072e1a5a50857bd1aef83a272e10bf45d4e49624bd85c5db9655ba9",
+      "translation_sha256": "ea2c8e1dc072e1a5a50857bd1aef83a272e10bf45d4e49624bd85c5db9655ba9"
+    },
+    {
+      "source_block": 142,
+      "target_blocks": [
+        150
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED035TOKEN)キー：F<sup class=\"symbol-accidental\">♯</sup>メジャー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED035TOKEN)調性：F♯ 大調",
+      "source_sha256": "bf5d56f2a22398fcccd74564b743bf17dbdfcd37600f6adf68c7db7ca748827b",
+      "translation_sha256": "495c231fab9ffe33828ce82cb44f83ad4ce98de5bb467f8e2e5b65b3fb7ca2fe"
+    },
+    {
+      "source_block": 143,
+      "target_blocks": [
+        151
+      ],
+      "source": "冒頭はほぼ喋り調ですが、0:38~のバースは*ド*を照準にしています。加山雄三氏のフックを経た後の2ndバースの方が、分かりやすいかもしれません。一番の安定音ということで、能天気な感じのリリックを邪魔することなく支えていると思います。",
+      "translation": "開頭幾乎是說話，但 0:38 起的 verse 以 *Do* 為準。經過加山雄三的 hook 後，第二段 verse 或許更容易聽出來。最穩定的音不會干擾歌詞無憂無慮的氣質，而是在底下穩穩支撐。",
+      "source_sha256": "cc8c7bdde5719541056e5f35cb4aece824fd4c5fe01bf5ca94755b447334b6d2",
+      "translation_sha256": "8d8f88bcad8b0247f40b72608b4f878c1cf5732204626fe874bb6bf301ce6224"
+    },
+    {
+      "source_block": 144,
+      "target_blocks": [
+        152
+      ],
+      "source": "### ミを照準にしたラップ",
+      "translation": "### 以 Mi 為瞄準點",
+      "source_sha256": "9f9b80cf20bccfcedce72984dcd0345ba336d167fa9aba1f02ad7250e82361e7",
+      "translation_sha256": "035bb82bb3c0acb6b2a5be64a2f4340ad1b3804c38c2e171bb6808779f58d689"
+    },
+    {
+      "source_block": 145,
+      "target_blocks": [
+        153
+      ],
+      "source": "メジャーキーにおいてミの音とは、キーが「明るい」という印象を最も象徴する音です。中心音から離れていることによって生まれる情緒に加えて、原則的には明るさに寄与する音であると言えます。",
+      "translation": "大調的 Mi，是最能象徵調性明亮感的音。除了離開中心所產生的情緒，它原則上也會增加明亮色彩。",
+      "source_sha256": "a164e5cdf9b282e1eb80963793b116053dff9ebb6d7a7ce18da51721bccec502",
+      "translation_sha256": "db4a699c346c93efd03e66dd478459773417da2d172198d1ff3b55e828964692"
+    },
+    {
+      "source_block": 146,
+      "target_blocks": [
+        154
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED036TOKEN)キー：F<sup class=\"symbol-accidental\">♯</sup>メジャー(下がり気味)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED036TOKEN)調性：F♯ 大調，整體略偏低",
+      "source_sha256": "a913533ec5a64f9bdc2dff42058df0070e2ae40624a32e0c1668c44c8b709258",
+      "translation_sha256": "36b0be332a7d3fcfc30150ad65e9b3c289d99fc8d29a32e84067d7297ceb5a33"
+    },
+    {
+      "source_block": 147,
+      "target_blocks": [
+        155
+      ],
+      "source": "「お嫁においで 2015」と似た能天気方面のリリックですが、中心音より3度上の*ミ*を照準にしているぶん、よりフワフワ感が演出されています。またフックのタイトルコール部分である「H.A.P.P.Y」の部分はさらに高い位置である*ソ*を照準にしていて、非常に快活で明朗なタイトルの提示になっているところも見逃せません。",
+      "translation": "這首的歌詞也有類似的無憂無慮感，但瞄準點放在中心上方三度的 *Mi*，因此更顯輕飄。hook 呼喊標題「H.A.P.P.Y」時，又改成更高的 *Sol*，讓標題的呈現格外活潑明朗。",
+      "source_sha256": "81185e395611c7183bae48195fc7f8e70bf5ab270f9c1cd5ead98c5904583a68",
+      "translation_sha256": "84579d9015c680ce58c5db4d2479f77266e85e7013a9e7d16315e64d397e42bf"
+    },
+    {
+      "source_block": 148,
+      "target_blocks": [
+        156
+      ],
+      "source": "### ソを照準にしたラップ",
+      "translation": "### 以 Sol 為瞄準點",
+      "source_sha256": "87745e9278d1444b8cb1d0f0c370eeece8bbc7cd84b92d2225447ce43ef63eea",
+      "translation_sha256": "2aead1d5242ce786ad03696f8ce8986b60e11264ae158939a551bdf04957251d"
+    },
+    {
+      "source_block": 149,
+      "target_blocks": [
+        157
+      ],
+      "source": "##### Nujabes – Luv (sic)Pt.2 Acoustica",
+      "translation": "##### Nujabes – Luv (sic)Pt.2 Acoustica",
+      "source_sha256": "829145cd1286f3edce9b6d8acc894a8c16ed2fbd05ea1b3e1b1977b83dda6fc2",
+      "translation_sha256": "829145cd1286f3edce9b6d8acc894a8c16ed2fbd05ea1b3e1b1977b83dda6fc2"
+    },
+    {
+      "source_block": 150,
+      "target_blocks": [
+        158
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED037TOKEN)キー：Dメジャー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED037TOKEN)調性：D 大調",
+      "source_sha256": "6343b92c0d9fc36c25cb10a25f2807c9f7eb3cfa61c1928854c34f27cca752b1",
+      "translation_sha256": "5b3bd0370e3ecb69b3104bc2beb06a2242f74caf4ea9512ab59e81a87d07cf3e"
+    },
+    {
+      "source_block": 151,
+      "target_blocks": [
+        159,
+        160
+      ],
+      "source": "ラッパーはShing02。こちらはバース全体が*ソ*の音を照準ピッチにしているという、ちょっと高めの位置設定になっています。メジャーキーのトラックにおいては、ソは音響的には十分に安定していて、特に着地を要しません。  \nそうはいえど、中心から大きく離れた位置にいることは確かなので、かなり浮き上がった感じはします。歌詞の中に「天」や「空」を思わせるフレーズが多いので、もしかしたらそういう浮遊感を、意図的に演出したのかもしれません。",
+      "translation": "饒舌者是 Shing02，整段 verse 都以 *Sol* 為瞄準點，位置稍高。在大調伴奏中，Sol 已有足夠的穩定性，不必特別往其他音落地。\n\n不過，它畢竟距離中心很遠，仍然有明顯的上浮感。歌詞中有許多讓人聯想到天與天空的語句；作者推測，也許這種漂浮效果是刻意安排的。",
+      "source_sha256": "aa3f2d44a45bbf9bdf42346cf412790c554b8bdcbabaaa5b493a05de29ecba28",
+      "translation_sha256": "934198b4e3a79bf566e1bc43ce343eacf0cf677d864e9fee26e745215b24a46a"
+    },
+    {
+      "source_block": 152,
+      "target_blocks": [
+        161
+      ],
+      "source": "この音源はHaruka Nakamuraによるアコースティック版のトラックで、ラップもこの音源に合わせて再録したものだと思われます。Nujabesの[オリジナル版](SQPROTECTED038TOKEN)はもっとバースでの揺れ動きが激しく、ハッキリした照準が見えません。音階に沿ったフロウとそうでないフロウ、聴き比べてみると面白いです。",
+      "translation": "這是 Haruka Nakamura 製作的 acoustic 版本，作者推測人聲也為這個版本重新錄製。Nujabes 的[原始版本](SQPROTECTED038TOKEN)，verse 的音高波動更大，不容易聽出明確瞄準點。比較貼合音階與不那麼貼合音階的兩種 flow，也很有意思。",
+      "source_sha256": "ddcb37e7ac8003e5a3328fafee27eb1dde4aaffaa00e8be676a592e820cd1ab2",
+      "translation_sha256": "1a5fc2afd23cfa0bda7b8e8c58ea52a4fb6865cab30028815d9a3c45e7763045"
+    },
+    {
+      "source_block": 153,
+      "target_blocks": [
+        162
+      ],
+      "source": "### レを照準にしたラップ",
+      "translation": "### 以 Re 為瞄準點",
+      "source_sha256": "579df22822b581ce2bbd46387b302f5bb05660032905840f72950fa0a61b0635",
+      "translation_sha256": "6b7059822244f9fd9b5beda58449d91d616c9c535230fb1b33cb4c9a9677c04e"
+    },
+    {
+      "source_block": 154,
+      "target_blocks": [
+        163
+      ],
+      "source": "不安定音の一種であるレの音は、中心であるドのすぐ上ということで、他の音にはない魅力的な浮上感を持っています。",
+      "translation": "Re 是不穩定音，但因為就在中心 Do 上方，具有其他音沒有的迷人上浮感。",
+      "source_sha256": "021db5b2d41d5bee0d179b7da76b6e63672038d3fda1aae1284308b80adc023b",
+      "translation_sha256": "e3c837b98edb3d7ab60b167258fae56ff335fae9fd1a392cf9d498059e0969b8"
+    },
+    {
+      "source_block": 155,
+      "target_blocks": [
+        164
+      ],
+      "source": "##### 志人・スガダイロー – ニルヴァーナ-涅槃寂静-",
+      "translation": "##### 志人・スガダイロー – ニルヴァーナ-涅槃寂静-",
+      "source_sha256": "c7f7974142361303f524582aadb74986cc547465b87dd21031d2abd4b68b8b74",
+      "translation_sha256": "c7f7974142361303f524582aadb74986cc547465b87dd21031d2abd4b68b8b74"
+    },
+    {
+      "source_block": 156,
+      "target_blocks": [
+        165
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED039TOKEN)キー：Cメジャー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED039TOKEN)調性：C 大調",
+      "source_sha256": "8d3a9f387fa183943b3f3f556315d25eeeccd268b23c7d410114db8a13852592",
+      "translation_sha256": "11abb26ac6c7a730d8253379d38d0949ca27348674089742183c3a75b5c55427"
+    },
+    {
+      "source_block": 157,
+      "target_blocks": [
+        166
+      ],
+      "source": "こちらはかなり歌のメロディ調に近いラップですけども、レの浮上感をこれでもかというくらい多用した特徴的な一曲なので紹介させていただきます。",
+      "translation": "這首已很接近帶旋律的歌唱，但它大量運用 Re 的浮力，特色鮮明，因此值得介紹。",
+      "source_sha256": "c965ff11c5426c9b3bdc9cdbf1cc0935c69487383966cd74d952cda58819bea3",
+      "translation_sha256": "49f2ca2bf84882095de1f19ce4af6accad1553d081e37fcedf71a5e26ecbaf04"
+    },
+    {
+      "source_block": 158,
+      "target_blocks": [
+        167,
+        168
+      ],
+      "source": "バースの始まりはノーマルに中心たるドの音からですが、「傷だらけ」のところでレに浮上、そこから「青い悟り…」などのフレーズのところで、「*レ→ド*」という不安定→安定のモーションを繰り返します。  \nこの「レ→ド」がフロウの明確な核となり、一旦間奏を挟んでの「行き着く果てなど…」の部分も引き続き「レ→ド」が続きます。次第にその浮力が高まり、「吹き荒む嵐に勇気を」「真空管中ジグザグ歩行でちんぷんかんぷん」「振り返らず繰り返さず」のように*全くレから動かず浮遊したまま長続きする*箇所が増えていきます。",
+      "translation": "verse 起初從中心 Do 出發，在「傷だらけ」（傷痕累累）處升到 Re；到「青い悟り…」（青澀的領悟……）等句子，則反覆以 *Re→Do* 呈現不穩定到穩定的移動。\n\n這個 Re→Do 成為 flow 的明確核心。第一次間奏後，從「行き着く果てなど…」（最終抵達之處之類的……）開始，仍延續同樣的動作；接著浮力逐步增加，「吹き荒む嵐に勇気を」（給狂風吹襲的暴風雨以勇氣）、「真空管中ジグザグ歩行でちんぷんかんぷん」（在真空管裡走著之字形，完全摸不著頭緒）、「振り返らず繰り返さず」（不回頭，也不重複）等句子，都*長時間停在 Re，始終懸浮、不往下解決*。",
+      "source_sha256": "92946fb6a7870c35d192692861283a73adc872a78f062372c9ee56ed9d3ab2cb",
+      "translation_sha256": "7f590777c1c03c275bd62a5ea397378f86b458afe5c83b0485c770b4d55f4a16"
+    },
+    {
+      "source_block": 159,
+      "target_blocks": [
+        169
+      ],
+      "source": "もう一度間奏を挟んで以降はかなりメロディっ気が強くなり、ラやシといった他の音もフル活用してメロディラインを構築しています(ラップとは関係が薄いので分析は割愛)。",
+      "translation": "再一次間奏之後，旋律性明顯增加，也充分使用 La、Si 等其他音來建構旋律線。因為和本篇饒舌的討論關聯較小，這裡不再細析。",
+      "source_sha256": "8c2bed0042cf87b693517d84071a43a2f428fbf2cedfa0b5249079fc8d25ba6a",
+      "translation_sha256": "33431065b9aacd31f4b9ce6cd2e392065ffa70e6a682b619525d105899fbdd82"
+    },
+    {
+      "source_block": 160,
+      "target_blocks": [
+        170
+      ],
+      "source": "## 5. 多声のラップとハーモニー",
+      "translation": "## 5. 多聲部饒舌與和聲",
+      "source_sha256": "5b64c7ec300de2dc8931b87ba423f82a27d9dd0c5c50a3adae9c4ae3102d195e",
+      "translation_sha256": "ddbc314e19ce09b518025040f137d048e80ed96afaeb8174d646e7b13d481e63"
+    },
+    {
+      "source_block": 161,
+      "target_blocks": [
+        171
+      ],
+      "source": "時には複数人で同じパートをユニゾンしてラップしたり、その場合各人が自分の得意とするピッチをとると思うのですが、その時には声どうしが調和するように安定音が自ずと選択されていることがあります。",
+      "translation": "有時多人會一起唱同一段饒舌，各自採用舒服的音高。為了讓聲音彼此協調，也可能自然選到穩定音。",
+      "source_sha256": "a1e66839d5103ce98be16f842871ecee4acc4f5114b6a8dd7f0070148e0ae6fc",
+      "translation_sha256": "c33c5f07d2340b56a6b1fb0c152eee1212517739c9ff8815c4a476ee0333f789"
+    },
+    {
+      "source_block": 162,
+      "target_blocks": [
+        172
+      ],
+      "source": "##### TABOO1 – 禁断の惑星 feat. 志人",
+      "translation": "##### TABOO1 – 禁断の惑星 feat. 志人",
+      "source_sha256": "d8933c971c6cba3285ccc5da7de131a44321d306ab39bd246be5468a36eec7ff",
+      "translation_sha256": "d8933c971c6cba3285ccc5da7de131a44321d306ab39bd246be5468a36eec7ff"
+    },
+    {
+      "source_block": 163,
+      "target_blocks": [
+        173
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)キー：F<sup class=\"symbol-accidental\">♯</sup>マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)調性：F♯ 小調",
+      "source_sha256": "1ea58be70178965c809a07af55855a56a7dfdd98cd06d9f28192e1a109fa85f3",
+      "translation_sha256": "b038fbdff7884bb6d1c7ddede3c0506f92066d8b3672ba9af2fb44dfc5421f4b"
+    },
+    {
+      "source_block": 164,
+      "target_blocks": [
+        174
+      ],
+      "source": "こちらまず機械的なフロウが特徴の「ここは禁断の惑星…」のところが二声重なっていますが、それがぴったり*ラとミ*です。そのあと1:36〜の「土天地火木水金海冥…」の部分もやはり*ラとミ*、もしくは*ラとド*で重なっていて、そのハーモニーが「Let’s go next stage」まで続きます。",
+      "translation": "帶有機械感 flow 的開頭「ここは禁断の惑星…」（這裡是禁忌的星球……）重疊了兩個聲部，恰好是 *La 與 Mi*。約 1:36 起的「土天地火木水金海冥…」（土、天、地、火、木、水、金、海、冥……）一段，也以 *La 與 Mi*，或 *La 與 Do* 重疊；這種和聲一直延續到段落末端的「Let’s go next stage」（前往下一個階段吧）。",
+      "source_sha256": "2eca126e2b66ece0e7e99aefe4a4c0d2595ed9530812ee7006ac680b4ef4e750",
+      "translation_sha256": "9e2a90e6e9d1356ecb21197c3d320f105f2233b22e36db3f0ee01cc4fc0d304c"
+    },
+    {
+      "source_block": 165,
+      "target_blocks": [
+        175
+      ],
+      "source": "##### ICEBAHN – LEGACY",
+      "translation": "##### ICEBAHN – LEGACY",
+      "source_sha256": "750dbbc3aa01e6e44aaef578a84a3fe2cca6a71a6c661f18faff27af133cd617",
+      "translation_sha256": "750dbbc3aa01e6e44aaef578a84a3fe2cca6a71a6c661f18faff27af133cd617"
+    },
+    {
+      "source_block": 166,
+      "target_blocks": [
+        176
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED041TOKEN)キー：C<sup class=\"symbol-accidental\">♯</sup>マイナー",
+      "translation": "[外部媒體（需連線）](SQPROTECTED041TOKEN)調性：C♯ 小調",
+      "source_sha256": "c6c4ef645eee552d58ef851331d666b4447dd5adb4ed6d649d847d501be38bb4",
+      "translation_sha256": "862e9522fe3a1c88ddd27588e7e63cc626e070f499b205567f199bf8c43b0e9a"
+    },
+    {
+      "source_block": 167,
+      "target_blocks": [
+        177
+      ],
+      "source": "こちらはフックを全員で歌うことで厚みを増している例ですが、よくよく耳を傾けると部分的には若干のピッチ感が存在します。強いて鍵盤上の音で表すなら…",
+      "translation": "這個例子靠全員一起唱 hook 增加厚度。仔細聽，部分位置其實有些音高感；若勉強對應到琴鍵，可以畫成下圖。",
+      "source_sha256": "e2d398e63733e4014d63982953f464111dd1575c9188ad0e4ef41d6e0e0c28e3",
+      "translation_sha256": "654cef8494636fa68badd51d5782f6f0166b1a15f981e04b369dea19c529da5c"
+    },
+    {
+      "source_block": 168,
+      "target_blocks": [
+        178
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12"
+    },
+    {
+      "source_block": 169,
+      "target_blocks": [
+        179
+      ],
+      "source": "こんな感じ。ちょっと無理やり当てはめたな〜というところもありますが、「始まりのREC」や「このLEGACY 握るMIC」の辺りなんかは割とくっきりしています。全体を平均した時に照準となっているピッチは、低いフロウの方がミ、高いフロウの方がラ。やっぱりどっちも安定音です[^sq-3]。",
+      "translation": "有些位置確實稍嫌勉強，但「始まりの REC」（起始的錄音）、「この LEGACY 握る MIC」（這份傳承，握住麥克風）等位置，音高相當清楚。整體平均來看，低音 flow 的瞄準點是 Mi，高音 flow 則是 La，兩者仍然都是穩定音[^sq-3]。",
+      "source_sha256": "ffce90571da8b3d8fc53f3895b759ab92704960377010c2583b7121c61d6cb2c",
+      "translation_sha256": "21ef534142919054c09be2fc1e6280a3fdc9f3a53d33402b48966eeb34350965"
+    },
+    {
+      "source_block": 170,
+      "target_blocks": [
+        180
+      ],
+      "source": "これは憶測ですが、重要なタイトルの部分をバチッと決めたいという想いの結果として各クルーが直感で音楽的に安定する位置取りを選んだ、そしてFORKのように声域が低めの人が*ミ*、KITや玉露のようにチョイ高めの人は*ラ*と具合よくバラけて、ハーモニーが生まれた…ということではないでしょうか。",
+      "translation": "以下只是作者的推測：或許大家希望重要的標題能唱得精準有力，於是直覺選擇音樂上穩定的位置；聲域較低的 FORK 採用 *Mi*，較高的 KIT 與玉露採用 *La*，恰好分散成和聲。",
+      "source_sha256": "debefba2adf13fb42aabce33355b4cb8d772681bb6605cff1194aadda8d5840c",
+      "translation_sha256": "ecd16db06c31eab8642db8bf965d7d27e3c058dc258afd3b56dee08493305dfe"
+    },
+    {
+      "source_block": 171,
+      "target_blocks": [
+        181
+      ],
+      "source": "こうやってたくさんの人が重ね録りする場面では、ピッチ感の濃い人薄い人の取り合わせ、組み合わせというのでまたさらにサウンドがドンドン複雑玄妙になっていくところにラップミュージックの面白さがありますね。",
+      "translation": "多人疊錄時，音高感明顯或較淡的人聲互相搭配，還能形成更複雜、細緻的聲響，這也是饒舌音樂有趣之處。",
+      "source_sha256": "1ece01f06b5e3bc46187ac8ee2658b21313597d397d69040510ac42836b89d6c",
+      "translation_sha256": "7efdb6b57d3443e69ff1a6b279c06ef4acc1d895e5afb5f6c7057b06bba5e208"
+    },
+    {
+      "source_block": 172,
+      "target_blocks": [
+        182
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 173,
+      "target_blocks": [
+        183
+      ],
+      "source": "改めて、ラップにおけるピッチの取り方は、大雑把に分類すると例えば次のようにまとめられます。",
+      "translation": "重新整理一下，饒舌的音高選擇，可以粗略分成下圖幾種。",
+      "source_sha256": "75eefff5d7fa22e9ee472331a42a41bd53386b176280a8c5ed5b80ec5eb37f7a",
+      "translation_sha256": "516286112009b02824995e565cb37b75564d48af95f4b5387da2e675c8a9aae0"
+    },
+    {
+      "source_block": 174,
+      "target_blocks": [
+        184,
+        185
+      ],
+      "source": "SQPROTECTED016TOKENまさにフロウチャート",
+      "translation": "SQPROTECTED016TOKEN這真是一張 flow 的流程圖。\n\n> [!note] 圖內文字譯註｜饒舌音高選擇流程\n> 從「開始」往下，依序判斷：\n>\n> | 判斷 | 是（YES） | 否（NO） |\n> | --- | --- | --- |\n> | Q1：是否把音高瞄準鍵盤十二音中的某個音？ | 前往 Q2。 | 不讓人意識到十二音框架、帶有不受拘束感的聲響。 |\n> | Q2：瞄準的音是否屬於這個調的音階？ | 前往 Q3。 | 可能與伴奏衝突、風險較高的聲響。 |\n> | Q3：它是這個調裡的穩定音嗎？ | 非常穩定的聲響。 | 前往 Q4。 |\n> | Q4：這個不穩定音最後有落地嗎？ | 帶有「緊張與放鬆」起伏、接近歌唱旋律的聲響。 | 持續維持不穩定、具有獨特性的聲響。 |\n>\n> 此段翻譯原圖的判斷與結果；「落地」沿用本篇對不穩定音獲得收束的說法。",
+      "source_sha256": "6706d8c9dec12305e4580e90f2596af3d8d6d61ef1572e52c47437cbcf825be2",
+      "translation_sha256": "3a981d9b122a56a8ade2eb301d471909c1cc87e8e68efb6e2cef7e1cf4928ee0"
+    },
+    {
+      "source_block": 175,
+      "target_blocks": [
+        186
+      ],
+      "source": "トラックに沿う音を選んだ場合にはトラックとの一体感が期待され、逆に沿わない場合はトラックから分離する効果があると言えます。ライムにピッチを与える場合には、それが安定感ならそこでしっかり「落とした」感じが出せるし、逆に不安定音なら何か意味深な「余韻」のようなものを感じさせ得ます。",
+      "translation": "選擇貼合伴奏的音，能增加整體感；選擇不貼合的音，則能讓人聲與伴奏分離。如果替韻腳安排音高，穩定音能帶來確實落地的感覺；不穩定音則可能留下意味深長的餘韻。",
+      "source_sha256": "6b819d7753b9ae4be36673e237ecbba9a7ac1103e91701a5f0b91c8408ba5cf9",
+      "translation_sha256": "afb8960e3114daf6d0d7c0b5ed61cddbd405301ac6e1f9de2e738cc4400e7e87"
+    },
+    {
+      "source_block": 176,
+      "target_blocks": [
+        187,
+        188
+      ],
+      "source": "さまざまなサンプルを聴いて分かったとおり、どれかが一番優れているとか、どれかにすべきとかいう話では全くありません。  \nただやっぱり一流の人達は良い音を選び取ってるんだなァという感心と、それから*楽譜で書く一般的な「メロディ」と違うからといってどこのピッチを取っても同じってわけじゃない*ということを持ち帰って頂ければと思います。",
+      "translation": "聽過這麼多範例，可以知道，沒有哪一種絕對最好，也沒有一定該怎麼做。\n\n作者希望大家帶走的，是對優秀音樂人選音能力的欣賞，以及這個觀念：*即使饒舌不同於一般能寫成樂譜的旋律，也不代表選哪個音高都一樣*。",
+      "source_sha256": "ead766e5a2ed6238987b0ba2a060c277e4e9e6239a704a9ed7c9ada01bee5af8",
+      "translation_sha256": "545c32636fb19f933b97bc66194c44ae4391c39eda1e8f64d018bd468578d18c"
+    },
+    {
+      "source_block": 177,
+      "target_blocks": [
+        189
+      ],
+      "source": "ほか、自分の得意な音域を自分で理解していれば、それを**キー内の何度の音にしたいかという設定から逆算してトラックを作る/選ぶ**ことだって考えられますね。",
+      "translation": "此外，若清楚自己最擅長的音高，也可以先決定**希望這個音成為調內第幾音，再反推應該製作或選擇什麼調的伴奏**。",
+      "source_sha256": "78af6f192720d65096054b40aa29ca455a9d2aca37293435c0678b8e62693243",
+      "translation_sha256": "a5d3086f7a2acef2ce1bfa80757bf9e3844e591939036794a18f9085865cc26d"
+    },
+    {
+      "source_block": 178,
+      "target_blocks": [
+        190
+      ],
+      "source": "自分の得意ピッチがDだったら、トラックをDマイナーキーにすれば中心音でドッシリと聴かせられるし、Gマイナーキーにすればだいぶ高揚した感じになるし、Cメジャーキーだったら不安定音になるし…などなど。",
+      "translation": "例如你最擅長 D：搭配 D 小調，它就是中心音，能表現穩重；搭配 G 小調，它成為相對高昂的穩定音；搭配 C 大調，它則是不穩定音，等等。",
+      "source_sha256": "40e9b99f7316867b79b0fc1306ecc31f9d0a2d1ebe6d8278da9db57b1c92b57c",
+      "translation_sha256": "dfd9795a65cb7119cda8f8063ce78eb6999dd3d570bede9ec5050333bed38772"
+    },
+    {
+      "source_block": 179,
+      "target_blocks": [
+        191,
+        192
+      ],
+      "source": "今回扱えなかった話として、トラックのキーだけでなくその場その場のコードとの関係というのもあって、これはメロディ編だとII章以降で扱う内容です。  \n一般的な音楽理論は12音の鍵盤に均された音楽観がベースにあるため、ヒップホップとの相性が根本的に悪いことは否めません。ただ部分的に要素を切り取ればこうして理論から見えてくるものがあることを知ってもらえたらと思います。",
+      "translation": "這次尚未處理的，還有饒舌音高與當下和弦的關係，而不只是整首歌的調性；旋律篇第二章以後會談到這部分。\n\n一般音樂理論多以十二個琴鍵所整理出的音高觀為基礎。作者認為，這樣的理論從根本上與嘻哈不太合拍，這點無可否認。不過，只要挑出合適的局部要素，仍然能透過理論，看見一些值得留意的現象。",
+      "source_sha256": "5785a6671a98a6ef29c1c9f0ba7e602ae8cb05084c74f41bc2e5d6c4240d2de5",
+      "translation_sha256": "1d695f52527de36d0d27c08f8f82a71948c58744f77a7c3db72b324b434e0d53"
+    },
+    {
+      "source_block": 180,
+      "target_blocks": [
+        193
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 181,
+      "target_blocks": [
+        194
+      ],
+      "source": "- ラップでは、流動的なピッチの中でも照準となる高さが意識されている場合があります。照準を設定するか否か、またどこに設定するかがフロウの重要な要素のひとつになります。\n- 照準ピッチがトラックのキーの音階に含まれる音か、そしてそれが安定音か不安定音かが大きな選択の分かれ目になります。\n- 音楽的に安定感のあるラップを望む場合、安定音を照準にするか、あるいは不安定音を安定音に解決させることを意識するとよいです。\n- 特にライム部分に対して特徴的なピッチを付与することで、ライムに音楽的な曲想を上乗せし、より印象的にすることもできます。",
+      "translation": "- 饒舌的音高即使流動，也可能有意識地圍繞某個瞄準點。是否設定、設定在哪裡，都是 flow 的重要要素。\n- 瞄準音高是否屬於伴奏音階，以及它是穩定音還是不穩定音，是兩個重要的選擇。\n- 若希望聲響較安定，可以瞄準穩定音，或讓不穩定音最後解決到穩定音。\n- 替韻腳安排有特色的音高，能在押韻之外疊加音樂表情，使它更有記憶點。",
+      "source_sha256": "6e9f0a38a17737fcfc63b1f501f96324d2d6eb3bb27a0c6a68c125f1cf94de9b",
+      "translation_sha256": "8572b50c4d3fb798d92c5e0676021667cb1d554b258edae665760a0ad0e0eca5"
+    },
+    {
+      "source_block": 182,
+      "target_blocks": [
+        195
+      ],
+      "source": "\\*Cover picture made by [Macrovector](SQPROTECTED042TOKEN)",
+      "translation": "\\*封面圖由 [Macrovector](SQPROTECTED042TOKEN) 製作。",
+      "source_sha256": "ade599005255ab2781043ac329f78e763bb92476c84cb97659556c0853d99336",
+      "translation_sha256": "4167905088e6b1f5b2f4ba44418c7cd304b28cc154df23e4b6ec793494c76663"
+    },
+    {
+      "source_block": 183,
+      "target_blocks": [
+        196
+      ],
+      "source": "[^sq-1]: 推測ですが、サンプリングのフレーズの再生速度を調整した際に、それに伴ってピッチが落ちたのではないでしょうか? 0:35までの部分までは普通にEマイナーキーで、ビートが始まった以降からチューニングが落ちています。",
+      "translation": "[^sq-1]: 作者推測，可能是調整取樣片段的播放速度時，音高也跟著降低。到 0:35 前仍接近標準 E 小調，節拍開始之後，整體定音才降低。",
+      "source_sha256": "227d3e3dc3925173e0c9d466e6be93bcd2e079263f0f41b604318335ffabdf9a",
+      "translation_sha256": "cd4bb23695448945d0ab11b62aa4609c1eccb9cea680744f6834faa8b31ac540"
+    },
+    {
+      "source_block": 184,
+      "target_blocks": [
+        197
+      ],
+      "source": "[^sq-2]: バースの方を重視すればEマイナーととれないこともないですが、ここではフック・イントロ・アウトロからAマイナーと解釈しました。",
+      "translation": "[^sq-2]: 如果較重視 verse，也不是不能解讀為 E 小調；這裡依照 hook、前奏與尾奏，解讀為 A 小調。",
+      "source_sha256": "a6481422412412559b60e40eacf6f117f30d9324881b1df53e8a1a2a7e453323",
+      "translation_sha256": "d814119d85dc91e309b726213de235db83a13536f908e4755a5fc2e1ef009b7e"
+    },
+    {
+      "source_block": 185,
+      "target_blocks": [
+        198
+      ],
+      "source": "[^sq-3]: 低い方のピッチ感を出しているのがFORK、高い方がKITと玉露かなと思うのですが、ちょっと声が交ざりすぎてどれが誰の声なのか判別できません。",
+      "translation": "[^sq-3]: 作者猜測，較低的音高由 FORK 負責，較高的是 KIT 與玉露；但聲音混在一起，無法確定每一個聲部究竟是誰。",
+      "source_sha256": "ef36b537a7b1084b088ed3a21123f4b0d827ac1c935f5bbc8bfb2f6f9b13f4c9",
+      "translation_sha256": "5befa957d8300886f8a917e98531cb454fba4a6f1014d80682cea050a22f7281"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

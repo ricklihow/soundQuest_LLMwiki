@@ -1,0 +1,1264 @@
+{
+  "section": "melody",
+  "units": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "updated_utc": "2026-12-01T07:45:15.519988+00:00",
+  "status": "completed",
+  "asset_files_inspected": 118,
+  "annotations_added": 48,
+  "limits": [
+    "獨立人工審校未完成。",
+    "未在 Obsidian 實際逐頁檢視。"
+  ],
+  "units_detail": [
+    {
+      "unit": 21,
+      "published": "03-旋律篇/02-旋律與和弦/zh-TW/21-進行K／S分析.md",
+      "draft": "_sources/melody/21-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/21/images/a4bcc0dc78-3-14_score-hetapii1.png",
+          "asset_sha256": "2f713d7109e080a6f8bea91e182d4444ec2f33a43f2bdb2540e4c392add99473",
+          "annotation": "> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；3rd＝三度位置；5th＝五度位置。右側橘字「下属音のムダ撃ち」＝「不必要地使用下屬音」，圈出作者認為多餘的音。\n> <!-- sq-image-note: melody-21-001 -->",
+          "source_block": 6,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/melody/21/images/5d53aab32d-3-14_score-hetapii2.png",
+          "asset_sha256": "ca50d6fa386a7512942687ad16d0029065146d184f1d8ab0c2a3351d5c5e260e",
+          "annotation": "> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；3rd＝三度位置；5th＝五度位置。彩色方框標出旋律相對和弦的位置。\n> <!-- sq-image-note: melody-21-003 -->",
+          "source_block": 9,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/melody/21/images/b5fd63a69a-3-14_score-hetapii3.png",
+          "asset_sha256": "d71f7475cb21e4c183c47d1011fffb94b723cf59ba943531ad7e9b9c0af7d2b3",
+          "annotation": "> [!note] 圖內文字譯註｜K／S 分析的譜例標記\n> Root＝根音位置；5th＝五度位置。彩色方框標出旋律相對和弦的位置。\n> <!-- sq-image-note: melody-21-005 -->",
+          "source_block": 12,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "f32fb84d30694559da91f7fbced7b99d31957a98c4fa09b44a57c5d1f4957838",
+      "previous_published_sha256": "80778ca5aadc2d8b17d4d73f4f0c7a6ef7f63f9fefd28c299cb5768c0cd7d3fd"
+    },
+    {
+      "unit": 22,
+      "published": "03-旋律篇/02-旋律與和弦/zh-TW/22-合聲的基礎理論.md",
+      "draft": "_sources/melody/22-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED007TOKEN",
+          "asset": "_assets/melody/22/images/d98a53945d-M1-hamori-classification-kanji.svg",
+          "asset_sha256": "b982de2ec7e2e3c2fd3f9c8763be63ff5055ca2079a26fb968927332a44c6fad",
+          "annotation": "> [!note] 圖內文字譯註｜和聲音程的質地分類\n> 原圖以「濁、柔、硬」概括三類質地：混濁、柔和、硬朗。右側「近」「遠」表示聲部距離較近或較遠。上下箭頭表示副聲部在主旋律的上方或下方。\n> | 質地 | 較近的配置 | 較遠的配置 |\n> | --- | --- | --- |\n> | 混濁 | 上／下二度 | 上／下七度 |\n> | 柔和 | 上／下三度 | 上／下六度 |\n> | 硬朗 | 上／下四度 | 上／下五度 |\n> <!-- sq-image-note: melody-22-007 -->",
+          "source_block": 33,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED036TOKEN",
+          "asset": "_assets/melody/22/images/4e0aa81e2d-M1-hamori-classification-kanji-full.svg",
+          "asset_sha256": "32dbc0fb82e2ae84a4cf4895ae5e90d3aba7e357dc3ef7b92a2f00b54ed29c0a",
+          "annotation": "> [!note] 圖內文字譯註｜完整的和聲音程分類\n> 「濁」＝混濁：近距離為二度，遠距離為七度。「柔」＝柔和：近距離為三度，遠距離為六度。「硬」＝硬朗：近距離為四度，遠距離為五度。「澄」＝清澈：近距離為同音，遠距離為八度。各類都可放在主旋律上方或下方。\n> 下方「トライトーン」＝三全音，另外列出，不歸入一般四度／五度的硬朗類型。\n> <!-- sq-image-note: melody-22-036 -->",
+          "source_block": 167,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED009TOKEN",
+          "asset": "_assets/melody/22/images/7b98b41690-M1-hamori-classification-juu.svg",
+          "asset_sha256": "54fba92b8670e549f49220c7632337978c23c8614c3a5d9b8d2239e70c70f99b",
+          "annotation": "> [!note] 圖內文字譯註｜四種柔和配置\n> 標題「柔の配置」＝柔和配置。欄位「近」「遠」為較近、較遠；列標「上」「下」表示上方、下方。較近為上／下三度，較遠為上／下六度。\n> <!-- sq-image-note: melody-22-009 -->",
+          "source_block": 41,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/melody/22/images/c57a0c636c-M1-hamori-classification-octave-up.svg",
+          "asset_sha256": "5b20fd27fb886778ee81bdbade61914aeac8b9d85acebab26357a974e8c29fc9",
+          "annotation": "> [!note] 圖內文字譯註｜把下方和聲移到上方\n> 「把下方和聲升高一個八度，變成上方和聲。」圖中下二度→上七度；下三度→上六度；下四度→上五度。\n> <!-- sq-image-note: melody-22-006 -->",
+          "source_block": 31,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/melody/22/images/99842f9fb1-M1-hamori-classification-octave-down.svg",
+          "asset_sha256": "7ccf8f9571a9d2bb17498e2e9b9d3ad23e2921cd582588f1539212c047fcc2c3",
+          "annotation": "> [!note] 圖內文字譯註｜把上方和聲移到下方\n> 「把上方和聲降低一個八度，變成下方和聲。」圖中上二度→下七度；上三度→下六度；上四度→下五度。\n> <!-- sq-image-note: melody-22-005 -->",
+          "source_block": 30,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED015TOKEN",
+          "asset": "_assets/melody/22/images/849b58e8a0-M2-hamori-enkin-illustration.svg",
+          "asset_sha256": "29e72471264eddab0bb709de8894034ec359f1f84f63b625168e7bab28c39bb3",
+          "annotation": "> [!note] 圖內文字譯註｜聲部距離的聽感\n> 左側「近の配置」＝較近的配置：「重視輪廓」。右側「遠の配置」＝較遠的配置：「重視寬廣感」。附註：「本圖僅為示意。」\n> <!-- sq-image-note: melody-22-015 -->",
+          "source_block": 67,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED016TOKEN",
+          "asset": "_assets/melody/22/images/6d21811a5c-M1-hamori-ue-tendency.svg",
+          "asset_sha256": "c84e5223bde46f9818dd6a0d1881d40e9e330fa51e14adcc5a179dd850eb4c0f",
+          "annotation": "> [!note] 圖內文字譯註｜上方和聲的突出程度\n> 左側「穩定音 Do」：「不太引人注意」。右側「強傾向音 Fa」：「相當引人注意」。\n> <!-- sq-image-note: melody-22-016 -->",
+          "source_block": 75,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/22/images/d776365e61-M2-hamori-parity.svg",
+          "asset_sha256": "639093518dd03a17bf73f07fe146c266b518be35c42da064dceb29a405cc7630",
+          "annotation": "> [!note] 圖內文字譯註｜主副聲部的奇偶組合\n> 黑色實心音符「主」＝主旋律；空心音符「副」＝副聲部。o＝奇數度，e＝偶數度。由左至右的主／副組合為奇／奇、奇／偶、偶／奇、偶／偶。\n> <!-- sq-image-note: melody-22-001 -->",
+          "source_block": 8,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/melody/22/images/1b1bd52c85-M2-hamori-parity-ishiki.svg",
+          "asset_sha256": "61ec22b9fe8864b6840c698df62859a0f2f3843d97fc46c8d97b3b153d55ff6b",
+          "annotation": "> [!note] 圖內文字譯註｜奇偶音級與穩定感\n> 原圖分組：根音、三度、五度標為「穩定」；七度為「稍微不穩定」；二度、四度、六度為「不穩定」。o／e 分別表示奇數度／偶數度。\n> <!-- sq-image-note: melody-22-002 -->",
+          "source_block": 12,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED000TOKEN",
+          "asset": "_assets/melody/22/images/e72263dfab-melo_icd_tendency.svg",
+          "asset_sha256": "5744be822a5f3a0963bcaaaf82aa59ba2386ad971c58d153f9a934701f74f71a",
+          "annotation": "> [!note] 圖內文字譯註｜和弦位置與傾向性\n> Root＝根音；3rd／5th／7th＝三／五／七度；2nd／4th／6th＝二／四／六度。「傾性を弱める」＝減弱傾向性；「傾性を強める」＝增強傾向性。七度另以中間色標示。\n> <!-- sq-image-note: melody-22-000 -->",
+          "source_block": 4,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED026TOKEN",
+          "asset": "_assets/melody/22/images/1661768205-m2-hamori-kakehashi-kou.svg",
+          "asset_sha256": "800f422c2fa0a5bef40e9327ac75ee0e92aec9e28e49aecd5853367ced874a0b",
+          "annotation": "> [!note] 圖內文字譯註｜〈栄光の架橋〉的上方和聲\n> 上方註記：「下方是主旋律，上方是和聲。」歌詞片段意為「走到這裡，才有此刻」；保留原圖截取的音節位置。\n> 人物：「若覺得七度的混濁感礙事，就用『硬朗』的配置。」R＝根音位置，5＝五度位置。\n> 出處：〈栄光の架橋〉（可譯為〈通往榮耀的橋梁〉）；作詞、作曲：北川悠仁。\n> <!-- sq-image-note: melody-22-026 -->",
+          "source_block": 108,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED035TOKEN",
+          "asset": "_assets/melody/22/images/ba20aee03c-M2-hamori-fix-cheat.svg",
+          "asset_sha256": "825c64f6191ed0cf139eeea3cc8b539b3937916870bd913059b5588b8ed04ba5",
+          "annotation": "> [!note] 圖內文字譯註｜不動的副聲部\n> 人物說明：「明明完全沒動，卻做了各式各樣的工作。」下方數字與向下箭頭依序表示主旋律下方四度、三度、二度、六度、五度。\n> <!-- sq-image-note: melody-22-035 -->",
+          "source_block": 163,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED024TOKEN",
+          "asset": "_assets/melody/22/images/bc90fd4804-m2-shell-aerosmith.svg",
+          "asset_sha256": "cca2805b7863dd2af6b536cf0bc2799f324aa6d9e6c6dde19104b4511c935849",
+          "annotation": "> [!note] 圖內文字譯註｜主旋律與副聲部\n> Key: D＝D 大調；Main＝主旋律，實心音符；Sub＝副聲部，空心音符。mi、re、so 分別是 Mi、Re、Sol 的相對唱名。\n> <!-- sq-image-note: melody-22-024 -->",
+          "source_block": 90,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "0ffa98d283f95b0d2c0294ad046745dea3ca4af2674baaa654d0e219bd6c4254",
+      "previous_published_sha256": "12d3a334490019fe9f29505ade9c1c2501dc1322190ac0c4662ee4a7a31334e0"
+    },
+    {
+      "unit": 23,
+      "published": "03-旋律篇/03-音階探索/zh-TW/23-三種小音階.md",
+      "draft": "_sources/melody/23-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/melody/23/images/000ddf7caa-3-II_lt_tsuyoshi.svg",
+          "asset_sha256": "b98f7fda90878e067bf6b589e9182a75c469f459e077c176d9ebebc6822377dc",
+          "annotation": "> [!note] 圖內文字譯註｜導音帶來的解決感\n> 兩例都標示「解決感很強」，右例另外加上驚嘆號強調。\n> <!-- sq-image-note: melody-23-006 -->",
+          "source_block": 23,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/melody/23/images/f6927faf2c-3-II_lt_compari.svg",
+          "asset_sha256": "ae6d3ee5e6a062188f7ab2e1a79d12cd52d13d9f5fd2f1c2d49924273a0a0e85",
+          "annotation": "> [!note] 圖內文字譯註｜解決感的比較\n> 左側「解決感強し」＝解決感很強；右側「解決感そうでもない」＝解決感沒那麼強。\n> <!-- sq-image-note: melody-23-005 -->",
+          "source_block": 19,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED011TOKEN",
+          "asset": "_assets/melody/23/images/40040a0123-C3-augmented-2nd.svg",
+          "asset_sha256": "7a888693af40fced08032dc0c1b307ab9a17c5af1657811c72c394cd126ca947",
+          "annotation": "> [!note] 圖內文字譯註｜增二度\n> 「増2度」＝增二度，箭頭標出圖中 F 到 G♯ 的音程。\n> <!-- sq-image-note: melody-23-011 -->",
+          "source_block": 35,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED021TOKEN",
+          "asset": "_assets/melody/23/images/3cd77374a8-M4-shell-lovelovelove.svg",
+          "asset_sha256": "b1f296544e91d614f7e58af164ea826950cd1ddf0b2e370aded5b10f63fadecd",
+          "annotation": "> [!note] 圖內文字譯註｜〈LOVE LOVE LOVE〉的歌詞\n> 圖中「つたえたいだけ」意為「只是想告訴你」，前方另保留前句末的「だ」。出處：〈LOVE LOVE LOVE〉；作詞：吉田美和；作曲：中村正人。原圖音節位置保留。\n> <!-- sq-image-note: melody-23-021 -->",
+          "source_block": 70,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED014TOKEN",
+          "asset": "_assets/melody/23/images/e2e30589b3-M3-A-minor-to-major.svg",
+          "asset_sha256": "365a4628700399d2ba70a6c5165050765a672a0ffb890311c9704e9dba3aa0b2",
+          "annotation": "> [!note] 圖內文字譯註｜四種 A 音階的比較\n> 由上至下：A Natural Minor＝A 自然小音階；A Harmonic Minor＝A 和聲小音階；A Melodic Minor＝A 旋律小音階；A Major＝A 大音階。\n> <!-- sq-image-note: melody-23-014 -->",
+          "source_block": 43,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "cb7bcbbd6ba8eb058b1cf9f0ef7b97d9743a8c0f5192e107e4ff547dce3570a1",
+      "previous_published_sha256": "512f34b64469e8b14ff199d72a87e2ca2eccc944ee7e7cb71cbf44b125f752ea"
+    },
+    {
+      "unit": 24,
+      "published": "03-旋律篇/03-音階探索/zh-TW/24-藍調音.md",
+      "draft": "_sources/melody/24-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED010TOKEN",
+          "asset": "_assets/melody/24/images/35015c0061-M3-bluenote-scale.svg",
+          "asset_sha256": "4518b2b9ac1d13f78b955d02bd0903058e4f7a86dd8048b5bcec9d562ea67bcd",
+          "annotation": "> [!note] 圖內文字譯註｜藍調音音階\n> C blue note scale＝以 C 為中心的藍調音音階。\n> <!-- sq-image-note: melody-24-010 -->",
+          "source_block": 53,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED008TOKEN",
+          "asset": "_assets/melody/24/images/3f52b2bcd2-M3-blues-scale.svg",
+          "asset_sha256": "01fe5bfe74caffe47aef42e6f4e0afb4ec344c1c3cfdd2448a8d5296bb03d8cd",
+          "annotation": "> [!note] 圖內文字譯註｜藍調音階\n> C blues scale＝C 藍調音階。\n> <!-- sq-image-note: melody-24-008 -->",
+          "source_block": 49,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/melody/24/images/b260c58ae2-M3-blues-superimposed.svg",
+          "asset_sha256": "a7168a1dc11fe33e4da62e281f9168bfa81a897ab4df95b0c300fb18a8e807af",
+          "annotation": "> [!note] 圖內文字譯註｜把小調五聲音階疊在大調和弦上\n> 上方 C minor pentatonic scale＝C 小調五聲音階；下方 C major key chords＝C 大調的和弦；中間 superimposed over＝疊加在其上。\n> <!-- sq-image-note: melody-24-006 -->",
+          "source_block": 44,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/melody/24/images/6a53f884c2-M3-bluenote-pitchbend.png",
+          "asset_sha256": "3f89be950b04e59764892236a93adf3ceddbdfac5b395c29bdaff12eea5e1e34",
+          "annotation": "> [!note] 圖內文字譯註｜用彎音降低音高\n> 橘字「ピッチを下げる操作（Pitchbend）」＝降低音高的操作（彎音）。黑色音符上的「ミ」＝Mi；藍色曲線顯示彎音變化。\n> <!-- sq-image-note: melody-24-002 -->",
+          "source_block": 11,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/melody/24/images/c1937ddd72-M3-bluenote-position.svg",
+          "asset_sha256": "fb6cc54ac97df64291a23691ed29e9abd12231754a16b88acd43e9199e102b5e",
+          "annotation": "> [!note] 圖內文字譯註｜介於 Mi♭ 與 Mi 之間的音高\n> 左端「ミ♭」＝Mi♭；右端「ミ」＝Mi。兩端間的箭頭、中央波浪及三角標記保留，表示圖中介於兩者之間的音高位置。\n> <!-- sq-image-note: melody-24-003 -->",
+          "source_block": 13,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "b1795143259bc9382016b2c2ddceb52f8c5942058dfcd0c4faf0f6fca56fcece",
+      "previous_published_sha256": "d0c04c46a152e38c2180aff36051c55691c80618939d4c6c70bdf7ae8fa6eec9"
+    },
+    {
+      "unit": 25,
+      "published": "03-旋律篇/03-音階探索/zh-TW/25-半音化手法.md",
+      "draft": "_sources/melody/25-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/25/images/20b194a161-m1-st-ust-semitone-resolution.svg",
+          "asset_sha256": "bc932961facd5a8d92d003acd2a77b5658c742c67a0dc0455ce19acc5b211698",
+          "annotation": "> [!note] 圖內文字譯註｜半音移動的解決\n> 「半音移動による解決」＝透過半音移動解決。圖中橘色箭頭為 Fa→Mi、Si→Do。\n> <!-- sq-image-note: melody-25-001 -->",
+          "source_block": 7,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED021TOKEN",
+          "asset": "_assets/melody/25/images/f520234c2b-melo_enharmonic1.svg",
+          "asset_sha256": "4783bcf661d8aa977c6ff5197ab2f9af1eddfd37fc77c21912f6ef50065f6013",
+          "annotation": "> [!note] 圖內文字譯註｜上行的傾向\n> 「上昇指向」＝向上移動的傾向；圖中箭頭由 G♯ 指向 A。\n> <!-- sq-image-note: melody-25-021 -->",
+          "source_block": 77,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "456eb4003b25eb9401f25b5c0ee4f9ce36e8d9d32faf46739430d3a4373594a6",
+      "previous_published_sha256": "860b8e848491e25725aa9fac618caa757ed6ac4dd5df7e295a5fe07facf0ee75"
+    },
+    {
+      "unit": 26,
+      "published": "03-旋律篇/03-音階探索/zh-TW/26-全音音階.md",
+      "draft": "_sources/melody/26-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/melody/26/images/85dc92fffc-M3-wholetone_intervals.svg",
+          "asset_sha256": "1fb1838f90251118dfca1c52b50d605be66efd24e926b9edf7955cc7d184db99",
+          "annotation": "> [!note] 圖內文字譯註｜全音音階中的音程\n> 左側「増四度関係」＝增四度關係；右側「長三度関係」＝大三度關係。\n> <!-- sq-image-note: melody-26-005 -->",
+          "source_block": 36,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/melody/26/images/ceb1977181-M3-wholetone-G7.svg",
+          "asset_sha256": "5c6820d0ff020478faf10dac419bdb4b70bd5c86971f19eaa92cf7a4ed3447f8",
+          "annotation": "> [!note] 圖內文字譯註｜G 全音音階\n> G Whole Tone Scale＝G 全音音階；下方 Gaug7 保留作為和弦代號。\n> <!-- sq-image-note: melody-26-006 -->",
+          "source_block": 40,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "e73a748e5a4ab4c859fde3f4bf659d940f0162feab8123f293f3707fe0ad4aca",
+      "previous_published_sha256": "73053fb72a5deba9d68b205d37534347342f924dbc6acf9ac11f2a67012f367c"
+    },
+    {
+      "unit": 27,
+      "published": "03-旋律篇/03-音階探索/zh-TW/27-七種教會調式.md",
+      "draft": "_sources/melody/27-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED004TOKEN",
+          "asset": "_assets/melody/27/images/12e6f32cb6-3-III_churchmodes1.svg",
+          "asset_sha256": "c927341baedecf5f76b3ecbe4d4d8b3df43eed17611150aff7034db26b8a9c03",
+          "annotation": "> [!note] 圖內文字譯註｜前四種教會調式\n> 由上至下：アイオニア旋法／Ionian Mode＝伊奧尼安調式；ドリア旋法／Dorian Mode＝多利安調式；フリジア旋法／Phrygian Mode＝弗里吉安調式；リディア旋法／Lydian Mode＝利底安調式。括號內另一種日文拼法與英文指同一調式。\n> <!-- sq-image-note: melody-27-004 -->",
+          "source_block": 27,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED005TOKEN",
+          "asset": "_assets/melody/27/images/ba429f34ae-3-III_churchmodes2.svg",
+          "asset_sha256": "870836cf41f3b573268cc7d09abb8edeb0a91223f0d24eea2c50287155ff21e3",
+          "annotation": "> [!note] 圖內文字譯註｜後三種教會調式\n> 由上至下：ミクソリディア旋法／Mixolydian Mode＝混合利底安調式；エオリア旋法／Aeolian Mode＝愛奧利安調式；ロクリア旋法／Locrian Mode＝洛克里安調式。括號內另一種日文拼法與英文指同一調式。\n> <!-- sq-image-note: melody-27-005 -->",
+          "source_block": 28,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED006TOKEN",
+          "asset": "_assets/melody/27/images/353dd93e37-3-II_difference.svg",
+          "asset_sha256": "f5a49e0107d3b4f1e699daa67d20b035a5591d8361c64c962af6f98327a58482",
+          "annotation": "> [!note] 圖內文字譯註｜音階相同嗎\n> 兩處「同じ音階では??」都表示「這不是同一個音階嗎？」用問號強調疑問。\n> <!-- sq-image-note: melody-27-006 -->",
+          "source_block": 33,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "8195d4fc216252e950bd161bc41614127236b6991af15a96c46b48c917c93b15",
+      "previous_published_sha256": "20d2775bb155d7bae1b33edf150df9ed9d41b76e63dccc29af6bb08490ce3fdc"
+    },
+    {
+      "unit": 28,
+      "published": "03-旋律篇/03-音階探索/zh-TW/28-多利安調式.md",
+      "draft": "_sources/melody/28-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/melody/28/images/7a3767241e-3-III_dorian_and_minor.svg",
+          "asset_sha256": "55411731d467f58ad9483d4eb37b2c819f2629e0f4e21e9c6f620a6cea05358a",
+          "annotation": "> [!note] 圖內文字譯註｜多利安與小音階\n> 上方 D dorian＝D 多利安調式；下方 D minor scale＝D 小音階。橘色箭頭連結兩者不同的第六音。\n> <!-- sq-image-note: melody-28-003 -->",
+          "source_block": 19,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/28/images/ffd662616c-3-III_dorian_compare.svg",
+          "asset_sha256": "921a5b2042e70c9e4fd90b12aa48fd68dd634f05b392626c41141c9a54a42f62",
+          "annotation": "> [!note] 圖內文字譯註｜多利安、大小音階的比較\n> 由上至下：D dorian＝D 多利安調式；D major scale＝D 大音階；D minor scale＝D 小音階。\n> <!-- sq-image-note: melody-28-001 -->",
+          "source_block": 14,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED002TOKEN",
+          "asset": "_assets/melody/28/images/dccd173d6a-3-III_dorian_minor.svg",
+          "asset_sha256": "e4171d7eeb7abc223177dae82024f47d0d75e7ec9d2fa2c0fcf3dce0a2174315",
+          "annotation": "> [!note] 圖內文字譯註｜以小和弦呈現多利安\n> D dorian＝D 多利安調式；Dm＝D 小和弦。\n> <!-- sq-image-note: melody-28-002 -->",
+          "source_block": 17,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED015TOKEN",
+          "asset": "_assets/melody/28/images/bea95c3159-3-III_dorian_common_no.svg",
+          "asset_sha256": "f9e019eff2709f0f09b65c6a734065cdfffd601fd222aa2e230a2cc5b0137bf7",
+          "annotation": "> [!note] 圖內文字譯註｜不屬於原小調的和弦\n> 橘字：「A 小調裡沒有這樣的和弦。」箭頭指向圖中加入升記號的 V△7。\n> <!-- sq-image-note: melody-28-015 -->",
+          "source_block": 70,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "bba4cf76ef9e85376d90d0f221d2b528090ca9777e9587700c1eb74a6537dcc4",
+      "previous_published_sha256": "e3b0af4a19a0962c4e9b8a669457968898a2cdc01ff1ddd125223d4b06f32ed1"
+    },
+    {
+      "unit": 29,
+      "published": "03-旋律篇/03-音階探索/zh-TW/29-混合利底亞調式.md",
+      "draft": "_sources/melody/29-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED026TOKEN",
+          "asset": "_assets/melody/29/images/7b29276dee-3-mv3_maj_tetratone.svg",
+          "asset_sha256": "daec6fa65b34a893a41f2b28fed7ff84e360086078fe361fb5690079962bcec8",
+          "annotation": "> [!note] 圖內文字譯註｜傾向性\n> 兩處「傾性」都表示「傾向性」，沿橘色箭頭分別指向較低、較高的穩定音。\n> <!-- sq-image-note: melody-29-026 -->",
+          "source_block": 79,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED027TOKEN",
+          "asset": "_assets/melody/29/images/803f550fb2-3-II_mixo_melody-gravity.svg",
+          "asset_sha256": "cf316af3e7ef03c3f5876d4606ba7b66c869a5e91817b4632136799f137a97a6",
+          "annotation": "> [!note] 圖內文字譯註｜混合利底安的旋律傾向\n> 「終止」＝終止；「弱傾性」＝弱傾向性。原圖將 B♭→C 標作終止，E 上方另標弱傾向性。\n> <!-- sq-image-note: melody-29-027 -->",
+          "source_block": 82,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED025TOKEN",
+          "asset": "_assets/melody/29/images/9072ae677e-3-II_mixo_melody.svg",
+          "asset_sha256": "182331a05b9cf6cf5e5aab07cf9236947f3521a519ad65bf8b350283a5d29412",
+          "annotation": "> [!note] 圖內文字譯註｜不同風格的旋律構成\n> 左半「ロック風の構成」＝搖滾風格的構成；右半「ポップ風の構成」＝流行音樂風格的構成。\n> <!-- sq-image-note: melody-29-025 -->",
+          "source_block": 74,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED015TOKEN",
+          "asset": "_assets/melody/29/images/9d198a1fd1-3-II_Cmixo_mediant.svg",
+          "asset_sha256": "ddc9017468232ae004ec8ce9773e59920133aa7a591953c0302b9ee6d177096d",
+          "annotation": "> [!note] 圖內文字譯註｜與小音階的關鍵差別\n> 「マイナースケールとの決定的な差別化要素」＝與小音階形成決定性區別的要素。箭頭指向圖中的 E。\n> <!-- sq-image-note: melody-29-015 -->",
+          "source_block": 50,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/29/images/c409cb2b1e-3-II_mixo_compari.svg",
+          "asset_sha256": "90912f4fc1d2e32d6574b17f20bd0b424d5c08dad39c5d8b75df7807bd7a6313",
+          "annotation": "> [!note] 圖內文字譯註｜中心音相同，音階不同\n> 上方：G 混合利底安調式；下方：G 大音階。兩處人物都說：「我是領頭的！」箭頭指向各自的中心音 G。\n> <!-- sq-image-note: melody-29-001 -->",
+          "source_block": 8,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED010TOKEN",
+          "asset": "_assets/melody/29/images/ff45ec0ebe-3-II_Cmixo_compari.svg",
+          "asset_sha256": "f8a593ebede157325d0b8e8bfd35a4ded961b79a11dbadb69b420315b52c7bee",
+          "annotation": "> [!note] 圖內文字譯註｜C 大調、混合利底安與小調\n> 由上至下：Cメジャー＝C 大調；Cミクソリディアン＝C 混合利底安調式；Cマイナー＝C 小調。\n> <!-- sq-image-note: melody-29-010 -->",
+          "source_block": 43,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "34f0417b93ac1170fd0c0fb1a2a9d8af93fb108ca54d3758bfde68cb2328b8a9",
+      "previous_published_sha256": "03ecaaded6d23f0ebc223e02f9647aefdefc39a12672b8c93156711c1b4a0313"
+    },
+    {
+      "unit": 30,
+      "published": "03-旋律篇/03-音階探索/zh-TW/30-弗里吉安調式.md",
+      "draft": "_sources/melody/30-zh-draft.md",
+      "annotations": [
+        {
+          "token": "SQPROTECTED004TOKEN",
+          "asset": "_assets/melody/30/images/3cb175e8d6-3-11_flow_phrygia.svg",
+          "asset_sha256": "15a3d2d89a105c67b7b4c359151837473db28228c6024e931332239914616ced",
+          "annotation": "> [!note] 圖內文字譯註｜弗里吉安調式\n> 「フリジア旋法」＝弗里吉安調式。藍色箭頭從圖中 B♭ 指向 A。\n> <!-- sq-image-note: melody-30-004 -->",
+          "source_block": 17,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED003TOKEN",
+          "asset": "_assets/melody/30/images/8664e8d4f4-3-11_flow_normal.svg",
+          "asset_sha256": "4175a15e288c4f883f2ff5424ac89f418e82737b0dc7b5f8d890860b321f58d2",
+          "annotation": "> [!note] 圖內文字譯註｜一般小音階\n> 「通常の短音階」＝一般小音階。橘色箭頭由圖中 B 指向 C。\n> <!-- sq-image-note: melody-30-003 -->",
+          "source_block": 15,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED001TOKEN",
+          "asset": "_assets/melody/30/images/f0e43c7c75-3-II_Ephry_compari.svg",
+          "asset_sha256": "feefff76fcf7d218549420b4a7d0eda3f5f15bcc5a40b56088477502d3abed0b",
+          "annotation": "> [!note] 圖內文字譯註｜E 弗里吉安與 E 小調\n> 上方 E Phrygian＝E 弗里吉安調式；下方 E minor＝E 小調。雙向箭頭連結兩者不同的第二音 F 與 F♯。\n> <!-- sq-image-note: melody-30-001 -->",
+          "source_block": 8,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED026TOKEN",
+          "asset": "_assets/melody/30/images/a0144de06e-M3-major-vs-phrygian-up.svg",
+          "asset_sha256": "149a9327658d94ccdca681231640a6e4f2eabd8c60632dd51e0033e21f4586b3",
+          "annotation": "> [!note] 圖內文字譯註｜上行時的全半音排列\n> 「全」＝全音；「半」＝半音。由低到高，E 大音階的排列為：全、全、半、全、全、全、半。字母音名與箭頭保留。\n> <!-- sq-image-note: melody-30-026 -->",
+          "source_block": 84,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "token": "SQPROTECTED027TOKEN",
+          "asset": "_assets/melody/30/images/f891882294-M3-major-vs-phrygian-down.svg",
+          "asset_sha256": "bc7b5afccf88bb7f62a651369fd784d1ae59228453a7e1a2fd8ba208109d0612",
+          "annotation": "> [!note] 圖內文字譯註｜下行時的全半音排列\n> 「全」＝全音；「半」＝半音。圖中由高 E 往低 E，下行排列為：全、全、半、全、全、全、半；音列為 E、D、C、B、A、G、F、E。\n> <!-- sq-image-note: melody-30-027 -->",
+          "source_block": 84,
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ],
+      "previous_draft_sha256": "ba59b0a256e665bca40805a1a66147d3b11021877031d637578b67b42d311e6a",
+      "previous_published_sha256": "6f2c1a8e2cfa022cede925d39dcd2281d169003a6fe5a241b9d1d04540b2c1c3"
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/melody/21/images/5d53aab32d-3-14_score-hetapii2.png",
+      "sha256": "ca50d6fa386a7512942687ad16d0029065146d184f1d8ab0c2a3351d5c5e260e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/21/images/a4bcc0dc78-3-14_score-hetapii1.png",
+      "sha256": "2f713d7109e080a6f8bea91e182d4444ec2f33a43f2bdb2540e4c392add99473",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/21/images/b5fd63a69a-3-14_score-hetapii3.png",
+      "sha256": "d71f7475cb21e4c183c47d1011fffb94b723cf59ba943531ad7e9b9c0af7d2b3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/0144ba88a6-M2-hamori-tritone.svg",
+      "sha256": "c5644d5b07cc8f7dd0f8d27fbbaf40a23d8439c284bc75f6c0a998effbc788ea",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/0566973bac-M1-hamori-classification.svg",
+      "sha256": "2a6cf3651060a2f27df48e4e36d4018f712ccdc514de10bc027f7b9629f47345",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/0b7f98ccf6-m2-hamori-ue-tendency0.svg",
+      "sha256": "2342c2545f7b0643b21c574d4ba23676b6af061ce5f748abcf377d337f80409f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/1661768205-m2-hamori-kakehashi-kou.svg",
+      "sha256": "800f422c2fa0a5bef40e9327ac75ee0e92aec9e28e49aecd5853367ced874a0b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/1b1bd52c85-M2-hamori-parity-ishiki.svg",
+      "sha256": "61ec22b9fe8864b6840c698df62859a0f2f3843d97fc46c8d97b3b153d55ff6b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/2ba5f1e871-M2-hamori-pittari.svg",
+      "sha256": "e35b3e43c4c9452e005bed81f449887e011a60a55e5b5675e997da7e49132663",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/4e0aa81e2d-M1-hamori-classification-kanji-full.svg",
+      "sha256": "32dbc0fb82e2ae84a4cf4895ae5e90d3aba7e357dc3ef7b92a2f00b54ed29c0a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/6b1567ea89-m2-hamori-poschange.svg",
+      "sha256": "55a6e989893b05ac83a6e413fb65442c2fe283402aff03a5604b9caf374df324",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/6d21811a5c-M1-hamori-ue-tendency.svg",
+      "sha256": "c84e5223bde46f9818dd6a0d1881d40e9e330fa51e14adcc5a179dd850eb4c0f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/7708d17a84-m2-hamori-ue-tendency2.svg",
+      "sha256": "9a5fc1792875ee562da773ccf21ec253ce59fbf87519dc88bb1ccf0276074207",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/7b98b41690-M1-hamori-classification-juu.svg",
+      "sha256": "54fba92b8670e549f49220c7632337978c23c8614c3a5d9b8d2239e70c70f99b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/8389c51474-M2-hamori-semitone1.svg",
+      "sha256": "6c0aa81f6b41d2eae9e8f8a636d0f7b7dfa576f4ea98e3c02d4cdd7de5c09c8e",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/849b58e8a0-M2-hamori-enkin-illustration.svg",
+      "sha256": "29e72471264eddab0bb709de8894034ec359f1f84f63b625168e7bab28c39bb3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/90b9207100-m2-hamori-paritycheck.svg",
+      "sha256": "c499e4a30c61d4248461c37d2734e863a0eef1975821bde66a44e9b1726a6c71",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/99842f9fb1-M1-hamori-classification-octave-down.svg",
+      "sha256": "7ccf8f9571a9d2bb17498e2e9b9d3ad23e2921cd582588f1539212c047fcc2c3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/b6a305bcc3-personachan.png",
+      "sha256": "a79d09a59da777ea5c7b57c3de91b599cdf66f332c5ba185788c520c0d1d676b",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/ba20aee03c-M2-hamori-fix-cheat.svg",
+      "sha256": "825c64f6191ed0cf139eeea3cc8b539b3937916870bd913059b5588b8ed04ba5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/bc90fd4804-m2-shell-aerosmith.svg",
+      "sha256": "cca2805b7863dd2af6b536cf0bc2799f324aa6d9e6c6dde19104b4511c935849",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/c57a0c636c-M1-hamori-classification-octave-up.svg",
+      "sha256": "5b20fd27fb886778ee81bdbade61914aeac8b9d85acebab26357a974e8c29fc9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/d776365e61-M2-hamori-parity.svg",
+      "sha256": "639093518dd03a17bf73f07fe146c266b518be35c42da064dceb29a405cc7630",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/d98a53945d-M1-hamori-classification-kanji.svg",
+      "sha256": "b982de2ec7e2e3c2fd3f9c8763be63ff5055ca2079a26fb968927332a44c6fad",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/e39e26d249-m2-hamori-poschange1.svg",
+      "sha256": "0288d155312f2a78264982eb9abff56a06489cb2b46dca7d5944a60a95a1da47",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/e72263dfab-melo_icd_tendency.svg",
+      "sha256": "5744be822a5f3a0963bcaaaf82aa59ba2386ad971c58d153f9a934701f74f71a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/e783625ef5-M2-hamori-semitone0.svg",
+      "sha256": "5feda7cd95251c6c2281d9bae3345a5752ddb49f84e56e1975a021e0166f30e9",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/22/images/f6d28942fc-m2-hamori-ue-tendency1.svg",
+      "sha256": "5244d7e18ccff22f349f1c0f4e054189d9ddcc77d6098f38883323dad8286156",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/000ddf7caa-3-II_lt_tsuyoshi.svg",
+      "sha256": "b98f7fda90878e067bf6b589e9182a75c469f459e077c176d9ebebc6822377dc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/31099975a0-3-II_center.svg",
+      "sha256": "2d873c355926477f5850b61484d278ccc870233f1a92bd449505f2d532efc656",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/3cd77374a8-M4-shell-lovelovelove.svg",
+      "sha256": "b1f296544e91d614f7e58af164ea826950cd1ddf0b2e370aded5b10f63fadecd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/40040a0123-C3-augmented-2nd.svg",
+      "sha256": "7a888693af40fced08032dc0c1b307ab9a17c5af1657811c72c394cd126ca947",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/637b0383f3-M3-III7-fa-sharp.svg",
+      "sha256": "1066c895b2245861adf70337bdd20ca032629f5f4e55371283b84b95836c40eb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/67f34d00c6-c3-diatonic-hm.svg",
+      "sha256": "49f213456ce81c3d35d4609772383cd5f89f55ab23109a9c0d67547227da6674",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/6866bdcf48-1-3_minor.svg",
+      "sha256": "37244d22c29f2a6bb5fc0cac751934bbae5eaedddc0a26eda51de47b425f034a",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/6f30356739-M3-mm-descend-lasifimi.svg",
+      "sha256": "e4fd0d7671754b605274442c208cca3faa9f90b97c26f298d59394f5d347b2bf",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/7f9611f253-3-II_minor_melodic.svg",
+      "sha256": "50457c9af0613b979ace9790243ebdc0cfd8a15f337ede3852490cd6dffa2ace",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/9b5c1c772f-3-II_leadingtone_nashi.svg",
+      "sha256": "6ba4b142141baf8c6d63de4514a66e7b843fa0c3190864390152f4b97bcd3c9a",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/c187bde666-c3-diatonic-mm.svg",
+      "sha256": "e7e774b415bf27695cbda590a9b049eb09a76b70701dcd7c00f37fd9a5f7c97f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/d74f08ba34-3-II_minor_harmonic.svg",
+      "sha256": "17c69e7810f0713be001b961634ae2ab958953b20fe586f0de4bbe99b56c9414",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/de00f91489-3-II_leadingtone.svg",
+      "sha256": "83a413e24c1ea19b5cf249a6a5d4abfe0cda560efcee87c9cfacd0f85dde1267",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/e2e30589b3-M3-A-minor-to-major.svg",
+      "sha256": "365a4628700399d2ba70a6c5165050765a672a0ffb890311c9704e9dba3aa0b2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/e550796158-3-II_distant.svg",
+      "sha256": "009d28387d9359b1fc84a6dbbeee690f8ba3c96bbd25bb8f8a4537d582ba0e2d",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/23/images/f6927faf2c-3-II_lt_compari.svg",
+      "sha256": "ae6d3ee5e6a062188f7ab2e1a79d12cd52d13d9f5fd2f1c2d49924273a0a0e85",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/35015c0061-M3-bluenote-scale.svg",
+      "sha256": "4518b2b9ac1d13f78b955d02bd0903058e4f7a86dd8048b5bcec9d562ea67bcd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/3f52b2bcd2-M3-blues-scale.svg",
+      "sha256": "01fe5bfe74caffe47aef42e6f4e0afb4ec344c1c3cfdd2448a8d5296bb03d8cd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/68bde5fdb1-3-21st_score.png",
+      "sha256": "3bab13b084f35356c7faff4b8bcb8ccc07cabe2dda7895556e083ac1b75218fd",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/6a53f884c2-M3-bluenote-pitchbend.png",
+      "sha256": "3f89be950b04e59764892236a93adf3ceddbdfac5b395c29bdaff12eea5e1e34",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/b260c58ae2-M3-blues-superimposed.svg",
+      "sha256": "a7168a1dc11fe33e4da62e281f9168bfa81a897ab4df95b0c300fb18a8e807af",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/c1937ddd72-M3-bluenote-position.svg",
+      "sha256": "fb6cc54ac97df64291a23691ed29e9abd12231754a16b88acd43e9199e102b5e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/24/images/fcd6cbbe2d-3-bluenotes_kaiketsu.svg",
+      "sha256": "4f8ac4eb0faca2274df3c3886aecffcfea069e18343aaa909ec644faf6d8cf9f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/1d1db4870f-M3-chromatic-down.svg",
+      "sha256": "6f826794b0537cbac25abf7db05637ec2716708f9e762e86fb5021bdaa567600",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/20b194a161-m1-st-ust-semitone-resolution.svg",
+      "sha256": "bc932961facd5a8d92d003acd2a77b5658c742c67a0dc0455ce19acc5b211698",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/33c7d0338f-3-15_sousyoku.png",
+      "sha256": "b712ebead627b4e792a16c72d7b1845b7927345d738c5b907f79c0bcf99eaff4",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/407b667d8b-M3-chromatic-0.svg",
+      "sha256": "bc4ee978c3dd1149cfba600336385880b92a58a88f6b25bfbdb63169e6297708",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/58622b4b62-melo_enharmonic_blue.svg",
+      "sha256": "210042e4d23229079dbf230a939f1541f27ee70868862eae5d978e84f45a4563",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/643d34a43b-M3-chromatic-aug6.svg",
+      "sha256": "1fc239f4e62f46eed7ba110414051476cc7174dc91be6e9736e66928659aa13f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/8146ee2176-M3-chromatic-double.svg",
+      "sha256": "e0c4a7c2601d31b84986c24f74d466b435572d6410aa602c93543d98ed060368",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/ae964d427b-M3-chromatic-patterns.svg",
+      "sha256": "66e47c5cab057fcd4a414e99d3dca52ba03b1ecd545ab335416744d260d8ad48",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/bdec8cbc09-M3-chromatic-or-not-mi.svg",
+      "sha256": "edd394280a4b5860473fa403b47522c2183f26c921f9bf5dd7ed6080be0930de",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/d8e28a1be8-M3-approach-note.svg",
+      "sha256": "2cfbed5f80434a9bdbddd73c453e3dc47660df087297218b59d7276a2526d118",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/de05d1b0d0-M3-chromatic-1.svg",
+      "sha256": "d82c5116d8aa49090ff11c9b256afdb41dfb7681622d831fca000e3995940479",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/e672964277-M3-chromatic-traumerei.svg",
+      "sha256": "f4122572125de084dd530e93a0e35b8a980b289ba41c32d7da77b2b96e85973f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/25/images/f520234c2b-melo_enharmonic1.svg",
+      "sha256": "4783bcf661d8aa977c6ff5197ab2f9af1eddfd37fc77c21912f6ef50065f6013",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/26/images/11b7d12b28-M3-wholetonescale.svg",
+      "sha256": "7832eed98dd0460dfe79827bfdaecb3b9c21434b8dc16c6ced968cc1c15dbd3e",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/26/images/85dc92fffc-M3-wholetone_intervals.svg",
+      "sha256": "1fb1838f90251118dfca1c52b50d605be66efd24e926b9edf7955cc7d184db99",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/26/images/c6ac9ed99e-M3-wholetone-chords.svg",
+      "sha256": "85bf995ae3fe76fe601db5d490dc555eeecab9b8cb7bbdfee344eea933c0bf3a",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/26/images/ceb1977181-M3-wholetone-G7.svg",
+      "sha256": "5c6820d0ff020478faf10dac419bdb4b70bd5c86971f19eaa92cf7a4ed3447f8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/12e6f32cb6-3-III_churchmodes1.svg",
+      "sha256": "c927341baedecf5f76b3ecbe4d4d8b3df43eed17611150aff7034db26b8a9c03",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/2cf969ed6a-m3-tonality-phrygian.png",
+      "sha256": "fbf926ac65036afb9600c2cbd74beb2a30a45f98d0c1cb09e3906b52fb7875b4",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/353dd93e37-3-II_difference.svg",
+      "sha256": "f5a49e0107d3b4f1e699daa67d20b035a5591d8361c64c962af6f98327a58482",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/6866bdcf48-1-3_minor.svg",
+      "sha256": "37244d22c29f2a6bb5fc0cac751934bbae5eaedddc0a26eda51de47b425f034a",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/88210ef208-p-tonality1.png",
+      "sha256": "fbee2827084924a8d0f959bedc0e85e84defb4563209a8ddeea722405888dbf1",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/ba429f34ae-3-III_churchmodes2.svg",
+      "sha256": "870836cf41f3b573268cc7d09abb8edeb0a91223f0d24eea2c50287155ff21e3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/27/images/e02fa2a0f8-1-3_major.svg",
+      "sha256": "bbbf661855301360b9edc958daa85ea7431a66e36c43c11714fcd58f5a9b3e52",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/0ac8c628f8-3-III_dorian_characteristic.svg",
+      "sha256": "7707113e2e0832966f0d9ff848cc022bcaa5a1ab6bcb9c1973ece3b44d70e252",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/1a8f71cb5a-3-II_make_Adroian.svg",
+      "sha256": "11c118966558b710b86953749e33400a0d57cddcbc528a420217a69dd8dfd7a9",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/612198d859-3-III_dorian_common.svg",
+      "sha256": "2a906b372a7fe9a38886e299498acd20dd929de1ca765b105c19375ec26e732e",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/6e44721d4a-3-III_dorian_foreign.svg",
+      "sha256": "42cb1f3a902fd4de8b73772ca4668d1ee238182b1ca3910e1dab442e5e4b229f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/7a3767241e-3-III_dorian_and_minor.svg",
+      "sha256": "55411731d467f58ad9483d4eb37b2c819f2629e0f4e21e9c6f620a6cea05358a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/8472db0591-3-III_dorian_aux.svg",
+      "sha256": "0e63a921cf91e3e16cc6cf573ef49e342a79ad088bc958dea7ee00c29368c66c",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/8d9bb4d294-3-II_dorian_keys.svg",
+      "sha256": "18a0e0c508e2c2ecc5092f2c8e620c5d8b8946713b7904a5a7d38640ffb4b0eb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/abca875ca9-3-II_dorian_alter.svg",
+      "sha256": "1bfc1ddc20efc77f29d0e610c0d1bb13b9279a7a786bdbc147e9ede961608fca",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/bea95c3159-3-III_dorian_common_no.svg",
+      "sha256": "f9e019eff2709f0f09b65c6a734065cdfffd601fd222aa2e230a2cc5b0137bf7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/dccd173d6a-3-III_dorian_minor.svg",
+      "sha256": "e4171d7eeb7abc223177dae82024f47d0d75e7ec9d2fa2c0fcf3dce0a2174315",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/e8422e6a51-3-II_dorian_tendency.svg",
+      "sha256": "eb2247cf730d2272de9e0f57e5402193f46622ed27c45d5d68dcf7a1a4883025",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/f406110341-3-III_dorian_primechords.svg",
+      "sha256": "27cb8fac5e8a826fae563ace4f2982ff8df8c2bfb695245de1fc5a6c702143e8",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/feb7dd1163-3-II_Gmajorscale.svg",
+      "sha256": "193d0c45abea525777f132a6514772c40060c4705706faef6e978da85a886d2c",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/28/images/ffd662616c-3-III_dorian_compare.svg",
+      "sha256": "921a5b2042e70c9e4fd90b12aa48fd68dd634f05b392626c41141c9a54a42f62",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/102a8dc247-3-III_mixo_foreign.svg",
+      "sha256": "43e6e55c826b3f1649e88fc7e7e5ac43bf1a76f0859a9165a289df44299c6cfd",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/14b228aa4e-3-III_mixo_aux.svg",
+      "sha256": "a34bd3a54124602af7ccbb71a0a124e2d61afebc4a5e1eff010faf983d3fdf49",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/524a9c7090-3-II_Cmixo_scale.svg",
+      "sha256": "ec9358d6b3fdd7f7219208500bb12ef5f4b655e8e1b5d9431af25c97853a83d1",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/5f6ed8e0d5-3-II_make_Gmixolydianscale.svg",
+      "sha256": "d17d674e2fb6d494863da0d452d6c685cfaaf0fa11326cd475c66f18d1126b07",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/6a2511478c-3-II_Gmixolydianscale.svg",
+      "sha256": "90fc0c3c931368fea6be895f0e1891ebec110021a0fbd61c950c1878f84a2f59",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/782b4451dc-3-III_mixo_common.svg",
+      "sha256": "1700721c5a4a45bd7fcea10e939895fbbf9ba94680cd0e950db9cee915dd6319",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/7b29276dee-3-mv3_maj_tetratone.svg",
+      "sha256": "daec6fa65b34a893a41f2b28fed7ff84e360086078fe361fb5690079962bcec8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/803f550fb2-3-II_mixo_melody-gravity.svg",
+      "sha256": "cf316af3e7ef03c3f5876d4606ba7b66c869a5e91817b4632136799f137a97a6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/9072ae677e-3-II_mixo_melody.svg",
+      "sha256": "182331a05b9cf6cf5e5aab07cf9236947f3521a519ad65bf8b350283a5d29412",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/96bd3bc3c4-3-II_Cmixo.svg",
+      "sha256": "9a774e234cfc6c896bf4aecccb030bb94d9a9d193f3a19044b08294ecc75a81f",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/9d198a1fd1-3-II_Cmixo_mediant.svg",
+      "sha256": "ddc9017468232ae004ec8ce9773e59920133aa7a591953c0302b9ee6d177096d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/c409cb2b1e-3-II_mixo_compari.svg",
+      "sha256": "90912f4fc1d2e32d6574b17f20bd0b424d5c08dad39c5d8b75df7807bd7a6313",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/e6d758ff7f-3-III_mixo_charcter.svg",
+      "sha256": "beaa2a8454d6e53441f74db5a0210de0323522623b998ee1e5aef5919ee41306",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/e822f0ed42-co5th.svg",
+      "sha256": "85b24f2added21af19c3ec23db2435037d20f38d9a03fb468adfd2fc92e410c2",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/29/images/ff45ec0ebe-3-II_Cmixo_compari.svg",
+      "sha256": "f8a593ebede157325d0b8e8bfd35a4ded961b79a11dbadb69b420315b52c7bee",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/102a8dc247-3-III_mixo_foreign.svg",
+      "sha256": "43e6e55c826b3f1649e88fc7e7e5ac43bf1a76f0859a9165a289df44299c6cfd",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/14b228aa4e-3-III_mixo_aux.svg",
+      "sha256": "a34bd3a54124602af7ccbb71a0a124e2d61afebc4a5e1eff010faf983d3fdf49",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/2abace02bb-3-11_ephrygian.svg",
+      "sha256": "e0611ab766e7eaffcbf49d3bea4f93ada5a77f4fc65998acd886535b280b7e2c",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/3cb175e8d6-3-11_flow_phrygia.svg",
+      "sha256": "15a3d2d89a105c67b7b4c359151837473db28228c6024e931332239914616ced",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/77dad857b7-3-II_make_Phrygian.svg",
+      "sha256": "8fd0bf18570b133c08af9f0bb0ef9762a752167dedd5c65789a95a366beb1baa",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/8664e8d4f4-3-11_flow_normal.svg",
+      "sha256": "4175a15e288c4f883f2ff5424ac89f418e82737b0dc7b5f8d890860b321f58d2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/9f4441d125-3-III_phrygia_common.svg",
+      "sha256": "371e434f8f520aac531517daa53d5308eb91e69abea36047664fb3adbc0355a2",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/a0144de06e-M3-major-vs-phrygian-up.svg",
+      "sha256": "149a9327658d94ccdca681231640a6e4f2eabd8c60632dd51e0033e21f4586b3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/d4dfbb403a-3-11_phrygia_chords.svg",
+      "sha256": "e0aeb58bba1c928926de1381877a55a1deb9b1c74b72a59cafa7a38456d8d133",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/e6d758ff7f-3-III_mixo_charcter.svg",
+      "sha256": "beaa2a8454d6e53441f74db5a0210de0323522623b998ee1e5aef5919ee41306",
+      "status": "no_japanese_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/f0e43c7c75-3-II_Ephry_compari.svg",
+      "sha256": "feefff76fcf7d218549420b4a7d0eda3f5f15bcc5a40b56088477502d3abed0b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/melody/30/images/f891882294-M3-major-vs-phrygian-down.svg",
+      "sha256": "bc7b5afccf88bb7f62a651369fd784d1ae59228453a7e1a2fd8ba208109d0612",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "original_assets_unchanged": true,
+    "prior_prose_recovered_after_removing_annotations": true,
+    "annotations_once_in_draft_and_published": true,
+    "structure_passed": true,
+    "review_version_and_reference_alignment_passed": true
+  }
+}

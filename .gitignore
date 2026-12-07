@@ -1,0 +1,11 @@
+# Local tools, caches and generated image review previews
+/.tools/
+/_reports/previews/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+/.obsidian/workspace*.json
+.DS_Store
+Thumbs.db
+desktop.ini

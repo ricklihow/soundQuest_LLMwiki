@@ -1,0 +1,777 @@
+{
+  "section": "melody",
+  "unit": 45,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/45-body.md": "8dadf2c46f3e8c65b9a7c0637c9b68019f23e2f2c6baeca55e89d63f0493dc96",
+    "_sources/melody/45-translation-template.md": "c6ef572d1c8d78c3d201aaedba20e4acbb4cf84011bfac289c60fd2ff9320840",
+    "_sources/melody/45-zh-draft.md": "ed4bcd140d858ce60bc1b55a37240f4fa2a5123609dc832eaa08476a5bd21195",
+    "03-旋律篇/05-和聲配置解析/zh-TW/45-奇偶性與連接系統.md": "8c83bc2a59785a2fd11e2b9bf5e0d01756a0ff3c3615f8d9ba98fae2b4584e96"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.927010+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/45-body.md",
+      "sha256": "8dadf2c46f3e8c65b9a7c0637c9b68019f23e2f2c6baeca55e89d63f0493dc96"
+    },
+    "template": {
+      "path": "_sources/melody/45-translation-template.md",
+      "sha256": "c6ef572d1c8d78c3d201aaedba20e4acbb4cf84011bfac289c60fd2ff9320840"
+    },
+    "draft": {
+      "path": "_sources/melody/45-zh-draft.md",
+      "sha256": "ed4bcd140d858ce60bc1b55a37240f4fa2a5123609dc832eaa08476a5bd21195"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/45-奇偶性與連接系統.md",
+      "sha256": "8c83bc2a59785a2fd11e2b9bf5e0d01756a0ff3c3615f8d9ba98fae2b4584e96"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. パリティ(偶奇性)",
+      "translation": "## 1. Parity：Shell 的奇偶性",
+      "source_sha256": "ce14aaad7586cb769c433188eac0b38861a44494b00e79e2e05293a1522f82ec",
+      "translation_sha256": "8b4838e476d4190fedc091a02d34fdb0d135e8779dfb7238d338ddab131920d7"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "前回「反行・斜行・並行」を学んだことで、メロとベースのシェル関係を観察することの面白さがにわかに見えてきました。",
+      "translation": "學過反向、斜向、同向後，旋律與低音的 Shell 關係開始更有趣了。",
+      "source_sha256": "88fcc69d4a6788324877ba5f229e2d99962d93e52c961f74e4624f2e28643a50",
+      "translation_sha256": "57db5e3d3f31cbdf657338aefbd6672cdecce1cb8292a62cbc7f9ba69c979216"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2,
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜歌曲譜例資訊\n> 〈明日への手紙〉可譯為〈給明天的信〉；作曲：池田綾子。Key: C（移調）＝移調至 C 大調；切分節奏已省略。圖中的 R 為根音，各數字為 Shell 度數。\n> <!-- sq-image-note: melody-45-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "535328a5af8f17ee2238fe8c87a4050670cf80751c6b879853e16c7eedad9a5b"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "そこでこの回では、コード編の「接続系理論」の知識を織り交ぜながら、ベースの動きとメロの動きのコンビネーションを観察していこうと思います。",
+      "translation": "這次結合和弦篇的連接理論，觀察兩者動作的組合。",
+      "source_sha256": "0bc292b81e58ebf2b8cbb9c2e734eb9ec2db0d4c19a177ccc09cde011796bf21",
+      "translation_sha256": "0de2825f973b64eba25856f170b120085c552612c15abe2e930bafac55cd134c"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "それで、観察の際に特に重要になってくるのが、*シェルが偶数か奇数か*です。基本的には奇数シェルがルートに対してよく協和し、偶数シェルは緊張をもたらしますから、**シェルの偶奇性はメロがコードに馴染むかどうかの最初の簡単な分岐点**と言えますよね。",
+      "translation": "尤其重要的是 *Shell 為奇數還是偶數*。奇數通常較協和，偶數較有張力，所以**奇偶性是判斷旋律是否容易融入和弦的第一個簡單分界**。",
+      "source_sha256": "87dbcb854e22e8ac42bd56072617b9e526519239e38b7eea3fd44f1ad300bd3f",
+      "translation_sha256": "341b22c4d9af9e28d11f4d0aba440c72c71ee9631c54eb32223af4d91205a3f4"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "これ以降の記事では、「シェルの偶奇」という観点が極めて重要になってきますので、ここでちゃんと正式な用語を用意しておこうと思います。自由派音楽理論では、シェルの偶奇性のことを**パリティ<sub class=\"eng\">Parity</sub>**と呼ぶことします。単純に、「偶奇性」を英訳したものですね。",
+      "translation": "後面會非常重視 Shell 的奇偶，因此先準備正式用語。自由派稱它為 **Parity**，就是把「奇偶性」翻成英文。",
+      "source_sha256": "0ff5580b29e29be55eda065d8a7a3803d96be026fe92fdf85837f31b4f5e8dda",
+      "translation_sha256": "67b6be42e1933c8b447a93901bc11816a5eb253ff9532447f9de34cce759852a"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "まあ日本語の「偶奇性」のままでも良さそうですが、カタカナ語の方が文章の中できちんと分離して読みやすいだろうというのがひとつ。それから「偶奇」が音楽理論の様々な場面で使われるのに対し、この「パリティ」という言葉はシェルに対してしか用いないので、いちいち「シェルの」と言わなくて済むというメリットもあります。",
+      "translation": "雖然也可以直接說奇偶性，原文選擇外來語，一是讓它在日文句子中更容易辨認，二是奇偶性也會用在理論其他地方，Parity 卻只用於 Shell，因此不用每次再補「Shell 的」。",
+      "source_sha256": "5881352b271caf95ec1a2cd7b075f61a757582c1c096a939ef90b969c58aaf1c",
+      "translation_sha256": "366e028c40004cac10b28a8f063169647b1f4e31c1fe5fa3e9e1fb8d8e085fc8"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "- *パリティ*  \n  シェルのクアンティティ(簡易度数)が偶数か奇数かを指す言葉。",
+      "translation": "- *Parity*：Shell 簡略度數是奇數或偶數。",
+      "source_sha256": "92bca9cff7018caa353d6b4aecbb9f7192d194c93784f967f5eab1def693ec2d",
+      "translation_sha256": "dddd9a77bf9bcc381b18db91a2503c8fc9f6ebe4292d9088c47f8aa7a6360b6b"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "V章ではこの「パリティ」がかなりキーワードになってくるので、シェルの偶数と奇数に対してのマークも用意しておきます。",
+      "translation": "第五章會常用，也準備了相應記號。",
+      "source_sha256": "ce3cb4eef912dcae3eac0aaeb3b708a3a9ad46e9b0dfae946069bb912ce605c1",
+      "translation_sha256": "498cded1efc48b45f816ab412ba335c543fd5c47bfb44a627837309f4baf2b6d"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜奇偶性的符號\n> 左：奇數 Shell，記為 o；右：偶數 Shell，記為 e。\n> <!-- sq-image-note: melody-45-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "3ac1f540067910a203e62bee9609b5a8fb266ae6a4e3611489e5b2e84a0e8a47"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "さて、準備ができたところで、まずはメロを固定した状態でベースを動かす作業をしてみます。この作業が、リハーモナイズの基礎になりますからね。",
+      "translation": "先固定旋律、移動低音，這是重新和聲化的基礎。",
+      "source_sha256": "aff47314fa91b12d98d12fdbfa28834fef48d2421c5fd27fda5b1bc4bdde58ca",
+      "translation_sha256": "3c474514b2fa7ad03e813abce0133fbfa324bc149a6aa9befa44657560497d17"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "## 2. 2°接続とシェル",
+      "translation": "## 2. 二度連接與 Shell",
+      "source_sha256": "04ab607eaa4b661eb2bc5567402b3c1b330681f9453029055b3866f4ed757627",
+      "translation_sha256": "858e8726eba77339409fd12ccd695e093d10eb80af693a32610a969858301559"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "移動量の少ない方が分かりやすいですから、まずは2°の接続におけるシェルの変化を観察します。…と言っても話はシンプルですね。順次進行で動くのだから、シェルの数字も1ずつ変わり、偶奇は当然反転します。",
+      "translation": "從小移動開始。低音逐級移動，Shell 數字也逐一改變，通常奇偶互換。",
+      "source_sha256": "c0798024ee053f6c61526085e83d3ef474113f7ad8cbdce5204e1e864f2ec370",
+      "translation_sha256": "1ad895d58d5de90c5cb01acba96c13e8aa9f4ee63d8f237e43b76919410908ad"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜二度移動\n> 「2度上行」＝二度上行；「2度下行」＝二度下行。\n> <!-- sq-image-note: melody-45-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "357c0975ef8a5b5a1cb70b0cff76d56e625e6fc127a336fd7cf12cd1d703a4ca"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "移動の際には原則的に必ずパリティが転換することになりますから、同音を連打したり伸ばしたりするのに、2°の接続はあまり向いていないと言えるかもしれませんね。もっとも、スラッシュコードを使ってリシェルしてあげれば十分に可能ですが。",
+      "translation": "所以，想持續同音或長音，二度連接未必最好處理；不過，仍可用斜線和弦重新配置 Shell。",
+      "source_sha256": "7708ce0fc36f06e8b31e37b1c99ca302922ca4e1c58dd2f33cb6a60dda026099",
+      "translation_sha256": "4e04932bc19192d0091ea6e3f520573967095ad0db71b1a3f5b3f657105b791a"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "## 3. 3°接続とシェル",
+      "translation": "## 3. 三度連接與 Shell",
+      "source_sha256": "81010628d465dfb68e376767f1bc6ac423659858f75bd76bc85b229cd79dacd0",
+      "translation_sha256": "e8481fcea70dae418dc7151c24aa34f76f69cb48c6e0fc6a0361dfdd36777162"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "続いて3°の接続です。この2つの型は、**パリティが変化しないタイプの接続**です。",
+      "translation": "三度連接，通常**能維持奇偶性**。",
+      "source_sha256": "4b4649bd8eaf97475950ec12967fc12c52c1e4267efc2f8a46107c4c38ca6754",
+      "translation_sha256": "03fa42bf5ca3be4dfc8ab20387bd5b53ae0584e0453c794b74a3b0f1919e6506"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜三度移動\n> 指向右側的箭頭：三度下行；指向左側的箭頭：三度上行。\n> <!-- sq-image-note: melody-45-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "7349f67d3c2e71dfb62bbed61557d9384d9e844290a3afb99e2b2e24f50a321b"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "もちろんオクターブの壁を越えるときには偶奇が転換しますが、3<sup>▲</sup>なら1-3-5-7、3<sub>▼</sub>なら逆に7-5-3-1と奇数を辿ることができます。前回紹介した「I Always Love You」では、この性質を利用してロングトーンの綺麗なリシェルを行っていましたね。",
+      "translation": "跨越八度邊界時，奇偶仍會反轉；但三度上行型可循 1–3–5–7，三度下行型則反過來循 7–5–3–1。上一回介紹的〈I Will Always Love You〉，正利用這個性質，為長音漂亮地重新配置 Shell。",
+      "source_sha256": "7810749073188380cf6292ecf9153745f8293c75ed4923f92b3887deaf73e5c5",
+      "translation_sha256": "a03effe1662f97c53520494a0ae5545d202896fc741dcc3075fd6b8c7f60b138"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23,
+        24
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜歌唱擬音\n> 「エンダー／イアー」以日文擬音記錄 And I… 的拉長唱法，意思是「而我……」。原圖音節與延音位置保留。\n> <!-- sq-image-note: melody-45-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "4896a4a1ce47badc6183fa4829249e32985988060f7eae7dac1995f5fee2588f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        25
+      ],
+      "source": "## 4. 5°接続とシェル",
+      "translation": "## 4. 五度連接與 Shell",
+      "source_sha256": "9971733864107705c171b13156051e9a72b25915b4a0a7095dc126733366f185",
+      "translation_sha256": "b380f82df8dc04f903e83f935f4dfe974630f3122e31250260f983784cf6fdbe"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        26
+      ],
+      "source": "5°の接続は原理的にはパリティが保たれるところですが、実際はその移動量の大きさゆえにオクターブを跨ぎ、偶奇が逆転するパターンの方が多数派になります。",
+      "translation": "五度理論上也能保持奇偶，但移動較大，常跨過八度邊界，因此實際上互換的情況很多。",
+      "source_sha256": "5523355018f33b0db60009b21c3e077ca3cc5c7f324bb737343251e873acc0a0",
+      "translation_sha256": "385df7c935801fe4c21a8856add1cfbfa137cf6f58144b81fdccd5058d3d4aaf"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜五度移動\n> 「5度下行」＝五度下行；「5度上行」＝五度上行。\n> <!-- sq-image-note: melody-45-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "b0a63443863a59d034eeaf0a6b1ddecb6d9ce890c7843b51dc2691d598e80327"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        29
+      ],
+      "source": "奇数シェルが連続するのは、「3rd→7th」か「Rt→5th」のパターン。特に前者はコードクオリティを決定する「ガイドトーン」を綺麗に辿っていくスタイルなので、魅力的ですね!",
+      "translation": "奇數接奇數，主要是三音到七音，或根音到五音。前者沿著決定品質的導引音走，很有魅力。",
+      "source_sha256": "93fe37877dc2650c4dca65853c8fd26d3bc3a6a9562ad438b1d2145c207433cf",
+      "translation_sha256": "964497cd64619804ff016fc2afd883fac60ad922edb8392733392db741b2d798"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        30
+      ],
+      "source": "#### リハーモナイズと代理コード",
+      "translation": "#### 重新和聲化與替代和弦",
+      "source_sha256": "4da5e6477048c29642829ceafef68de6895fbc7909b28a1c8763f8bc78c7411c",
+      "translation_sha256": "50af5ecc84f0c750db0ae8baef55fe397020cae240efaf4c0f1e9a9f77077d01"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        31
+      ],
+      "source": "この「メロを固定した状態のシェルの変化」は、リハーモナイズをするうえでの重要な指標になります。リハーモナイズをするなら、*パリティは変わらないに越したことはない*ですね。パリティが転換すると、もともとはなかった緊張状態が発生して、メロディがよく聴こえなくなるリスクもあります。",
+      "translation": "固定旋律時的 Shell 變化，是改配的重要指標。若能維持奇偶，通常較不容易突然加入原本沒有的張力，影響旋律。",
+      "source_sha256": "35c3669cf57de37dfe203d9f007218ff7be25fea7c549cbf9cc463e5d8bd54ce",
+      "translation_sha256": "1adf0ba05322042f53581746a4208ca0b475cb1bbaf0d5e4c0ea9a00abb0163d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        32
+      ],
+      "source": "同じフレーズをループする文化の強い電子音楽で3°の接続がよく用いられるのも、この「パリティ」が関係している可能性があります。",
+      "translation": "電子音樂常反覆同句，也許因此偏好三度連接。",
+      "source_sha256": "eb75addc5cc81443023777c3199ec22e9d0dec0f04a7ea452e06e1f9cb2f81c0",
+      "translation_sha256": "79a31056a4436eb26f8395bcd8751940e2bc449740b965e920a25ec49f0ee23d"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        33
+      ],
+      "source": "ラドミドを繰り返すフレーズ",
+      "translation": "反覆 La、Do、Mi、Do：",
+      "source_sha256": "6dc20e7bd637d7a595677207343e2403fcf7ac0f5af02f2e23ee7eea56e2b9cb",
+      "translation_sha256": "74e7c794486474c5cd809483001715ac7a003fc653e7865785c6cf418148c499"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35
+      ],
+      "source": "マイナーキーの最主要メンバーであるラ・ド・ミを用いたフレーズは、電子音楽の定番です。この手のループにコードを付けていこうとなった時に、*完全に奇数シェルで対応できるのがVI<sub class=\"symbol-quality\">m</sub>とIV、その次にフィットするのがII<sub class=\"symbol-quality\">m</sub>*なんですよね。",
+      "translation": "這是常見的小調循環。替它配和弦，VIm、IV 能全部使用奇數 Shell，其次適合的是 IIm。",
+      "source_sha256": "fa7dd7b47f6c66327321da01792af75945a882e0e07523f391f2a9bb094bbc39",
+      "translation_sha256": "82ce5dd2495c4a830b4c82c0100eb02a38d0ff0d87da48f0937139f19c7c674b"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        36
+      ],
+      "source": "II <sub class=\"symbol-quality\">m7</sub> IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> VI <sub class=\"symbol-quality\">m7</sub> V",
+      "translation": "IIm7 → IVΔ7 → VIm7 → V",
+      "source_sha256": "b9cc9d65d70dfbc245e907799b4a2959551d85ee204d8bd11b17f691331e22d7",
+      "translation_sha256": "703a7bb8187e8a7d9bd5ce26dfb5c32216c0da5205f092c5b3a821c11d6694cb"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "ずっと奇数シェルが続くので、安定して聴き心地が良いわけです。II・IV・VIの3人で主に対応することになるから、必然的に3°接続の出現比率が増える…という仮説が立てられそうです。",
+      "translation": "前面主要維持奇數，聽來穩定。以 II、IV、VI 為主要選項，自然增加三度連接；這是作者提出的可能解釋。",
+      "source_sha256": "5c76c45e02630d9cdc12721e3d98407b055832ae7ba9659db276f73ce8423522",
+      "translation_sha256": "5fc7031f310844aefad7299e5a3b8e2baea40e1421d66c5d7f36f17188f2d136"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "今回、最後のコードはあえて普通はやらないようなVのコードにしてみました。そうするとここだけいきなり偶数シェルが大量発生していて、どうもやっぱり気持ちよくありません(かといってフレーズを変えてしまうのもまた、ループ音楽の流儀とは違うのです)。最後のコードは本当だったらVIm/IとかIVにするのが良かったところですね。",
+      "translation": "末尾刻意改 V，突然多了偶數 Shell，便較不舒服。但改掉旋律又違背循環美學；若改 VIm/I 或 IV，可能更合適。",
+      "source_sha256": "3123d89e26df8752035f24216222c8192216f09984761509e86dce225e0114ae",
+      "translation_sha256": "eb55f95c30dbf930cedff64c4146a841769fb9aa0a2b883eba7132d859a3a013"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "それから、電子音楽において最重要エフェクターの一角を担うのが、**ディレイ**です。ディレイしたフレーズは当然コードチェンジ後も残りますから、そこまで考慮するとやっぱり、パリティ転換がない3°接続が使いやすいなという話になります。  \n考えてみれば、ディレイの影響を考慮したフレーズ作りやコード進行というのは、実践では当たり前でも、音楽理論ではまあ話題にもならないゾーンですよね。やっぱり音楽理論はあくまでも音楽を扱いやすい形にモデル化したものに過ぎないということは、忘れないようにしないといけません。",
+      "translation": "電子音樂還常用 **delay**。重複聲會延續到換和弦之後，因此更要顧到奇偶，三度連接也就方便。實作常要處理這些效果器延音，理論卻很少提，再次提醒我們：模型不等於完整音樂。",
+      "source_sha256": "e0698b155dee6200535ce5f920112551163a209d697d9a43a0792c1137ac62fa",
+      "translation_sha256": "3b4d5cb2549e2692c8ba0537c0a07739050f4e3f3813db417e5075dfd4557dfd"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "## 5. 奇数シェルを辿るモーション",
+      "translation": "## 5. 沿著奇數 Shell 前進",
+      "source_sha256": "8b11c4e48e5d5dc9d6c166bdd76a98ab188a1d0528d1bf7f6229c04a776dba2d",
+      "translation_sha256": "39be45e0f00a3296c328b8f5fe020134ba3c317a983e0fef54c72f43e544e9ba"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "そんなわけで、メロディを固定した状態で、パリティも簡単に固定できるのが3°型。では少し話の方向性を切り替えて、他の接ネク続サスで奇数のシェルを綺麗に辿るにはどんなパターンがあるのでしょうか? それも観察してみます。",
+      "translation": "固定旋律時，三度連接最容易保持奇偶。換個問題：其他連接若同時移動旋律，如何沿著奇數走？",
+      "source_sha256": "bd0b79134750c8e7c7c64ea16f6e7e72a0433350d6f1b8584eaa5fde4cb9df9f",
+      "translation_sha256": "732c82d5d733ab2b3592721ca315cca5c9d741aa7c0614bc0c916ebd35faee2b"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "### 2°接続→順次反行の利用",
+      "translation": "### 二度連接：利用逐級反向",
+      "source_sha256": "33db3585c8400a3ea5a91d3187472fc9220394f53b42ddfefd3c83136320b730",
+      "translation_sha256": "89d491fac0f5ff3b5cd926cb580a017591f685b8c9024dbee321f4251d9f4450"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44
+      ],
+      "source": "2°接続の場合、メロディも滑らかに*順次進行*でベースと反行すればシェルの変化量が増えて、ちょうど奇数だけを辿っていけます。前回紹介した「14番目の月」はまさにその例でした。",
+      "translation": "低音二度移動，旋律也逐級反向，就能把距離變化加大，沿奇數前進。上一回〈14番目の月〉就是例子。",
+      "source_sha256": "e25696f884dbc765a0ed86c4ad4d253941ef379f0b23afa976c03d41ee5d31aa",
+      "translation_sha256": "54f4fb67f223197d0f47836e1ddbcc85df714b0c66d7ace05dff38440a23a0b2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45,
+        46
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜歌詞片段\n> 「つぎの」＝「接下來的……」。Rt＝根音；3、5 為三度、五度。音節位置保留。\n> <!-- sq-image-note: melody-45-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "b6f6ca1e3477fce10166695af72693d3e076597de4eaf945ea6f11ba5f0e3e2c"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "スタートがRtの場合、R-3-5と進みますね。スタートのシェルを変えて「3-5-7」や「5-7-2」といった動きにすると、さらにカラフルで豪華絢爛な感じになります。",
+      "translation": "根音出發會是一、三、五；換起點也可得到三、五、七，或五、七、二，色彩更豐富。",
+      "source_sha256": "c5b58c33a50e6020cca879b2b68d9c5d2e920ef0f41af83a83d483a6da9e15cd",
+      "translation_sha256": "29e3aec7088e9cf6c042979686e865f35c207e50fb8b38f1ad124fa247ff02b3"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "VI <sub class=\"symbol-quality\">m</sub> V IV で3-5-7 Shell",
+      "translation": "VIm→V→IV，搭配 3–5–7 Shell：",
+      "source_sha256": "cc7c5867efb347eb5f4021fcf9eda8906c7e2f3895035f7e768387bb6b0fa31e",
+      "translation_sha256": "3e4d482a39f16aaf38fb8c7244145fc05aa5ee321e7e853d8534eae0b85bbdc3"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        49
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        50
+      ],
+      "source": "IV III <sub class=\"symbol-quality\">m</sub> II <sub class=\"symbol-quality\">m</sub> で5-7-2 Shell",
+      "translation": "IV→IIIm→IIm，搭配 5–7–2 Shell：",
+      "source_sha256": "fc4c9236675a25567349ccbeb4734826290be7e32386f0be5c31cefbcd9dab19",
+      "translation_sha256": "8376c8415a28f5eb7c9c7771aba53b0ff54dbd1816386be6cbabaec3d33be315"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        51
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        52
+      ],
+      "source": "M2 Shellは偶数ですが、II<sub class=\"symbol-quality\">m</sub>の場合カーネルが安定音のミですし、全く問題なく伸ばせます。どちらの例も、反行が持つダイナミックな美しさと、7thや2ndといったシェルのキラキラさが相まって、非常にエネルギッシュですね!",
+      "translation": "M2 雖然是偶數，但 IIm 上的音是穩定 Mi，仍能延長。反向的展幅加上七音、二音的光澤，非常有能量。",
+      "source_sha256": "6dbc058fec9d4d374c18ef0375bbac16ec01e82979e3ee928e2cce2fe8594e8a",
+      "translation_sha256": "23137650a0df5f24223c9818a5fbaed2670cc2f3fe19e8386e40f57e7e8fda35"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        53
+      ],
+      "source": "#### 実際の例",
+      "translation": "#### 實際例子",
+      "source_sha256": "3c6a192d3574ca8ac3dc939841818b77792cd0a4f0670f2db82f36ebed66021e",
+      "translation_sha256": "3ce845392b2e68b9d1076e0966eafea353dc92df41133672d127ab4faa524c9e"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        54
+      ],
+      "source": "合唱曲の定番ソング、「マイバラード」では、上の例にあるVI<sub class=\"symbol-quality\">m</sub>VIVでの3-5-7 Shell編成がそっくりそのまま登場します。",
+      "translation": "合唱曲〈マイバラード〉，就有 VIm→V→IV 搭配 3–5–7 的完整組合。",
+      "source_sha256": "dabf5fd0130fcbb597cec4d94af169c6481f1b8db69471c37fd98ee0e1d80664",
+      "translation_sha256": "23e2a1f92c5e79739970d7cced541e1f14802bf269b77a608103f2f981743a57"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        55
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        56
+      ],
+      "source": "サビ冒頭の、「心燃える**歌が**」のところです。ここしかない!ここぞ!という場所にバチーンとこの「2°反行3-5-7」を当てはめているところが凄まじいですね。やっぱり心打つメロディには、何か理論的に観測できる特徴というのがあるものです。",
+      "translation": "副歌開頭「心燃える**歌が**」（使心燃燒的歌）標出的部分，精準放入「二度反向、3–5–7」的配置。把它用在最需要的關鍵位置，實在很厲害。動人的旋律，經常也能找到可由理論觀察的特徵。",
+      "source_sha256": "14cd8cff4338a93129f8886f2d8126b45c3dc9fa84835310d4c738f7a633be8c",
+      "translation_sha256": "e84dc952a6495ef34ffb6ce4347bf304c8eb0981eaea67039603490f56725a2a"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        57
+      ],
+      "source": "### 5°接続→順次下行の利用",
+      "translation": "### 五度連接：利用逐級下行",
+      "source_sha256": "57aa92622c6cf6eb462efd05c42600a0aff2035ee4ed664fa5db089b860f8f96",
+      "translation_sha256": "5ea743f0656e41a3f85f041e4c5cb998ae0c6dbc4ab710ad83b601cccd74a803"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        58
+      ],
+      "source": "5°接続でも、順次進行を上手く使うことで魅力的なシェルの取り方をすることができます。",
+      "translation": "五度也能結合級進，形成漂亮配置。",
+      "source_sha256": "49c50b460df46dd98d91731eed430e93d7f07272dd8a6fd33661be8446961d2c",
+      "translation_sha256": "21a2587c7f1fed93d977db1e3b126d624a9368522cdf3f9c6b7e63945be8aa60"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        59
+      ],
+      "source": "5<sub>▼</sub>の場合「3-7」のところがスタート地点としてはグッドなので、そこから「7-4」と偶数に行ってしまうところを、ちょっとずらしてしまえばよいのです。",
+      "translation": "低音下五度時，三音到七音是好起點；原本下一步會變成七音到四音，只要略調旋律即可。",
+      "source_sha256": "11d44c7ca98296cae40f3d2d1ad47f34b32dc2f0d0f9777ed0c0c603847abc6a",
+      "translation_sha256": "21e875a00c42dc4a44c9504b1048372afb0d9520ed1967eda293b12b94ba72ac"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        60,
+        61
+      ],
+      "source": "SQPROTECTED011TOKEN  \nSQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜五度下行的例子\n> 箭頭：五度下行。下方附註：最後 III 的和弦性質改變，只是為了讓聲音好聽，與 Shell 理論無關。\n> <!-- sq-image-note: melody-45-011 -->\nSQPROTECTED012TOKEN",
+      "source_sha256": "aec2e24cd7b27d5bdfcf75fe024b63c390b0dcd8a79fc83d246c559647159965",
+      "translation_sha256": "392717d15f14f1e143469a25efd73664fbb1596672aa50cfa45f81f5a8e9034e"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        62
+      ],
+      "source": "7thから次に行くときに順次下行すれば、着地点を4thから3rdに変えられるというわけです。3-7-3-7…とガイドトーンだけが続いていくし、ベースも5°でズンズン進行するということで、かなり強力なパターン。II章で紹介した「Oblivion」も、この動きを原型にしたようなメロディラインを構築していました。",
+      "translation": "七音往下一級，下一和弦的落點就由四音變三音，能連成 3–7–3–7。低音持續五度進行，旋律沿導引音，是很有力的組合。第二章〈Oblivion〉就以近似方式展開。",
+      "source_sha256": "5e208183fa11ea21aebdd4f041dbb173f8db498953667277f09cee3f193413e3",
+      "translation_sha256": "15d77f2d48a6671b1441681dcd10a3a11df39e9d88db1e65e5836e56de153ca9"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        63
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        64
+      ],
+      "source": "この曲の場合、次のコードの入りまで7thを保留して、あえて4thの濁りを一瞬作ってから3rdに解決という、本当に巧みな形になっています。ぜひこのサビの部分は、1音1音のシェルを分析してほしいなァと思うくらい、完璧です。",
+      "translation": "這首還會把七音保留到下一和弦，短暫形成四音摩擦，再降三音，安排更精細。很值得逐音分析副歌。",
+      "source_sha256": "42d3c60403c212da6f791b8bf04bd5f6cf8e208c969417c248fe56d994107a02",
+      "translation_sha256": "752a5e04a04069d7f36db29f7c23c24d763af2ad32bd2ca4767beceaf5d416fd"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        65
+      ],
+      "source": "5<sup>▲</sup>は真逆の動きですから、逆に3rdから動くときに順次上行すれば、7thへ到達できますね。",
+      "translation": "低音上五度則反過來，從三音逐級上行，就能到下一和弦七音。",
+      "source_sha256": "aa76708159dd1aa9758f09bacf35f72cbcc20396f20718b797fcc3f9687c57d8",
+      "translation_sha256": "baeb8d456d91b5fe86b3d6e073cc7d86609ee010acafdaf5f8a95ad1b5363d79"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        66
+      ],
+      "source": "## 6. スラッシュコードとパリティ",
+      "translation": "## 6. 斜線和弦與 Parity",
+      "source_sha256": "a692c3a398905326fa3f02c0ab32a48ec2e5d876dc7eee6c3b59eed756715493",
+      "translation_sha256": "c41e04aa69fc39ccd8d45087aa77f693db47be629324485bf1e51c3e8ee2a9b6"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "またベースとメロの位置を固定した状況であっても、**スラッシュコードにリハーモナイズすれば(分子の)パリティを反転させることができます**。",
+      "translation": "即使旋律、低音都固定，**改配斜線和弦，仍能反轉分子一側的奇偶性**。",
+      "source_sha256": "13c78d1a07d7cffe91935d4e73ac8517d3034ef14a61cfc421c8820f32c026d5",
+      "translation_sha256": "4709a4ccb2ca319f654a354e31889772be8be78e3e1a542a901d10154c0336bd"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69,
+        70
+      ],
+      "source": "ベースとは依然として不安定な関係であるものの、総体的なコード感に対して協和するために音が伸ばしやすくなるという話でした。「パリティ」は音の伸ばしやすさをザックリ分別することを意義として存在している言葉なので、**今後もスラッシュコードのパリティといったら分子を基準にする**と思っていてください。シェルのパリティを調整したい時には、上のようにルートを変更する方法の他に、こうしてスラッシュコードを活用する方法もあるわけです。",
+      "translation": "與低音的距離雖不變，旋律卻更融入整體和弦，因此容易延長。Parity 主要是初步判斷能否穩定延音，所以**談斜線和弦的 Parity 時，以分子為準**。\n\n想調整奇偶，除了換根音，也可以利用斜線和弦。",
+      "source_sha256": "6513287cb9e79569600da64a5dab9275dc9c5b64ebd616443c58b08320805c81",
+      "translation_sha256": "73b47c31e74bbdeee2d266dc81f868b8beb925961a3af727f2fd8b3fcc5741fb"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        71
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        72
+      ],
+      "source": "今回の内容は、さして目新しいものではありません。むしろ実践の中でこういった定番のモーションは既に自力で発見している方が望ましいですね。今回で、「ベースの方を動かしてシェルを変える」というプロセスに、ちょっと頭が慣れたのではないかと思います。",
+      "translation": "這次不是全新的聲響，許多模式可能已在實作中找到；現在只是更熟悉「移動低音，改變 Shell」的思考流程。",
+      "source_sha256": "4617d14dc71675e2c2499d0e7e1bcac101bee6d13860160e7c62d304bd7132fb",
+      "translation_sha256": "c6b5dff66bd3c1a68ad0274716ea76b67e624b5c26126029995198887efa3a5e"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        73
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        74
+      ],
+      "source": "- 「シェルの偶奇性」を表す言葉として、「パリティ」を使用します。\n- メロを固定した場合、3°接続ではパリティが原則キープされ、2°接続では原則転換します。5°接続はバラバラです。\n- 順次進行を利用すると、2°接続や5°接続でもなめらかな動きで奇数シェルを辿ることができます。",
+      "translation": "- Shell 的奇偶性稱為 Parity。\n- 固定旋律時，三度連接通常維持奇偶，二度通常互換，五度則視位置而定。\n- 配合級進，二度、五度連接也能自然沿著奇數 Shell 前進。",
+      "source_sha256": "d8ed389e3515b144ace57d34eda3e8d4a7b19dc5342c6841dd965dc1cc293535",
+      "translation_sha256": "fdf0f60c80f6f947096968fc26f21f8355298090a11f1584e5205e84f130ecd7"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

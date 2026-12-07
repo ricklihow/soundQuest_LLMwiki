@@ -1,0 +1,681 @@
+{
+  "section": "melody",
+  "unit": 3,
+  "review_notes": [
+    "逐段確認五種旋律進行、重力比喻、級進／跳進、十度及八度例子、三種最高音配置與器樂例外。",
+    "補回〈ワタリドリ〉各字的音高對照及消解位置、〈うっせぇわ〉強烈／禮貌歌詞、Maroon 5 五度位置及三首音域例子的實際短句。",
+    "2026-11-29：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/03-body.md": "254aad55a980f379bc17a058a14b467de748dae3ff6b0d37ece4a82333dbc968",
+    "_sources/melody/03-translation-template.md": "2c75f9a2dec53879ae494642a6844b689071ff795efb933374ca0d0452657834",
+    "_sources/melody/03-zh-draft.md": "2e4dfe9e883eeb9f073560ef42a90efc3c9ab1d340ddc36b4087cc988a5a2ce1",
+    "03-旋律篇/01-結構拆解/zh-TW/03-級進與跳進.md": "fcc4b844c7be5d0da893d0f3eee9aa1dfcdc507eb340fcffde36a0a3c28850cf"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.478722+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/03-body.md",
+      "sha256": "254aad55a980f379bc17a058a14b467de748dae3ff6b0d37ece4a82333dbc968"
+    },
+    "template": {
+      "path": "_sources/melody/03-translation-template.md",
+      "sha256": "2c75f9a2dec53879ae494642a6844b689071ff795efb933374ca0d0452657834"
+    },
+    "draft": {
+      "path": "_sources/melody/03-zh-draft.md",
+      "sha256": "2e4dfe9e883eeb9f073560ef42a90efc3c9ab1d340ddc36b4087cc988a5a2ce1"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/03-級進與跳進.md",
+      "sha256": "fcc4b844c7be5d0da893d0f3eee9aa1dfcdc507eb340fcffde36a0a3c28850cf"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "[前回](SQPROTECTED008TOKEN)はフレーズのカタマリとリピート構造について述べました。やや大きい目線での分析となりましたが、今回は一気にミクロな視点で、メロディがある音からある音へ移る時の動き方を言語化して整理していきます。",
+      "translation": "[上一單元](SQPROTECTED008TOKEN)從較大的樂句與重複結構分析旋律。這次換成微觀角度，整理一個音走向下一個音的方式。",
+      "source_sha256": "3d6b6a04e01e159761b5b1bcc1ba154dc2e943cc120c3dbef843ec9d1546f49b",
+      "translation_sha256": "0bfd687ee06e0aa24b6cd557509f6f3f37d256e146e5d22003c9aa5b2be4380d"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. メロディの進行種別",
+      "translation": "## 1. 旋律進行的類型",
+      "source_sha256": "16eaf85f9cbda71378b34277da89b76dce15b5bcc0e7601399c697921c8a9d2c",
+      "translation_sha256": "7eec95aae22766cb3c06483c4d2e133e08387ba923a44225f0e11b235a3b846e"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "### 上行と下行",
+      "translation": "### 上行與下行",
+      "source_sha256": "364d3c8c417357bea0e5a10a92c3c18008a93859757e68f56745c7d168b040f0",
+      "translation_sha256": "12eebffb1749c9d04a45f174730f59fa794da14c6dbde190a4723abf730e7f17"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "メロディが次の音へつながるとき、その音程の変化は当然上がるか、下がるか、同じかの3種類しかありません。音楽理論ではそれぞれ「**上行・下行・保留**」といいます。「保留」だけちょっと、聴きなれない用語だと思うので、覚えておいてください。",
+      "translation": "下一音只有升高、降低或相同三種情況，稱為**上行、下行、同音保持**。原文把最後一種叫「保留」，先記住這個用法。",
+      "source_sha256": "c130bbf64876bf70e8cdc9b8f7701d7f0d60ec36f66125a87753fb15c5a27bbb",
+      "translation_sha256": "40aa2360e5370817aef30e3f316e6561933c51561a6364dc64f74e8ed8595595"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜旋律進行方向\n> 由左至右：「上行」＝音高往上；「下行」＝音高往下；「保留」＝維持同一音高。\n> <!-- sq-image-note: melody-03-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "bd7ede0817f901167079ff9c80a8950b4061546d815ae79da9f9569939c8d332"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "これは直感的なことですが、上行するメロディには*力強さや高揚感*が、下行するメロディには*落ち着きや安らぎ*などが感じられます。日本の音楽理論家である島岡譲氏は、この性質を”重力”に喩えてこう表現しています。",
+      "translation": "直覺上，上行帶來*力量、高昂感*，下行則較*安定、平靜*。日本理論家島岡讓把這種特性比喻為重力：",
+      "source_sha256": "d669954d41defc2b093bc00400121ecb0f72c095428240a71c4598f04100063c",
+      "translation_sha256": "ff384f63242e9094a281dcbdb51cc98ff2ff365d5301881facc74c77ec7dcdf5"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "> 音はまた「上行」するときには緊張を増し、「下行」する時には緊張を減ずる。あたかも空間的上昇に際しては重力の抵抗を覚えるのにも似ている。(中略)上行は音重力に逆らうことを意味し、下行はこれに順応することを意味する。  \n> 島岡譲，外崎幹二 「和声の原理と実習」,p230 / p250",
+      "translation": "> 音上行時增加緊張，下行時減少緊張，如同空間中上升時會感到重力阻力。上行像抵抗音的重力，下行則順應它。  \n> 島岡讓、外崎幹二，《和声の原理と実習》，第 230、250 頁。〔依原文引文翻譯〕",
+      "source_sha256": "f3531a504ed0682be8e7ac8d5001553c33da3e844836afc87dfd72c54f9a0a7b",
+      "translation_sha256": "3d320d4c4c1990782008f08b6ec1f8dbbef9012a5db3208a21764f2988666882"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "音楽理論においては、「落ち着いている状態」の対義語として「**緊張**」という語がたびたび用いられます。「音重力」というのはもちろん比喩ですけども、メロディラインとはそもそも我々の感情やある情景を反映させたメタファーとも言える存在ですから、メロディの動きを比喩的に噛み砕くことには実践上の意味があります。",
+      "translation": "樂理常用**緊張**作為安定的相反概念。「音的重力」當然是比喻，但旋律本來就能映照感情、情景，因此透過比喻理解動作，也有實際價值。",
+      "source_sha256": "05f540dc3ae198b5db8c5ff2e695f1feb3ac10b5d145f4f384a7a96843517e60",
+      "translation_sha256": "b87c4ec50dc3aa0e54e51bab156490f5982f68fae1f4b39ca8785813edd64678"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "### 順次と跳躍",
+      "translation": "### 級進與跳進",
+      "source_sha256": "ca74021f1a1230739545c8b5bd8bb085dfea18c8dbfb0988e71972a1460dc10b",
+      "translation_sha256": "bc823720972a1dbba8b69a22bec47c5983cc337b1d59278ef90e1791acb28438"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "さらに細かく分類を考えると、移動量についても「ドレミファミレド」のように一音差で滑らかに移動するのか、はたまた「ドミソ」や「ドからオクターブ上のド」のように大きく移動するのかで分かれます。",
+      "translation": "再看移動大小：可能像 Do、Re、Mi、Fa 那樣逐音平順，也可能像 Do–Mi–Sol，或 Do 跳到高八度 Do，跨度較大。",
+      "source_sha256": "865e4d1a63faf4df061429a219518214b24b3d54c3c1b161c343af5ab349f9ee",
+      "translation_sha256": "cd054204f705f170df25b73c80938c762d10a62754b5be13e74d9bc8f64092bb"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "となりの音(2度差)への滑らかな移動を**順次進行<sub class=\"eng\">Stepwise</sub>**、それより大きい高低差のある移動を**跳躍進行<sub class=\"eng\">Skipwise</sub>**と呼びます[^sq-1]。",
+      "translation": "移到音階鄰音、相隔二度，稱為**級進（Stepwise）**；跨度更大則稱**跳進（Skipwise）**[^sq-1]。",
+      "source_sha256": "214542484224b2d443c062eefe70174535e3d24a8210b3639158acd4db1015df",
+      "translation_sha256": "55c943102d5908bd1a3328e763b753faa7cec2c51bd71d3ced12eddf6971c1fa"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "保留/上行/下行と組み合わせると、メロディにおける2音の継時的関係は5種類に分別されることになりますね。",
+      "translation": "和上行、下行、同音保持組合，便有五種接續關係。",
+      "source_sha256": "1b1b6abe8bda018a9241fee51ff1cd0b33460db3fae42839eb0c88acccf0da22",
+      "translation_sha256": "b5b166a833f08fe987c99cc114a728b0ee4397a6732bc3bf3b78bdf2f504234e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜五種旋律動作\n> ①保留＝同音反覆；②順次上行＝級進上行；③跳躍上行＝跳進上行；④順次下行＝級進下行；⑤跳躍下行＝跳進下行。大分類為「保留」「上行」「下行」。\n> <!-- sq-image-note: melody-03-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "70f45643cc169a515293f7d6d61f4738beed12009c379197e57cb5a56f44b596"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "これもまた直感的な説明になりますが、順次進行は*穏やかな曲想*を、跳躍進行はより*激しい曲想*をもたらすと言えます。そしてその激しさは、跳躍の度合いが大きいほど強い。  \n3度、4度くらいの跳躍であればさほど特別に注意することもないですが、5度くらいになってくるとだんだんインパクトが強くなってきて、展開上のアクセントとしての機能を増していきます。",
+      "translation": "級進通常較*平穩*，跳進較*激烈*，跨度越大，效果越強。三、四度不一定特別突出；到了五度左右，衝擊逐漸明顯，更能當作發展上的重點。",
+      "source_sha256": "1acdfaa05df557b6e00ad3394e1cc253b64959720b3d40a58b93f1f259d5a4bd",
+      "translation_sha256": "cdec3c5efe23368a3d910624931255f766a75fcd6aacffd1e8706b2e4110a296"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜上行跳進的力度\n> 由左至右：三度跳進上行、四度跳進上行、五度跳進上行。下方「力量與衝擊感」的三角形，由左側「弱」逐漸擴大至右側「強」。\n> <!-- sq-image-note: melody-03-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "9c595079fb68df73b0f9c8dc9f47dc641e3c80f36179365aa34e26feb3d14241"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "「跳躍下行」と「跳躍上行」を比べると、やはり「上行」の方が注目に値します。というのも、跳躍下行は「激しさ×落ち着き」という風に互いを打ち消し合うような関係であるのに対し、跳躍上行は「激しさ×高揚」という風に、相乗効果でより劇的な演出効果を生むからです。",
+      "translation": "比較跳進下行、跳進上行，上行尤其值得注意。下行有「激烈 × 安定」的部分抵銷，上行則是「激烈 × 高昂」互相加乘，更有戲劇性。",
+      "source_sha256": "fe3d224f476bb7a395e44586d309cbf3f2ce145a3f70a5f50ca086bd73aedcc5",
+      "translation_sha256": "781796cb8be50ebe70f86a3386f55b78cdbc5635cdbc15c71f894979e0ac0d3d"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "## 2. 跳躍上行の活用例",
+      "translation": "## 2. 跳進上行的例子",
+      "source_sha256": "1e3bb22f9d8d5162ba3a2ba5cebe38c859ae808c5396360b0aee0b0cce9f1e20",
+      "translation_sha256": "cc6e5cf370e764012179f7945450e38fe2ed2da31a0e599519d0f02cf3cca7fb"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "したがって、分析/制作の際には、「大きな跳躍上行」をどのタイミングで用いているか、それがどのような効果を生んでいるかに着目するとよいでしょう。いくつか、実際の曲を分析してみます。",
+      "translation": "分析、創作時，可以注意大幅上跳放在哪裡、造成什麼效果。來看實例。",
+      "source_sha256": "4917765ba58e6eb24c4819aab54d8ebdcc2d11ea3138368529a36b5a13bb7030",
+      "translation_sha256": "f09895b750c8375d4a3ed92faf27c87b3de6b434906c3a8d74fad06db3db52e5"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "#### [Alexandros] – ワタリドリ",
+      "translation": "#### [Alexandros] – ワタリドリ",
+      "source_sha256": "d52cbac942c8d1767ee55e2d4e7fc8d023226f8572775b315186416bf896ad11",
+      "translation_sha256": "d52cbac942c8d1767ee55e2d4e7fc8d023226f8572775b315186416bf896ad11"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "跳躍の幅がすさまじいのがこちらの曲。「一心に」から「羽ばたいて」のところで、実に*10度の跳躍上行*をしています。実は純粋に音の高さでいえば、「羽ばたいて」の「羽」は、「追いかけてとどくよう」の「ど」と同じです。でも「羽ばたいて」パートの方が、大きな跳躍で到達するぶんドラマチックに感じますよね。こういうところに、時間芸術である音楽の面白さがあります。",
+      "translation": "這首歌的跳進幅度相當驚人：從「一心に」（一心一意地）到「羽ばたいて」（展翅飛翔），實際上是*向上跳十度*。單看音高，「羽ばたいて」的「羽」，其實與前面「追いかけてとどくよう」的「ど」相同；但展翅這一段，因為是經過大跳才抵達，所以更有戲劇性。這正是音樂作為時間藝術的趣味。",
+      "source_sha256": "6b399f99478ee8a782fe9cee6c091d462009fc7bc0da28f0829e65fbb2471d18",
+      "translation_sha256": "93c9b0dd12aff6a0fbf41c4847e516468aee263685c64a590876f182ee630876"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24,
+        25,
+        26
+      ],
+      "source": "SQPROTECTED003TOKEN同じ高さでも、どう到達するかで感じられ方が違う",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜跳進位置的歌詞\n> 圖中「とどく」＝「傳達到／抵達」；「はばたい」是「羽ばたく」（展翅）的詞形片段。歌詞位置配合箭頭所指的旋律動作，保留原音節。\n> <!-- sq-image-note: melody-03-003 -->\n\n相同高度，以不同方式抵達，感受就不同",
+      "source_sha256": "2ef93e37fc5ef68077eb89e6775cecb45fe407a7bb023653172f9888e4be6fb8",
+      "translation_sha256": "4c75a8df3ea66a94fd0b3ff89df7419a8194ba1245cd1e80b6e9a0839ca38fa9"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "時間上の配置でいうと、この大ジャンプは*リクイデーション*の場面にあたります。「(追い)かけて」「届く」「一心に」といった部分が実は同じリズムモチーフのリピートになっていて、それを“解消”するのがココです。  \nリクイデーションはどちらかというと印象に残らないフレーズを使う方が多いのですが、今回は逆にココだけめちゃくちゃ目立つラインにすることで区切りをつける形になっている。これも面白いですね。",
+      "translation": "從時間結構看，這個大跳落在*消解（Liquidation）*的位置。前面的「（追い）かけて」（追趕）、「届く」（到達）、「一心に」（一心一意地），其實在反覆同一個節奏動機，到這裡才把它消解。  \n消解較常用不太搶眼的樂句，這次卻反過來，讓這裡的線條特別醒目，藉此劃出段落界線，這也很有意思。",
+      "source_sha256": "939faec21be9149df8ba73ac7eeea800a72d3886129233c70370445048f42696",
+      "translation_sha256": "80a3668ca9d061c1bfc9933e7f3e2e7e3053228a8c4c0a7201dd5d86d8ebdae4"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "また、この大きなジャンプが「羽ばたいて」という**歌詞と完璧にマッチしている**ところも見過ごせません。ポピュラー音楽においては、歌詞とメロディの合わせ方はめちゃくちゃ重要です。足し算じゃなく掛け算というか、相乗効果を起こすことがカギになります。",
+      "translation": "而且，上跳與**歌詞展翅的意象完全契合**。流行歌曲裡，旋律、歌詞的搭配非常重要；不是相加，而是要互相放大效果。",
+      "source_sha256": "8874584918c983e4929082368c81b2fa44f8af99855e400bdca98ac30c6da9bd",
+      "translation_sha256": "fcdff7da3c0237152d07a76deb9aa2a33e1b1be7211721effe6b4761ecfb9f45"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "#### Ado – うっせぇわ",
+      "translation": "#### Ado – うっせぇわ",
+      "source_sha256": "57912d0755a4ab8a8c0f6e12861df2ff00a718a8b22fc00c9a87a1b3995e39d4",
+      "translation_sha256": "57912d0755a4ab8a8c0f6e12861df2ff00a718a8b22fc00c9a87a1b3995e39d4"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "こちらもお手本のような作りで、今度はサビ冒頭に8度(=1オクターブ)の跳躍が連続します。それだけでも印象的ですが、後半部分がうって変わってほとんど「順次進行」になっているコントラストが、より構造を美しく分かりやすいものにしています。",
+      "translation": "這是另一個典型：副歌開頭連續八度大跳，已經很有印象，後半卻幾乎全改級進，對比讓結構更漂亮、清楚。",
+      "source_sha256": "940ee54093ef62fda906fd9785d7534e892149ef7727b40664a16920e3980d91",
+      "translation_sha256": "acbfb747957df3918934e7cc9fb7dd7a4d24432f6bc33690d7772aa9549483de"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32,
+        33
+      ],
+      "source": "SQPROTECTED004TOKEN前半・後半の明確な対比が構造把握をしやすくする",
+      "translation": "SQPROTECTED004TOKEN\n\n前後半的明確對比，幫助理解結構",
+      "source_sha256": "35ce55e5337771e5ab241d4b0c8f167ef4f451d4ac74c35e401d90cc088d6ecc",
+      "translation_sha256": "a0f045776b886d509dc4a6d2d5fee3ff77043a6d2fb83014a50254c1af3e3b05"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        34
+      ],
+      "source": "また今回も、「うっせぇわ」という強い口調に対し激しい跳躍進行、「健康です」という丁寧口調に対して穏やかな順次進行という風に、歌詞の合わせがピッタリであるところも注目です。",
+      "translation": "這裡同樣要注意歌詞與旋律的貼合：「うっせぇわ」（吵死了）這種強烈口氣，配上激烈跳進；「健康です」（我很健康）這種有禮貌的說法，則配上平穩級進。",
+      "source_sha256": "12635ad0ada84eec0894ab7ed1be70f1d7932aa32255e4c8beb96920a7fe0f56",
+      "translation_sha256": "13f38d58805e15457b5083e8e60b72b89c9ba0b2106e3000663ed0756add79b9"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35
+      ],
+      "source": "#### Maroon 5 – She Will Be Loved",
+      "translation": "#### Maroon 5 – She Will Be Loved",
+      "source_sha256": "4f5746bfd3bab216ecaaf2ebed467ee39e3632246c5cbea0f54f7860438e7f64",
+      "translation_sha256": "4f5746bfd3bab216ecaaf2ebed467ee39e3632246c5cbea0f54f7860438e7f64"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        36
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "こちらもコントラストが活きる一曲。サビが始まってしばらくは、メロディはゆらゆらと揺れ動くだけでほとんど移動しません。それが後半「And she will…」のところでいきなり5度の跳躍をします。5度は決して大きな跳躍ではないですが、そこまでがあまりにも動いていないがため、相対的な落差からこの5度が大きく感じられます。",
+      "translation": "這首歌也充分運用了對比。副歌開始後的一段時間，旋律只輕輕搖動，幾乎不移動；到了後半「And she will…」（而她將會……）才突然跳進五度。五度不算特別大的跳進，但前面實在動得太少，相對落差讓這個五度顯得很大。",
+      "source_sha256": "b73e3d8db15fd055c220c3231a4deb2e7a74ebe29a12e45dad283957ea5b0c35",
+      "translation_sha256": "c18593d0f6d83aaa176e15f388363519fd0b78f45c0a882e9e67fc2684c13042"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "もし前半でもっと動いてしまっていたら、5度の跳躍はさほど目立って聴こえてこなかったでしょう。全体を通じての配分感覚というのが重要になわけです。",
+      "translation": "如果前半已到處跳，這個五度就不醒目。整體分配很重要。",
+      "source_sha256": "4bb31c0d5e883bd18484717f86056a4fdc00f8d463c2f04bad0193ec538b310d",
+      "translation_sha256": "f0f789f6b2993f041411825e4d0df21dcdfacade9b3b72a9db4b8b0fef20b005"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "## 3. 音域とその配分",
+      "translation": "## 3. 音域與配置",
+      "source_sha256": "08403a3daa6602041e8b2c016e98835a93401382df7406913eddfb9ae49cb2f4",
+      "translation_sha256": "7bd9fc7d7ca49dbb36c96920102fe6cc0a6b259f6ed42115af1325e84171d750"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "音楽においてある範囲におけるメロディの最低音〜最高音までの幅のことを、**音域<sub class=\"eng\">Range</sub>**といいます。これはある楽器や個人が出せる音の限界範囲を指すのにも使われる言葉ですね。",
+      "translation": "某段旋律最低到最高音的範圍，稱為**音域（Range）**，也可指樂器或演唱者能發出的音高範圍。",
+      "source_sha256": "b6d513331e3f14a269d82a7dc5cba2edca1e42bb187cc2b5fe18532af31d8487",
+      "translation_sha256": "e92d94b2c2b4eaecaa858a896ce3277d7a327ad120e59a0bbbdf108841f9c599"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "跳躍上行に限らず、あるパートや曲全体におけるメロディのピーク、つまり最高音がどこに配置されているかは、楽曲の特徴を決める大きな一要素となります。",
+      "translation": "不只跳進，整首或某段的最高音擺在哪裡，也會大幅決定作品特徵。",
+      "source_sha256": "168027e35f079042b7bf2bf638b08a7ade05df7f267668aeef40e48ec74d533a",
+      "translation_sha256": "f64ad3e6e4636e65854751037faaa613d9169966bf9b98a05af0fd43fb1cd8c7"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "### 最初にピークを置いた曲",
+      "translation": "### 把高點放在開頭",
+      "source_sha256": "a182fd4a56a9a3fdb282021e1687b7d7e14d390b04ae8b8bb39d3d1ac53d1d7c",
+      "translation_sha256": "b95e5c3984afb86598026cfe310b417f2f4493d3e13633c2696b27c13d0ac91d"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "出し惜しみせずピークをサビの最初に置くと、分かりやすく最初から盛り上げを演出する曲になりますから、明るい曲や激しい曲ではこれがよく似合います。",
+      "translation": "副歌一開始就放最高音，能立刻熱起來，很適合明亮、激烈的歌。",
+      "source_sha256": "93615f6d3efcd82ba942227c1be84781df302b5f9c1d057016ad13fab6343320",
+      "translation_sha256": "f0368c7b5ed019747831304e1f1fd91f62a6e5eee0e2d9e3142650a6d3bd1261"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45,
+        46,
+        47
+      ],
+      "source": "SQPROTECTED005TOKEN\\*比較のためCメジャーキーに高さを移しています",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜樂句出處\n> Coldplay〈In My Place〉（2002）；作曲：Guy Berryman、Jonny Buckland、Will Champion、Chris Martin。\n> <!-- sq-image-note: melody-03-005 -->\n\n※ 為比較方便，圖中移至 C 大調",
+      "source_sha256": "2221ffe20b7beda346e12515dd0f569b686e9348502c0fb42e8b0a9bdd81f34f",
+      "translation_sha256": "6b473544110e84634f38eeeb22e0b3968088d6883c2f86a79f83da2215a890b3"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        48
+      ],
+      "source": "サビ頭の「Yeah」がそのまま最高音という、実に明快な例です。そこがピークであとはなだらかに下っていくだけという明快な造形は非常にキャッチー。シンプル・イズ・ベストの、とても良いメロディです。",
+      "translation": "這是非常明快的例子：副歌開頭的「Yeah」直接就是最高音。以它為頂點，接著只緩緩下降，造型清楚，非常容易記住。簡單就是好，這是一條很出色的旋律。",
+      "source_sha256": "967d78fb7a0f36b15ffae0dfb621615cf694939e205acf1940db0629b4a7d3c0",
+      "translation_sha256": "b35f3a07acd011f1c7a70337fabdb5175aa35fceedf7b4f302ea7424eda158bd"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        49
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        50,
+        51,
+        52
+      ],
+      "source": "SQPROTECTED006TOKEN\\*比較のためCメジャーキーに高さを移しています",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜樂句出處\n> ASIAN KUNG-FU GENERATION〈ソラニン〉（2010）；作曲：後藤正文。\n> <!-- sq-image-note: melody-03-006 -->\n\n※ 為比較方便，圖中移至 C 大調",
+      "source_sha256": "eb988a460df019e42c6b9e37ad4fc41df520dd46d293010f3bbef74fa51ed4d8",
+      "translation_sha256": "f808b89a49a6e05f7e8119a318d0bd0d462489f4295ae28fa1bd1782273f8811"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        53
+      ],
+      "source": "こちらもサビ頭の「たとえば」のところでいきなり最高潮となります。最初からピークを迎えてしまって、後の配分はどうするという話になるのですが……上の2曲が共にそうであるように、その後しばらくはスルスルと下行していき、ひとまとまりが済んだらまた再びピークまで一気に跳躍上行してまた盛り上がる。この繰り返しという戦略を取ったりできますね。",
+      "translation": "這首也在副歌開頭「たとえば」（例如）的地方，立刻抵達最高峰。一開始就到頂，後面該怎麼分配呢？如同上面兩首歌，可以先平順地下行，完成一個單位後，再一口氣向上跳回最高點、重新升溫，採取反覆運用這個過程的策略。",
+      "source_sha256": "a0219abc1157be9d2aa4de05ac70cb08621fa716dd0010b05ee724dc5d2cc56f",
+      "translation_sha256": "8ef711b0a2aa64c4fbdc001b0bd7221f62d274df89586a2c128cce5558af1a44"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        54
+      ],
+      "source": "それからどちらの例でも、高音域から一気に跳躍して降りてきていることが共通しています。つまり「そこそこ高い」というエリアがポッカリ空いていて、「ピークと、それ以外の脇役」という風に二極化しています。これもやはりコントラスト、メリハリの演出に繋がっています。",
+      "translation": "兩例也都從高處快速跳下，因此「中高」位置反而留白，形成最高點與其他配角的兩極，增加對比。",
+      "source_sha256": "ebfdc9dadd5bcec688d8264f9a9302291637641b70c09c50b09d8d01878782cd",
+      "translation_sha256": "d1f7a60860c275ad716b44d1319fe7a7effc0faee88022c1db3bcb6c28565315"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        55
+      ],
+      "source": "### 最後にピークを置いた曲",
+      "translation": "### 把高點放在最後",
+      "source_sha256": "5d1296c0cc8eb59b90f48f6c191b158815b07dc007cda5f36b8246dad141ed13",
+      "translation_sha256": "58295fb9ead392f341b811a388427d90fa264beac1f407b4b8658c6b22fd9b44"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        56
+      ],
+      "source": "逆に壮大な感じのバラードでは、やや上に余裕のある高さから入って、最後にピークが来る形がよく見られます。",
+      "translation": "壯闊的抒情歌，常從較保留的高度開始，最後才到頂。",
+      "source_sha256": "06859db38089a21f89948ef715ade6198b740f134b2f0ea752b2e546bb05a146",
+      "translation_sha256": "4928349179d45f52a66e0e0fe03a17222e1185c9fbed4f6481afc731a0940de6"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        57
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        58,
+        59,
+        60
+      ],
+      "source": "SQPROTECTED007TOKEN\\*比較のためCメジャーキーに高さを移しています",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜樂句出處\n> Mr.Children〈himawari〉（圖中標示 2016；歌名意為「向日葵」）；作曲：桜井和寿。年份依原圖保留。\n> <!-- sq-image-note: melody-03-007 -->\n\n※ 為比較方便，圖中移至 C 大調",
+      "source_sha256": "97bbcb0b406caadcf1fbada9fd2213f5b672aa663dca43c9b16be911f95c23d7",
+      "translation_sha256": "623cda299a599d307e7952aa3a5528486e30b42800c3404516ec0fa77ebb2397"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        61
+      ],
+      "source": "こちらまさに、壮大なバラードの典型。前半もそこそこの盛り上がりを作ってはいますが、最初のブロックは「ミ」がMAX、次は「ファ」がMAXと、少しだけ天井に余裕を残しています。そしてラストの「そんな君に」のところでピークに到達する。盛り上がりを順々に積み立てていく、完璧な配分プランであることが分かります。",
+      "translation": "這正是壯闊抒情歌的典型。前半也有一定熱度，但第一個單位最高到 Mi，下一個最高到 Fa，始終在上方保留一點空間；直到最後的「そんな君に」（對那樣的你），才抵達最高點。它將情緒逐步累積，是很完整的分配計畫。",
+      "source_sha256": "89283ed8a7e36a5a51b65789ca9201292708d81c79f42ba8f0fdd76ca29dd945",
+      "translation_sha256": "6ce196dac6409abbf219da181ffb071283ad385dfa0cb9e33cef23a41e787786"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        62
+      ],
+      "source": "特にAメロBメロの段階でかなり音階を広くとってしまうと、いざサビに入った時にもう上に余裕がないという事態に陥ることも考えられます。ピークから逆算して、他の場所では“天井に余裕を残す”意識が大切になります。",
+      "translation": "如果主歌、B 段一開始就把音域用盡，副歌可能沒有餘裕。因此，可以從高點倒推，讓其他段落保留天花板。",
+      "source_sha256": "a00c429b1a9745be53a7ed4d0581276165c054b3ed76d14bdbd69d1e881afccd",
+      "translation_sha256": "071b8a98cff8cbae791dedf718b5651636ccee041ff4a5b5c7cbdab983246570"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        63
+      ],
+      "source": "#### 非ボーカル音楽の場合",
+      "translation": "#### 器樂的情況",
+      "source_sha256": "7dc526a9364cd20d7cdd5f17bcdb646a90690a40390e35ba208740bcfc609f0f",
+      "translation_sha256": "2022c32a859ad4854e2f021c03098f06b3317e4cf9043431d9dbaf9e54621a76"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        64
+      ],
+      "source": "歌モノではなく器楽曲の場合には、楽器による音域差と音色による役割差という要素が入ってくるので、話はもう少し複雑です。例えばオーケストラでいうとグロッケンは音域こそ“高い”ですが音として“細い”ので、音の圧が強くない。トランペットの方が音域は低いけどよっぽど盛り上がりに相応しい…といった具合です。ただそれでも1つの楽器に着目した場合には同様の原則はあてはまるでしょう。うまく応用してもらえればと思います。",
+      "translation": "器樂還牽涉樂器音域與音色角色，較複雜。例如鐘琴雖高，聲音細、壓迫感小；小號實際較低，卻可能更適合高潮。但聚焦同一件樂器時，這些原則仍可參考，請靈活運用。",
+      "source_sha256": "0e184a685ebad7dbf4591ce02a136713542745a291c287f07ebdb3b91bcb2612",
+      "translation_sha256": "c770bc99dfe45b175c8a4df71e575413fa5416465a0899cfb87a51b8d8d57f19"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        65
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        66
+      ],
+      "source": "- メロディの進行は「保留(同音進行)」「順次上行」「跳躍上行」「順次下行」「跳躍下行」の5つに分類できます。\n- 順次進行と跳躍進行の配分やコントラスト構成は、印象的なメロディの鍵となります。\n- 全体の音域配分も同様に重要で、最高音を持ってくる位置しだいで様々な演出効果が得られます。",
+      "translation": "- 接續可分為同音保持、級進上行、跳進上行、級進下行、跳進下行。\n- 級進、跳進的比例與對比，是建立印象的關鍵。\n- 音域分配同樣重要，最高音的位置能形成不同效果。",
+      "source_sha256": "da95169f1148d3d103c91116c1deca623520b2b249534192f49388f5987eeff8",
+      "translation_sha256": "3bc5f4e9085fd214f6e52ee96d627cb296e7fdc5df899e5ff60a2803f5935f37"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        67
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        68
+      ],
+      "source": "[^sq-1]: ほか「順次」を表現する英語には”conjunct”、「跳躍」を意味する英語には”disjunct”,”leap”など、類義語がいくつか存在します。",
+      "translation": "[^sq-1]: 級進也可稱 conjunct；跳進也常用 disjunct、leap 等英文詞。",
+      "source_sha256": "d9da91fa7687a804d4036fa398b9e27b0779d736ecf49f0bb24647a542940410",
+      "translation_sha256": "e30b8f887233c5b9d37ce4f81ae74c811dc60fa51c1bb14e31f8ad3ca3cb961e"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

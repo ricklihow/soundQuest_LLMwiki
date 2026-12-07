@@ -1,0 +1,1300 @@
+{
+  "section": "melody",
+  "unit": 12,
+  "review_notes": [
+    "逐段核對共享 Do／Sol 邊界、單／雙／三／四區段、內外向差別、所有歌曲音域分配、一個八度與超八度的規劃、兩則註腳及饒舌延伸連結。",
+    "補回〈可愛くてごめん〉Chu 與四次「ん」落點、Pretender A／B 段的具體樂句及〈白日〉B 段／副歌的定位短句；保留原文節次 6 與小調 La–Mi 區段。",
+    "2026-12-01：目視核對原圖，新增 15 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/12-body.md": "aecc73d00b0f34f850f5e21409a7ea5b565df0f130ae55d7e88d47b93b6d23a8",
+    "_sources/melody/12-translation-template.md": "8361c229c7f557e0036aba5c0087810cea4afc29a45fa0aec581e3884764f72e",
+    "_sources/melody/12-zh-draft.md": "1899e04b1c9b5dc725d315d3415fd1054a49a5325f93d73e6fa1c4dea2550806",
+    "03-旋律篇/01-結構拆解/zh-TW/12-調性引力論④音域分區.md": "d1ca86132d669fb824c8917142f7aa4624ba58f6b7426053a68f631f6a1205b5"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.587071+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/12-body.md",
+      "sha256": "aecc73d00b0f34f850f5e21409a7ea5b565df0f130ae55d7e88d47b93b6d23a8"
+    },
+    "template": {
+      "path": "_sources/melody/12-translation-template.md",
+      "sha256": "8361c229c7f557e0036aba5c0087810cea4afc29a45fa0aec581e3884764f72e"
+    },
+    "draft": {
+      "path": "_sources/melody/12-zh-draft.md",
+      "sha256": "1899e04b1c9b5dc725d315d3415fd1054a49a5325f93d73e6fa1c4dea2550806"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/12-調性引力論④音域分區.md",
+      "sha256": "d1ca86132d669fb824c8917142f7aa4624ba58f6b7426053a68f631f6a1205b5"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、前回は「カーネル」という言葉とともにメロディ各音の特徴についてふれました。一音一音レベルで音楽を考える、細かい作業でしたね。今回は視点を改めて大きな範囲に戻して、メロ・サビといった楽曲展開の1つのパートや、楽曲全体の流れの中での音の使われ方に注目します。",
+      "translation": "上一回，我們透過 Kernel（原質）這個概念，認識了旋律中各個音的特性。那是把音樂放大到單音層級來觀察的細緻工作。這次把鏡頭拉遠，看看音高如何分配在主歌、副歌等段落，以及整首歌曲的發展之中。",
+      "source_sha256": "3a813028ebcdac84f0c35fa701b914c2cc14caf011f7294bd882ba7c6b146e5c",
+      "translation_sha256": "311a59a278c4dc7e927616fc9be0fd7cbfcdcf0096df2e45c02c120c1762aa13"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 音域の配分を考える",
+      "translation": "## 1. 思考音域的分配",
+      "source_sha256": "2b885e12a0eeaba54d4125aba049a61f2d8fab8ee4cefa30982250be7a88bd4e",
+      "translation_sha256": "3084cc06f46257b7b9d9629e57c492f0dd9ef7768a97559dab48c4e2fc88631b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "いざ曲を作っていると、ついついメロディを広く展開しがちです。ちょっと跳躍したくなったり、音階をズンズン登りたくなったりして、メロディの音域はどんどん広がっていきます。",
+      "translation": "實際寫歌時，我們常常不知不覺就把旋律越寫越寬：這裡想跳一下，那裡想沿著音階一路往上，音域也就不斷擴大。",
+      "source_sha256": "35ec7bd4cc5b410b5a99f14e7c5a75bdbdf07017f879570560f90b5ca022c95a",
+      "translation_sha256": "95b8bb4b5bb007bb9f10926ca98241f84bba43146fae3f74db51a4f2c9d60662"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "しかしどの楽器においても*聴き映えのする音域*というのは限られていて、特に歌曲においては、*想定する歌い手の声域*という制約を常に念頭に入れなければいけません。特に「どうにか出せる声域」とは別に「魅力的に出せる声域」となるとさらに限定されますよね。",
+      "translation": "然而，每種樂器都有相對有限的*好聽音域*。寫人聲歌曲時，更必須隨時留意*預定演唱者的音域*。而且，「勉強唱得出來」和「能唱得有魅力」的音域，又是兩回事；後者通常更窄。",
+      "source_sha256": "32144c0bf9b59aed3c77c6b82b9915b38c57c957f69c6b704a8c760fd0c61b74",
+      "translation_sha256": "036150d674971209ff1888b7449beead393896e64cb4fe3dde9d19b0e8978859"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜音域的使用速度\n> 左上「Aメロ」＝A 段主歌。人物：「照這種速度消耗音域，發展撐得到副歌嗎？」\n> <!-- sq-image-note: melody-12-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "dcae7f0a6560949892b213de7c8f74ef82b86a85c2cc798c170ae2098d32ec36"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "そこでこの記事では、メロディの音域をうまく配分するための方法について考え、またそれを用いて実際の楽曲を分析してみます。",
+      "translation": "這一篇要討論如何妥善分配旋律的音域，並用這套方法分析實際歌曲。",
+      "source_sha256": "6aa4d7e7550029b9c3c101b5121551a47a3cd34dec92cadc6b54f1e335c3ed14",
+      "translation_sha256": "3ff2e40a902e62bb6c37c951f21206caacb7d7fe0c51a59ff5306e8790ab6f42"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "### セグメントを設ける",
+      "translation": "### 劃分音域區段",
+      "source_sha256": "61755fc8d93ec90c5006647d3499245677559ed5e736a3815d5c991c78d21dcc",
+      "translation_sha256": "32bf4e2467118a62158790dd07755aff4031f1f8997db70d980ee5ca62c2d277"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "まず、無限に続く音の階段を適度なセグメント(区画)で区切って、音域をより「エリア」として認識しやすくすることにします。その大きな区画として最もふさわしいのは、やはり**中心音となるドからその上のドまでの1オクターブ**でしょう。",
+      "translation": "先把無限延伸的音高階梯劃成適當的區塊，讓我們更容易把音域當成「區域」來理解。最適合的大區塊，自然是**從中心音 Do 到高八度 Do 的一個八度**。",
+      "source_sha256": "debbe852f296a43c3f82ba61979ab592e288b43780acfe52ce90c90aeeca0c00",
+      "translation_sha256": "48cad1248e854adb246515c88f8269cfbb742c4d86c5776dd97b334f04cde959"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN(Cメジャーキーの場合)",
+      "translation": "SQPROTECTED001TOKEN（以 C 大調為例）",
+      "source_sha256": "b806bedaba0d2559a55a1cae791ded8aada2ee81590283970c806eb7439a3a58",
+      "translation_sha256": "adfc3ad0537b61fc79befd3312fa100f2bb5dd55a3d64ca6bcf95f0791e240ad"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "ここでは「ド〜シ」ではなく**「ド〜ド」までで1つのカタマリ**と見なすことにします。つまりドの音は上下2つのエリアをつなぐ“蝶番”、“のりしろ”のような立ち位置となります。",
+      "translation": "這裡把**Do～Do**視為一整塊，而不是 Do～Si。換句話說，Do 像是連接上下兩個區域的「鉸鏈」，也是兩邊共用的接合處。",
+      "source_sha256": "e9e32fe58f9d721ee6400df26ff709992cfa1129e43f9ba778d9279fa1f9809c",
+      "translation_sha256": "6ffb44470e8c78c8cca407e6f2df20b41f861df2deaf005a533654cc208cafe0"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11,
+        12
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜共用的中心音\n> 「把它視為同時屬於上下兩個區域的連接處。」箭頭指向上下音域共用的 Do。\n> <!-- sq-image-note: melody-12-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "4ffc020b8bc9686ecb6f7915b05fbbd8cd10d7872d5a277505fd8da3a10b5308"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "この“蝶番”であるドの音を踏まずに跳び越して他のエリアへと移動するのが「*ストライド*」の跳躍という話になりますね。",
+      "translation": "不踩到這個鉸鏈音 Do，而是直接跳過它、進入另一個區域，就是先前談過的 Stride（跨越）跳進。",
+      "source_sha256": "cdeb9ee587139152255426eeb22c823ab243eac5de870277a4d271123457fcce",
+      "translation_sha256": "6ea7aa801015af7c305dd8d2696f5a54a08167909664bbca8669950c8d51b193"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "#### ソのボーダーライン",
+      "translation": "#### 以 Sol 作為另一條分界",
+      "source_sha256": "0b5ac8f269c6150c9468eb975d3a5d7e756086a226109aa54216281e357ec02f",
+      "translation_sha256": "e5ac0ba25f6f30b981787caf2aec9ec9374f2118140f32bee662b4dad9c31ae4"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "加えてドから離れた安定音であるソをもうひとつの目印としてさらに区画を分けて、これを最小の基本単位、**セグメント<sub class=\"eng\">Segment</sub>**とします。",
+      "translation": "接著，把距離 Do 較遠的穩定音 Sol 當成另一個標記，再把區域分開。這樣得到的最小基本單位，就稱為**音域區段（Segment）**。",
+      "source_sha256": "d2611a124646163589db6a3d66128071c55f66d69f29b2ec2f625271eb1e4ab9",
+      "translation_sha256": "8ee1c56d34de753447d98b4282617aae1ffedd12addf48059a717592dbdfb19e"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜音域區段\n> 兩個 segment 都表示「音域區段」，由 Sol 作為上下區段共用的分界。\n> <!-- sq-image-note: melody-12-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "7f5b5aa6f37987dfdd94602763aaad5c6f8c4a7300b82f6b38867378aba1c2ce"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "ソはやはり、*上下両方の区画に所属するもの*とみなします。そうすると下のセグメントが5音・上のセグメントが4音という風に格差があって気持ち悪く感じるかもしれませんが、こう定義した方が最終的に実用性が高くなるという判断です[^sq-1]。",
+      "translation": "Sol 同樣視為*同時屬於上下兩個區段*。如此一來，下半部有 Do、Re、Mi、Fa、Sol 五個音，上半部只有 Sol、La、Si、Do 四個音，可能讓人覺得不太對稱。不過，作者認為這樣定義，在分析與實作上更有用[^sq-1]。",
+      "source_sha256": "013eb88e0acfa2aecdc50af84a5b4e93c89f891b6d349c347e93b6af0d5d209f",
+      "translation_sha256": "059c38067b7b93cc022a7a6741b5c2368965cbdc673d982a013ece7b52eaea77"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "この1オクターブを上下に二分した「セグメント」を基本単位とし、これをもとにしてメロディを分析していく方法を、**声域区分法**と呼ぶことにします。",
+      "translation": "以這種把一個八度分為上下兩段的區段作為基本單位，進而分析旋律的方法，在自由派理論中稱為**聲域區分法**。",
+      "source_sha256": "d4366cd656272eaa85a151c318a1069c712864655481240fbff9999215a546ca",
+      "translation_sha256": "b67d9e50107bd12ea0fee9b1b869e860c9a2a61cb50b269db611eef7121cf37c"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "この方法は自由派独自のもので、セグメントの取り決めも「これが一番分析・実践で扱いやすいだろう」という恣意的なものです。だから声域区分法はセオリー(理論)というよりかは分析のメソッド(方法論)であります。",
+      "translation": "這是自由派自行提出的方法；區段的劃分也出於「這樣應該最方便分析與實作」的選擇。因此，與其說它是普遍成立的理論，不如說它是一套分析方法。",
+      "source_sha256": "624e1c7cbd085190b997b60f1123a52ffed4b757dc09c32efb8bb68bb9ac3a47",
+      "translation_sha256": "4311eb1b28c9026f9b3a4cef04caf52829365c886d297cc7ab4ebd6de733812d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "ではどんな風にセグメントが消費されていくのかを、簡単に見てみましょう。",
+      "translation": "接下來，看看旋律實際上如何使用這些區段。",
+      "source_sha256": "d511e9de49220060b7a5fefc108b3d2a532dc8f93681542beb8e96ad0dfa6d07",
+      "translation_sha256": "fe3d646fad3560aaedabade7ee1a70062157b6a6e5561bff36a9ac4d7299e1e6"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "## 2. 1セグメント構造",
+      "translation": "## 2. 單區段結構",
+      "source_sha256": "8db3df3b26f95d982b7dee719408586391d83497eb8d39353d8eaf873ca0ca8b",
+      "translation_sha256": "92b15b9d240b05fc068f7bffd07e37008faf6512897b81b346296b13fd2f968b"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "メロディラインを1セグメントで収めようと思うとなかなかに窮屈です。5音ある「ドレミファソ」のセグメントはまだ色々とパターンがありますが、「ソラシド」の方はやれることがかなり限られますね。",
+      "translation": "要把旋律完整限制在一個區段裡，其實相當侷促。五個音的 Do、Re、Mi、Fa、Sol 還有不少組合；四個音的 Sol、La、Si、Do，能做的變化就更有限。",
+      "source_sha256": "3d0943ed8855cc6035cfca647d15f1536267038505a1be92beb5a339e48ddb93",
+      "translation_sha256": "5e4343291aecbcb2ce0249927325589e893a5e031b8093966f764df55a18d43a"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "こちらは「モチーフ」の回でも紹介した曲ですが、メロディの抑揚が非常に抑えめな楽曲で、ほぼ「1パートにつき1セグメント」で成立している実例となっています。メロの大半はドレミの3音だけで回していますね！さっそく各パートでメロディが利用しているエリアをビジュアライズしてみます。",
+      "translation": "這是「動機」那一回介紹過的〈おしゃかしゃま〉。它的旋律起伏很克制，幾乎是「一個段落使用一個區段」的實例，主歌大部分甚至只用 Do、Re、Mi 三個音！把各段使用的音高區域畫出來，就會得到下圖。",
+      "source_sha256": "659fc69086ad817be94e08ee3f7b65e6b78a20c5e8ea7093894602335590b875",
+      "translation_sha256": "dde4280e2d31799cfbd74ae4f8cb147fe1c283863c346c22576b6f90732ccbbc"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜〈おしゃかしゃま〉的音域配置\n> 左側①～④為音域區段編號，do／so 為 Do／Sol。「メロ」＝主歌；「サビ」＝副歌。圖上調性為 D 小調（Key: Dm）。\n> <!-- sq-image-note: melody-12-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "2bfaf50b0f225680f5d45ed6e7dd02b2a1a9e7d4f45ead1427724ac2a17b6f5a"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "細かいラインの動きは一旦抜きにして、やや単純化した四角でセグメントの消費イメージを可視化しました。盛り上がりに応じて綺麗にセグメントを使い分けていることや、サビの直前で上の区画に踏み込むことで展開をリードしていることなどが分かります。",
+      "translation": "先暫時忽略細部線條，以稍微簡化的方塊呈現音域分配。可以看出，各區段會隨著歌曲的熱度有秩序地切換；副歌前，旋律還會提前踏入上方區域，帶動後續發展。",
+      "source_sha256": "4ef5dcc8ff29403cc8072a6e8d8f5bb2f8609c98b6c4fc2ca545785c11a4ed79",
+      "translation_sha256": "602c609818e23e5bbad65c0e46e44513ffade75d22ca10d83410df6550188268"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "パンクロックやEDMのように単純なフレーズのリピートで成り立つジャンルであれば、こうやって「1パート・1セグメント」でも曲は成立します。",
+      "translation": "龐克搖滾、EDM 等以簡單樂句反覆為主的曲風，即使「一個段落只用一個區段」，也能成立。",
+      "source_sha256": "c0cded78b0a1fbb5ee6d338abde0ebb24f0945ac2dd207f79e731ad4cd4426c0",
+      "translation_sha256": "1dabab72a7f5bb181231933c94574b481450f0b53cdae562e6007651bdbe738d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED019TOKEN)",
+      "source_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b",
+      "translation_sha256": "1b4df7a0b5d2424a92f866acbbafec0ded68e1edb5e2dac2e94310f8fab0a14b"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "こちらはEDMのビルドアップとドロップを「ドレミ」の3音だけで乗り切っている例。サウンドやビートの気持ちよさがあればメロディがほとんど動かなくても魅力的に聴こえますね。",
+      "translation": "這個 EDM 範例只靠 Do、Re、Mi，就完成了 build-up 與 drop。只要音色與節拍夠吸引人，旋律即使幾乎不動，仍然可以很好聽。",
+      "source_sha256": "6146e2b770d4526133be0c33a2b57e59b7845a179e88dfaf86615e3471064191",
+      "translation_sha256": "ac18dba719aa9faf13bec2b1108b11f8d29b524a4527d1d4af1da6a7d02d4d00"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "もう少し幅のある抑揚を表現したいとなったらば、1セグメントではかなり限界を感じます。より広いセグメント消費のスタイルを見てみましょう。",
+      "translation": "不過，若想表現更大的起伏，一個區段就會讓人明顯感到受限。接著看看使用更寬音域的方式。",
+      "source_sha256": "b9139dec2c6b8794ed506083ded0463ec17a0c136beed8bfbe0061d2f87d30b2",
+      "translation_sha256": "47ae29389b2ce645286457eabc6bfaf747a62d89a043db87ddc9d8799e6e54d8"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "## 3. 2セグメント構造",
+      "translation": "## 3. 雙區段結構",
+      "source_sha256": "9a0d39f992770040a8e18e9e3af3776cc205bf47e847a9a818940f8abc90cb81",
+      "translation_sha256": "e34afd7b9b39f0f9e66da5b6fb8ed762ba4a44ce15f1e845b061c9b5d498a108"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "2セグメントを消費すれば、表現の幅は一気に広がります。その場合セグメントの選び方は2種類あって、「ド〜ド」の1オクターブか、「ソ〜ソ」の1オクターブということになります。",
+      "translation": "使用兩個區段，表現空間就會大幅增加。相鄰兩段的選法有兩種：Do～Do 的一個八度，或 Sol～Sol 的一個八度。",
+      "source_sha256": "72cb8c55b4636f18dbf1acb9739d1c078a7aa655fcb0eef16c42d24899433236",
+      "translation_sha256": "0aa75e8543869f059ca0c01066aa3a7b39cc4bbc512e450cc2d23d0865824b60"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜雙區段的兩種選法\n> 左側①～④為區段編號。「ド〜ドで2区画」＝以 Do～高八度 Do 組成兩區段；「ソ〜ソで2区画」＝以 Sol～高八度 Sol 組成兩區段。\n> <!-- sq-image-note: melody-12-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "5a4d79a330948732805896adc9a4778560b43c4734a7510d68db5183b4c88532"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "音域としてはどちらも同じ1オクターブとなりますが、フォーメーションは異なります。「ド〜ド」は*両端のドに広がって終止を形成する*ようなスタイルになるのに対し「ソ〜ソ」では中央の*ドへと集まって終止を形成する*ようなスタイルになります。",
+      "translation": "兩者寬度相同，配置卻不同。Do～Do 的配置，是*朝兩端的 Do 展開並形成終止*；Sol～Sol 的配置，則是*往中央的 Do 聚集並形成終止*。",
+      "source_sha256": "7fc8b105e19b867f25c49cdc907c4424ff8f96fd0904ccbed9bf36ca7f554f3f",
+      "translation_sha256": "79745f492e5cb2d6c1da558b94fe162f69492358f29a4553e314e996ca38eef7"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜外向型與內向型\n> 橘色「外向きの組織」＝外向型組織：由內部朝兩端的 Do 移動。綠色「内向きの組織」＝內向型組織：由上下兩側朝中央 Do 移動。①～④為區段編號；do＝Do。\n> <!-- sq-image-note: melody-12-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "8cee5c550d630a2077f8a6c2f3b82c4cbcd0549974b4eb43eb75ddd42093cc63"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "作れる曲想がけっこう変わってきますから、地味に大事そうです。何かかっこいいめの名前をつけて管理してもよさそうですが、ひとまずは単に「**外向きの2セグ / 内向きの2セグ**」などと呼ぶことにします[^sq-2]。",
+      "translation": "這會明顯影響能寫出的音樂性格，雖然看似細節，卻很重要。或許可以取個更華麗的名稱，不過這裡先簡稱為**外向型雙區段／內向型雙區段**[^sq-2]。",
+      "source_sha256": "6e724dd61f54cd82df494ed3402e555ab5c8dac1717b73b19d06d566fa565c2e",
+      "translation_sha256": "a4b2cca3100e9f6a5ead54dc172c85fe97792759f370c1087a82e331dc1f12b0"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "### 外向きの2セグ",
+      "translation": "### 外向型雙區段",
+      "source_sha256": "55abbfab8a17bc5ca49100e50b7d9d719dfb5c3f4c9da193213d40edde583c23",
+      "translation_sha256": "27d79e8cfa1134aaf7bf8efffd52e301fee3836ab4125f621c4299c8ae79f61a"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "「外向きの2セグ」は両端に終着点があり、間にミ・ソという安定音がいるというフォーメーション。だからミ・ソを起点にしながら、落ち着かせるときは下のド、盛り上げるときは上のドに終止するというスタイルが基本形だと言えます。",
+      "translation": "外向型雙區段的兩端都是終點，中間則有 Mi、Sol 兩個穩定音。因此，基本做法是以 Mi、Sol 為出發點：想讓音樂安定下來，就終止在低音 Do；想推高情緒，就終止在高音 Do。",
+      "source_sha256": "de83914ef9fee0bb3592a7edf68b59eb76e71109949c7da26900739fd7f97624",
+      "translation_sha256": "095ec273c3129a516d326bb8b1042710908c2bf8c2e1fd6afb515289f58aee27"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43,
+        44
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜外向型雙區段\n> Key: C＝C 大調。左半「較沉穩的區域：朝下方接近中心音」；右半「情緒高昂的區域：朝上方接近中心音」。「ド、レ、ミ、ファ、ソ、ラ、シ」依序對應 Do、Re、Mi、Fa、Sol、La、Si；do／so 分別為 Do／Sol。\n> <!-- sq-image-note: melody-12-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "367d9e0628c3ca133bc21bd7fc15f06dc5f3d5ed5ae1e8cfc5c4e9fc445a84a2"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "ソがどっちにも転べる中立位置で、そこより下をうろつくか上をうろつくかでおおよその盛り上がり具合が決まるという感じ。実際の曲で聴いてみましょう。",
+      "translation": "Sol 位在可上可下的中立位置。旋律主要在它的下方或上方活動，大致就決定了情緒的熱度。聽聽實際歌曲。",
+      "source_sha256": "72af3142e1218754a042ba37eeb2aaa509e040110bc84277dbd536cadb04e94b",
+      "translation_sha256": "d231f7d0cca784668a83ddce93c61120bf381741fa45ccac776f38e56deb3b1a"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "HoneyWorksの『可愛くてごめん』のサビはきっかり1オクターブに音域が収まっていて、外向き2セグの構造がよく分かる典型的な一曲です。キーはDメジャーなので、階名振りは次のようになります。",
+      "translation": "HoneyWorks〈可愛くてごめん〉的副歌，音域恰好是一個八度，是很清楚的外向型雙區段範例。歌曲是 D 大調，換成階名如下。",
+      "source_sha256": "5155dfd010852f55a5091ac8b08bbd81f2d6731cfe1e794db37f6cb42c1e2f2e",
+      "translation_sha256": "adfee73997e2d13f75453b1563ec8eddb61fa456caec3889a9df17abfb2ed2c6"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜D 大調中的相對唱名\n> Key: D＝D 大調。由左至右：Do、Re、Mi、Fa、Sol、La、Si、Do。日文唱名為相對唱名，原圖位置保留。\n> <!-- sq-image-note: melody-12-008 -->",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "1e7966a389142a4c6d0754767c0cd9c0caa74c5dc66f7172026c579c3111aeae"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        50
+      ],
+      "source": "サビはまず「Chu! か」の2音でいきなり上のドから下のドへオクターブ跳躍し、その後の「ごめん」でまた上のドという、実に激しい往復を行います。サビ1周につき4回ある「ごめん」の「ん」のピッチを見ると面白く、上のド→真ん中のソ→上のド→下のドと推移します。ド・ソ・ドというセグメントの区切り目の安定音が3種類の異なる着地点として機能しているさまがよく分かりますね。",
+      "translation": "副歌一開始的「Chu! か」兩音，立刻從高 Do 跳到低 Do，隨後「ごめん」（對不起）又到高 Do，來回幅度很激烈。觀察一輪副歌四次「ごめん」最後「ん」的音高，依序是高 Do、中間 Sol、高 Do、低 Do。Do、Sol、Do 這三個區段分界上的安定音，正好成為三種不同落點。",
+      "source_sha256": "9e78a1bdf5a3dd96a722174132c3ab7fc7dd8a3884509b187b63ae59aa587d78",
+      "translation_sha256": "47fc57b2fa3425b07dc1bd9cdc7b55d1dbafda94278d325f19a586a3fad6048a"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        51
+      ],
+      "source": "### 内向きの2セグ",
+      "translation": "### 內向型雙區段",
+      "source_sha256": "462eeb2fc89d560e81a29f8cd06872bb2e42ce4e84112f64556f331d999df614",
+      "translation_sha256": "e52a0d75713734fcb0fc1c66c8969830d1870d641294ee26a04f2e5ba0c78ade"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        52
+      ],
+      "source": "一方で「内向きの2セグ」は、単一のトーナルセンターを他の音が取り囲み、上下から演出をしていくというフォーメーションです。",
+      "translation": "內向型雙區段則是由其他音包圍單一的調性中心，從上下兩側烘托它。",
+      "source_sha256": "baa150d4d4da4eb7d566542f06040f8283bb463751901a471a76af69e759bb21",
+      "translation_sha256": "d61618e562fb6c147dc6239e04d17d4437a239c502cf83f9cdf123f8b303ade4"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        53,
+        54
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜內向型雙區段\n> Key: C＝C 大調。由左至右的唱名為 Sol、La、Si、Do、Re、Mi、Fa、Sol。左半「較沉穩的區域：從下方接近中心音」；右半「情緒高昂的區域：從上方接近中心音」。下方：「也能使用跨越喔！」\n> <!-- sq-image-note: melody-12-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "6ea87385335017337d1f76223f33282caf7cab52d677047cf2e7b90ec8110097"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        55
+      ],
+      "source": "「外向きの2セグ」との大きな違いはまず*ストライド跳躍が出来る*点、それからファが相対的にかなり高位置につけているので*「ファ→ミ」の揺さぶりを効果的に聴かせられる*点などが挙げられます。",
+      "translation": "和外向型最大的差異，首先是*可以使用跨越跳進*；其次，Fa 位在相對偏高的位置，因此*Fa→Mi 的牽動能特別有效地表現出來*。",
+      "source_sha256": "f56bf927de8af9c4787236818b0e984317e6ea0c3d4ff3b40fce0bea1761362b",
+      "translation_sha256": "0aa2fb23d48a2e8d58871615376124793d298ef074383bb0b3923f2d0753fa69"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        56
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "source_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7",
+      "translation_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57
+      ],
+      "source": "ヨルシカの『だから僕は音楽を辞めた』は、A・Bメロが綺麗にこの「内向きの2セグ」に収まっていて、ラインを見ても「内2セグ」が形作る音楽がどのようなものであるかが非常に分かりやすいメロディになっています。",
+      "translation": "ヨルシカ〈だから僕は音楽を辞めた〉的 A 段與 B 段，很整齊地落在內向型雙區段之內。光看旋律線，也很容易理解這種配置會形成什麼樣的音樂。",
+      "source_sha256": "b6f0e708c1232c7cb6df292cbe2cea736bd8023911bb60e59b12b9c7a50d8251",
+      "translation_sha256": "15921ea6e84910e275c52d5ed7442d5accd9b2bd893fcee07da24fad645737fe"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        58,
+        59
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜E 大調中的內向型雙區段\n> Key: E＝E 大調。由左至右唱名為 Sol、La、Si、Do、Re、Mi、Fa、Sol；日文假名分別為「ソ、ラ、シ、ド、レ、ミ、ファ、ソ」。\n> <!-- sq-image-note: melody-12-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "0f3a3b95fabc725a35d8e9df8efbc996f0b311f31ce399f865046c3d9cb5fb5b"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        60
+      ],
+      "source": "メロディを分析すると、中心のドと上下のソを跳躍で行き来する場面が多く、上下に広がっては中心のドへ収束するという波を繰り返します。また「シ→ド」の半音解決がたくさん見られますが、これも「シ→ド」がてっぺんになる「外2セグ」だとここまで頻繁にはやれないところです。",
+      "translation": "旋律經常在中央 Do 與上下兩端的 Sol 之間跳進，反覆形成「向上下擴張，再往中央 Do 收束」的波動。Si→Do 的半音解決也很多；在 Si→Do 已經碰到最高點的外向型配置裡，就比較難如此頻繁地使用。",
+      "source_sha256": "1ea314ffed49b529fe29b258dca698fee3e35174080395aad9ff1a15a1a782a6",
+      "translation_sha256": "d9966bb90aa36400b39c46e0563f229605599b1c998857db0e4470fac8d825d7"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        61
+      ],
+      "source": "両端に位置するソは安定音といえど、終止感は演出せずにパワーがあります。しっかり着地ができるのは、内側に戻ったときだけです。それがこの曲の根底にある「外に対しトゲトゲしく、かつ内に塞ぎこんでいる」ような情感を表現するのにピッタリという気もしますね。",
+      "translation": "兩端的 Sol 雖然穩定，卻不會帶來完整的終止感，反而保有力量。唯有回到內側，才會真正落地。作者認為，這也很貼近歌曲那種對外帶刺、同時又往內封閉的情緒。",
+      "source_sha256": "3246a132b1fe776b48dd077217474b93996e28dcb122e2907c53d5f0a818c2a2",
+      "translation_sha256": "1545db814a7a321714572b939c6b676b97248453c72cc88ced47b084dc306717"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        62
+      ],
+      "source": "#### 外向きか内向きか",
+      "translation": "#### 選擇外向型，還是內向型？",
+      "source_sha256": "cc1fcdf96ac1acf1dcf8aa50d4a4ffa8a8cbd83a7267579cf42e5c920a486c4c",
+      "translation_sha256": "621ada14c5d818f440d9e1053254889eb30d392035d3dc724bd42ab827a58cda"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        63
+      ],
+      "source": "こんな風に、同じ2セグメントでも作られるメロディの特徴がずいぶん違います。「外向き」の方はストライドがなく「上の中心音には上行で、下の中心音には下行で」とパターンが決まってしまうのは欠点と言えます。頃合いをみてその壁をつき破ることで次の展開を作るのが効果的でしょう。",
+      "translation": "同樣使用兩個區段，旋律的特徵卻差很多。外向型沒有跨越跳進，而且往高中心音只能上行、往低中心音只能下行，接近中心音的方式較固定。適時突破這道邊界，就能有效開啟下一個發展。",
+      "source_sha256": "5de47e8af3debb6697e63d432d83fb3df0b2a1a95e0febffb8e8733955acd051",
+      "translation_sha256": "848faf9f83495348b333d72b1c8cbb3ad6799949264fd4a69c4d636c879de0a6"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        64
+      ],
+      "source": "逆に「内向き」の方は中心音へのアプローチ法が豊富である代わりに、今度は「けっきょく終止したかったら真ん中に戻るしかない」という選択肢のなさが欠点とも言えます。この場合、他の安定音であるミ・ソを適宜活用することがポイントになってくるでしょうか。どちらも一長一短ですね。",
+      "translation": "內向型接近中心音的方式很多，代價是「想要真正終止，最後還是得回到中央」。這時，如何適度運用 Mi、Sol 等其他穩定音，就成了重點。兩種配置各有優缺點。",
+      "source_sha256": "8e9c668c25f7ff636f35d195de56c861e3dad5f13d5d8134526f0dec0351168e",
+      "translation_sha256": "9bd929d71a08a22a03829f886e99f52c9e8ed32ed0472dce0fc9edfa09e6d039"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        65
+      ],
+      "source": "区画を3セグメントにまで広げると、いよいよそういった欠点も解消できますので、次は3セグメントのメロディを見てみましょう。",
+      "translation": "把範圍擴大到三個區段，就能進一步緩解這些限制。",
+      "source_sha256": "04d4a0f7c08ac949ac57f9aeea8a6e7e2c2625e7820e9473d07f8843b517cccc",
+      "translation_sha256": "00426470e2819e835ec6c6a6bd0f81d231abf87f94c375b7bf82324520ef24ae"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        66
+      ],
+      "source": "## 4. 3セグメント構造",
+      "translation": "## 4. 三區段結構",
+      "source_sha256": "9efa146b74361990d7c530727f3022f90c9493acec5c68c6b5b7ea5bd9d4357b",
+      "translation_sha256": "8a0cb46fb2aaa7892189f5120c8fe96963148f40178faa3186040c118e2b420b"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        67
+      ],
+      "source": "1パートで3セグメントを消費するとなると、かなり豪華な使い方と言えます。これに関しては先述の「2セグ」を基準にしつつ、そこに収まりきらず**上下にはみ出した部分がアクセントとして機能している**というような見方をすると分かりやすいかと思います。",
+      "translation": "一個段落就使用三個區段，已經算是相當寬裕的配置。分析時，可以先以雙區段為基礎，再把**超出上下邊界的部分，視為製造重點的延伸**，會比較容易掌握。",
+      "source_sha256": "3028ded500bf9aa0e130b486f1809d0a63081e6cb22b5a4f7b3e48f1c640a9ce",
+      "translation_sha256": "62db4c1899c36f449d47338f9988461ea7c0e3d4dea11d0574bbd505c6cb0091"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        68
+      ],
+      "source": "### 「外2セグ」の拡張",
+      "translation": "### 擴充外向型雙區段",
+      "source_sha256": "eded0f2ebdedfeb24a164d5f552a465bcfb798c761f0eae40baa9f18bd439dbc",
+      "translation_sha256": "018ac62828aba99bc19218b5b859d1eb45a828298e5c5fd626f04ae7d20c2c88"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        69
+      ],
+      "source": "まずは「外向きの2セグ」から少しはみ出して3セグになったというフォームを見てみましょう。",
+      "translation": "先看從外向型雙區段稍微向外延伸，變成三區段的情況。",
+      "source_sha256": "3891589febd0298e725c668bc2ce9374c9cd60ad8c2755428f17596eec1121bc",
+      "translation_sha256": "ff9d758da9cfb018f741dfcdcd05f49cac08d7da99ea7fe3bd84602701a9a8f5"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        70
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        71
+      ],
+      "source": "2019年の大ヒット曲『Pretender』は、AメロもBメロも3セグメントをぴったりフル活用します。どちらも「外2セグ」を基盤にしながら、Aメロは下へ、Bメロは上へ突き出るという対照的な構造になっているのがポイントです。",
+      "translation": "2019 年的熱門歌曲〈Pretender〉，A 段和 B 段都完整使用三個區段。兩者同樣以外向型雙區段為基礎，卻形成對照：A 段向下突出，B 段向上突出。",
+      "source_sha256": "0fd7d68ae0485bb20f0c2977771b49f2319d401039f0546a7c740e48e2615834",
+      "translation_sha256": "f6ab86de39bca19a75ad49e28335c92464b230594627ee4ca9fe681c44820401"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        72,
+        73
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜〈Pretender〉的音域配置\n> 原圖調性為 A♭ 大調。①～④為音域區段，do／so 為 Do／Sol。下方由左至右：「Aメロ」＝A 段主歌；「Bメロ」＝B 段／副歌前段；「サビ」＝副歌。\n> <!-- sq-image-note: melody-12-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "66269a0d958e23e81ec41ab0b23f2b8a4c49e11af6eda5d3e4827e699a30431e"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        74
+      ],
+      "source": "今回もまた、多少単純化しつつ四角で音域を可視化しました。基本的には「外2セグ」の魅力である上下2つのトーナルセンターによるドラマで展開していて、特に上のドから下のドへ直接ジャンプするのがこの曲のフックになっています。",
+      "translation": "圖中同樣用略為簡化的方塊呈現音域。整體主要靠上下兩個調性中心之間的戲劇性來發展，尤其是從高 Do 直接跳到低 Do，更是這首歌的記憶點。",
+      "source_sha256": "a99984f2dd6cf8e21e64ccf4a16ecd76ed9dab7725c0293af2177c1c33727315",
+      "translation_sha256": "fa1dce304b9bcf5281db793c441eec78734d818ca9e0817c0ddcae0983a8c5a3"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        75
+      ],
+      "source": "Aメロでは「ずっとそばに」といった数箇所だけはさらに沈み込んでラ・ソを歌う。逆にBメロでは、クライマックスである「伝えられたらいいな」のところだけ中心音を越えて上のセグメントに突入します。",
+      "translation": "A 段在「ずっとそばに」（一直在身旁）等少數位置，會再往下沉，唱 La、Sol；B 段則只有高潮的「伝えられたらいいな」（如果能傳達給你就好了），才越過中心音，進入更上方的區段。",
+      "source_sha256": "cd674f52a3e57e0fdbe4a1d3fef0914fa12917af08f1b8f1689cc3aaad0e8fe4",
+      "translation_sha256": "96f116b004096e1d6c92f0bfcd19c8262e2b3cf47a7d33bc879ae7b0c7b08a9a"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        76
+      ],
+      "source": "こうして見ると、本当に音域が広く跳躍も多いメロディではあるんですが、**基本はきっちり2区画に収めて、ブロックの終盤にだけアクセントとして3区画目を利用している**ことが分かります。  \nだからこそ、こんなに激しいメロディなのに「まとまり」と「メリハリ」があって、きちんとキャッチーでストーリー性のあるものとして響いてくるのだと言えそうです。この辺りのバランス感覚、センスが凄まじいわけです。",
+      "translation": "這麼看來，雖然旋律音域很寬、跳進很多，**大部分仍然穩穩放在兩個區段之內，只在段落後半以第三區段加強重點**。因此，即使起伏劇烈，仍然有統一感與層次，聽起來既好記，又有故事性。這種平衡與分寸非常出色。",
+      "source_sha256": "240f1474d94a06b9458cdf5761926f3fc2b4261e2ab90e0367e1f10e42e10f38",
+      "translation_sha256": "533c269d34c082565662d52f9b355800a1f93f2337587a63978f264baad09be7"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        77
+      ],
+      "source": "### 「内2セグ」の拡張",
+      "translation": "### 擴充內向型雙區段",
+      "source_sha256": "c37f4577b29ae139e1a16fbcdc6dbf2ba15facfed9d341d7707efa1bf58eec8a",
+      "translation_sha256": "33f628282788cb94e982fd25642c05b21193641af444507febb3e878faaa49b2"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        78
+      ],
+      "source": "次に、「内向きの2セグ」を上に広げた形を見てみます。",
+      "translation": "接著看把內向型雙區段往上擴張的配置。",
+      "source_sha256": "4714e4e49121bf19b08f61b34093f3581cc7e1f91824a2f89b20c945f65a4af8",
+      "translation_sha256": "0121373127ca4a5dec256c2b1423077f7a24f53bc681afc0bd7757bd052e31b7"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        79
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)",
+      "source_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0",
+      "translation_sha256": "ec44a82122e0376378f168146f9089b6928213824284bd1b40ac9f2fa20852d0"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        80
+      ],
+      "source": "こちらは2020年のヒット曲『春を告げる』。全体的に四七抜きのラインが多いですね。中心のドに向かって次々とフレーズが終止していく場面は「内2セグ」らしさがいっぱいですが、繰り返される高音の「ラソ」のパンチによって絢爛さが増しています。",
+      "translation": "2020 年的熱門歌曲〈春を告げる〉，整體經常使用省略第四級 Fa 與第七級 Si 的旋律線。許多樂句陸續往中央 Do 終止，具有鮮明的內向型特徵；反覆出現的高音 La→Sol，則增加了亮眼的衝擊力。",
+      "source_sha256": "9542b5bdd98548038e1031b800015fc2f55b0e300089fc93e3d352caec803d26",
+      "translation_sha256": "f5f21d7b723b07c214fcceb82c8c0a12e04909c4c898096b6bb568411e2a2677"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        81
+      ],
+      "source": "この曲は全パートを通じてこの3セグメントのフォーメーション、このシステムを保っていて、Bメロだけ傾性音のファを入れ込むことで緩急を作っています(厳密にはAメロでほんの一瞬だけ下の4区画目に入っていますが、本当に一瞬のできごとです)。",
+      "translation": "歌曲各段基本上維持這套三區段配置，只有 B 段加入傾向音 Fa，製造張弛變化。嚴格說來，A 段有極短的一瞬間碰到下方第四區段，不過真的只是一瞬間。",
+      "source_sha256": "42f813e79785ea2a9f4cc1ff774e34ceb2b018f46854cac4746cb5c3bcdb7907",
+      "translation_sha256": "a6c4073a8a71d60e1de406deeafcf24b45cf542856dfcdbc219937a153ba32b5"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        82,
+        83
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜〈春を告げる〉的音域配置\n> 原圖調性為 D♯ 小調。①～③為音域區段，do／so 為 Do／Sol。下方由左至右：「サビ」＝副歌；「Aメロ」＝A 段主歌；「Bメロ」＝B 段／副歌前段。\n> <!-- sq-image-note: melody-12-012 -->",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "0c1c7c59266d904e944a2e67fb907af4747595d6dce4d24338b55e1b8ab76941"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        84
+      ],
+      "source": "見ようによっては、「外2セグ」の下に区画を継ぎ足したという見方もできます。こうやって視覚化すると、単一のシステムを継続していることがよく分かりますね。このループ感はちょっとダンスミュージックに近い作りと言えるかもしれません。",
+      "translation": "也可以換個角度，把它看成在外向型雙區段下方多接一段。視覺化之後，就能看出整首歌一直維持同一套系統。這種循環感，或許也有一點舞曲的味道。",
+      "source_sha256": "e3daaeba5613f3504f19a802ddac0ea6fb1fae367f02731935d0231fef53b607",
+      "translation_sha256": "01efe767b293173bf118f4fa91d3710c6590dc0c612af24346884b8c8ebf9466"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        85
+      ],
+      "source": "#### セグメントの広さか、変化か",
+      "translation": "#### 著重音域寬度，還是區段變化？",
+      "source_sha256": "e54f8a7928e55f9ab302894b80c91cc2448273b7cbf7fa30906da4cb3c871c81",
+      "translation_sha256": "b0874b384a68cfeebaf253aece48127a0da1d4c8f8e4bbc8fa40d59aca4813a0"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        86
+      ],
+      "source": "最初に取り上げた『おしゃかしゃま』も、パートが進むごとに区画が上がっていきますから、合計で見ると3セグメントを利用しています。同じ3セグでも、それをどんなペースで消耗するかでまた戦略の違いがあるわけですね。",
+      "translation": "最初的〈おしゃかしゃま〉，各段會隨歌曲推進而逐步上移，所以整體也使用了三個區段。同樣是三區段，分配與展開的速度不同，策略也就不同。",
+      "source_sha256": "bf61840ea5e649a7791c868ce97f12c4f587c39df330c9e68acae307fa1a5e20",
+      "translation_sha256": "d08a9c1093ba1a04bc84303b862bbdd371e2524b985ca52906a415bcd869e18b"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        87
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        88
+      ],
+      "source": "『おしゃかしゃま』の戦略では、1パートごとの表現が控えめになる代わりに、サビに向かってどんどんボルテージが増していくダイナミクスがハッキリと作れます。観客にサビで激しく首を振ってもらうようなロックソングに適したフォーメーションと言えそうです。",
+      "translation": "〈おしゃかしゃま〉的策略，讓單一段落的表現較克制，卻能清楚建立一路朝副歌升溫的動態。這樣的配置，很適合希望觀眾在副歌激烈甩頭的搖滾歌曲。",
+      "source_sha256": "02e801471bdcb45e5493f1d68778525cbbadedb121e2ab35b489b5da85e7dc92",
+      "translation_sha256": "c68867dfa47e26272517aaebd9b7ebdcb92b2b847612e240223741028b5c21c3"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        89
+      ],
+      "source": "対して『春を告げる』の戦略では、パート間の展開が平坦になる代わりに、常に高水準の盛り上がりを提供し続けることができます。「どのパートを切り取られてもよく聴こえる」ということなので、このSNS時代に適合したフォーメーションとも言えるかもしれません。",
+      "translation": "〈春を告げる〉則犧牲了一些段落之間的高低對比，換取整首歌持續維持較高熱度。換句話說，擷取哪一段都能好聽；作者認為，這或許也很適合社群媒體時代。",
+      "source_sha256": "e46ab53fa58abc35faef35c79cf782cdf9053801d209b05edbe86e63458be7ff",
+      "translation_sha256": "809d07e8b2e95b96860a3c6ea2dd342be5fc0f9a124f6909851dc8add81da83c"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        90
+      ],
+      "source": "#### 4セグメント、5セグメント",
+      "translation": "#### 四區段、五區段",
+      "source_sha256": "3e6be77e4d8f9730dabf5836ba80a442d3e29fd4e271e6bf8eaa96cec1ae4e24",
+      "translation_sha256": "6b3a11a25f9616d0c7eedf25a33cc9e2f0c4d2c7703056ee728285629eb7f9c1"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        91
+      ],
+      "source": "さらに音域の広い歌手であれば1パートでセグメントを4個以上消費することも考えられます。その場合もやはり、「2セグ」を基準としてそこからどれくらいの高さ・どれくらいの頻度で飛び出しているかという見方をすると分析がしやすいかと思います。",
+      "translation": "音域更寬的歌手，一個段落也可能使用四個以上的區段。這時仍可先以雙區段為基礎，觀察旋律超出邊界的幅度與頻率，會比較容易分析。",
+      "source_sha256": "5e0b666598668caaa742cbacd6c802235249996e34bbc8e1593bc268519e40b4",
+      "translation_sha256": "575841477ce5dce63eb4530f8b6c1dd645629cfd4e4596f218599b269207f31e"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        92
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b",
+      "translation_sha256": "feb6f3cab6f9fb5424c5e5f54405a49f3d3f66ebbe8d78d2b16ccd6bac44f25b"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        93
+      ],
+      "source": "声域の広さが際立つ『白日』では、Bメロ(今の僕には〜)もサビ(真っ新に〜)も4セグメントを利用しています。どちらとも大部分は「外2セグ」に収まっているのですが、本当に深く沈んだときと一番のクライマックスでその区画を越えていく形です。",
+      "translation": "音域寬廣的〈白日〉，B 段「今の僕には〜」（對現在的我而言……）與副歌「真っ新に〜」（全新地……）都用到四個區段。兩者大部分仍在外向型雙區段內，只有下沉最深與情緒最高峰時，才越過原本的範圍。",
+      "source_sha256": "0a70292edba7eac6c454ae1810e137957ce06ffacb5fc8c8ceb7062b74ad61d3",
+      "translation_sha256": "25e597b7ad2075dbd4984c9dd948e73ded36e39c6bfd97dace5a172e6e33b743"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        94
+      ],
+      "source": "## 6. 声域からの逆算",
+      "translation": "## 6. 從演唱音域反推配置",
+      "source_sha256": "91fb6acf7c0cb018732328cc6e6cd2dec231e92cb0feaff57241d1ff0f00eba6",
+      "translation_sha256": "00e0c92fa1bb5c1e4056cf6c75a889529c80e2b0e63ecef2eb91db6e4dfd2b39"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        95
+      ],
+      "source": "曲を作る際には、歌唱力をフル活用するのではなく「誰もが口ずさみやすい曲」というのを作る時もありますよね。そういう場合に、この区画配分の計画性は重要になってきます。",
+      "translation": "寫歌時，有時追求的是「大家都容易跟著哼唱」，而不是把歌手的能力發揮到極限。這時，有計畫地分配音域就特別重要。",
+      "source_sha256": "6df7cb41a54d23d3d2de5ff5e16442128ef72d25b89cd41eaacd6370c5eb6085",
+      "translation_sha256": "918b91c4ffcef0a5bc167f1e67ec3bd7fd33360e521b3e6b0214533e0b76b6b0"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        96
+      ],
+      "source": "### 1オクターブの音域配置",
+      "translation": "### 一個八度內的音域配置",
+      "source_sha256": "48f42e6854ba9ed50ddfee2d7d1c85da3624ee7dfc8296c34265cfd7335aa14c",
+      "translation_sha256": "6b41815697c7327f0e9ad873111788ebfa6498d833388b8c9d77e5aa6b7d89bc"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        97
+      ],
+      "source": "例えば日本の童謡では、ぴったりド〜ドの「外2セグ」に音域を収めた曲がたくさん見られます。おそらく子どもの声域がさほど広くないことを配慮した結果でしょう。",
+      "translation": "例如，日本有許多童謠，音域恰好限制在 Do～Do 的外向型雙區段之內。作者推測，這應該是考量到兒童的音域較窄。",
+      "source_sha256": "b3ae52ea206434ac5a6388917187351798c0e9d52cd9b3db39a5b40b8f3e5fdf",
+      "translation_sha256": "324daa356799d70a36f563ece6ccede9da8d469cf1c10697e90bd42c17549443"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        98
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "source_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f",
+      "translation_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        99
+      ],
+      "source": "童謡でなくとも、アイドルや男性ロックシンガーなどの曲では「1曲通して1オクターブ以内」というパターンはあります。そしてその場合には、「ソ〜ソ」「ラ〜ラ」のように、**「内2セグ」を基盤にしたものが多い**印象があります。",
+      "translation": "不只童謠，偶像歌曲或男性搖滾歌手的作品，也有整首歌都維持在一個八度內的情況。而作者的印象是，這時往往會採用 Sol～Sol、La～La 等**以內向型雙區段為基礎的配置**。",
+      "source_sha256": "38a0b450bd43bf2086f98f5dcb9df1a40fd4a23f34f0334d85da564f4c01ef8f",
+      "translation_sha256": "bf5e739ac29c4e2aab5d90bbb333221640718333fe8e958edbd3eb007331d6a5"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        100
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED026TOKEN)",
+      "source_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf",
+      "translation_sha256": "4d70f98a78ac7727567f296fea5384901b10524a93cfc9d8d5b8bf79f4f5edaf"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        101
+      ],
+      "source": "30秒プレビューなので一部しか聴けませんが、いずれも“内向き”の1オクターブ以内で曲が成り立っています。一曲を通しての音域をまた可視化してみますね。",
+      "translation": "這些是 30 秒試聽，只能聽到片段，不過歌曲都在內向型的一個八度範圍內成立。把整首歌的音域畫出來，如下圖。",
+      "source_sha256": "57bb421b742e4b644504b949f625528851172786896193a1d77bc5fb7cc521ab",
+      "translation_sha256": "9b852d254c09d261d9a4f338934568b37566b7acdeab45e63a2e2982ce23d895"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        102,
+        103
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜歌曲的八度音域配置\n> 圖中 do／so 為 Do／Sol。由左至右是〈What is Love?〉、〈Welcome to New York〉，以及同列於右側的〈Wonderwall〉、〈ヘビーローテーション〉（Heavy Rotation，意為反覆播放）、〈バニラソルト〉（Vanilla Salt，意為香草鹽）。保留歌曲原名，供對照原文。\n> <!-- sq-image-note: melody-12-014 -->",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "ade0b67694df28a5510a095232341f23f154d02821ca111175ce1e19095d9031"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        104
+      ],
+      "source": "実際にはそれぞれキーが異なるので歌う高さは違いますが、こうして相対化すると似たものが見えてきます。",
+      "translation": "實際上，各首歌曲的調不同，演唱的絕對高度也不同；換成相對位置後，就能看出相似之處。",
+      "source_sha256": "7328e27a6056b8f98331b545927c841cce51400292d3db254c7a28f64963a11c",
+      "translation_sha256": "a0f96534c4b4e2bc9f8691dc2e5e0ab8076cc5336334955bca33291da8257a89"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        105
+      ],
+      "source": "『What is Love?』は「内2セグ」そのもの。『Welcome To New York』はそれをさらに狭めた形ですね。下方からの演出は「シ→ド」の終止さえあればいいという驚異的な潔さです。",
+      "translation": "〈What is Love?〉就是標準的內向型雙區段；〈Welcome To New York〉則進一步縮窄，下方只保留 Si→Do 的終止，取捨非常俐落。",
+      "source_sha256": "09deb45a9e32ef1b6b5feb0250b506627a0f97b496346e7597e0eca388eef24f",
+      "translation_sha256": "2a3f1aac5c5937c5c19eda6e004d901798240e438c6638b7c519f1858ddfdcfd"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        106
+      ],
+      "source": "「ラ〜ラ」は3セグ構造となりますが、「ソ〜ソ」との対比で捉えてあげると分かりやすいかと思います。すなわち、「下端の安定音ソを捨てて、代わりに最高音でラ→ソのラインを使えるようにした」というトレードを施した状態にあります。「ヘビーローテーション」も「バニラソルト」も、サビの大事なところで「ラ→ソ」を使ってピークを形成しています。",
+      "translation": "La～La 嚴格說來跨了三個區段，不過和 Sol～Sol 對照就容易理解：它捨棄最下方的穩定音 Sol，換來能在最高處使用 La→Sol 的空間。〈ヘビーローテーション〉和〈バニラソルト〉都在副歌的重要位置，以 La→Sol 形成高峰。",
+      "source_sha256": "037c2e01d330a62bc00cf7e889e95cfa66b2a32c2f94785a2cc470fd45ed8a54",
+      "translation_sha256": "1b812538f449e54686e2678a348518e7dc8e423ec5e53431002969f3b0139680"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        107
+      ],
+      "source": "「内2セグ」系統はやはり、中心音に対して上から行くか下から行くかという“駆け引き”や、ストライド跳躍を盛り込めるので、ポップスにおけるストーリー構築が「外2セグ」よりもしやすいと思います。",
+      "translation": "內向型配置既能選擇從上方或下方接近中心音，也能使用跨越跳進，因此作者認為，在流行音樂中，它比外向型更容易建立旋律的故事性。",
+      "source_sha256": "e669d019837b6150495cb894dc99c950bad3cd126c0606c91336305bc71e2a9c",
+      "translation_sha256": "4cae7c4229e0ff30b4808cb6cd3fe4d4ad3372a7e8dd3f725f8ddecc0b0e6076"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        108
+      ],
+      "source": "### 1オクターブ+αの音域配置",
+      "translation": "### 一個八度再多一點的配置",
+      "source_sha256": "a97b52b6a5d2de23912194cb9a1a5fff537491983f3e7ce0fff700329a2f632b",
+      "translation_sha256": "58d1f641020bf92aa7a421389f523f128d10dbbfab447153e5058357a2f0ff0e"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        109
+      ],
+      "source": "もし１オクターブよりも幾分広く音域をとる場合には、上記の理解を基盤としつつ、あとは上に広げるのか下に広げるのかという見方をすると分かりやすいかと思います。",
+      "translation": "如果可用音域稍微超過一個八度，可以先以上述配置為基礎，再決定往上或往下擴張。",
+      "source_sha256": "8934bfde8f635a3e4ebe733ce8f76180765e296f74480de5fcec1a0660d2a3a5",
+      "translation_sha256": "c49eeb6b4b2efb4d8aabbde0d07fb8473057e5b00741f3d392a634c6b7a65bd4"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        110
+      ],
+      "source": "例えば窮屈だった「きっかり外2セグ」も、上下に1音ずつ広げられるだけで中心音に対するアプローチ方法が一気に増えますよね。",
+      "translation": "例如，原本有點侷促的外向型雙區段，只要上下各多一個音，接近中心音的方式就會立刻增加。",
+      "source_sha256": "938db36862288593774abf7f5dd8c0ed98398af7852ccbd6cdcb7e2511d2c4d6",
+      "translation_sha256": "99f276c896843422d4931941155960a0468bed1f6d10cdb21b7eba1ef2616bac"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        111,
+        112
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜在八度音域之外增加音\n> Key: C＝C 大調。由左至右唱名為 Si、Do、Re、Mi、Fa、Sol、La、Si、Do、Re。下方標示依序為「半音解決」「較沉穩的區域」「情緒高昂的區域」「高峰」。兩個弧形箭頭都標示「也能使用跨越喔！」\n> <!-- sq-image-note: melody-12-015 -->",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "170e9991dfd6db7780f012f38bc78599aa55354491af82ddfeea5f6ab4477dde"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        113
+      ],
+      "source": "*4セグメント*を使った豪華な構成も実現可能ですから、オクターブより広い音域の場合は「外2セグ基盤」も俄然使いやすくなってきます。",
+      "translation": "如此甚至能形成使用*四個區段*的豐富配置。因此，音域超過八度時，以外向型雙區段為基礎，也會變得相當好用。",
+      "source_sha256": "6e782b3469671a554e32bea52fc7e966edc5c319ef332954bec264c221808695",
+      "translation_sha256": "d83a163413eab9a3ab49513446fbcca1608b33996145698c6b5474a6675338b4"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        114
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED027TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED027TOKEN)",
+      "source_sha256": "95806859ab1dc0e5a735159550c42c20ae30d031b2afaf0a79aef37d119c569d",
+      "translation_sha256": "95806859ab1dc0e5a735159550c42c20ae30d031b2afaf0a79aef37d119c569d"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        115
+      ],
+      "source": "またいくつか曲をピックアップしてみました。いずれも2セグメントから1~2音だけ広げた音域で一曲が出来ています。",
+      "translation": "這裡再列出幾首歌曲。它們都只比原本的雙區段配置多一、兩個音，就足以構成整首歌。",
+      "source_sha256": "76224b73327a70e23a642f95e42ce328dc4f78f7320c6446865c3d67b30a06b1",
+      "translation_sha256": "477d4cde8f831b9e9ad26276d163681e67db997b66e3109417b5d00de2016df6"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        116,
+        117
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜雙區段的擴充範例\n> 圖中 do／so 為 Do／Sol。四組由左至右：\n> - 〈Sing Out!〉：外向型雙區段，加下方延伸。\n> - 〈桜の木になろう〉（可譯為〈成為櫻花樹〉）：外向型雙區段，加上方延伸。\n> - 〈Dynamite〉：內向型雙區段，加上方延伸。\n> - 〈Make You Happy〉：內向型雙區段，加上、下方延伸。\n> 星號註記：「〈Dynamite〉在接近結尾時轉調，因此若以絕對音高計算，整體音域還要再寬一個全音。」\n> <!-- sq-image-note: melody-12-016 -->",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "5b17567002b451df0254f16977c8c7343cd03e0b7f2defb1bbceb051fedbade5"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        118
+      ],
+      "source": "『Sing Out!』は「外2セグ」を下に拡張することで、「低めのシ→ド解決」を可能にし、それをメロで活用しています。『桜の木になろう』は逆に上に拡張し、サビで中心音を越えるストライドなどの演出に利用しています。",
+      "translation": "〈Sing Out!〉把外向型配置向下延伸，讓低音區的 Si→Do 解決成為可能，並運用在主歌。〈桜の木になろう〉則往上延伸，在副歌使用跨過中心音的跳進等手法。",
+      "source_sha256": "e2269db3b01033ad96638f046e69ea7dd4819c68491adf8809075152385f2a07",
+      "translation_sha256": "8c90b5efdc74a34deb77ac2d225bebe97716cea505dd53daa0199947d3dc8120"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        119
+      ],
+      "source": "『Dynamite』や『Make You Happy』のように「内2セグ」を拡張する主目的はやはりクライマックスで「ラ→ソ」というパンチのあるフレーズを使うことです。この2曲ではどちらもサビのフックとして活用されていますね。",
+      "translation": "〈Dynamite〉和〈Make You Happy〉擴充內向型配置的主要目的，則是在高潮使用衝擊力強的 La→Sol；兩首歌都把它當成副歌的記憶點。",
+      "source_sha256": "1ebb604affab706b03195426094a5b57faf255996a1168ac34f3b1d119b1a0df",
+      "translation_sha256": "2b1d26b50657e52241cdd62018aa50627196cf15e15f56c84834bb350b82d5ab"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        120
+      ],
+      "source": "このように、決めた音域の中に「中心音がいくつあって」「中心音へのアプローチが何種類あって」「区画が何セグメントに渡るか」を把握しておくと、曲全体でのペース配分が分かりやすくなると思います。",
+      "translation": "在既定音域裡，掌握「有幾個中心音」「有幾種方式能接近中心音」「總共跨越幾個區段」，就能更清楚地規劃整首歌的發展步調。",
+      "source_sha256": "5f9fdbc603dd30d30f7ce9e7498ee8a456f3f21d9b9c25326fb272ec52f93620",
+      "translation_sha256": "fbaaa25934d1c5450af60dcd7d3ebed29371d4230c8b28a725c8432cc59aa497"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        121
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        122
+      ],
+      "source": "- 1オクターブをさらに2分割したセグメントを基礎単位として音域を分析する方法を、自由派では「声域区分法」と呼びます。\n- メロディラインが利用するセグメントの位置や幅がどう変化するかは、曲の展開構成に大きく関わってきます。\n- 作曲の際には、想定する音域から逆算してセグメントの構造と展開を考えるやり方もあり得ます。",
+      "translation": "- 自由派把一個八度再分成兩個區段，以此分析音域的方法，稱為「聲域區分法」。\n- 旋律使用的區段，其位置與寬度如何變化，會明顯影響歌曲的段落發展。\n- 作曲時，也可以先決定預期的演唱音域，再反推區段配置與發展方式。",
+      "source_sha256": "163fa7c689191768c5088150d9ceedd0ac5c67aa5eb3dfcd17436d3e791aa588",
+      "translation_sha256": "930c9950e17685619dfd863748fd99a9113f8a6c4472a76213c94eb2b76a39e7"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        123
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        124
+      ],
+      "source": "メロディ編 I章はここで修了です！ おめでとうございます。次にどの編へ進むか、あるいは制作や分析の期間を設けるかを考えながら進んでください。",
+      "translation": "旋律篇第一章的主要內容到這裡告一段落！接下來可以考慮進入其他篇章，或先安排一段時間進行創作與分析練習。",
+      "source_sha256": "5f2eaffe07f1b95481e3a1d3dec9b3db9722b2023cbd4c9832cd49ef052ea2a6",
+      "translation_sha256": "cbf0bc3b55b0d2a71c1fa6860e03d70aa574beedfb3d478442d67fe044f1dd4b"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        125
+      ],
+      "source": "またラップ音楽をやる方には、[ラップのピッチとキーの関係](SQPROTECTED028TOKEN)という記事がまだあります。",
+      "translation": "如果你創作饒舌音樂，還有一篇延伸內容：[饒舌的音高與調性之間的關係](SQPROTECTED028TOKEN)。",
+      "source_sha256": "d4563f56d979de979b154acf1ae6c28ad8798823deae994dc05bea397d05726a",
+      "translation_sha256": "52a5f20ecce49cbb7251c3215429de3d3f74cf57a7adbe2d7d7a6439a7d6be53"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        126
+      ],
+      "source": "[^sq-1]: #### マイナースケールの場合\n    \n    今回はドが中心として働くメジャースケールを前提に論を進めていきますが、メロディが明らかにラを中心に動いてマイナースケールを組織している曲では、「ラ-ミ」「ミ-ラ」という区画で区分した方が適切な分析ができるでしょう。",
+      "translation": "[^sq-1]: #### 小音階的情況\n    \n    本文以 Do 作為中心的大音階為前提。如果旋律明顯圍繞 La 活動，形成小音階的組織，改用 La～Mi、Mi～La 來劃分區段，會比較適合。",
+      "source_sha256": "989c83a1e63187892d7cafdfb4855af90ed4fe4969651b32586439acfe53cf87",
+      "translation_sha256": "707b01033bbc4cb33a81faff12687d7614067be292ab67ba1ddebec3e3deac59"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        127
+      ],
+      "source": "[^sq-2]: 実は古典派よりも前の古い西洋音楽理論においても、メロディ作りの音域をこの「外2セグ」と「内2セグ」で分類する考えがあって、そこではこの2つのフォーメーションをそれぞれ「正格旋法(authentic mode)」「変格旋法(plagal mode)」と呼びます。ずいぶん堅苦しい表現なのでこのように注釈で紹介するに留めましたが、今回の内容はこの意味で非常に伝統的な方法論であると言えます。",
+      "translation": "[^sq-2]: 其實在古典時期以前的西方音樂理論裡，也有依音域分成外向型與內向型的想法，兩者分別稱為「正格調式（authentic mode）」與「變格調式（plagal mode）」。因為名稱較艱澀，作者只在註腳補充；從這個角度來看，本篇方法也具有相當深的傳統淵源。",
+      "source_sha256": "ecdfb707d16c5548e550287b7dfcf2a85011ddff47d1664de8cf498c298c0faf",
+      "translation_sha256": "64bc1f17a39bd70233467e4451c2624c6d787912a4ef9dbc184e5325844f5e5a"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

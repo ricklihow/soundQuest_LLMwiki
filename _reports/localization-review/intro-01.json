@@ -1,0 +1,830 @@
+{
+  "section": "intro",
+  "unit": 1,
+  "review_notes": [
+    "名稱／效果／風格三層的定義、全部清單、繪畫與韓文字母比喻、需求不符與規則論述均保留。",
+    "將 Tonic 的「主和弦／主音功能」修正為「主功能」，避免把主音與和聲功能混為一談。",
+    "2026-11-29：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/01-body.md": "ca536a3523c5c32a258e0dbe809d7ec32040f88a08dd60d8059f8c46419d41fb",
+    "_sources/intro/01-translation-template.md": "fb8ec7aeabf14813d902a6171f4fae911f76979464dadcf1fb120c266d632499",
+    "_sources/intro/01-zh-draft.md": "a29516ec980d3b0c8293ae4b87ed6ed3c81aad3af11646553bf0f022550c241f",
+    "01-序論/zh-TW/01-什麼是音樂理論.md": "263d94cb73eb18b23b0d717db8e5ff28aba73f1866e039edfd6cbc8251bc0c59"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.302405+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/01-body.md",
+      "sha256": "ca536a3523c5c32a258e0dbe809d7ec32040f88a08dd60d8059f8c46419d41fb"
+    },
+    "template": {
+      "path": "_sources/intro/01-translation-template.md",
+      "sha256": "fb8ec7aeabf14813d902a6171f4fae911f76979464dadcf1fb120c266d632499"
+    },
+    "draft": {
+      "path": "_sources/intro/01-zh-draft.md",
+      "sha256": "a29516ec980d3b0c8293ae4b87ed6ed3c81aad3af11646553bf0f022550c241f"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/01-什麼是音樂理論.md",
+      "sha256": "263d94cb73eb18b23b0d717db8e5ff28aba73f1866e039edfd6cbc8251bc0c59"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 音楽理論は必要か?",
+      "translation": "## 1. 需要學樂理嗎？",
+      "source_sha256": "b64a638d6e7838e5bb165e405bb2e4a1281ab6b30eea9be2d1fa1d0b3cdc3a4d",
+      "translation_sha256": "aeeda0e38ee88279c46055cfd2fadfd72a94da5a4a4b937e791bc9239246df6a"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "[序論](SQPROTECTED011TOKEN)の始まりとなるこの記事では、まず音楽理論がどんなものであるかの全体像を掴もうと思います。",
+      "translation": "這篇是[序論](https://soundquest.jp/category-archive-intro/)的起點，我們先來掌握音樂理論的大致樣貌。",
+      "source_sha256": "62d4fe1914f3bf49a6810d9081d3a6da41e4e5cbfcdcb3a0f8900cf08e34fe35",
+      "translation_sha256": "370e94f82a39e8a9c3868acccca5a55762337ed4beebc4f78c6f0bc4da20569f"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "そもそも、まだ音楽理論というものに対し疑問や疑念を抱いたままここに来たという人もいるはずです。",
+      "translation": "來到這裡的人，想必也有一些還對樂理抱著疑問，甚至有所懷疑。",
+      "source_sha256": "52052ec56fdd52a18b21ca7cbb8e432a402b8a49936f24ceea328421c510717b",
+      "translation_sha256": "1129d077abcc8c16c4df0f26fa58d32cf29e2454b09f71bd8055051ae6c1fdb3"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "![](../../_assets/intro/01/images/00584ae428-momo.png)",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "3eb3822832555ae4b7d534bf67f58768f157a7d5e0a0e7e27d4efd4f053e9f43"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "作曲するのに、音楽理論って必要なのでしょうか?",
+      "translation": "作曲需要樂理嗎？",
+      "source_sha256": "3a4389abf2ec48ffde8c6d342f755b17314ae60a4c3e55d6e794ea99b745a0fe",
+      "translation_sha256": "687c19688c5bbc683265f98989efa7acb7c4f369e85a5d39871f8fd010c94030"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "でも、これは答えの出ない質問です。なぜなら、ひとくちに「音楽理論」といってもその内容は実にさまざまだからです。そこには「ドレミファソラシド」という言葉も含まれるし、オーケストラの編曲法だって含まれる。それらを全部ひとまとめにして「要る？要らない？」と問うのは、そもそもちゃんとした議題になってないわけなのです。",
+      "translation": "其實，這是一個無法直接回答的問題。因為「音樂理論」這四個字，涵蓋的內容實在太多了。它包括「Do、Re、Mi、Fa、Sol、La、Si、Do」這些名稱，也包括管弦樂的編曲方法。把這些全部混在一起問「需不需要」，本身就還算不上是一個界定清楚的問題。",
+      "source_sha256": "2883496232b6b47c80e7d76b8e356f08a2d26b316c67dd0bf1d2a15a4f6c2796",
+      "translation_sha256": "72a0f224444a50acd5086fdb2eada9c8e19dd3b82a84f3b2833f89747a4573e2"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "たとえば「数学って必要ですか?」と訊かれても、それが「中学・高校で習う数学の知識」なのか「パーセントや時間の計算なども含めた全ての知識」なのかでは、まるで返答が変わりますよね。",
+      "translation": "例如，有人問「數學有必要學嗎？」如果指的是「國、高中教的數學」，或是「連百分比、時間計算也算在內的所有數學知識」，答案就會差很多吧。",
+      "source_sha256": "2dcff5ccbae09e7882c498a06d8195eeccda420bb95dff4f9dd4b364e2995a66",
+      "translation_sha256": "539551d4b153c0b5725b28c31beb959df23dd6e557ff8872b7ed1b2ba6949f1a"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "[![以數學為例](../../_assets/intro/01/images/606e518481-math_evolve.svg)](https://soundquest.jp/files/svg/math_evolve.svg)",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "efe1967bb5c90498c21f431dd78c0b5458c276d5b5ae1d12a44cbdf33e258403"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "だからこの序論ですることは、そのような漠然とした問いに無理やり答えを出すことではありません。「音楽理論」がどんな存在であるかをあなたに知ってもらい、音楽理論が今のあなたに“役立つ”のかどうか、また“どこから”学ぶのか、そして“どれくらい”まで学ぶのがいいのかを判断する材料にしてもらいます。",
+      "translation": "所以，這份序論不打算硬替這種籠統的問題下結論。我希望讓你認識「音樂理論」到底是什麼，作為判斷的依據：它對現在的你是否「有幫助」？你應該「從哪裡」開始學？又適合「學到什麼程度」？",
+      "source_sha256": "55bda598f79db06f2a5f0a2edfca1f1610a04f7ca58b8119ab2415d581f5b4d7",
+      "translation_sha256": "45026ef39a255654aea6dcb78d98b3081629966858f048963c80f12a7ec29877"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 2. 音楽理論の中身",
+      "translation": "## 2. 樂理裡面有些什麼？",
+      "source_sha256": "de82345ef0c85290327050163080643be68ce2017dca2f2742a81250ea2205c8",
+      "translation_sha256": "6abfb0b407dbb13143cb0ee33b5190118a8e32348e649eb2ed35507af082b638"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "音楽理論とは何かを考える前に、まずそもそも「理論」とは何なのでしょうか。一応ちゃんと改めて国語辞典を引いておくことにしましょう。",
+      "translation": "在思考什麼是音樂理論之前，不妨先問：「理論」又是什麼？我們還是認真查一下日文字典。",
+      "source_sha256": "4b13ba3cb1fbadbc736fc16f43b2232b77e63607d211a78726328a15335a665b",
+      "translation_sha256": "96bd50d764e88459d3cc4fbc5ff9f6394e7e7497c4e773b1ed36ba1de6d81151"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "> りろん 【理論】   \n> ①科学研究において，個々の現象や事実を統一的に説明し，予測する力をもつ体系的知識。狭義には，明確に定義された概念を用いて定式化された法則や仮説を組み合わせることによって形作られた演繹的体系を指す。  \n> 松村明(編). スーパー大辞林 3.0.",
+      "translation": "> 理論  \n> ① 在科學研究中，能統整解釋個別現象或事實，並具有預測能力的系統性知識。狹義而言，指運用定義明確的概念，結合形式化的法則與假說而建立的演繹體系。  \n> 松村明編，《スーパー大辞林 3.0》。〔依原文引用翻譯〕",
+      "source_sha256": "970fe6ffb313a2aee28ce207a38a000a26dbc3591f942ee1af843236b0525e2f",
+      "translation_sha256": "9b54888af0fe88d33cdea09c6983e66bfb972d679e1f7137facb88f5c7dde8f9"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "平たく言うと、バラバラに説明するんじゃなくてきちんと決めた用語とか分類をうまく使って*まとまった説明*になっていること。そして「ああすればこうなる」という*予測が立つ*ことがポイントなんですね。",
+      "translation": "簡單來說，重點在於：不是零散地說明，而是善用明確定義的術語與分類，形成*有系統的解釋*；而且能夠*預測「這樣做，就會有那樣的結果」*。",
+      "source_sha256": "1e6529e1eb7855db03b1d1c5630a3a5a6aabead9efa35cee96e747d10a1c5642",
+      "translation_sha256": "d5ef8ed98696ddb500821408403bb94378094becba973e26969582326fdde452"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "理論というと「相対性理論」のように全てが数学的に計算されたものというイメージを持つ方もいるかもしれませんが、それはあくまでも“狭義”、一握りの理論だけに当てはまる話です。音楽理論はそれとは違って、どちらかというと「デザイン理論」や「経営理論」のように人間の知覚や心理が絡んだ分野の理論に似ています。",
+      "translation": "說到理論，有些人可能會想到「相對論」那樣，一切都透過數學計算的體系。但那只是狹義的情況，僅適用於少數理論。音樂理論反而比較接近「設計理論」或「管理理論」這類涉及人類感知與心理的領域。",
+      "source_sha256": "46576e8b4f4d05f886e357322b5edc10f75139a5331470cd202c871def66f822",
+      "translation_sha256": "acf866b9a1baa0aa15d0eff8f73a6d5ec0d3f0396572dc29bf704fd16df7a4cb"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "つまり音楽理論とは、音にまつわる様々な現象をまとめて説明していて、こんな音を出すと人間の耳にはこんなふうに聴こえるといった予測を助けてくれる知恵と知識。そういうことになります。  \nではそれってもう少し具体的に言うとどんなことでしょうか？ここではその内容をざっくりと*3つのレイヤー*に分けて紹介することで、なんとなくの全体像をイメージしてもらいたいと思います。それが以下の3つです。",
+      "translation": "換句話說，樂理是統整各種聲音現象的智慧與知識，能幫助我們預測：發出這樣的聲音，人耳大概會有什麼感受。  \n說得具體一點，到底包括哪些內容呢？這裡先粗略分成*三個層次*，讓大家建立整體印象。",
+      "source_sha256": "377db5c600350bc6f310559e96499e6a76bd2c5cea3267ea7ab4aea5bd777e4e",
+      "translation_sha256": "153f408e6c4e31c38a6f7e17a5def8135b19627b8be672c41efd54227273cdf2"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "[![三個層次](../../_assets/intro/01/images/71c91ba6d4-nexus-3layer-rev2.svg)](https://soundquest.jp/files/svg/nexus-3layer-rev2.svg)\n\n> [!note] 圖內文字譯註｜音樂理論的三個層次\n> 由下往上：①名稱（名前）→②效果（効果）→③風格／樣式（様式）。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "5de1516d37ba1d834ea8e362b51a5e4e27d86e2f15e661f6e36f76acd4eae295"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "名前・効果・様式という3つの層。ひとつずつ、詳しく見てみましょう。",
+      "translation": "這三層分別是「名稱」「效果」與「風格」。我們一層一層來看。",
+      "source_sha256": "5745911a2c9c86089f552f40c8f7c06f32260e7473911a2ce255f45e245c60ea",
+      "translation_sha256": "65999259dfce4aeca717d26c2fe66fec85d94ef44d62aea928b5f71ead9320f7"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "### 名前レイヤー",
+      "translation": "### 名稱層",
+      "source_sha256": "76e564a2b06bc663ac6243cf43186d341cf8543261b920f599ad142fa82c57c9",
+      "translation_sha256": "d00ea97828da2a90c31c60a90585610d9476b35b78036eaad43ae9cd725d967c"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "まずは音の名前、つまりは音楽の「語彙」が理論の土台となります。「ドレミファソラシド」もそうですし、もしかしたらC<sub class=\"symbol-quality\">m7</sub>やF<sup class=\"symbol-accidental\">SQPROTECTED003TOKEN</sup><sub class=\"symbol-quality\">aug7</sub><sup>(+9)</sup>のようないわゆるコード<sub>(=和音、音をたくさん同時に鳴らしたもの)</sub>に関する記号も、きっとあなたは既にどこかで見かけていて、それでこのサイトへ赴いたのではないでしょうか。それはみんな特定の音の組み合わせにつけられた名前です。まず名前をつけないことには、理論が組み立てられませんからね。「拍子」や「メロ・サビ」「転調」といった用語も、みんなこの「名前レイヤー」の知識になります。",
+      "translation": "首先，聲音的名稱，也就是音樂的「詞彙」，構成理論的基礎。「Do、Re、Mi、Fa、Sol、La、Si、Do」就是例子。你也可能已經在某處看過 C<sub>m7</sub> 或 F<sup><img alt=\"♯\" src=\"../../_assets/intro/01/images/12211c67d1-sharp.svg\"/></sup><sub>aug7</sub><sup>(+9)</sup> 這類和弦符號，才會來到這個網站。和弦就是把多個音同時奏響；這些符號，都是替特定音的組合取的名稱。畢竟，如果不先命名，就無法建立理論。「拍子」「主歌、副歌」「轉調」等術語，也都屬於名稱層的知識。",
+      "source_sha256": "599ac434403a3bcbc7bbcd03f4382ffb92690f963820c32b6046b6ffd000e0ef",
+      "translation_sha256": "38c798cd021d6ed2df7203a7fa3d656999efbd9ac797b62dcd957f74307f6738"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "##### 名前レイヤーの一例",
+      "translation": "##### 名稱層的例子",
+      "source_sha256": "010f56392ff92274eb41634d78b94e0597f448c8e09e31b5dd13d878ef3a5cdf",
+      "translation_sha256": "4661da0825faf6ad523e48a58497cb62af5e074197f6a54ad2d30d8f82282f57"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "- BPM\n- 3拍子、4拍子\n- メジャーキー、マイナーキー\n- トニック\n- モーダルインターチェンジ",
+      "translation": "- BPM\n- 三拍子、四拍子\n- 大調、小調\n- 主功能（Tonic）\n- 調式互換（Modal Interchange）",
+      "source_sha256": "7f1e22d33baed0223664616816f9b33bc0dc1cf402bc8ccfc621f992a59caec9",
+      "translation_sha256": "b8aafaf88db3f7bf56ab3a116059661222afcc9a1836d5f6503ba47de747c723"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "- Tresillo\n- テトラコルド\n- 純正律\n- ドップラー効果\n- Rothenberg Propriety",
+      "translation": "- Tresillo\n- 四音列（Tetrachord）\n- 純律\n- 都卜勒效應\n- Rothenberg Propriety",
+      "source_sha256": "3b33689d9ad1eec9f37656971d02e7dd5079c15e5d8c1ccb78e3c273e3126314",
+      "translation_sha256": "4c49f2203d18df311162f7a508c54f6052f1e64f9095b7d598923214fdced5d3"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "これらはみな音に関する技法、現象、概念、分類などにつけられた名前です。技法名や分類法を知ることで情報が頭の中でまとまっていき、また意識していなかった概念や現象に名前が授けられることで音楽の捉え方が鮮明になったりもします。",
+      "translation": "這些都是為聲音相關的技法、現象、概念或分類所取的名稱。認識技法與分類方式，能幫助我們整理腦中的資訊；原本沒有留意的概念或現象，一旦有了名字，也可能讓我們更清楚地理解音樂。",
+      "source_sha256": "811a26ed27a5c820640bec1fa1693a7be241ece51e25c78db01c519ef48ab3a5",
+      "translation_sha256": "525c821d4d05fcfdbb47528e6afcf90983cab5b0bb805f73041fc4b436ff733d"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "これは絵画で言うなら色の名前のようなもので、たしかに色名を知らなくても絵は描けますけど、絵の理論を解説するとなったときに「青」「赤」といった言葉がなかったらどうにもなりませんね。",
+      "translation": "用繪畫來比喻，這就像顏色的名稱。的確，不知道色名也能畫畫；但如果要講解繪畫理論，卻沒有「藍」「紅」這些詞，那可就無從說起了。",
+      "source_sha256": "f30e9b7cfc740e1694c34c3e09fbc3b29d6d4c93941569c5c327b4792394f19d",
+      "translation_sha256": "dab30c2e02fb649eb1e256804cc908ee312e8bced1d01cfd6242608b8c2ba414"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "[![畫布上塗了不同顏色](../../_assets/intro/01/images/a6326e29b9-i-canvas-colors.svg)](https://soundquest.jp/files/svg/i-canvas-colors.svg \"顏色\")",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "bf07114131bdf8b38381f5e503b40fbd99343d128903d8443aa78b078a2704b0"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "何かを語るには、語彙がいる。そして色や形の名前と違って音に関する名前は日常生活ではほとんど使いませんから、私たちはココに関する語彙が貧弱です。だからまず色々なものごとにバシバシ名前をつけていくのが、音楽理論の大きな中身のひとつです。",
+      "translation": "要談論一件事，就需要詞彙。和顏色、形狀的名稱不同，聲音相關的名稱在日常生活中幾乎用不到，所以我們在這方面的詞彙通常不太充足。因此，替各種事物一一命名，就是樂理的一大部分。",
+      "source_sha256": "851db349968bef86a0fab6460cde62cc60a11f63b09db9a2f54ff8adf0c6b7c1",
+      "translation_sha256": "63d2f3e82cc99b4504fb95ed4ca4fb3c3ada03d079d5f851789dc20c13285b62"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "### 効果レイヤー",
+      "translation": "### 效果層",
+      "source_sha256": "059d8184ad4529bcf1bb22e31903cea0b9ca8ca8b5787bb2a4ba5c6d89c0f842",
+      "translation_sha256": "99a744cc99c1eb9eb4372923d4e9155e56592d4dd3da9ca1eab1359c88ef1c0b"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "一方で、音の名前はしょせん名前にすぎません。技法ならその技法は使うとどんな効果があるのか、分類したならその分類がどう活きるのか、現象があるならその現象はどう利用されるのか。そういう実践上の「効果」にまつわる知識が次に乗っかってくることになります。",
+      "translation": "另一方面，名稱終究只是名稱。技法用起來有什麼效果？分類在實務上有什麼幫助？某種現象又能怎麼利用？接下來加上去的，就是這些關於實際「效果」的知識。",
+      "source_sha256": "669e07d81e333d387451c16a8549541117b6c5d9c79a2b996838a215c2c7e46a",
+      "translation_sha256": "f1f7092f5c892ebe6e92552888ad5798db194754ebfa56a5ebb07001e981fe79"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "##### 効果レイヤーの一例",
+      "translation": "##### 效果層的例子",
+      "source_sha256": "8ee34247d9ab9fcb3726118a082f02a8c7b790478a9494d513d7aad76c12a03e",
+      "translation_sha256": "0def79f92fbcea76869f8b155f932d253bb0d6008bfdca8346019aa92a0de95b"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "- 澄んで聴こえるハーモニーを作るには\n- 明るい曲調、暗い曲調を演出する作法\n- 不気味な雰囲気を演出する和音とは\n- 曲の終わりに余韻を残すには",
+      "translation": "- 如何寫出聽起來清澈的和聲\n- 如何營造明亮或陰暗的曲風\n- 哪些和弦能帶出詭異的氣氛\n- 如何讓樂曲結尾留下餘韻",
+      "source_sha256": "bde736d0714e427dcdcc222ad265c99e2e65df2cd84c859e45cc07392fbe907f",
+      "translation_sha256": "7ed3fb57afb106b5ea6051e8e52de66643bcae93b51597ba0ab0122c627a9c82"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "- 情緒的に感じるメロディの作り方\n- “跳ねる”ような印象のリズムを作るには\n- “エモさ”を演出する定番の展開とは\n- 即興演奏で意外な音を繰り出すためのワザ",
+      "translation": "- 如何寫出富有情感的旋律\n- 如何做出有「彈跳感」的節奏\n- 哪些常見的發展方式能帶出強烈的情緒感染力\n- 即興演奏時，如何奏出出人意料的音",
+      "source_sha256": "1ae697217089997d8bf63e86b8cd69766e1dc553e4dcd3482ba7a47e34568109",
+      "translation_sha256": "a4f93d178403041ce80898ba8c0511fff0c86886bd125c212444c9c5d92bd957"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "さっき辞書で見た“予測する力”にあたるのが、この辺りになってきます。効果レイヤーは、音楽の展開や曲想作りに関するベーシックなアイデアの引き出しとなる存在です。「これを使えば曲がこうなる」という、再現性のあるテクニック集。そんな役目も音楽理論は担っているのです。",
+      "translation": "這一層，就是前面字典所說的「預測能力」。效果層就像一個點子抽屜，裡面放著發展樂曲、營造氛圍的基本想法。「用這個方法，曲子就會變成這樣」——樂理也扮演著整理可重現技法的角色。",
+      "source_sha256": "31a9acb9b02716172cd23035c172098ddd77253c76c1681fe2921813af99be60",
+      "translation_sha256": "bba604e8eacab72541ca7052ce701a89138543416281a1b7fc5cd3d56ac41429"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "これは文法で喩えたらまあ「熟語」や「構文」のような存在に近いイメージだと思います。全てを網羅するような法則というより、実践上重要なパターンを個別にピックアップして紹介する。そんな側面が音楽理論にはあります。",
+      "translation": "如果拿語言學習來比喻，它比較接近「慣用語」或「句型」。與其說是一套涵蓋一切的法則，不如說是挑出實際上重要的模式，逐一介紹。樂理也有這樣的一面。",
+      "source_sha256": "db6556b2b79eede7c25d267f1ca0944a63ea5e726456971976a25a6035dbb124",
+      "translation_sha256": "e0456f7eea42ab3293552fbe516dcbe31933ae4aeb6881704c217ea40708ace3"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "### 様式レイヤー",
+      "translation": "### 風格層",
+      "source_sha256": "90c43189bdab3f7304d8d894ef51d3b28e0c693324e83fb636037521c8ddfd27",
+      "translation_sha256": "c5033050edbacdc16a183b34dabacb6baffb26beca721985a0c0aab87aeac864"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "さらに、より特定のジャンルや特定の時代の音楽だけに注目してその特徴を抽出・解説するのも音楽理論の中身のひとつです。なんなら特定のアーティストの特徴も理論によってけっこう分析できたりします。そういった様式・形式を具体的に言語化するのも音楽理論の役目です。",
+      "translation": "進一步聚焦於特定類型或特定年代的音樂，提取並解說其特徵，也是樂理的內容之一。甚至連個別音樂人的特色，都能透過理論做出不少分析。把這些風格與形式具體地說出來，也是樂理的工作。",
+      "source_sha256": "145d1652b328cca32c7b589105223989f3c7f348a31013081426eecf95c8978c",
+      "translation_sha256": "4054f92dc44bc4a23a92074203929fc009a4eb6ae48a8fce35665c2d9ac14c9a"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "##### 様式レイヤーの一例",
+      "translation": "##### 風格層的例子",
+      "source_sha256": "be2c99de3bd6c0d7a8a006303e6b0fae03e7c0c35da62e119e2735906df20fb6",
+      "translation_sha256": "15c3f5272da306dac69bc5d4fb58f5efd57f0c873b3e0fba912a87d1f93ff651"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "- モーツァルトの時代の作曲様式\n- 1940年代ジャズの楽曲形式と演奏様式\n- レゲエの基本リズムと和音使い\n- 日本の民謡で使われている音階の種類\n- ロックで使われるギターの演奏法",
+      "translation": "- 莫札特時代的作曲風格\n- 1940 年代爵士樂的曲式與演奏風格\n- 雷鬼的基本節奏與和弦運用\n- 日本民謠使用的音階種類\n- 搖滾樂中的吉他演奏方式",
+      "source_sha256": "d6246f3623b387dedcc6a1ed608d6f8c011481f3d202474d9be8a125916aa333",
+      "translation_sha256": "7fadfeab605d53c9e3761354cafc8489660cbb29caaecfc0fa3eada385ad4fa5"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "- インド音楽の基礎的な音階一覧\n- アイドルソングの基本構造\n- ハロウィーン風音楽の作り方\n- 近代作曲家バルトークの作曲作法\n- YOASOBIの楽曲の特徴",
+      "translation": "- 印度音樂的基本音階\n- 偶像歌曲的基本結構\n- 如何創作萬聖節風格的音樂\n- 近代作曲家巴爾托克的作曲手法\n- YOASOBI 歌曲的特徵",
+      "source_sha256": "837f82ce27c49405493c30eda32bbae7629cee70c92268db266693f4a9d7ab38",
+      "translation_sha256": "447509f054d14dead999664dd225564a5aaeef7efcf7fb7f19b4fb0c1deaa584"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42
+      ],
+      "source": "「効果」とちょっと似ていますが、複数技法の組み合わせによってそのジャンルらしさが生まれたり、ある技法を“使わない”ことが特徴であったりするなど、ちょっと目線が一段階上にあるのでこれは別のレイヤーとしました。",
+      "translation": "這和「效果」有些相近，但某種音樂類型的特色，可能來自多種技法的組合，也可能來自刻意「不用」某種技法。由於觀察的層次更高一點，所以這裡另外分成一層。",
+      "source_sha256": "b66ecace0c58ce4c3b6548f9529f608bfc9252c6e34064a8b6b7bd19b0dc4e7d",
+      "translation_sha256": "0ff9f1c3a2041038f379347e3075c0fd0703d14ea3934734d74547d073f523be"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        43
+      ],
+      "source": "例えばある民族音楽を本格的に再現したかったら、その*様式*を理解する必要があります。そしてその様式を理解するためにはその前に個別の*技法*を知る必要があり、その技法を覚えるにはその民族内での音や奏法の呼び名、つまり*語彙*を身につけねばなりません。そのように三段重ねになった知識のカタマリが音楽理論。そんなふうに想像してほしいのです。",
+      "translation": "例如，想認真重現某種民族音樂，就需要理解它的*風格*；要理解風格，又得先認識個別*技法*；要學技法，則必須先熟悉那個文化裡對聲音與演奏方式的稱呼，也就是*詞彙*。請試著把樂理想成這樣一塊由三層堆疊而成的知識。",
+      "source_sha256": "9cab455436e63d80fb66f14f5680947a16f26c7402224faa1de026d6af4b5272",
+      "translation_sha256": "c9fcbef2ac3940b55272f2a7dce5435d3799afd8e3570bc2a4f10b3ed314150d"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        44
+      ],
+      "source": "### 周辺分野",
+      "translation": "### 相關領域",
+      "source_sha256": "1cc5933b8de3d608e3eac919d0eb98013a7ab564ef249a5bb92bee5bab2a6fd4",
+      "translation_sha256": "d148d83b3d8d0ffdf071c2f08e3e51428e91674038662f8127c2bc4ae7cf5a04"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        45
+      ],
+      "source": "音楽というのは文化でもあり、また学問でもあります。したがって、単に音楽作品を作ったり分析したり以外の領域もしばしば「音楽理論」の範疇として名を連ねることになります。代表的なところでいうと以下の2つです。",
+      "translation": "音樂既是文化，也是學問。因此，除了創作或分析音樂作品，其他領域也常被列入「音樂理論」的範圍。最具代表性的有以下兩種。",
+      "source_sha256": "6886ed372779a11e440794d86b3cf6a9f86101bb6d849890e1ef65dd2971ce31",
+      "translation_sha256": "1369af4a35c0193aaed17f6e15bd83bcd4e7081c439e93757ba6638b8dadd621"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "![記譜法](../../_assets/intro/01/images/05475242b0-nexus-cate_notation.svg)\n\n> [!note] 圖內文字譯註｜記譜法\n> 記譜法：樂譜的讀寫。",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "14d6f11e3e468a0d850771849da939d3301864ca257afe0329fd644102de2628"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "![聲學](../../_assets/intro/01/images/8678666e26-nexus-cate_acoustics.svg)\n\n> [!note] 圖內文字譯註｜聲學\n> 聲學（音響学）：聲音的物理學與生理學。",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "dc4cab2f374e15a230bf99ca06ddb8044b6819b0261a2d594c08dfb5c345e2b3"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        50
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        51
+      ],
+      "source": "「*記譜法*」は、音楽の授業でも習ったような楽譜の読み方の知識です。音符の読み方から始まり、「スタッカート」とか「クレッシェンド」みたいな楽譜特有の用語もたくさんありました。特に“*楽典*”という名を冠するコンテンツには、基本的にこの記譜法の知識が含まれています。",
+      "translation": "「*記譜法*」就是音樂課也學過的讀譜知識。從音符怎麼讀開始，還有斷奏（staccato）、漸強（crescendo）等許多樂譜專用詞。尤其是以「*樂典*」為名的教材，基本上都會包含記譜法。",
+      "source_sha256": "36265f3b93d7d79f38e698b8da362120beb1e8ace5e6a40c67b6eaf7a816b573",
+      "translation_sha256": "3b8294bdbdbfda5cc93fd2989f587422a9e5aa1ab6aaacd2698b839e6a60efb1"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        52
+      ],
+      "source": "「*音響学*」は、周波数だとか音色の仕組みだとかいった、どちらかというと理科の授業で習うような類の知識です。こう音を重ねると音が濁るという“効果”は分かった。じゃあ人間の耳にそれが濁って聴こえる“理由”はなに？ とかそういう話ですね。音楽理論書の中にも、そういう方面の知識をいくらか交えるものがあります。",
+      "translation": "「*聲學*」則是頻率、音色形成原理等，比較接近自然科學課會教的知識。比方說，我們知道把某些音疊在一起，會產生混濁的「效果」；那麼，人耳聽起來覺得混濁的「原因」又是什麼？有些樂理書也會穿插這方面的內容。",
+      "source_sha256": "01032e64421b8dc537f5bc84748e662e8f4fe37fbc0fc5232e3a267a66f85814",
+      "translation_sha256": "53f6ea6a3797f7c436739bb59ed3d53e8db769a869d2c0915574330d98b8494a"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        53
+      ],
+      "source": "これらは音楽理論の一部だとも言えるし、理論とはちょっと別物だとも言えるし、微妙なところです。お水が何度から「お湯」になるのかを定める権利が誰にもないように、音楽理論という言葉が指し示す範囲もまた、クッキリとボーダーラインを引けるものではありません。  \nというわけで、実際には「3つのレイヤー」で完全に括れるものではなく、説明しきれていない部分もあると思うのですが、ひとまずさっきよりも音楽理論の中身がどんなものかイメージが湧いてきたのではないかと思います。",
+      "translation": "這些既可以說是樂理的一部分，也可以說和樂理稍有不同，界線相當微妙。就像沒有人有權規定水要到幾度才算「熱水」，「音樂理論」涵蓋的範圍，也無法畫出一條俐落的分界線。  \n所以，實際上沒辦法完全用「三個層次」概括，想必也還有沒解釋到的部分。不過，到這裡，大家對樂理裡面有哪些東西，應該已經比剛才更有概念了。",
+      "source_sha256": "0696f92731da60c611959d2a9924db1b641b7fee18a70ba5ae09cc8abdb412f3",
+      "translation_sha256": "1e3f20486142074ce4e4f4c608c10a5dc35edb487965c46ada74e6154d6c1cde"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        54
+      ],
+      "source": "## 3. 音楽理論のややこしさ",
+      "translation": "## 3. 樂理為什麼讓人覺得複雜？",
+      "source_sha256": "ac9d7c834a0034fa93e159b0d60eec29e8c6956532f0cabf57b3ed016c67cbb9",
+      "translation_sha256": "589ca45ec3466ac1e91e724a53713e4af90eec5d999b847eb2c898fe2d1113fe"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        55
+      ],
+      "source": "しかし音楽理論といえば、ややこしい。小難しい。覚えるのが大変。実践で活かすのが難しい。そんなネガティブな印象を持っている人が少なくないと思います。音楽理論の中身をチラッと覗いたことで、その難しさがどこから来ているのかも見えてきます。なぜ音楽理論は難しく感じるのか？ それを先に外から眺めてみましょう。",
+      "translation": "提到樂理，許多人會想到：複雜、艱澀、難記、難以實際運用。稍微看過樂理的內容後，我們也能看出這些困難從何而來。為什麼樂理讓人覺得難？先從外面觀察一下吧。",
+      "source_sha256": "a5dfca864d36b62aeec879c98fa2bca42fd3148aa295fe0ae537835daf10b5fb",
+      "translation_sha256": "723f9a3a545b21fa82d7519cfbe6feaef7571f0c05190e0b0f10cdfb95d4ba84"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        56
+      ],
+      "source": "#### 名前レイヤーの壁",
+      "translation": "#### 名稱層的門檻",
+      "source_sha256": "7bd941d73dca0d0b6a5df6000508169df5a9fcf20efc79f2ede644157ef18388",
+      "translation_sha256": "9baab9cfd1df9eb79d55b81395d8e7fd7c1361dd86d95458e885c47af7800285"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        57
+      ],
+      "source": "音楽理論学習が挫折しやすい最大の要因は、*名前レイヤー*の分厚さでしょう。名前はただの名前にすぎないので、効果レイヤーに進むまでは**いくら暗記しても実践に活きる知識にはなっていない**という過酷な状況が続くからです。何に使うのかもよく分からないまま、暗記項目だけが増えていく……。これは例えば韓国語を学ぼうとするとき、まず最初のハングル文字(한글)を覚えるところでイヤになって力尽きてしまうのとよく似ています。いったん暗記の壁を乗り越えないと、楽しいエリアに辿り着かない。最初の最初にこそ大きな壁があるのです。",
+      "translation": "學樂理容易半途而廢，最大的原因，大概就是*名稱層*太厚了。名稱只是名稱，在進入效果層之前，會有一段很辛苦的時期：**不管背了多少，都還不是能用於實作的知識**。還搞不清楚能拿來做什麼，要背的東西就越來越多……這很像學韓文時，光是一開始記韓文字母（한글），就已經厭煩到學不下去。得先跨過記憶的門檻，才能抵達有趣的地方；偏偏最大的障礙，就在最開頭。",
+      "source_sha256": "c9243e2a99077181d15e88e1f928bcef4cf9b85e7ea2b25f1591dfdbfabc1014",
+      "translation_sha256": "06fab68c8b6411d9a7cf7215309d188b18def5d6f41285406a13a9cbd0a5de61"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        58
+      ],
+      "source": "例えばの話ですが、あえて専門用語を一切抜きにして説明してしまえば、コード理論の基礎なんかはかなりコンパクトにまとめてしまえます。",
+      "translation": "舉例來說，如果刻意完全不用專有名詞，其實和弦理論的基礎可以整理得很精簡。",
+      "source_sha256": "791710bd0046319e4369ce5a86df4eee800dd63cb8e49c248f4567e194e1dc6d",
+      "translation_sha256": "9aebe89848f261d367ee0ac3c584d86e1ad9d29a8aa3548cd8fae863fa4d272a"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        59,
+        60
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "[![編寫和弦進行的基礎](../../_assets/intro/01/images/978551e409-chord-cheatsheet-0.png)](https://soundquest.jp/files/svg/chord-cheatsheet-0.png \"編寫和弦進行的基礎\")\n\n> [!note] 圖內文字譯註｜和弦創作的基本方法（完整圖文）\n> 以下依圖中的 ①～⑥ 翻譯；Do、Re、Mi、Fa、Sol、La、Si 對應圖中的 ド、レ、ミ、ファ、ソ、ラ、シ。\n> ①音階：剛開始寫歌，把使用的音限縮在 Do、Re、Mi、Fa、Sol、La、Si 這七個音會比較容易！旁白：「光靠這七個音，就能寫出夠好聽的歌喔。」寫完後若不適合演唱音域，使用音樂軟體輸入時，可以把全部音一起升降，調整整首歌的音高。\n> ②和弦的組成：像 Do–Mi–Sol 這樣，每隔一個音取一個音，疊成三層或四層的「丸子串」，就能做出和弦！圖示依序是 Do、Re、Mi、Fa、Sol、La 和弦。三層聽起來清爽俐落，四層比較成熟；只有 Si 和弦比較難用，所以先從基本項目中省略。旁白：「再加更多音也很有趣，但也可能變得混濁而奇怪喔。」\n> ③和弦的個性：這六個和弦在歌曲裡接續時，會呈現各自的氣氛與發展感。\n> | 個性 | 穩重踏實 | 輕飄浮動 | 強烈鮮明 |\n> | --- | --- | --- | --- |\n> | 明亮型 | Do 和弦 | Fa 和弦 | Sol 和弦 |\n> | 陰暗型 | La 和弦 | Re 和弦 | Mi 和弦 |\n> 旁白：「只要讓四個和弦循環，也能成為一首歌喔。」明亮型與陰暗型的比例，可以營造歌曲的氣氛；搭配穩重、輕飄、強烈三種個性，可以安排情緒逐漸升高的流向。\n> ④和弦的排列方式：可以把丸子串中的音移到上方的音域，讓和弦排列得更開闊。鍵盤圖標示「這裡是一個音域區段」「高一個區段的音域」及「底部」；示例把 Mi、Si 移高，底部保留 Do、Sol。不過，把底部的音移高，聲響印象可能變得像另一個和弦，要留意。貝斯手基本上以底部的音為中心演奏；旁白：「基本上，貝斯負責傳達正在演奏哪個和弦。」\n> 以下為應用篇。\n> ⑤改變個性：把丸子串正中央的音移到緊鄰的琴鍵，明亮型和陰暗型就會翻轉，能拓展歌曲的表情。中央音的位置決定和弦的個性：Mi 和弦把 Sol 升成 Sol♯，就會明亮化；Fa 和弦把 La 降成 La♭，就會陰暗化。陰暗型往右移會明亮化，明亮型往左移會陰暗化。\n> ⑥改造丸子串：加音或減音，就能產生新聲響；可以想像成混入其他和弦的性質。旁白：「組合無限多！」但若加的是緊鄰原本和弦音的音，會產生強烈混濁感，必須確認是否帶來好的效果。最下方的鍵盤圖區分「隔兩個琴鍵的相鄰音」與「真正緊鄰的音」。",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "97140e12e6fd64605bc8c0fc0b0799cac30c704437802610cf36d49d4eeaa82e"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "こちらペラ紙1枚ですが、これでもう「コード編 I章」のおおよその内容はまとまっています(案外あなたのちょうど知りたかった知識が載っているかもしれません)。こうして見ると、「ピアノの白鍵だけを使うとこから始めよう」とか「ひとつ飛ばしで音を重ねていくと良い感じだぞ」とか、そんなに難解なことは言っていないのです。",
+      "translation": "就這麼一張紙，已經概括「和弦篇第一章」的大部分內容了，說不定也正好包含你想知道的東西。這樣一看，其實講的就是「先從只用鋼琴白鍵開始」「隔一個音往上疊，聽起來就不錯」之類的事，並沒有那麼艱深。",
+      "source_sha256": "510e60a5324664f443ed90dddd685cb43aecb97e69e916c9cd9f40a2cf77eea1",
+      "translation_sha256": "1173a202d054d746fd4637121e3ad02a5fa31f10e1a82b244237d127444a55a5"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "でも実際にどう解説されるかと言えば、それ専用の語彙を使って説明していくことになるので……",
+      "translation": "但實際講解時，通常還是會用專門的詞彙……",
+      "source_sha256": "67ebdbb5e0d18df5144181787322ebe2afa18e32c3636159f9df87a195993ad3",
+      "translation_sha256": "56228414feb3aeacc4049c574796861482f613ae859a902e2ceac67991db9eff"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63,
+        64
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "[![和弦理論入門](../../_assets/intro/01/images/8bad9fb23b-chord-cheatsheet-1.png)](https://soundquest.jp/files/svg/chord-cheatsheet-1.png \"和弦理論入門\")\n\n> [!note] 圖內文字譯註｜和弦理論入門（完整圖文）\n> ①音階：作曲時使用 C 大調音階最容易。圖示音名為 C、D、E、F、G、A、B。旁白：「光靠這七個音，就能寫出夠好聽的歌喔。」寫完後若不適合演唱音域，使用音樂軟體輸入時，可以把全部音一起升降來移調。\n> ②和弦音的堆疊：和弦以 C–E–G 這類三度堆疊為基礎，基本形式是三和弦或四和弦。圖示依序為 I、IIm、IIIm、IV、V、VIm。初學時，宜先理解基本聲響，不任意加音。通常三和弦較協和，四和弦則會包含不協和音程；vii° 是減三和弦，用法較受限制，此處省略。\n> ③和弦性質與功能：六個和弦分為兩種性質；在調內的作用又分成三種功能。\n> | 和弦性質（Quality） | 主功能（Tonic） | 下屬功能（Subdominant） | 屬功能（Dominant） |\n> | --- | --- | --- | --- |\n> | 大和弦（Major） | I | IV | V |\n> | 小和弦（Minor） | VIm | IIm | IIIm |\n> 功能的分類標準因流派而異，源自各理論體系的差別；爵士體系常將 IIIm 視為主功能。和弦的接法可能改變對大、小調的感受，也可能形成不同終止式。大、小和弦的比例影響歌曲的大、小調感；透過主、屬、下屬功能的終止式，建立緊張及其解決。\n> ④和弦配置：把音以八度為單位往上移，可把密集配置改為開放配置。圖示保留低音 C、G，把 E、B 移高。由低音聲部呈現根音，在聲響上最穩定；若把根音移高，使其他音成為最低音，就形成「轉位」，聲響的穩定感也會改變。\n> 以下為應用篇。\n> ⑤改變和弦性質：把三音升降半音，可以改變大、小和弦性質，拓展歌曲的表情。三音是決定和弦性質的要素之一。Em→E：G 升為 G♯；F→Fm：A 降為 A♭。大和弦的三音降半音會成為小和弦，小和弦的三音升半音會成為大和弦。\n> ⑥延伸音與附加音：加上延伸音，可以產生新聲響；可以想像成混入其他和弦的性質。圖中和弦代號及譜例保留原樣。組合雖多，仍是有限的。與和弦音相距上方小九度的延伸音，混濁感強，會被分類為避免音（avoid note）。",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "3058d3eab2ab460320fb2ffb6cfb6f49ddcf8db31532fffb1501a63aca7a3aa0"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        65
+      ],
+      "source": "急に*カタカナ*と*記号*が増えて暗号のようになりました。人々が理論に抱く「ウッ・・・難しそう・・・」という印象は、名前レイヤーから来るものだと言えます。だからこの辺りは気持ちの持ちようも大事で、記録やコミュニケーションにおいて語彙は重要ですが、作曲実践においては「効果」が分かれば十分です。ことによっては多少暗記をサボるところがあってもよいでしょう。  \nこのサイトでも語彙は紹介することになりますが、暗記のタイミングをできるだけ分散するのと、ヘルプ機能で補佐することで負担を減らしていきます。",
+      "translation": "突然多了一堆*片假名*和*符號*，看起來像暗號一樣。人們對樂理那種「嗚……好像很難……」的印象，可以說就來自名稱層。因此，心態也很重要：記錄與溝通確實需要詞彙，但作曲實作時，了解「效果」就夠了。有些地方稍微偷懶、先不背，也無妨。  \n本站同樣會介紹術語，但會盡量把需要記憶的時機分散，再搭配術語說明功能，減輕負擔。",
+      "source_sha256": "c7afb6f4946e075826cb7a7700b5ff5243b3cacb8597d3a095740e5746a8c390",
+      "translation_sha256": "dae426c0c1c86a7dc2aa7fe8e0720af5626fb2007e95caaaf9e4a40d222e40e6"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        66
+      ],
+      "source": "#### 欲しい知識のミスマッチ",
+      "translation": "#### 學到的內容與需求不符",
+      "source_sha256": "0638345e9f67da25ca431a6eeb2ec0193a6b4bbd1c4ffdd8ab49e3a9042d6f22",
+      "translation_sha256": "1173cb740a117f5773f4f80bcf875684c19fa1180a46c007d5c231fc55a2f497"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        67
+      ],
+      "source": "もうひとつ音楽理論が評判を落としてしまう要因のひとつに、**欲しい知識の分野のミスマッチ**があります。先ほど見たように音楽理論の中身は本当に幅広い。そのため、手にとった本の内容が望んでいたものと違ったという事態も確率的に起こりやすいです。  \n例えば普段DAWでしか作曲しないのに、うっかりクラシック系の理論書を手にとってしまって「記譜法」をいっぱい学ばされることになるとか。実践の方にしか興味がないのに、周波数の比率によって響きがどうとかいった「音響学」から入ることになるとか。",
+      "translation": "另一個讓樂理評價變差的原因，是**所學領域與自己想要的知識不相符**。前面已經看到，樂理的範圍真的很廣，因此拿起一本書，卻發現內容和期待不同，其實很容易發生。  \n例如，平常只在 DAW 裡作曲，卻不小心選到古典取向的理論書，被要求學一大堆記譜法；或是只對實作有興趣，卻得先從頻率比與和諧程度之類的聲學內容開始。",
+      "source_sha256": "e5076344fd50cf526a52c069848909098436cea3a15e381b5c7f696683123a55",
+      "translation_sha256": "997e472706552d4d88eec1b149c4d86b12a4cc53dafe290d11be47fd25f7b751"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        68
+      ],
+      "source": "特に学びはじめの頃だと、今学ばされている知識が後々には実践に活きてくる大事な下地なのか、それとも自分には関係のない知識なのか、それを判断することも難しいですよね。そういったところもまた挫折者を増やす要因になっているわけです。",
+      "translation": "尤其剛開始學時，也很難判斷：現在學的東西，是之後實作會用到的重要基礎，還是和自己無關的知識？這些情況也會讓更多人放棄。",
+      "source_sha256": "601506486cd57b2d9e730b09fb9b4faa917db09723196623a04744988d869a34",
+      "translation_sha256": "431c286ded79d540895fb363ec48482930a3493fd9bb15378f255dfe17475d34"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        69
+      ],
+      "source": "### ルールについて",
+      "translation": "### 關於規則",
+      "source_sha256": "637e43410aeb21f02d587613452a6b7424ea1c9ae3307dfff98cb39f94002461",
+      "translation_sha256": "0646693dd5930dda3d77135e595cbc2c14853fab895c15f29c5c18b6200832be"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        70
+      ],
+      "source": "そして、音楽理論が気難しくて堅苦しいものと思われる一番の理由は、*ルールや決まりごとによって創造性が縛られてしまう*のではないかという疑念ではないでしょうか。  \n一般に音楽理論といったら、何か音楽のルールを教えるものというイメージ、そして理論によって“正しい音楽”と“正しくない音楽”を区別するようなイメージがあるかと思います。",
+      "translation": "而樂理之所以讓人覺得難親近、死板，最主要的原因，或許就是擔心*規則與規定會綁住創造力*。  \n一般人想到樂理，常會覺得它是在教音樂的規則，甚至用理論區分「正確的音樂」與「不正確的音樂」。",
+      "source_sha256": "a39e4c3fcacb5d9871c19d47007e310504108f7f44df037edb953523d20152a8",
+      "translation_sha256": "6c48dbb8fa66855d595fb1a5f637858d3613cfdbf7bd6f136f7dd90f51649475"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        71
+      ],
+      "source": "でも実際には上で見たように、音楽理論は音楽を言語化し、その音響効果を知り、各種様式を学べる知識集であって、音楽ルールブックではありません。イメージと実情のあいだに食い違いがあるのです。",
+      "translation": "但如前所述，樂理其實是把音樂化為語言、認識聲音效果、學習各種風格的一套知識，並不是音樂規則手冊。大眾印象與實際情況之間，有一段落差。",
+      "source_sha256": "95093f774952a9bf132e3e2cc40e024fb783da92d7f67fde325ac7baaa157fa9",
+      "translation_sha256": "9119fa2dc256c366a2c4df9fa841d8f00314aabfc3e91e64c63086cb2ad46549"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        72
+      ],
+      "source": "だからこの段階でまずきちんと断言しますが、**音楽にルールなんてありません**。スポーツではルールを破ると失格ですが、音楽に失格なんて制度はない。音楽家は自由に作曲をする当然の権利があります。でも、確かに一部の音楽理論書の中ではどこかルールめいたような記述が登場するのもまた事実です。じゃあ一体それはいつ、誰が、何のために作ったルールなのか？ よく分からないものに“正しい音楽”を決めつけられるなんてまっぴらだ。そう思いませんか？",
+      "translation": "因此，在這裡先明確說清楚：**音樂沒有什麼非遵守不可的規則。** 運動違規會失去資格，但音樂並沒有這種制度；音樂人本來就有自由創作的權利。不過，某些樂理書確實會出現像規則一樣的敘述。那麼，究竟是誰、在什麼時候、為了什麼目的訂下這些規則？莫名其妙地被不清不楚的東西判定什麼叫「正確的音樂」，誰會願意呢？",
+      "source_sha256": "512b7a693600cbc9079dcf8d06e7c7567050dbc120504cd011614d0e94257fe5",
+      "translation_sha256": "62ff50e41de39eb834f011cbc7fd764a6b376bfd2b1a218362521dd38ca50f41"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        73,
+        74
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "[![何時、何人、為了什麼目的](../../_assets/intro/01/images/1d5e9bdb71-i-when-who-for-what.svg)](https://soundquest.jp/files/svg/i-when-who-for-what.svg \"何時、何人、為了什麼目的\")\n\n> [!note] 圖內文字譯註｜理解理論的三個問題\n> 由左至右：「在什麼時代？」「由哪裡的哪些人？」「為了什麼樣的音樂？」",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "0fa8c9bfca965b58cf779d63de86bc8867b5a7d993b55e4a0baccf809d6b60cd"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        75
+      ],
+      "source": "この問題を曖昧にしたままでは、気持ちよく理論の学習へと進んでいくことができません。だからここからまずは一度、音楽理論の“生まれ・育ち”をかんたんに辿る*歴史探訪の旅*に出発したいと思います。きっと理論に対する見る目が変わると思うので、ついてきてくださいね。",
+      "translation": "如果不先釐清這個問題，就很難安心投入樂理學習。所以，接下來我們先踏上一段*歷史探索之旅*，簡單追溯樂理的誕生與成長。相信你看待樂理的眼光會因此改變，跟我一起來吧。",
+      "source_sha256": "5fb9075e72f78ed82d29cdc71758253f8f8a9275e8ec28d23a66c8e2663c2972",
+      "translation_sha256": "e3bb5b3da64d99298b6e44653f5701b25fefd0c3cf01e7ed8aa31bf9a0e246ba"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        76,
+        77
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "![時光機](../../_assets/intro/01/images/372ba11284-nexus-timemachine.png)\n\n> [!note] 圖內文字譯註｜時光機\n> 「GO GET IN THE TIME MACHINE!」：快坐上時光機吧！",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "4d2cb7378851fa126f2622761a402e69749bed429c26302293c2168bab0b8d6f"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

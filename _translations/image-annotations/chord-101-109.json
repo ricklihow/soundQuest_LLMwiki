@@ -1,0 +1,2584 @@
+{
+  "section": "chord",
+  "units": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "updated_utc": "2026-12-05T06:15:08.077014+00:00",
+  "status": "completed",
+  "asset_files_inspected": 241,
+  "annotations_added": 129,
+  "units_detail": [
+    {
+      "unit": 101,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/66-Blackadder 和弦：分類、多義性與應用.md",
+      "plan": "_translations/chord-cross-school/66.json",
+      "previous_published_sha256": "5ba4ca2fa80fdc579ecca25ea33e4b7e90742db6d714173c7988146e3f3bba8c",
+      "annotations": [
+        {
+          "source_block": 202,
+          "asset": "_assets/chord-cross-school/66/images/2efb140e5b-2-VIII_blk-as-pivot-ja.svg",
+          "asset_sha256": "3eab8a5ce3aebdfd7e6785434256faa5463a9bcf967661f47e9b2ed5a083863b",
+          "annotation": "> [!note] 圖內文字譯註｜Blackadder 作為樞紐\n> 左：C 大調；右：F♯ 大調。兩個對話依序是：「你好！我是 Caug。」「你好！我是 F♯7。」\n> <!-- sq-image-note: chord-101-202 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 206,
+          "asset": "_assets/chord-cross-school/66/images/8a357d4e2b-2-VIII_blk-chameleon-ja.svg",
+          "asset_sha256": "6c49297983094e89c399a057d71d78a9138e6128da20c8a2852a2b3eeead40f9",
+          "annotation": "> [!note] 圖內文字譯註｜變色龍策略\n> 標題：變色龍策略——脈絡之間沒有明確邊界，而是流動地互相重疊。\n> 對話：「嗨，我是 C 增和弦！」「嗨，我是 F♯7！」\n> 下方：脈絡強度。C+：C 增和弦；WT：全音音階；F♯7：F♯ 屬七和弦。\n> <!-- sq-image-note: chord-101-206 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 131,
+          "asset": "_assets/chord-cross-school/66/images/37488395bd-2-VIII_blk_from_halfdim.svg",
+          "asset_sha256": "7748aef5ecd0fe0515b3e04b8f43a56bfa283fe7c27252778c4317202a05e0c9",
+          "annotation": "> [!note] 圖內文字譯註｜從半減和弦變形\n> omit 3rd：省略三音；add 9：加入九音。和弦符號中的 omit3 也表示省略三音。\n> <!-- sq-image-note: chord-101-131 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 46,
+          "asset": "_assets/chord-cross-school/66/images/4356a4afea-c8-blk-as-terminal.svg",
+          "asset_sha256": "fffe7adb695eefecc428ec766533d29945841b35ea8e9a69eb09476e71b05b1b",
+          "annotation": "> [!note] 圖內文字譯註｜Blackadder 的交會路線\n> 中心：Blackadder 和弦。周圍標籤：Chromatic＝半音階；aug＝增和弦；Halfdim＝半減和弦；Dominant＝屬和弦；aug6＝增六和弦；Wholetone＝全音音階。\n> <!-- sq-image-note: chord-101-46 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord-cross-school/66/images/4d6fc6c99f-c8-blk-classification.svg",
+          "asset_sha256": "db6e530e61b83da307a8bcd082e9c523e3d9dd09502c4abe81c8388c4c74e5f6",
+          "annotation": "> [!note] 圖內文字譯註｜Blackadder 和弦的完整分類（第 1 處）\n> Blackadder Chord：Blackadder 和弦。以 [0,2,6,10] 的音程編成構成的和弦。註：不問等音異名或其他音程拼寫方式。\n> ① 全音音階系：在全音音階上不經意地產生。\n> ② 斜線和弦系：相對於整體母音階作獨立移動時產生。分成（1）經過性偶合：兩個聲部同時作半音階移動，偶然產生；（2）增和弦＋低音反轉：其他人都彈增和弦時，低音反轉而產生。\n> ③ 延伸音和弦系：從帶有強烈延伸音的和弦中省略三音而產生。分成（1）屬九和弦來源：各種屬和弦的變形；（2）半減和弦來源：各種半減和弦的變形；（3）增六和弦來源：各種增六和弦的變形。\n> <!-- sq-image-note: chord-101-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 168,
+          "asset": "_assets/chord-cross-school/66/images/4d6fc6c99f-c8-blk-classification.svg",
+          "asset_sha256": "db6e530e61b83da307a8bcd082e9c523e3d9dd09502c4abe81c8388c4c74e5f6",
+          "annotation": "> [!note] 圖內文字譯註｜Blackadder 和弦的完整分類（第 2 處）\n> Blackadder Chord：Blackadder 和弦。以 [0,2,6,10] 的音程編成構成的和弦。註：不問等音異名或其他音程拼寫方式。\n> ① 全音音階系：在全音音階上不經意地產生。\n> ② 斜線和弦系：相對於整體母音階作獨立移動時產生。分成（1）經過性偶合：兩個聲部同時作半音階移動，偶然產生；（2）增和弦＋低音反轉：其他人都彈增和弦時，低音反轉而產生。\n> ③ 延伸音和弦系：從帶有強烈延伸音的和弦中省略三音而產生。分成（1）屬九和弦來源：各種屬和弦的變形；（2）半減和弦來源：各種半減和弦的變形；（3）增六和弦來源：各種增六和弦的變形。\n> <!-- sq-image-note: chord-101-168 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 152,
+          "asset": "_assets/chord-cross-school/66/images/3ef9260292-c8-blk-from-fr6.svg",
+          "asset_sha256": "ffb7ad20bf2a9c806fc1a14ea4b593cb441b917de55a19e7ab375cd32dab86cc",
+          "annotation": "> [!note] 圖內文字譯註｜從法國增六和弦變形\n> Fr：法國增六和弦。中間：加入九音；下方：拉威爾等人的用例。右側：加入九音、再省略三音；下方：變成這樣就是 Blackadder 和弦。\n> <!-- sq-image-note: chord-101-152 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 57,
+          "asset": "_assets/chord-cross-school/66/images/8ec4ec7615-cst-wholetone.svg",
+          "asset_sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 全音音階\n> C 全音音階。\n> <!-- sq-image-note: chord-101-57 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 102,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/67-功能和聲的誕生：黎曼的原始構想.md",
+      "plan": "_translations/chord-cross-school/67.json",
+      "previous_published_sha256": "72ee5f298a1189dc2ce8486b131730f236e4ee1b7fa9599f0325e7e61e613b11",
+      "annotations": [
+        {
+          "source_block": 3,
+          "asset": "_assets/chord-cross-school/67/images/b80f888852-0-0_history_TDS.svg",
+          "asset_sha256": "ff119106464571fb8ace933d3b00d9d96c13f2bf1d53be0a900c1b17cfb18b95",
+          "annotation": "> [!note] 圖內文字譯註｜古典理論的歷史時間軸\n> 16 世紀：作為近代音樂理論源頭的「對位法」時代。\n> 16～17 世紀前半：成為和弦理論源流的各種理論逐漸發展。\n> 17 世紀後半～18 世紀初：拉摩與巴赫等人的時代，和弦的音樂理論大幅發展。\n> 18 世紀後半：與現代相連的古典派音樂理論，其基本形式大致完成。\n> 19 世紀：古典派理論逐漸被打破，逐步革新的時代。\n> 20 世紀初：近代音樂發展、唱片普及，音樂產業本身也發生變化。\n> 紅字「TDS 的提出與流行」：開始嘗試把所有和弦分成三種類型。以上依原圖的歷史敘述翻譯。\n> <!-- sq-image-note: chord-102-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 60,
+          "asset": "_assets/chord-cross-school/67/images/4713654107-2-VIII_tds_concept1.svg",
+          "asset_sha256": "ace81d302bceac3e1b5ea606b56e3d4fd69c15d6ddcdce4d027662825f993f26",
+          "annotation": "> [!note] 圖內文字譯註｜穩定與不穩定的分組\n> T 人物：「好，覺得自己是『穩定』的人，請到這裡集合～」D 人物：「『不穩定』的在這邊～」T：主功能；S：下屬功能；D：屬功能。\n> <!-- sq-image-note: chord-102-60 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 66,
+          "asset": "_assets/chord-cross-school/67/images/74d31ec0ae-2-VIII_tds_concept2.svg",
+          "asset_sha256": "e75398db8be58d2e25d3c4fcc28f330c8e883bd8de3f02965504653c4bc0690e",
+          "annotation": "> [!note] 圖內文字譯註｜授予下屬關係和弦的稱號\n> 右側人物：「你跟我很像，所以今天起授予你『下屬』的稱號。明天開始，就自稱『下屬關係和弦』（Subdominant Parallel）吧。」左側人物：「真是受寵若驚。」\n> <!-- sq-image-note: chord-102-66 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/chord-cross-school/67/images/d9a4d34b4c-c8-DkamoTkamo.svg",
+          "asset_sha256": "5a5d25cbc69944f4114e35fb01d435dfaa05a77b4c96a83f84a9c233c58e8f7d",
+          "annotation": "> [!note] 圖內文字譯註｜可能的功能\n> 「也可能是 D，也可能是 T。」D：屬功能；T：主功能。\n> <!-- sq-image-note: chord-102-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 172,
+          "asset": "_assets/chord-cross-school/67/images/842ed06717-c8-II-apparently-identical.svg",
+          "asset_sha256": "dd69a2198908d37e9e938a2c0ef4485167f34479c1ce0c2a1964ddffdc4f45c6",
+          "annotation": "> [!note] 圖內文字譯註｜兩種來源的 II\n> 左：作為重屬和弦的 II（從 G 大調借用）。右：來自多利安的 II（從 A 多利安借用）。Apparently Identical：表面上相同。\n> <!-- sq-image-note: chord-102-172 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 176,
+          "asset": "_assets/chord-cross-school/67/images/73c3e14e5f-c8-blk-apparently-identical.svg",
+          "asset_sha256": "1f91219497d042325e41e0108d2ca9fd9ac414dc5ab5268344d462175595eb3b",
+          "annotation": "> [!note] 圖內文字譯註｜表面相同的和弦\n> Apparently Identical：表面上相同。\n> <!-- sq-image-note: chord-102-176 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 146,
+          "asset": "_assets/chord-cross-school/67/images/a2ddbf1325-c8-distinguish-kicchiri.svg",
+          "asset_sha256": "af4c676cc414b91b6ccc2755927e543cff7548d6fdd78c8c4f760f8e4a48e94e",
+          "annotation": "> [!note] 圖內文字譯註｜功能記法的精細區別\n> 上：級數記法；下：黎曼記法。括線：「精細的區別」。\n> <!-- sq-image-note: chord-102-146 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 117,
+          "asset": "_assets/chord-cross-school/67/images/687307f827-c8-german-vienne-theorists-riemann-isolated.svg",
+          "asset_sha256": "f2a016df585bd26b50d1c4501bd8f71d0d650b8c532c90e5be9fe27602532b36",
+          "annotation": "> [!note] 圖內文字譯註｜德奧理論家的時間軸\n> 時間軸：1750～1950 年。上方奧地利：Sechter（塞希特）、Schenker（申克）、Schoenberg（荀白克）。下方德國：Vogler（佛格勒）、Weber（韋伯）、Riemann（黎曼）。紅線與愛心連接圖中人物，原有關係標記保留。\n> <!-- sq-image-note: chord-102-117 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 158,
+          "asset": "_assets/chord-cross-school/67/images/c162f3dda6-c8-interpretation-difference.svg",
+          "asset_sha256": "71a2d08df85ed836a85e3f8fce97ac9368cb9353d1b8b35f2db624369c2daae9",
+          "annotation": "> [!note] 圖內文字譯註｜兩位分析者的解釋\n> 上：A 的解釋。下：B 的解釋。和弦與功能符號保留原樣。\n> <!-- sq-image-note: chord-102-158 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 75,
+          "asset": "_assets/chord-cross-school/67/images/5a2e04c3a4-c8-menu-select-riemann.svg",
+          "asset_sha256": "1c0ad8533beaf7a5f69519bdf77f77dfa29eb035043f2ee06ac9b41e155d2755",
+          "annotation": "> [!note] 圖內文字譯註｜關係和弦豐富終止式\n> Enrichment：豐富化。上列 T、S、D 分別以餐點、配餐、飲料比喻；下列 Tp、Sp、Dp 分別插入對應組別之間，豐富原本的進行。T、S、D：主、下屬、屬功能；p 為關係和弦的標記。\n> <!-- sq-image-note: chord-102-75 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 71,
+          "asset": "_assets/chord-cross-school/67/images/29a6ab1d3d-c8-menu-select.svg",
+          "asset_sha256": "519e329fafc4f3a7db62eec63adf2d26b91e4b7b91bfacabfaadc3618abd6c7b",
+          "annotation": "> [!note] 圖內文字譯註｜以菜單比喻功能分類\n> 由左至右：T，餐點欄；S，配餐欄；D，飲料欄。各欄從兩種選項擇一，對應同一功能組中的選擇。\n> <!-- sq-image-note: chord-102-71 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 164,
+          "asset": "_assets/chord-cross-school/67/images/d96d85d762-c8-riemann-function-as-math.svg",
+          "asset_sha256": "6be0ba34cba2dfe12dee465689d88ae8aed32c96e9bcd93cdb040e4753d6e910",
+          "annotation": "> [!note] 圖內文字譯註｜功能符號作為音的計算式\n> 這是一個「音的計算式」，給出的指示是：「從主音建立大三和弦，再把根音降低半音。」輸入主音，就會輸出一個和弦。公式中的音名與符號保留原樣。\n> <!-- sq-image-note: chord-102-164 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 101,
+          "asset": "_assets/chord-cross-school/67/images/63cf5e449f-c8-riemann-hyouki.svg",
+          "asset_sha256": "5d08285307e78081770e1c57d7878a3464a13c247dbc7b439234aad388f54756",
+          "annotation": "> [!note] 圖內文字譯註｜級數記法與黎曼記法\n> 上：級數記法——傳達調內的音級（位置）。下：黎曼記法——傳達調內的功能（意義）。\n> <!-- sq-image-note: chord-102-101 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 12,
+          "asset": "_assets/chord-cross-school/67/images/372ba11284-nexus-timemachine.png",
+          "asset_sha256": "a5fb5b4346df95d2c229e420152bff2610bc67716e809e1058c346ccad9701f1",
+          "annotation": "> [!note] 圖內文字譯註｜搭上時光機\n> GO GET IN THE TIME MACHINE!：快去搭上時光機！桌上書脊：和聲 I、II、III。\n> <!-- sq-image-note: chord-102-12 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 181,
+          "asset": "_assets/chord-cross-school/67/images/4b0da2e1af-riemann-difficult.png",
+          "asset_sha256": "363ce255415928b582b26c877ae1fdeb7c206af9dcbaabb7691c10128dfd17fe",
+          "annotation": "> [!note] 圖內文字譯註｜功能記號與半音變化\n> 橘框旁：功能的分類記號。譜例 117。\n> 半音階式半音變化（括號中的各組功能符號保留原樣）只有一種可能的增音程移動；不過，如果採取導音式的移動，就可以避開它：——原圖文字於此接續下一段，未包含後續譜例。\n> <!-- sq-image-note: chord-102-181 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 151,
+          "asset": "_assets/chord-cross-school/67/images/49e407b86d-riemann-feigning-consonant.png",
+          "asset_sha256": "637f785a4196d7f9bed136850a295f81859bb42b546bd16a553da0ed01b4b9eb",
+          "annotation": "> [!note] 圖內文字譯註｜表面協和與關係和弦\n> 頁首：〈和聲簡明教程〉，第二章，第 80 頁。\n> （接前文）會很容易移向那個聲部——也就是在小調中重複根音的聲部；此處［85（b）］所示的根音重複，自然比五音重複少見得多。\n> 在兩種情況中，又會產生表面協和的和弦；不過，我們不能將它們等同於關係和弦（parallel clangs）。N.B.：請注意。譜例 86 及功能符號保留。\n> <!-- sq-image-note: chord-102-151 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 73,
+          "asset": "_assets/chord-cross-school/67/images/0bec32775a-riemann_enterbetween.png",
+          "asset_sha256": "2a22a2f779a1447ffbd9a2eb987e99fd3a63a938474f7f76c6737c811aabd2b8",
+          "annotation": "> [!note] 圖內文字譯註｜關係和弦插入終止式\n> 因此，引入關係和弦（parallel clangs），代表終止式的形成手段大幅豐富，也使它們可以更細緻地分段。\n> 在純大調的終止式中：Tp 插入 T 與 S 之間；Sp 插入 S 與 D 之間；Dp 插入 D 與 T 之間。這裡保留原教材的功能符號。\n> <!-- sq-image-note: chord-102-73 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 122,
+          "asset": "_assets/chord-cross-school/67/images/081b54274f-schenker-harmony-roman-_numeral.png",
+          "asset_sha256": "95f5a571e5ba171bc7356e3bf98fbc56196d7c26059e46b1e04ed5b96b7cd82a",
+          "annotation": "> [!note] 圖內文字譯註｜申克的分析譜例\n> cresc.：漸強；p：弱。phryg.：弗里吉安。和弦級數與變音、數字保留原樣。\n> <!-- sq-image-note: chord-102-122 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 126,
+          "asset": "_assets/chord-cross-school/67/images/66be9809ed-schoenberg-region.png",
+          "asset_sha256": "c43fba2b697ac70947663e681d67a3ac3b85f7417ad4069364bae9bc048978d0",
+          "annotation": "> [!note] 圖內文字譯註｜荀白克的調性區域圖\n> 頁首：〈和聲的結構功能〉，第 20 頁。標題：調性區域圖。\n> 縮寫：T＝主調；D＝屬調；SD＝下屬調；t＝主小調；sd＝下屬小調；v＝第五級小調；sm＝下中音小調；m＝中音小調；SM＝下中音大調；M＝中音大調；Np＝拿坡里；dor＝多利安；S/T＝上主音；♭M＝降中音大調；♭SM＝降下中音大調；♭MD＝降中音大調的屬調；♭m＝降中音小調；♭sm＝降下中音小調；♭mv＝降中音小調的第五級。其餘組合縮寫與圖中相對位置保留原樣。\n> <!-- sq-image-note: chord-102-126 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 94,
+          "asset": "_assets/chord-cross-school/67/images/206f0f4186-weber-roman-numeral.jpg",
+          "asset_sha256": "61f4a05539ae0bc01d0301c05eeea50dc382a984445784d9288e01f07562a63f",
+          "annotation": "> [!note] 圖內文字譯註｜韋伯的羅馬數字和聲記法\n> 頁首：調的適用和聲，第 289 頁。\n> （接前文）表示大四音和弦的和聲，例如 IV⁷ 表示音階第四級的大四音和弦。\n> 我們可以用下列數字形式或結構，表示適用於各調的所有和聲。\n> 各大調的基本和聲：I 與 I⁷；ii 與 ii⁷；iii 與 iii⁷；IV 與 IV⁷；V 與 V⁷；vi 與 vi⁷；°vii 與 °vii⁷。\n> 各小調的基本和聲：i；°ii 與 °ii⁷；iv 與 iv⁷；V 與 V⁷；VI 與 VI⁷；vii。原圖以 large／small 指大調／小調；歷史符號及大小寫依圖保留，首句是被裁切的前文續句。\n> <!-- sq-image-note: chord-102-94 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 103,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/68-功能和聲的變遷：古典、爵士與各種定義.md",
+      "plan": "_translations/chord-cross-school/68.json",
+      "previous_published_sha256": "a6d31806e9269c05b9200ad34eaab3df1844dae157ff52109c8d750eea0973e6",
+      "annotations": [
+        {
+          "source_block": 124,
+          "asset": "_assets/chord-cross-school/68/images/55e514fe70-2-VIII_G7_unique.svg",
+          "asset_sha256": "c6f9ec16aafc8592a694ee8ead023bc96d866a471024489487d48561a1cd617d",
+          "annotation": "> [!note] 圖內文字譯註｜G 和弦與調的對應\n> key：調。左 F 調；中 C 調；右 G 調。三個 G 和弦的七音各不相同，和弦符號保留原樣。\n> <!-- sq-image-note: chord-103-124 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-cross-school/68/images/c5003c94be-21x5fz3_nfL._SX358_BO1_204_203_200_.jpg",
+          "asset_sha256": "9a68040766c610fb64443c9141f8d9ea5235fd0818a7123d630fe0ea11346da5",
+          "annotation": "> [!note] 圖內文字譯註｜書封：和聲——理論與實習 I\n> 書名：和聲——理論與實習，第一卷。出版社：音樂之友社。左側作者名單與分工細字因縮圖解析度不足，未能全部可靠辨讀；不臆測補寫。中文書名為意譯。\n> <!-- sq-image-note: chord-103-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 50,
+          "asset": "_assets/chord-cross-school/68/images/0bfaf5268b-41ON85i3YsL._SX331_BO1_204_203_200_.jpg",
+          "asset_sha256": "677cb4bf579e05eb53c540661542f06df93b5a2591a9dcf476ed6e9307d9cf31",
+          "annotation": "> [!note] 圖內文字譯註｜書封：一種和聲理論\n> A Theory of Harmony：一種和聲理論。作者：Ernst Levy；編輯：Siegmund Levarie。Copyrighted Material：受著作權保護的資料。書名為中文意譯。\n> <!-- sq-image-note: chord-103-50 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 80,
+          "asset": "_assets/chord-cross-school/68/images/7719a0fa7d-41Z6RG5TD0L._SX352_BO1_204_203_200_.jpg",
+          "asset_sha256": "15eaffda4e10d1649ad53bdbcfa9b11056d271e51fc85732e075724590b2297c",
+          "annotation": "> [!note] 圖內文字譯註｜書封：明解和聲法\n> 書名：明解和聲法（上卷）——給喜愛音樂的人。系列：音樂講座系列。Harmony：和聲。出版社：音樂之友社。縮圖的作者名單與職稱細字無法全部可靠辨讀，未猜測補寫；書名為中文意譯。\n> <!-- sq-image-note: chord-103-80 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 161,
+          "asset": "_assets/chord-cross-school/68/images/4e2f9997dc-51AOfK827TL.jpg",
+          "asset_sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+          "annotation": "> [!note] 圖內文字譯註｜書封：伯克利爵士和聲教本\n> The Berklee Book of Jazz Harmony：伯克利爵士和聲教本。作者：Joe Mulholland、Tom Hojnacki。上方：和聲／爵士，附音訊資源。出版社：Berklee Press。書名為中文意譯。\n> <!-- sq-image-note: chord-103-161 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 198,
+          "asset": "_assets/chord-cross-school/68/images/0fc8b000b7-c8-II-stance-differences.svg",
+          "asset_sha256": "22c938aa9741e83ba6c5837571c875179096e298055bb85f34babf71eb0b97a3",
+          "annotation": "> [!note] 圖內文字譯註｜II 的分類立場\n> 左：採用根音邏輯的結果。右：共同音並不是分類標準。S：下屬功能。\n> <!-- sq-image-note: chord-103-198 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 196,
+          "asset": "_assets/chord-cross-school/68/images/0d7ec4e9b2-c8-IIIm-stance-differences.svg",
+          "asset_sha256": "ac8582db1331475c4b416f9d49717b99ac5269e6376121cecf7fdd3e0c87e21b",
+          "annotation": "> [!note] 圖內文字譯註｜III 的分類立場\n> 左：採用替代邏輯的結果。右：穩定感並不是分類標準。T：主功能；S：下屬功能。\n> <!-- sq-image-note: chord-103-196 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 170,
+          "asset": "_assets/chord-cross-school/68/images/8f4cd25110-c8-axis-system-retro.svg",
+          "asset_sha256": "e96e1fb505d2b3a3f604de1014acbeb33db84a1d60a9b2c579d541101bfcd3ae",
+          "annotation": "> [!note] 圖內文字譯註｜軸系統的三種功能\n> 由左至右：SUBDOMINANT＝下屬功能；DOMINANT＝屬功能；TONIC＝主功能。\n> <!-- sq-image-note: chord-103-170 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 203,
+          "asset": "_assets/chord-cross-school/68/images/5ca4eb5e21-c8-belief-level.svg",
+          "asset_sha256": "aa3f0ae6c77db43a5dcf860c663f7282d02f5d5bfa3fb97ec2762de2aad31ba7",
+          "annotation": "> [!note] 圖內文字譯註｜從喜歡一種學說到判定正確\n> 先了解各種學說。\n> 階段 1：憑感受比較→「我喜歡這種說法」。\n> 階段 2：在自己想得到的範圍內驗證→「我採用這種說法」。\n> 階段 3：徹底排除主觀；調查是否存在自己不知道的學說；參考先行研究與批評；理解誕生、變遷等歷史背景；調查實例並驗證；……→「這種說法是正確的」。\n> <!-- sq-image-note: chord-103-203 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 75,
+          "asset": "_assets/chord-cross-school/68/images/2ec2bb8af7-c8-dengon-game.svg",
+          "asset_sha256": "d848808cb82a7bb0d5c2769f9a8d3f72942490f56efd9b82de1a6caf66d0dfad",
+          "annotation": "> [!note] 圖內文字譯註｜功能論在傳遞中的差異\n> 左：黎曼的功能論——「III 是兩種功能中的其中一種。」右：島岡和聲的功能論——「III 具有兩種功能。」原圖刻意對比「擇一」與「同時具有」兩種說法。\n> <!-- sq-image-note: chord-103-75 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/chord-cross-school/68/images/c47e31f18b-c8-harmonic-dualism-root.svg",
+          "asset_sha256": "d414fd92c8cf15cb440b52758b865423cb900d281448df82e1e54cb7c856859d",
+          "annotation": "> [!note] 圖內文字譯註｜二元論中的根音\n> Root：根音。原圖以橘色標示上下兩種和弦的根音。\n> <!-- sq-image-note: chord-103-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 16,
+          "asset": "_assets/chord-cross-school/68/images/0a19062be0-c8-harmonic-dualism-simplified.svg",
+          "asset_sha256": "dc19f430e8f764a3b227f83016e6cdd846f1c81b4bbb66b5d52c740b82006306",
+          "annotation": "> [!note] 圖內文字譯註｜和聲二元論的音程\n> P5：完全五度；M3：大三度。箭頭顯示大、小和弦各自的音程方向。\n> <!-- sq-image-note: chord-103-16 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 33,
+          "asset": "_assets/chord-cross-school/68/images/7c8d5dbc1b-c8-neoriemannian.svg",
+          "asset_sha256": "0091a33543e226cd57068400f96d72038c47e7a308e6ec7ce642da8238f15190",
+          "annotation": "> [!note] 圖內文字譯註｜德文的新黎曼轉換名稱\n> 由左至右：Variante＝同主音大小和弦轉換；Parallele＝關係大小和弦轉換；Leittonwechsel＝導音交換。這裡是德文用法，Parallele 與英文 Parallel 的含義不同。\n> <!-- sq-image-note: chord-103-33 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 141,
+          "asset": "_assets/chord-cross-school/68/images/d1fad50b2d-c8-riemann-and-jazz-visions.svg",
+          "asset_sha256": "b5d7e68d48002a6813131190859be29f4006ca783fedf7c45ff6400a05a66dcc",
+          "annotation": "> [!note] 圖內文字譯註｜黎曼理論與爵士理論\n> 左：黎曼理論——以大小調的對稱性為根本。右：爵士理論——以 ii–V–I 和三全音的解決為根本。\n> 右下 III−7 的心聲：「我、我竟然是 V7 大人的替代和弦……實在太惶恐，怎麼敢當……」\n> <!-- sq-image-note: chord-103-141 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 143,
+          "asset": "_assets/chord-cross-school/68/images/c0d4c4a63f-c8-tds-principle-jazz-classic.svg",
+          "asset_sha256": "cf3f67be43713895f245c064000fb747ca373404e20725a1d9cc79f629c08c2e",
+          "annotation": "> [!note] 圖內文字譯註｜古典與爵士的功能布局\n> Classic：古典；Jazz：爵士。T：主功能；S：下屬功能；D：屬功能。\n> <!-- sq-image-note: chord-103-143 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 95,
+          "asset": "_assets/chord-cross-school/68/images/b8969e1bf5-ttj-diatonic-functions.svg",
+          "asset_sha256": "dd089764ce0b5c78815a552225f1189844668472810ae1699176abda08228b51",
+          "annotation": "> [!note] 圖內文字譯註｜自然音七和弦的功能標記\n> T：主功能；S：下屬功能；D：屬功能。圖中依序為 T、S、T、S、D、T、D。\n> <!-- sq-image-note: chord-103-95 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 104,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/69-新黎曼理論：PLR、音網與六音系統.md",
+      "plan": "_translations/chord-cross-school/69.json",
+      "previous_published_sha256": "4020841df6f0efd4ec90efa045da55f25df8623ceb9ff0e9e8eff7d3dbf8863f",
+      "annotations": [
+        {
+          "source_block": 70,
+          "asset": "_assets/chord-cross-school/69/images/8eb46c1f37-1916-riemann-tonnetz.png",
+          "asset_sha256": "805b7b498e9ab78626f0cc7d68a38729cf810df01ff4b9cde1c04d36b9943e0e",
+          "annotation": "> [!note] 圖內文字譯註｜黎曼的歷史音網\n> Schlichte Quintenreihe：單純五度列。1.／2.／3. Oberterzen：第一、第二、第三層上方三度；1.／2.／3. Unterterzen：第一、第二、第三層下方三度。德文音名及升降音拼寫保留原樣。\n> <!-- sq-image-note: chord-104-70 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 36,
+          "asset": "_assets/chord-cross-school/69/images/e8e471cd7c-c8-NRT-2nd.svg",
+          "asset_sha256": "3d5166f52f622c18f0fe49b59de05bb50a90946ca0d66202b94fce5359098fe5",
+          "annotation": "> [!note] 圖內文字譯註｜以轉換組合表現二度進行\n> 左：大二度上行（I–IIm）。右：小二度下行（IV–IIIm）。\n> <!-- sq-image-note: chord-104-36 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 41,
+          "asset": "_assets/chord-cross-school/69/images/bcfe10e8dc-c8-NRT-fifth-D.svg",
+          "asset_sha256": "29c1f2f3cd161a170c1a46374ed4e76029e67b0d6cd8a9b95cc413233f24fed2",
+          "annotation": "> [!note] 圖內文字譯註｜D 轉換的例子\n> 左：五度下行（I–IV）。右：二度下行（V–IV）。\n> <!-- sq-image-note: chord-104-41 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 33,
+          "asset": "_assets/chord-cross-school/69/images/3ecff02b5b-c8-NRT-fifth.svg",
+          "asset_sha256": "78173d655f47fa611248a15050e89aa28a1cda27083a28d6c08987f9dcd37d63",
+          "annotation": "> [!note] 圖內文字譯註｜以轉換組合表現五度進行\n> 左：五度上行（I–V）。右：五度下行（I–IV）。\n> <!-- sq-image-note: chord-104-33 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 24,
+          "asset": "_assets/chord-cross-school/69/images/2edec4f95e-c8-NRT-mirror.svg",
+          "asset_sha256": "8a94ada9db0b28e682236cfc3fe49cb17b542dc9dcff4af119b36a51324dadd8",
+          "annotation": "> [!note] 圖內文字譯註｜大小和弦的鏡像記法\n> Major：大和弦；minor：小和弦。空心音符圖例：「所謂的『根音』」。\n> 註：阿拉伯數字是大和弦中的構成音度數，羅馬數字是小和弦中的構成音度數。黎曼主張「小和弦的五音才是根音」，為呈現這個想法而設計了這套記法。\n> <!-- sq-image-note: chord-104-24 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 29,
+          "asset": "_assets/chord-cross-school/69/images/d3a7cb5ed7-c8-neoriemannian-PRL-root.svg",
+          "asset_sha256": "912296886c0d8a37f543f4adf8e9c33c568c9d0a62cb03e330c5688bf81ae4ef",
+          "annotation": "> [!note] 圖內文字譯註｜轉換後的根音距離\n> uni.：同度；M3：大三度；m3：小三度。P、L、R 的轉換符號保留。\n> <!-- sq-image-note: chord-104-29 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/chord-cross-school/69/images/4b328d2770-c8-neoriemannian-PRL.svg",
+          "asset_sha256": "02bc0a5fc3a5f55a8bad883ef4e702a67ff82242b44ba3613bfdae33e958a7c2",
+          "annotation": "> [!note] 圖內文字譯註｜P、R、L 的命名慣例\n> 註：此處採用英語圈的記法，將日文「平行調」（台灣稱關係調）譯為 Relative。P：同主音轉換；R：關係調轉換；L：導音交換。\n> <!-- sq-image-note: chord-104-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 46,
+          "asset": "_assets/chord-cross-school/69/images/35ddb27943-c8-neoriemannian-SN.svg",
+          "asset_sha256": "a2f31860f071c0e3750ed92dac464628c793784c34d30634402ddef437563031",
+          "annotation": "> [!note] 圖內文字譯註｜S 與 N 轉換\n> S，Slide：滑移——保留三音，其他音移動半音。N，Nebenverwandt：鄰近關係轉換——保留根音，其他音移動半音。\n> <!-- sq-image-note: chord-104-46 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 16,
+          "asset": "_assets/chord-cross-school/69/images/1559bad340-c8-neoriemannian-eng.svg",
+          "asset_sha256": "e146d97884655eacdaf1bdb0d0c01ec360fbc4e5eda7bbe8f71dd599a464a9a8",
+          "annotation": "> [!note] 圖內文字譯註｜英文的新黎曼轉換名稱\n> P，Parallel：同主音大小和弦轉換。大和弦：三音降低半音；小和弦：三音升高半音。\n> L，Leadingtone-exchange：導音交換。大和弦：根音降低半音；小和弦：五音升高全音。\n> R，Relative：關係大小和弦轉換。大和弦：五音升高全音；小和弦：根音降低全音。原圖把五音寫成「5rd」，此處按譜例譯為五音。\n> <!-- sq-image-note: chord-104-16 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/chord-cross-school/69/images/d96d85d762-c8-riemann-function-as-math.svg",
+          "asset_sha256": "6be0ba34cba2dfe12dee465689d88ae8aed32c96e9bcd93cdb040e4753d6e910",
+          "annotation": "> [!note] 圖內文字譯註｜功能符號作為音的計算式\n> 這是一個「音的計算式」，給出的指示是：「從主音建立大三和弦，再把根音降低半音。」輸入主音，就會輸出一個和弦。公式中的音名與符號保留原樣。\n> <!-- sq-image-note: chord-104-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 80,
+          "asset": "_assets/chord-cross-school/69/images/61efd0be23-c8-tonnetz-1642.jpg",
+          "asset_sha256": "6426b88d09acc14090cf16b03aaee912976c9b3573e0a771b1cb461bb088a9bf",
+          "annotation": "> [!note] 圖內文字譯註｜音網的大小和弦圖例\n> 藍色正三角形：大和弦；橘色倒三角形：小和弦。\n> <!-- sq-image-note: chord-104-80 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 85,
+          "asset": "_assets/chord-cross-school/69/images/b58da60be1-c8-tonnetz-chord.jpg",
+          "asset_sha256": "1cd8619fed18f5095feeb1a33efcade1a09dffb34196069b00f465cb7216576b",
+          "annotation": "> [!note] 圖內文字譯註｜和弦音網\n> Tonnetz (Chord)：音網（和弦）。下方「變形操作」。Maj＝大和弦；min＝小和弦。P：同主音轉換；R：關係調轉換；L：導音交換；S：滑移；N：鄰近關係轉換。\n> <!-- sq-image-note: chord-104-85 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 77,
+          "asset": "_assets/chord-cross-school/69/images/63d5634d0f-c8-tonnetz.jpg",
+          "asset_sha256": "9566912c065a978fea1e20289df3798adf8e7f80754aa43ac469ebef4dfbf102",
+          "annotation": "> [!note] 圖內文字譯註｜音網總圖的圖例\n> Tonnetz：音網。左下「基本和弦類型」：大和弦、小和弦、屬七和弦。右上「基本變形操作」：P＝同主音轉換、R＝關係調轉換、L＝導音交換。圖例：大和弦的根音、小和弦的根音。右下「兩音變形操作」：S＝滑移；N＝鄰近關係轉換。m2＝小二度、M2＝大二度、m3＝小三度、M3＝大三度、5th＝五度。\n> <!-- sq-image-note: chord-104-77 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 105,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/70-新黎曼理論：和弦網絡與數學化.md",
+      "plan": "_translations/chord-cross-school/70.json",
+      "previous_published_sha256": "974dafb80e6371e4252701b006afcc5c33f6cbc3e92192965148820aac26975e",
+      "annotations": [
+        {
+          "source_block": 87,
+          "asset": "_assets/chord-cross-school/70/images/5735bb20a9-1916-riemann-ideen-calc.png",
+          "asset_sha256": "53547591dfcc6c640a77b83ba9ab4f246ab1ef2c00fdc0c7aeb23b25596262f8",
+          "annotation": "> [!note] 圖內文字譯註｜歷史教材中的調性計算\n> 上列：A 大調，根音＝a＝T／Q，而非 a＝3Q（從 c 出發）。下列：E♭ 大調，根音＝e♭＝Q／T，而非 e♭＝1／3Q（從 c 出發）。Prim：根音；statt：而非；von c aus：從 c 出發。T、Q 及上方短線等原記號保留。\n> <!-- sq-image-note: chord-105-87 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 102,
+          "asset": "_assets/chord-cross-school/70/images/17a9ad6c9b-1998-douthett-octatowers.png",
+          "asset_sha256": "fc16cc164be461fe8e4063c13aa0820b315532273a1f39f17be48af7d2a4910b",
+          "annotation": "> [!note] 圖內文字譯註｜八音塔\n> Figure 4. OctaTowers：圖 4，八音塔。各組音級集合與和弦符號保留。\n> <!-- sq-image-note: chord-105-102 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 117,
+          "asset": "_assets/chord-cross-school/70/images/f4abe73031-2002-kopp-transform.png",
+          "asset_sha256": "c0dde3735b0e442bd772796b662305081e63f8638695b57f3d50b175e3e9faa5",
+          "annotation": "> [!note] 圖內文字譯註｜與 C 大三和弦的共同音關係\n> 圖 7.3：與 C 大三和弦具有共同音關係的完整集合。各種變換代號與音名保留原樣。\n> <!-- sq-image-note: chord-105-117 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 124,
+          "asset": "_assets/chord-cross-school/70/images/05f6ba2571-2011-geometry-interval.png",
+          "asset_sha256": "b780850f72e431828ba3d048570e90c5f5fbd99af62cdb8c11d485cdd810e1f6",
+          "annotation": "> [!note] 圖內文字譯註｜聲部進行的幾何表示\n> 圖 3.4.1：聲部進行以線段表示。平行進行是水平的，完全反向進行則是垂直的。圖中顯示了（C、E）→（E♭、G），以及（B、D）→（A♭、F）兩組聲部進行。音名、括號與箭頭保留原樣。\n> <!-- sq-image-note: chord-105-124 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 130,
+          "asset": "_assets/chord-cross-school/70/images/d5dcfcc945-2022-topology.png",
+          "asset_sha256": "b047c4c6d48e85450df22983b6429552edf0ac528b03735664e3f6042f1762c4",
+          "annotation": "> [!note] 圖內文字譯註｜把和弦表示為十二維向量\n> 給定一個以正規形式表示的和弦 a，將 a 的十二維向量定義為（r₀,…,r₁₁）：若音級 i 不屬於 a，則 rᵢ＝0；若屬於 a，則 rᵢ＝1。i 屬於 {0,1,…,11}，帶橫線的 i 屬於以最小非負整數表示的音級集合。\n> 例如，譜例 1.1 中樂譜的第一個和弦（5̅,9̅,0̅），也就是依其正規形式向量化的 F 大和弦，可寫成（1,0,0,0,0,1,0,0,0,1,0,0）。\n> 這個對應會產生最下方公式所示的序列。集合與下標等數學記號以原圖為準，未另改公式。\n> <!-- sq-image-note: chord-105-130 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 44,
+          "asset": "_assets/chord-cross-school/70/images/1727e4db3e-c8-NRT-cube-dance-mod.svg",
+          "asset_sha256": "31e13a22dfcd1505014b2ee4a700582825a3402f0a01706fcc9c4d27e5de55ac",
+          "annotation": "> [!note] 圖內文字譯註｜立方舞的方向標記\n> Ascend：上行；Descend：下行。其餘為音名、和弦名稱與變換箭頭。\n> <!-- sq-image-note: chord-105-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/chord-cross-school/70/images/a6720d2154-c8-NRT-cube1.svg",
+          "asset_sha256": "9fa051c8f2d4dc811d58e7c571faf51d8e6abffac12d2cba3ae0470d99be1cb6",
+          "annotation": "> [!note] 圖內文字譯註｜立方體連線與音的變化\n> 註：紅線表示六音循環原有的連結；灰色資訊表示構成音（單音）的變化；虛線只是立體呈現的表現方式，沒有意義上的差異。\n> <!-- sq-image-note: chord-105-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/chord-cross-school/70/images/437039d007-c8-NRT-hexatonic-circle-Caug.svg",
+          "asset_sha256": "173dafba222d9b56730f029ce1ba34a50967197a3ab002c2cbdb02058720fe45",
+          "annotation": "> [!note] 圖內文字譯註｜六音循環的大小寫\n> 註：大寫字母表示大和弦，小寫字母表示小和弦。Caug：C 增和弦。\n> <!-- sq-image-note: chord-105-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 1,
+          "asset": "_assets/chord-cross-school/70/images/218e751aef-c8-NRT-tonnetz-minimum.svg",
+          "asset_sha256": "ca7973a9ba107e59eec12f7ddd13b9b1139a1acf57728a0e0f804410feb88b47",
+          "annotation": "> [!note] 圖內文字譯註｜音網的音程與轉換\n> P5：完全五度；m3：小三度；M3：大三度。P：同主音轉換；R：關係調轉換；L：導音交換。\n> <!-- sq-image-note: chord-105-1 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 8,
+          "asset": "_assets/chord-cross-school/70/images/1559bad340-c8-neoriemannian-eng.svg",
+          "asset_sha256": "e146d97884655eacdaf1bdb0d0c01ec360fbc4e5eda7bbe8f71dd599a464a9a8",
+          "annotation": "> [!note] 圖內文字譯註｜英文的新黎曼轉換名稱\n> P，Parallel：同主音大小和弦轉換。大和弦：三音降低半音；小和弦：三音升高半音。\n> L，Leadingtone-exchange：導音交換。大和弦：根音降低半音；小和弦：五音升高全音。\n> R，Relative：關係大小和弦轉換。大和弦：五音升高全音；小和弦：根音降低全音。原圖把五音寫成「5rd」，此處按譜例譯為五音。\n> <!-- sq-image-note: chord-105-8 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 67,
+          "asset": "_assets/chord-cross-school/70/images/ca2552a7c7-cst-domi-dim.svg",
+          "asset_sha256": "68f87b24efe934967f3e1ecccf8999b0c8305918da0b2616abc7eed3078a187d",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 屬減音階\n> C 屬減音階。\n> <!-- sq-image-note: chord-105-67 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 106,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/71-不定調性：調性基模與和弦連接.md",
+      "plan": "_translations/chord-cross-school/71.json",
+      "previous_published_sha256": "3d5973e53f5f60d918f026f4ac59faa9f359ce43462cb8cb478ee3c09143e925",
+      "annotations": [
+        {
+          "source_block": 11,
+          "asset": "_assets/chord-cross-school/71/images/e3b1467d98-c1-popular-intermediate.svg",
+          "asset_sha256": "59dea97be2b2a3e78b52eb6fbe0716ca21fb5a953d415840feeef3948c37a75c",
+          "annotation": "> [!note] 圖內文字譯註｜大小調之間的狀態\n> 左端「長調」＝大調；右端「短調」＝小調；中央「中間状態」＝中間狀態。\n> <!-- sq-image-note: chord-106-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 131,
+          "asset": "_assets/chord-cross-school/71/images/a2ddbf1325-c8-distinguish-kicchiri.svg",
+          "asset_sha256": "af4c676cc414b91b6ccc2755927e543cff7548d6fdd78c8c4f760f8e4a48e94e",
+          "annotation": "> [!note] 圖內文字譯註｜功能記法的精細區別\n> 上：級數記法；下：黎曼記法。括線：「精細的區別」。\n> <!-- sq-image-note: chord-106-131 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 142,
+          "asset": "_assets/chord-cross-school/71/images/21c15cc260-c8-phantom-create-blocks.svg",
+          "asset_sha256": "d039db170f0a013fde9b3bd170c3777fe4332b4689c7fd272b74d6309766d19a",
+          "annotation": "> [!note] 圖內文字譯註｜把進行切成區塊\n> 忽略最初的和弦，把第 2～3 個、第 4～5 個和弦各自認成一組。\n> <!-- sq-image-note: chord-106-142 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 56,
+          "asset": "_assets/chord-cross-school/71/images/f1d88e2a94-c8-phantom-function-relative.svg",
+          "asset_sha256": "4a9385ecb6e5c2b678ca6d62c327a3dfe8a746aa38ec9db0035ad2bff3211b86",
+          "annotation": "> [!note] 圖內文字譯註｜功能的相對感受\n> 上：個別、絕對的「功能感」已經不再清楚。下：但仍有功能作了「順向進行」的相對感受（此處先如此假設）。\n> <!-- sq-image-note: chord-106-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 158,
+          "asset": "_assets/chord-cross-school/71/images/4b7beec41e-c8-phantom-pareidolia.svg",
+          "asset_sha256": "d3428fd71e96eed12099ef37b7442a1f4eb2e169c1b3814ad10944ab0c527f60",
+          "annotation": "> [!note] 圖內文字譯註｜把進行聽成 ii–V\n> 「把大七音切掉，試著把它認成 ii–V？」\n> <!-- sq-image-note: chord-106-158 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 178,
+          "asset": "_assets/chord-cross-school/71/images/a422b1137d-c8-tonality-categorization.svg",
+          "asset_sha256": "ff8375505c8094e40715773ec7086e0c8aae3ff62fbfd9f06687a3c429bf9ae6",
+          "annotation": "> [!note] 圖內文字譯註｜調性分類表\n> 欄位：是否運用與音級、功能有關的西方調性基模——運用／不運用。列：中心音的位置——單一／多個。\n> 單一中心＋運用：一般的調性。單一中心＋不運用：共同音調性、旋法音樂等的調性。\n> 多個中心＋運用：多主音系統。多個中心＋不運用：不定調性／無調性／後調性？問號依原圖保留。\n> <!-- sq-image-note: chord-106-178 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 67,
+          "asset": "_assets/chord-cross-school/71/images/db4c878b46-nexus-108.svg",
+          "asset_sha256": "af1bf7928501160806beefd7b202ccc1b69e63bcb909e67488433ccb95a78701",
+          "annotation": "> [!note] 圖內文字譯註｜108 種和弦連接的計算\n> 和弦性質的九種變化：①大七→大七；②大七→小七；③大七→屬七；④小七→大七；⑤小七→小七；⑥小七→屬七；⑦屬七→大七；⑧屬七→小七；⑨屬七→屬七。\n> 乘上根音的十二種音程變化：①完全一度（停留）；②小二度上行；③大二度上行；④小三度上行；⑤大三度上行；⑥完全四度上行；⑦增四度移動；⑧小二度下行；⑨大二度下行；⑩小三度下行；⑪大三度下行；⑫完全四度下行。\n> 人物：「就是這樣計算的。」\n> <!-- sq-image-note: chord-106-67 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 43,
+          "asset": "_assets/chord-cross-school/71/images/6b71ac380d-nexus-controlfactor2.svg",
+          "asset_sha256": "526b5ea390dbe04ecb3fae27c3ffb4e88c1b52fef030c035df7465b535958fa6",
+          "annotation": "> [!note] 圖內文字譯註｜和弦的大小性質\n> 「和弦的大小性質」。\n> <!-- sq-image-note: chord-106-43 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 42,
+          "asset": "_assets/chord-cross-school/71/images/47ccf80358-nexus-controlfactor3.svg",
+          "asset_sha256": "37985c08a673a292f15c70a1d47bdb57cca2f64136f20cb31a0e33daf4aee933",
+          "annotation": "> [!note] 圖內文字譯註｜根音的變化\n> 「根音的變化」。\n> <!-- sq-image-note: chord-106-42 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 72,
+          "asset": "_assets/chord-cross-school/71/images/66974a1c21-nexus-p4s.svg",
+          "asset_sha256": "d9ba7a19ac4e283824b59895ee1256502460dd322a5ba98de74170eb4a0052e9",
+          "annotation": "> [!note] 圖內文字譯註｜九種和弦性質乘上四度移動\n> 和弦性質的九種變化：①大七→大七；②大七→小七；③大七→屬七；④小七→大七；⑤小七→小七；⑥小七→屬七；⑦屬七→大七；⑧屬七→小七；⑨屬七→屬七。\n> 乘上：完全四度上行。\n> <!-- sq-image-note: chord-106-72 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 65,
+          "asset": "_assets/chord-cross-school/71/images/dc943d7bfd-nexus-thinking.svg",
+          "asset_sha256": "bca8799b30579879a689a74905db1b237ed7a293e68c3fffaadfffe5453f0f39",
+          "annotation": "> [!note] 圖內文字譯註｜思考時間\n> 「想一想喔。」THINKING TIME：思考時間。\n> <!-- sq-image-note: chord-106-65 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 50,
+          "asset": "_assets/chord-cross-school/71/images/325b78714d-nx8_upgrade1.svg",
+          "asset_sha256": "b0c4cdcc209bcf224aeceee2a4bbf06aab3feab8fb552f190c8fe9710e9ba06a",
+          "annotation": "> [!note] 圖內文字譯註｜音級距離的精細化\n> 左：給自然音體系使用，以簡化音級度數衡量。右：給半音階體系使用，以細分音程度數衡量。\n> <!-- sq-image-note: chord-106-50 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 48,
+          "asset": "_assets/chord-cross-school/71/images/08e61d17c9-nx8_upgrade2.svg",
+          "asset_sha256": "6531622b5f79eeb1e1fdb572b96ae60fa205368216a93c20abf71066a5edb06e",
+          "annotation": "> [!note] 圖內文字譯註｜和弦性質的分類擴充\n> 左：是大和弦，還是小和弦？右：大七（Δ7）、小七（m7）、屬七（7）。\n> <!-- sq-image-note: chord-106-48 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 107,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/72-和弦代號的缺口：被忽略的音程.md",
+      "plan": "_translations/chord-cross-school/72.json",
+      "previous_published_sha256": "ad490f703e8e0f3cfcba9f083117ac529e0b050945b8568d27b86216480814a1",
+      "annotations": [
+        {
+          "source_block": 22,
+          "asset": "_assets/chord-cross-school/72/images/d63963a169-berkleebook-bluenote.png",
+          "asset_sha256": "a4460f4bc3a79f118b51d2303c2885a9c46090f095b68257a2e7d80109f89a2f",
+          "annotation": "> [!note] 圖內文字譯註｜小調五聲音階產生的延伸音\n> 圖 6.2：在 I7、IV7、V7 上使用 C 小調五聲音階所產生的延伸音。\n> <!-- sq-image-note: chord-107-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 65,
+          "asset": "_assets/chord-cross-school/72/images/7b1fcc6080-berkleebook-dim7.png",
+          "asset_sha256": "911f4dce51a9f524d9324e9082bb021ae51e8d391442983077f9c4bc41b69431",
+          "annotation": "> [!note] 圖內文字譯註｜自然音減和弦音階的譜例\n> C Diatonic Diminished：C 自然音減音階。圖 7.31：I°7 的自然音和弦音階。T9、T11、T7：九度、十一度、七度延伸音；其餘音程與和弦符號保留。\n> <!-- sq-image-note: chord-107-65 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 4,
+          "asset": "_assets/chord-cross-school/72/images/53b5dc04d8-c7-aug6-to-7th.svg",
+          "asset_sha256": "05e21c72d1d2c93871cd9579512c3dc4cb1df66f40842decf7928457e88d5475",
+          "annotation": "> [!note] 圖內文字譯註｜增六和弦的重新解讀\n> 標題：為方便和弦理論而重新解讀增六和弦時。It：義大利增六；Fr：法國增六；Gr：德國增六；En：英國增六。\n> <!-- sq-image-note: chord-107-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 157,
+          "asset": "_assets/chord-cross-school/72/images/79dd2736e2-c7-tritonesub-scale-Aneapoli.svg",
+          "asset_sha256": "a226005f0e01ffb3fcd31059b44409b836e4157f1e89244b7c21c31e422084b7",
+          "annotation": "> [!note] 圖內文字譯註｜A 拿坡里小音階的第二調式\n> A 拿坡里小音階，第二調式：B♭ 利底亞升六音階。\n> <!-- sq-image-note: chord-107-157 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 159,
+          "asset": "_assets/chord-cross-school/72/images/c665c9a95e-c7-tritonesub-scale-cis-pd.svg",
+          "asset_sha256": "ffa7264cd98b237ad84fac53b6f488d55f5ea3352dbca372346909e507327c92",
+          "annotation": "> [!note] 圖內文字譯註｜升 C 自然音減音階\n> C♯ Diatonic Diminished：C♯ 自然音減音階。\n> <!-- sq-image-note: chord-107-159 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 117,
+          "asset": "_assets/chord-cross-school/72/images/436ce67cda-c7-tritonesub-scale-lyd-b7.svg",
+          "asset_sha256": "1c89e3bdbb247d5958082d33f821589c9e455264cba98abf35fdac617a12a95e",
+          "annotation": "> [!note] 圖內文字譯註｜降 D 利底亞屬調式\n> D♭ Lydian Dominant Mode：D♭ 利底亞屬調式。\n> <!-- sq-image-note: chord-107-117 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 133,
+          "asset": "_assets/chord-cross-school/72/images/51306669b0-c7-tritonesub-scale-neapoli-M7.svg",
+          "asset_sha256": "ed4505b96c5875220eba9d938da6b938189be1f2e341a178a22ee01640bc7126",
+          "annotation": "> [!note] 圖內文字譯註｜拿坡里小音階的第二調式\n> C 拿坡里小音階，第二調式：D♭ 利底亞升六音階。\n> <!-- sq-image-note: chord-107-133 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 128,
+          "asset": "_assets/chord-cross-school/72/images/9c9ef647a9-c7-tritonesub-scale-neapoli.svg",
+          "asset_sha256": "f1d434548496c36661c6aae28e88081628a31b57ae99f4c1dcd4de9b90dae731",
+          "annotation": "> [!note] 圖內文字譯註｜拿坡里小音階與增六和弦\n> C 拿坡里小音階，第二調式：D♭ 利底亞升六音階。\n> <!-- sq-image-note: chord-107-128 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 108,
+          "asset": "_assets/chord-cross-school/72/images/1ada9c7bf5-c8-V7-TT-Respell.svg",
+          "asset_sha256": "fa2668d251d5e535cfb0c4a0befac559c2ad7c5d385d4d91c2630e3d13d327bf",
+          "annotation": "> [!note] 圖內文字譯註｜等音改寫\n> Respell：以等音重新拼寫。\n> <!-- sq-image-note: chord-107-108 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 7,
+          "asset": "_assets/chord-cross-school/72/images/158bfeaf83-c8-aug6-real-chordnames.svg",
+          "asset_sha256": "e6372c52d500b33318a9cbea8948bc2f90d8202884a0074d207f39b34dd01fc7",
+          "annotation": "> [!note] 圖內文字譯註｜增六和弦的直接命名\n> 由左至右的類型縮寫：It＝義大利增六；Fr＝法國增六；Gr＝德國增六；En＝英國增六；Jp＝日本增六。下列和弦名稱保留增六度的拼寫方式。\n> <!-- sq-image-note: chord-107-7 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 100,
+          "asset": "_assets/chord-cross-school/72/images/4c1b54eeb4-c8-aug6-ttsub-compari.svg",
+          "asset_sha256": "ea2e2131fae697e5930eebdb69d5e56323cbbc141070b63c3f1bf5d5bc2e6441",
+          "annotation": "> [!note] 圖內文字譯註｜三種降二級和弦的解讀\n> 由左至右：V7 的三全音替代；德國增六和弦的應用；拿坡里和弦的大七和弦形式。\n> <!-- sq-image-note: chord-107-100 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 137,
+          "asset": "_assets/chord-cross-school/72/images/79ff3b3a0e-c8-bII-mode-environments.svg",
+          "asset_sha256": "94662749a1f0eead02a42c03999e0cc821a1fd8cceb03ce24c711de5cf136df3",
+          "annotation": "> [!note] 圖內文字譯註｜降二級和弦的調式環境\n> 左側：較偏向 G♭ 大調；右側：較偏向 C 大調。\n> ① D♭ 混合利底亞（G♭ 大音階第五調式）。② D♭ 利底亞屬音階。③ D♭ 利底亞升六（C 拿坡里小音階第二調式）。④ D♭ 利底亞升二升六（C 阿拉伯音階第二調式）。\n> <!-- sq-image-note: chord-107-137 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 148,
+          "asset": "_assets/chord-cross-school/72/images/2fc3a7f47f-c8-bII-tt-napoli-border.svg",
+          "asset_sha256": "eb9d4560a9db83419c23dacedafeb25ce6f236efac63cee22c40de59c6d24b72",
+          "annotation": "> [!note] 圖內文字譯註｜三全音替代與拿坡里和弦的範圍\n> 藍色箭頭：三全音替代。橘色箭頭：拿坡里和弦。兩條箭頭對同一組譜例劃出不同範圍。\n> <!-- sq-image-note: chord-107-148 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-cross-school/72/images/9a3ea461e8-c8-minor6-flatfive.svg",
+          "asset_sha256": "900d9119b9e6fdacaff9f64cc6383fdb1ac7f5df4ded4b5f01c3c886881aa4ab",
+          "annotation": "> [!note] 圖內文字譯註｜和聲大小音階的六和弦\n> 標題：在 C 和聲小音階／和聲大音階中。\n> <!-- sq-image-note: chord-107-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 78,
+          "asset": "_assets/chord-cross-school/72/images/56d8979fc6-c8-wholetone-aug6.svg",
+          "asset_sha256": "5c3477160828959136ce79b2d59a98462fe514a173dddcdac12f27cbfaf0e4cd",
+          "annotation": "> [!note] 圖內文字譯註｜全音音階中的兩種成分\n> 標題：B♭ 全音調式。綠色括線：A 弗里吉安成分。橘色括線：A 旋律小音階成分。\n> <!-- sq-image-note: chord-107-78 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/chord-cross-school/72/images/e393f06ee4-cst-hm7.svg",
+          "asset_sha256": "42ec0f2cd1cda31fbab61ffb96b65c9d97fe70490aba3d705c9223246b4dc779",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：B 變化超洛克里安調式\n> B 變化超洛克里安調式。副標：C 和聲小音階，第 VII 調式。\n> <!-- sq-image-note: chord-107-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 91,
+          "asset": "_assets/chord-cross-school/72/images/ae57b724f5-cst-keys-altered.svg",
+          "asset_sha256": "c51cb93d77aea25b154837b535af154efa62cf4fc56b32ab1032272ef5285e7a",
+          "annotation": "> [!note] 圖內文字譯註｜變化屬音階的琴鍵圖\n> E Altered Dominant：E 變化屬音階。\n> <!-- sq-image-note: chord-107-91 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 92,
+          "asset": "_assets/chord-cross-school/72/images/456b5e8593-cst-keys-superloc.svg",
+          "asset_sha256": "74c5f5514d706855aaaeafe5b93e8d78c7b69ed2d7cef00818734a39c63c58bd",
+          "annotation": "> [!note] 圖內文字譯註｜超洛克里安的琴鍵圖\n> E Super Locrian：E 超洛克里安調式。\n> <!-- sq-image-note: chord-107-92 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 71,
+          "asset": "_assets/chord-cross-school/72/images/8ec4ec7615-cst-wholetone.svg",
+          "asset_sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 全音音階\n> C 全音音階。\n> <!-- sq-image-note: chord-107-71 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 108,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/73-多義性理論：結構、脈絡與即時認知.md",
+      "plan": "_translations/chord-cross-school/73.json",
+      "previous_published_sha256": "ec371e3600aad673045d57cd7ddf83f87c459f0a6c9689e052dd23b3bffa3808",
+      "annotations": [
+        {
+          "source_block": 97,
+          "asset": "_assets/chord-cross-school/73/images/6d0de3d185-C4-modulation-sayonara-melo.svg",
+          "asset_sha256": "446e67bdc968f1e57eaaa138e9daf9529cfe97511656c6ef0c54cb5697a2f6c2",
+          "annotation": "> [!note] 圖內文字譯註｜〈再見的意義〉歌詞片段\n> 歌詞「サヨナラに」：對於道別……。引用自〈再見的意義〉；作詞：秋元康；作曲：杉山勝彥。原譜假名與音符的逐音對位保留。\n> <!-- sq-image-note: chord-108-97 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 84,
+          "asset": "_assets/chord-cross-school/73/images/cd7ffbea3f-c8-3processes-toward-monosemy.svg",
+          "asset_sha256": "24590437fdd9d26ae6241aa28a87e578ff4d5976d67a79055948a4a536770055",
+          "annotation": "> [!note] 圖內文字譯註｜從假設到確定的三階段\n> 假設：「這裡是 E♭ 的話……？是暫時的局部調性？還是轉調？」\n> 判定：「既然進到 B♭，這應該已經是轉調了吧，是 E♭ 調呢。」\n> 確定：「既然 A♭ 也出現，就完全沒有懷疑的餘地了！確定是 E♭ 調。」\n> 下方箭頭：認知隨著即時聆聽而改變。\n> <!-- sq-image-note: chord-108-84 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 115,
+          "asset": "_assets/chord-cross-school/73/images/4cabb36ce7-c8-C-mixo-sayonara0.svg",
+          "asset_sha256": "dd91ecea4159ed0415b4f9d132097e8af41c1027cad7c1760c31587670447be4",
+          "annotation": "> [!note] 圖內文字譯註｜C 混合利底亞\n> C 混合利底亞（F 大音階第五調式）。\n> <!-- sq-image-note: chord-108-115 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 117,
+          "asset": "_assets/chord-cross-school/73/images/63af5c6936-c8-C-mixo-sayonara1.svg",
+          "asset_sha256": "55e8e442b33627405f7ca02e7e1261534ef2b77b41374048e31d99957cdd885a",
+          "annotation": "> [!note] 圖內文字譯註｜尚未確定的調式名稱\n> 標題：C〈再見的意義〉音階（？母音階不明——第幾調式也不明）。原圖的問號刻意保留待判定的母音階與調式資訊。\n> <!-- sq-image-note: chord-108-117 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 56,
+          "asset": "_assets/chord-cross-school/73/images/b96ae5e938-c8-bokunoguitar-pivot.svg",
+          "asset_sha256": "2317c22cd9418322a51ac3a7dc65406f79e7dc9163f56bd869d1e7eabb9cc40e",
+          "annotation": "> [!note] 圖內文字譯註｜轉調前後的調\n> 左：G♭ 大調；右：E♭ 大調。\n> <!-- sq-image-note: chord-108-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 111,
+          "asset": "_assets/chord-cross-school/73/images/b958ec25e7-c8-c-sayonara-ra.svg",
+          "asset_sha256": "9d722bc2477eb2304c679d301f70b0c1cf4bdcbd60b751efc14dace18a4222d2",
+          "annotation": "> [!note] 圖內文字譯註｜使候選脈絡失效的音\n> 左側括線：因 B♭ 音出現而失效的脈絡。右側括線：因 A 音出現而失效的脈絡。叉號與候選調性保留原樣。\n> <!-- sq-image-note: chord-108-111 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 106,
+          "asset": "_assets/chord-cross-school/73/images/cbf8e2bc6b-c8-c-sayonara-yo.svg",
+          "asset_sha256": "53f9a505487a8ce777ef9dd7ca667d4fc25aaf320b92d70d6f3fd35a072a00bc",
+          "annotation": "> [!note] 圖內文字譯註｜A 音排除的候選脈絡\n> 括線：因 A 音出現而失效的脈絡。\n> <!-- sq-image-note: chord-108-106 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/chord-cross-school/73/images/14e49c0820-c8-monosemy-vs-polysemy.svg",
+          "asset_sha256": "4d2a59194fbb8ca22a8a56fc49cf2a9bce528f02882f70cd2387f00e9ac16b25",
+          "annotation": "> [!note] 圖內文字譯註｜單義與多義的思考方向\n> 左：單義性的想法——「要如何辨識？」右：多義性的想法——「要如何讓人無法明確辨識？」\n> <!-- sq-image-note: chord-108-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/chord-cross-school/73/images/141c78304d-cst-dim.svg",
+          "asset_sha256": "f5b14b535bff9aa7453ea4143164e818fcc30f4cc2f4178bcecb0fdcada8927e",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 減音階\n> C 減音階。\n> <!-- sq-image-note: chord-108-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 4,
+          "asset": "_assets/chord-cross-school/73/images/126eecc092-vogler-equivocation.png",
+          "asset_sha256": "021bf5e4639e086480fe8de822a59330f25bd922690517cee02870529da9d0e3",
+          "annotation": "> [!note] 圖內文字譯註｜佛格勒論和聲的多義性\n> 頁碼：110。上方註記：參見表 VIII，圖 2 的 x）、y）、z）。德文音名保留原樣。\n> 這七種類型的和聲欺瞞與驚奇，其中前三種可以移到其他調，後四種則提供了包含所有可能和聲的完整集合；它們已涵蓋關於多義性所能說的一切。\n> 前述九個導音（第二章，第 28 節）奠基於終止式的理論，而且包含在這七種類型的多義性之中，細心的研究者不會忽略這一點。此處忠實呈現歷史教材的主張。\n> <!-- sq-image-note: chord-108-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 109,
+      "published": "04-和弦篇/09-跨流派的世界/zh-TW/74-多義性理論：異名同音、過渡與悖論型.md",
+      "plan": "_translations/chord-cross-school/74.json",
+      "previous_published_sha256": "e91c70aff4b5dbe98e4b9e9ae1d1a1c22602bd5636b7f183c456593602808a50",
+      "annotations": [
+        {
+          "source_block": 75,
+          "asset": "_assets/chord-cross-school/74/images/6d0de3d185-C4-modulation-sayonara-melo.svg",
+          "asset_sha256": "446e67bdc968f1e57eaaa138e9daf9529cfe97511656c6ef0c54cb5697a2f6c2",
+          "annotation": "> [!note] 圖內文字譯註｜〈再見的意義〉歌詞片段\n> 歌詞「サヨナラに」：對於道別……。引用自〈再見的意義〉；作詞：秋元康；作曲：杉山勝彥。原譜假名與音符的逐音對位保留。\n> <!-- sq-image-note: chord-109-75 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 49,
+          "asset": "_assets/chord-cross-school/74/images/1d57a20089-c1-popular-monism-yurayura.svg",
+          "asset_sha256": "4e832d9e1311fea0f46651828dc12c721c97f1ff2d5f477b12ab2af0e81756f6",
+          "annotation": "> [!note] 圖內文字譯註｜大小調之間的一元觀點\n> 左：大調；右：小調。monism：一元論。\n> <!-- sq-image-note: chord-109-49 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 165,
+          "asset": "_assets/chord-cross-school/74/images/03b601e7ee-c7-compare-ii-and-dd.svg",
+          "asset_sha256": "4b4c623a3dfea2be7054e7b5e2172febd0e58fb0466744fd561b91986edbb637",
+          "annotation": "> [!note] 圖內文字譯註｜小調 II 與重屬和弦\n> 左：小調的 II。右：小調的重屬和弦。\n> <!-- sq-image-note: chord-109-165 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 59,
+          "asset": "_assets/chord-cross-school/74/images/0d2e051a96-c7-modu-dim7-enharmonic.svg",
+          "asset_sha256": "0f4318d66dc1d869b1dd02fcc4f62b18481a9d0cb519e3b9940bf1942832d5b5",
+          "annotation": "> [!note] 圖內文字譯註｜減七和弦的等音轉調\n> 「轉回」：轉位；「読み替え」：重新解讀（等音改寫）。\n> <!-- sq-image-note: chord-109-59 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 111,
+          "asset": "_assets/chord-cross-school/74/images/3f17c38545-c7-neapolitan-double-interpretation.svg",
+          "asset_sha256": "f923dab56470628e3036ce518f29d15ba7b2e89dffd518ed54b4961f41b7dbba",
+          "annotation": "> [!note] 圖內文字譯註｜拿坡里六和弦的兩種解釋\n> 解釋 1：把 II 和弦第一轉位的根音降低。解釋 2：把 IV 和弦的五音升高。\n> <!-- sq-image-note: chord-109-111 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 100,
+          "asset": "_assets/chord-cross-school/74/images/75d986e989-c8-D9-transition-types0.svg",
+          "asset_sha256": "034bd55a3e9b3e9b486a8bc2298d7370e450adb5cfebdc1e8ea7289e200c4114",
+          "annotation": "> [!note] 圖內文字譯註｜不在和弦內轉換脈絡\n> F♯7 方向。脈絡轉換：無。不使用 C♯ 音。\n> <!-- sq-image-note: chord-109-100 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 102,
+          "asset": "_assets/chord-cross-school/74/images/3dae7c70ea-c8-D9-transition-types02.svg",
+          "asset_sha256": "cad019b9fe8dcacaf0adbca0bed9902d16e6e7171dc266a43f7e264cc58fef71",
+          "annotation": "> [!note] 圖內文字譯註｜立即轉換脈絡\n> F♯7 方向。脈絡轉換：立即。從一開始就讓 C♯ 音出現。\n> <!-- sq-image-note: chord-109-102 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 105,
+          "asset": "_assets/chord-cross-school/74/images/1add48cdec-c8-D9-transition-types11.svg",
+          "asset_sha256": "a96e1f280a9701ce6a03bc361c96e7499d04b4d0ffa7e77f994bf75a3c798b9d",
+          "annotation": "> [!note] 圖內文字譯註｜逐步轉換脈絡\n> F♯7 方向。脈絡轉換：分階段。中途先出現 A♯ 音，之後再出現 C♯ 音。\n> <!-- sq-image-note: chord-109-105 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 70,
+          "asset": "_assets/chord-cross-school/74/images/3d112c79db-c8-EE-transition.svg",
+          "asset_sha256": "faada760cdf12e9ad9ec6e72d9a22a65182fc11b8b03581a2912214bf8658704",
+          "annotation": "> [!note] 圖內文字譯註｜即時聆聽與事後分析\n> 左：即時聆聽時所見。右：事後分析時所見。Rt：根音。其他音程記號保留。\n> <!-- sq-image-note: chord-109-70 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 92,
+          "asset": "_assets/chord-cross-school/74/images/b5e476b93c-c8-ambiguous-D7-or-Fis7.svg",
+          "asset_sha256": "2dc5b235c13d5542f404027de1ffecb1e81c97f6bc05bc38cc13d09af1e6dc3d",
+          "annotation": "> [!note] 圖內文字譯註｜同一聲響的兩種解讀\n> 左：視為 D9 第一轉位時。右：視為 F♯7 時。R：根音；m3：小三度；−13：降十三度。其餘音程數字保留原圖。\n> <!-- sq-image-note: chord-109-92 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 127,
+          "asset": "_assets/chord-cross-school/74/images/3c88e3f599-c8-ambiguous-ninchi-dochi.svg",
+          "asset_sha256": "c29c933a034780b8fa5a65791aa7613ce1cfe608474b9916278dbc33cb94e7b5",
+          "annotation": "> [!note] 圖內文字譯註｜究竟認成哪一種\n> 「你會認成哪一種？」\n> <!-- sq-image-note: chord-109-127 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 131,
+          "asset": "_assets/chord-cross-school/74/images/253b3a70ae-c8-bisemic-balancing.svg",
+          "asset_sha256": "440248b516bd35d98053ab9370cdf3318237d7d126feecd8ffc8d2bc100b8f8a",
+          "annotation": "> [!note] 圖內文字譯註｜兩種意義之間的平衡\n> 上方由左至右：偏向 ♯V°7（III7）、中立、偏向 ♭VI。下方兩列：從 ♯V 的角度看；從 ♭VI 的角度看。\n> 註：括號中的音程，是經過等音改寫後的解釋。原圖的音程數字與變化記號保留。\n> <!-- sq-image-note: chord-109-131 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 141,
+          "asset": "_assets/chord-cross-school/74/images/6325dc7f91-c8-interval-context-strength.svg",
+          "asset_sha256": "0f52c0d0b658890fd68f10fd701a3ae21b34500b7bfea9694e5763bf3d1993e8",
+          "annotation": "> [!note] 圖內文字譯註｜音程脈絡的強弱\n> 左：強；右：弱。左為三度，右為減四度，依原圖音程拼寫區分。\n> <!-- sq-image-note: chord-109-141 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 174,
+          "asset": "_assets/chord-cross-school/74/images/8e78c4c2c7-c8-monosemy-polysemy.svg",
+          "asset_sha256": "2c4bf451cfb428f351bc874ae021b72c5f9aadc57a5ce3b56dc795a7099f7658",
+          "annotation": "> [!note] 圖內文字譯註｜單義與多義的提問\n> 左：單義性的世界——「是哪一個？」右：多義性的世界——「有多少程度？」\n> <!-- sq-image-note: chord-109-174 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/chord-cross-school/74/images/a1fd1853f4-c8-polysemy-rootless-ws.svg",
+          "asset_sha256": "cd5bd8e8cf44d54abee24ebac4d3cbf53a403a7f8777942c60617bce6465b003",
+          "annotation": "> [!note] 圖內文字譯註｜根音省略解讀的依據\n> 左：強；右：弱。橘字「需要依據」：若把未實際發聲的音補作根音，必須有支持該解讀的根據。\n> <!-- sq-image-note: chord-109-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 9,
+          "asset": "_assets/chord-cross-school/74/images/d589832bd7-c8-polysemy-rootless.svg",
+          "asset_sha256": "45e162ed104c46611715ee8b1c4a24cf542f08099acec79c95710846c9bd2ba4",
+          "annotation": "> [!note] 圖內文字譯註｜根音省略的記法\n> 註：根音省略採用島岡和聲的記法。\n> <!-- sq-image-note: chord-109-9 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 116,
+          "asset": "_assets/chord-cross-school/74/images/fd7c30c4f3-c8-polysemy-type-neapolitan.svg",
+          "asset_sha256": "9d8b48d45c7406de4326886e4f43243735eed39f525a7120c0060e1aaf8f0247",
+          "annotation": "> [!note] 圖內文字譯註｜拿坡里式多義\n> 標題：拿坡里式——根音的多重化。前：先前脈絡；後：後續脈絡。Polysemic：多義的。同一和弦內並置 A、B 兩種根音解讀。\n> <!-- sq-image-note: chord-109-116 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 115,
+          "asset": "_assets/chord-cross-school/74/images/c04f44b601-c8-polysemy-type-pivot.svg",
+          "asset_sha256": "a46390a62814591a439ad58bcf0fbf7ce78a4d58cb5a711478a8074da62bba44",
+          "annotation": "> [!note] 圖內文字譯註｜樞紐式多義\n> 標題：樞紐式——目標的改變。前：先前脈絡；後：後續脈絡。Polysemic：多義的。中間由 A 轉向 B 的解讀，圖中 A、B 保留。\n> <!-- sq-image-note: chord-109-115 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 81,
+          "asset": "_assets/chord-cross-school/74/images/eef84580f7-c8-transition-types.svg",
+          "asset_sha256": "b2744f6f9cc5ffd3bacc04bdb0bde22d3569487559706c095542a787aa169851",
+          "annotation": "> [!note] 圖內文字譯註｜樞紐和弦內的脈絡轉換\n> 標題：樞紐和弦內的脈絡轉換模式。橫軸：時間經過；縱軸：後續脈絡的強度。\n> 左：沒有轉換——不使用辨識該脈絡的特徵音。中：分階段轉換——從中途開始加入特徵音。右：立即轉換——從一開始就加入特徵音。\n> <!-- sq-image-note: chord-109-81 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/chord-cross-school/66/images/046ff01be6-c8-blk-slash-or-tension.svg",
+      "sha256": "f3c092ea90d7335549e146a0af5f0ac1a14cba8725f8b83eccc82faf62f96da7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/2e4d0ed20a-c8-blk-by-joshua.svg",
+      "sha256": "24b620ec4720e4fdfe951f4c9e942ec4a3d3b996256c033267848eb0ef3b2437",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/2efb140e5b-2-VIII_blk-as-pivot-ja.svg",
+      "sha256": "3eab8a5ce3aebdfd7e6785434256faa5463a9bcf967661f47e9b2ed5a083863b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/2f3441ab35-c8-blk-Aaug-or-Eflat.svg",
+      "sha256": "5e1fc3a9e069c91b2ef54611433d2aef3d7850fb3d16ffe7a76622ac960b0b40",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/37488395bd-2-VIII_blk_from_halfdim.svg",
+      "sha256": "7748aef5ecd0fe0515b3e04b8f43a56bfa283fe7c27252778c4317202a05e0c9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/3ef9260292-c8-blk-from-fr6.svg",
+      "sha256": "ffb7ad20bf2a9c806fc1a14ea4b593cb441b917de55a19e7ab375cd32dab86cc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/4356a4afea-c8-blk-as-terminal.svg",
+      "sha256": "fffe7adb695eefecc428ec766533d29945841b35ea8e9a69eb09476e71b05b1b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/4d6fc6c99f-c8-blk-classification.svg",
+      "sha256": "db6e530e61b83da307a8bcd082e9c523e3d9dd09502c4abe81c8388c4c74e5f6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/60336148a5-c8-blk-from-domi9.svg",
+      "sha256": "0ffb020cf7033cadb9fb9d27023991327ed24ae63e9c91075c5876aacdc16921",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/669df7f06b-c8-blk-guusei.svg",
+      "sha256": "b2c33b7a78395ff64446d1cde1a835466021467b3b469a49a9481f489791bc9f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/6f43fe6ebb-joshua_taipale.jpg",
+      "sha256": "925d9b7de90a52c98b245077dd5b5f1fa4a2af2913ab28a93ffcad93a8d23208",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/723f379b51-c8-blk-IVs-polysemy.svg",
+      "sha256": "89f1d2a2773fdfd529fac09c3ce27e9a43de2d8b5e9d2dec4e5a632da45a7d48",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/743e886eb3-c8-blk-02610.svg",
+      "sha256": "d15dacb2f47d4c399fd81fd02847d2d7749e1e6fc241a46e5a0ea483d37b5428",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/8a357d4e2b-2-VIII_blk-chameleon-ja.svg",
+      "sha256": "6c49297983094e89c399a057d71d78a9138e6128da20c8a2852a2b3eeead40f9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/8ec4ec7615-cst-wholetone.svg",
+      "sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/9a0c4ab846-c8-blk-spelling.svg",
+      "sha256": "6729109f0aa58204a63c0e704f0250c9193c46139d6646c3eb29d73f417ea92a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/9ed09a955f-c8-blk-aug-inversion.svg",
+      "sha256": "b8311583c794524004072d9f1d641bb58a52f80487f8b3305f1475bb7ec65971",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/b2b0a23919-c8-blk-I-polysemy.svg",
+      "sha256": "91f1ca6f85846131810a341cd4e2a3d6e30fd43d91e5542aed62e05682d6c610",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/c6ebfbf67a-c8-blk-aug-on-wholetone.svg",
+      "sha256": "87c9bf59abc284863a24387d7960f3a7421de60bf060e424c34cca5f3e0e975e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/e7dd5725c4-jazzman.png",
+      "sha256": "0685c26ef695ccc453e99abb2da4aeae033bfa7c81d2a10ab5c112eb90e79b15",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/ebecfc2f13-c8-blk-with-major3rd.svg",
+      "sha256": "f85fe930c7fce39953cf4bb95848078ea793e8407b78fdb164544c94bfff8125",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/66/images/f89819a081-c8-blk-possibilities.svg",
+      "sha256": "f628f3facf5d58c7c301ba5f0f8b3aa597e6cf94199a7976b89270056d46bdd2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/081b54274f-schenker-harmony-roman-_numeral.png",
+      "sha256": "95f5a571e5ba171bc7356e3bf98fbc56196d7c26059e46b1e04ed5b96b7cd82a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/08ef2762c8-riemann.jpg",
+      "sha256": "7a94adcdbe39a3adb095718d49a18609e3bf16922e67c687f14c55b6d6bde623",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/0bec32775a-riemann_enterbetween.png",
+      "sha256": "2a22a2f779a1447ffbd9a2eb987e99fd3a63a938474f7f76c6737c811aabd2b8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/1ef0e04aa6-momoL.png",
+      "sha256": "65301f5f7b9c13f9a01c07370b80486206c8a7fddbe167976ba7b7963f6602ff",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/206f0f4186-weber-roman-numeral.jpg",
+      "sha256": "61f4a05539ae0bc01d0301c05eeea50dc382a984445784d9288e01f07562a63f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/25642bcf6e-rieman-iii-tlt.png",
+      "sha256": "8025be5f0a9e6e24dae5a449527b706610fc393a35aaf780d480ac8cdd9e2a23",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/29a6ab1d3d-c8-menu-select.svg",
+      "sha256": "519e329fafc4f3a7db62eec63adf2d26b91e4b7b91bfacabfaadc3618abd6c7b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/36f9e96096-func-DD.svg",
+      "sha256": "1df429bc2111c159fa6d0557b3c53da9411a0c3144836019c6c035caba62ff39",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/372ba11284-nexus-timemachine.png",
+      "sha256": "a5fb5b4346df95d2c229e420152bff2610bc67716e809e1058c346ccad9701f1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/4713654107-2-VIII_tds_concept1.svg",
+      "sha256": "ace81d302bceac3e1b5ea606b56e3d4fd69c15d6ddcdce4d027662825f993f26",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/49e407b86d-riemann-feigning-consonant.png",
+      "sha256": "637f785a4196d7f9bed136850a295f81859bb42b546bd16a553da0ed01b4b9eb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/4b0da2e1af-riemann-difficult.png",
+      "sha256": "363ce255415928b582b26c877ae1fdeb7c206af9dcbaabb7691c10128dfd17fe",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/59f8a50db7-func-Tlt.svg",
+      "sha256": "9c6cd976ad3600fe4b85d4df3d53c455caaa923b335cc82bf1389cf69b9e4578",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/5a2e04c3a4-c8-menu-select-riemann.svg",
+      "sha256": "1c0ad8533beaf7a5f69519bdf77f77dfa29eb035043f2ee06ac9b41e155d2755",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/63cf5e449f-c8-riemann-hyouki.svg",
+      "sha256": "5d08285307e78081770e1c57d7878a3464a13c247dbc7b439234aad388f54756",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/66be9809ed-schoenberg-region.png",
+      "sha256": "c43fba2b697ac70947663e681d67a3ac3b85f7417ad4069364bae9bc048978d0",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/687307f827-c8-german-vienne-theorists-riemann-isolated.svg",
+      "sha256": "f2a016df585bd26b50d1c4501bd8f71d0d650b8c532c90e5be9fe27602532b36",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/6e2d03aa0c-c8-IIIm.svg",
+      "sha256": "c68546e5e701e740f2d4c99a535901a6b37b9a47a8c55ac4e5391b4773015b40",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/73c3e14e5f-c8-blk-apparently-identical.svg",
+      "sha256": "1f91219497d042325e41e0108d2ca9fd9ac414dc5ab5268344d462175595eb3b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/74d31ec0ae-2-VIII_tds_concept2.svg",
+      "sha256": "e75398db8be58d2e25d3c4fcc28f330c8e883bd8de3f02965504653c4bc0690e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/842ed06717-c8-II-apparently-identical.svg",
+      "sha256": "dd69a2198908d37e9e938a2c0ef4485167f34479c1ce0c2a1964ddffdc4f45c6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/a2ddbf1325-c8-distinguish-kicchiri.svg",
+      "sha256": "af4c676cc414b91b6ccc2755927e543cff7548d6fdd78c8c4f760f8e4a48e94e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/a4ceedd97c-c8-riemann-beeethoven-10.png",
+      "sha256": "1ae6224b71811835e9fcf2b04ade53efa2009f8dde3f6e755902e3a687fea05f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/b590245a70-func-Dp.svg",
+      "sha256": "8ac7f1988799250744033fa52958a06a6ad3c0dcc5c94cd6f8fe409f850ae595",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/b80f888852-0-0_history_TDS.svg",
+      "sha256": "ff119106464571fb8ace933d3b00d9d96c13f2bf1d53be0a900c1b17cfb18b95",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/c162f3dda6-c8-interpretation-difference.svg",
+      "sha256": "71a2d08df85ed836a85e3f8fce97ac9368cb9353d1b8b35f2db624369c2daae9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/d96d85d762-c8-riemann-function-as-math.svg",
+      "sha256": "6be0ba34cba2dfe12dee465689d88ae8aed32c96e9bcd93cdb040e4753d6e910",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/67/images/d9a4d34b4c-c8-DkamoTkamo.svg",
+      "sha256": "5a5d25cbc69944f4114e35fb01d435dfaa05a77b4c96a83f84a9c233c58e8f7d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/089901df0f-1985-levy-functions.jpg",
+      "sha256": "c3dc2dc087777f29dc86a918ba83bff1dbad2191f6f8833124cacad6a5d8061d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/08ef2762c8-riemann.jpg",
+      "sha256": "7a94adcdbe39a3adb095718d49a18609e3bf16922e67c687f14c55b6d6bde623",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/0a19062be0-c8-harmonic-dualism-simplified.svg",
+      "sha256": "dc19f430e8f764a3b227f83016e6cdd846f1c81b4bbb66b5d52c740b82006306",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/0bfaf5268b-41ON85i3YsL._SX331_BO1_204_203_200_.jpg",
+      "sha256": "677cb4bf579e05eb53c540661542f06df93b5a2591a9dcf476ed6e9307d9cf31",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/0d7ec4e9b2-c8-IIIm-stance-differences.svg",
+      "sha256": "ac8582db1331475c4b416f9d49717b99ac5269e6376121cecf7fdd3e0c87e21b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/0fc8b000b7-c8-II-stance-differences.svg",
+      "sha256": "22c938aa9741e83ba6c5837571c875179096e298055bb85f34babf71eb0b97a3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/169df43d7e-ernst-levy.jpg",
+      "sha256": "ac008872c59931b44bdac9d378590636474e14597684b08593e6e49f1c55c85d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/29826ed65d-siegmund-levarie.jpg",
+      "sha256": "8163712f52f1b73b2ebd7f454f30d521ad898684900175a49df81d6f8a4f0707",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/2ec2bb8af7-c8-dengon-game.svg",
+      "sha256": "d848808cb82a7bb0d5c2769f9a8d3f72942490f56efd9b82de1a6caf66d0dfad",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/36f9e96096-func-DD.svg",
+      "sha256": "1df429bc2111c159fa6d0557b3c53da9411a0c3144836019c6c035caba62ff39",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/44b40fdb4d-C4-tritonesub-IIb.svg",
+      "sha256": "f851e762305a5dc22598ab006ba0255c9daaf01f6c2855b9a8c743934f285a8f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/4e2f9997dc-51AOfK827TL.jpg",
+      "sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/55e514fe70-2-VIII_G7_unique.svg",
+      "sha256": "c6f9ec16aafc8592a694ee8ead023bc96d866a471024489487d48561a1cd617d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/5ca4eb5e21-c8-belief-level.svg",
+      "sha256": "aa3f0ae6c77db43a5dcf860c663f7282d02f5d5bfa3fb97ec2762de2aad31ba7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/7719a0fa7d-41Z6RG5TD0L._SX352_BO1_204_203_200_.jpg",
+      "sha256": "15eaffda4e10d1649ad53bdbcfa9b11056d271e51fc85732e075724590b2297c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available",
+      "text_coverage": "readable_text_translated; low_resolution_fine_print_unresolved"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/7c8d5dbc1b-c8-neoriemannian.svg",
+      "sha256": "0091a33543e226cd57068400f96d72038c47e7a308e6ec7ce642da8238f15190",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/8f4cd25110-c8-axis-system-retro.svg",
+      "sha256": "e96e1fb505d2b3a3f604de1014acbeb33db84a1d60a9b2c579d541101bfcd3ae",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/9a02628256-ttj-rel2m_1.svg",
+      "sha256": "ddad7b70f4251659985ab2312e7685a942838aae58826088bca0ba5abc86322c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/b8969e1bf5-ttj-diatonic-functions.svg",
+      "sha256": "dd089764ce0b5c78815a552225f1189844668472810ae1699176abda08228b51",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/c0d4c4a63f-c8-tds-principle-jazz-classic.svg",
+      "sha256": "cf3f67be43713895f245c064000fb747ca373404e20725a1d9cc79f629c08c2e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/c47e31f18b-c8-harmonic-dualism-root.svg",
+      "sha256": "d414fd92c8cf15cb440b52758b865423cb900d281448df82e1e54cb7c856859d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/c5003c94be-21x5fz3_nfL._SX358_BO1_204_203_200_.jpg",
+      "sha256": "9a68040766c610fb64443c9141f8d9ea5235fd0818a7123d630fe0ea11346da5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available",
+      "text_coverage": "readable_text_translated; low_resolution_fine_print_unresolved"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/d1fad50b2d-c8-riemann-and-jazz-visions.svg",
+      "sha256": "b5d7e68d48002a6813131190859be29f4006ca783fedf7c45ff6400a05a66dcc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/68/images/e4d44e2c06-c8-oxford-neoriemann-p10.png",
+      "sha256": "d2eb95d5fe65a57dfec97562a8fbedd4a1b9a2d306058745eb1a2ec32b40e865",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/1022065e30-c8-NRT-hexatonic-circle-H02.svg",
+      "sha256": "f3e85b4f7f10ea681712efdc311ec9a1a8bfa3f2a0e9d0f6db4ffceed826255b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/1559bad340-c8-neoriemannian-eng.svg",
+      "sha256": "e146d97884655eacdaf1bdb0d0c01ec360fbc4e5eda7bbe8f71dd599a464a9a8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/2edec4f95e-c8-NRT-mirror.svg",
+      "sha256": "8a94ada9db0b28e682236cfc3fe49cb17b542dc9dcff4af119b36a51324dadd8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/35ddb27943-c8-neoriemannian-SN.svg",
+      "sha256": "a2f31860f071c0e3750ed92dac464628c793784c34d30634402ddef437563031",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/3ecff02b5b-c8-NRT-fifth.svg",
+      "sha256": "78173d655f47fa611248a15050e89aa28a1cda27083a28d6c08987f9dcd37d63",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/4b328d2770-c8-neoriemannian-PRL.svg",
+      "sha256": "02bc0a5fc3a5f55a8bad883ef4e702a67ff82242b44ba3613bfdae33e958a7c2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/61efd0be23-c8-tonnetz-1642.jpg",
+      "sha256": "6426b88d09acc14090cf16b03aaee912976c9b3573e0a771b1cb461bb088a9bf",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/63d5634d0f-c8-tonnetz.jpg",
+      "sha256": "9566912c065a978fea1e20289df3798adf8e7f80754aa43ac469ebef4dfbf102",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/7440181686-c8-NRT-hexatonic-circle-H1.svg",
+      "sha256": "67627b5dec3bbcf85072a9f2be21b674d3a55513f5c4e1d70ebde69c2d4583c9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/7674656479-c8-NRT-hexatonic-circle-H0and1.svg",
+      "sha256": "bb27c315131f81fda503b07470729319f588f4766d30d79205c6136cf47039a6",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/8eb46c1f37-1916-riemann-tonnetz.png",
+      "sha256": "805b7b498e9ab78626f0cc7d68a38729cf810df01ff4b9cde1c04d36b9943e0e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/97811f974d-c8-NRT-daiku.svg",
+      "sha256": "5f4a380d4975d4334798822743041f0565d6bcb36320ead007892c8776567f76",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/a865bb7901-c8-NRT-brahms.svg",
+      "sha256": "6f3b4692708765c35ea93acdec9072b804f8f866f4ee4f133c2f9c244c9e96d2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/aa02b86d98-c8-BRT-HHS-cylinder-beethoven.jpg",
+      "sha256": "41c4d11b0397d36b75ae5789cbfe7eeada03de235d8f4b0c4a7d73dc8c023493",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/b58da60be1-c8-tonnetz-chord.jpg",
+      "sha256": "1cd8619fed18f5095feeb1a33efcade1a09dffb34196069b00f465cb7216576b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/bb0ca12962-c8-BRT-HHS-cylinder.jpg",
+      "sha256": "c5b1e2193a309594acce199287f70d254e5a59f4e10fc2c6ae376ee1154f074f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/bcfe10e8dc-c8-NRT-fifth-D.svg",
+      "sha256": "29c1f2f3cd161a170c1a46374ed4e76029e67b0d6cd8a9b95cc413233f24fed2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/d3a7cb5ed7-c8-neoriemannian-PRL-root.svg",
+      "sha256": "912296886c0d8a37f543f4adf8e9c33c568c9d0a62cb03e330c5688bf81ae4ef",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/d96d85d762-c8-riemann-function-as-math.svg",
+      "sha256": "6be0ba34cba2dfe12dee465689d88ae8aed32c96e9bcd93cdb040e4753d6e910",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/de9fd367a9-c8-NRT-hexatonic-circle-H0.svg",
+      "sha256": "24768b0ee803e3350358a3ea2f3ad282585c03dc73f03cf4a9b30ee9daefe76b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/e09924d2ce-c8-NRT-brahms-analysis.svg",
+      "sha256": "2d52622a09f2a94f8a837609f6ff48c48811a528a066ffc5ef15027473f26ac7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/e8e471cd7c-c8-NRT-2nd.svg",
+      "sha256": "3d5166f52f622c18f0fe49b59de05bb50a90946ca0d66202b94fce5359098fe5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/69/images/f4aabd1053-c8-NRT-HHS.svg",
+      "sha256": "52e2443b478f256bb469074f747731533b57400e8fb97a36dbc0fbc161c5d860",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/05f6ba2571-2011-geometry-interval.png",
+      "sha256": "b780850f72e431828ba3d048570e90c5f5fbd99af62cdb8c11d485cdd810e1f6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/0c1e8cd37e-c8-NRT-cube-dance-walkure.svg",
+      "sha256": "8d9929a132086f105f20b31984a38a9d00dde74fc99ae1e7e114e4b58ca4b377",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/1559bad340-c8-neoriemannian-eng.svg",
+      "sha256": "e146d97884655eacdaf1bdb0d0c01ec360fbc4e5eda7bbe8f71dd599a464a9a8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/1727e4db3e-c8-NRT-cube-dance-mod.svg",
+      "sha256": "31e13a22dfcd1505014b2ee4a700582825a3402f0a01706fcc9c4d27e5de55ac",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/17a9ad6c9b-1998-douthett-octatowers.png",
+      "sha256": "fc16cc164be461fe8e4063c13aa0820b315532273a1f39f17be48af7d2a4910b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/1c775febbd-c87-NRT-octatower.svg",
+      "sha256": "276a2b80f6543953f803fe5d6a47bd90384b63c4f482e9ede9d8c54d26eb6ed1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/1cf5404cb0-1995-hyer-tonnetz.png",
+      "sha256": "67cf334129de0736ad6f1df509921da4223bd60ac1522866119cb28015a46195",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/20bc524802-c87-NRT-sevenths-graph.svg",
+      "sha256": "f487a2688943e719e8c443c668f100ebd7832a80f243402ea4229a94fa3aab86",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/218e751aef-c8-NRT-tonnetz-minimum.svg",
+      "sha256": "ca7973a9ba107e59eec12f7ddd13b9b1139a1acf57728a0e0f804410feb88b47",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/3b293382e2-c87-NRT-octatower-dim.svg",
+      "sha256": "f4a57adde6cf41a3dae407e6a6ecd04731520109ee929a0092de540c3fcf69aa",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/437039d007-c8-NRT-hexatonic-circle-Caug.svg",
+      "sha256": "173dafba222d9b56730f029ce1ba34a50967197a3ab002c2cbdb02058720fe45",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/498aa9e8a3-c8-NRT-7ths.svg",
+      "sha256": "0a288b92088d09cf91ad5f330bfb2072070012729c1705e04351e78cbaadc431",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/5735bb20a9-1916-riemann-ideen-calc.png",
+      "sha256": "53547591dfcc6c640a77b83ba9ab4f246ab1ef2c00fdc0c7aeb23b25596262f8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/7322224e1c-c8-NRT-cube-dance.svg",
+      "sha256": "bbb4b37f7e648d7da9f6aec074272a64cacdba08382a2ce8c35141b2634bfd82",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/7e83c5f3fb-c8-NRT-hexatonic-circle-Baug.svg",
+      "sha256": "c1672f77d95da276e569e3e06c36f317345095bb6f2c85ecd80cfb3c508c08d1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/81f83b4ccb-c8-NRT-aug.svg",
+      "sha256": "bb01d2c2ca595082acb042d444a63fa1f1db35e9008a1bd1cf0d8ce6526347f3",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/8230025294-c8-NRT-cubes.svg",
+      "sha256": "12fd52e674ed3c96c1798bc78162a79d75bd00ad05fa1fa881a09c7f30f09a4d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/a6720d2154-c8-NRT-cube1.svg",
+      "sha256": "9fa051c8f2d4dc811d58e7c571faf51d8e6abffac12d2cba3ae0470d99be1cb6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/ca2552a7c7-cst-domi-dim.svg",
+      "sha256": "68f87b24efe934967f3e1ecccf8999b0c8305918da0b2616abc7eed3078a187d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/cd42f4bb68-2011-tymoczko-hypercube.jpg",
+      "sha256": "3dc78f944b8990a7dbf988f2fe1362229c9b7d0b2bab69f05e2bdf857e8b0d4b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/cda34f2343-c8-NRT-cliche.svg",
+      "sha256": "a4383c39d964e34bb8c8ab92412d875b19145bb1e1b96c758d4c16fbd9ba9801",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/d5dcfcc945-2022-topology.png",
+      "sha256": "b047c4c6d48e85450df22983b6429552edf0ac528b03735664e3f6042f1762c4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/de9fd367a9-c8-NRT-hexatonic-circle-H0.svg",
+      "sha256": "24768b0ee803e3350358a3ea2f3ad282585c03dc73f03cf4a9b30ee9daefe76b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/e7fc648f5a-c87-NRT-powertower-maj7.svg",
+      "sha256": "0a733665ab3882d31594b52458ed393e19099dc98f3a6464e8961c32de08b6a9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/eebf22807a-c87-NRT-powertower.svg",
+      "sha256": "0d22dfbc9357b8e777b0fb1527d25cd83d4b7c2a3254759114ea2da3805e30d5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/70/images/f4abe73031-2002-kopp-transform.png",
+      "sha256": "c0dde3735b0e442bd772796b662305081e63f8638695b57f3d50b175e3e9faa5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/08e61d17c9-nx8_upgrade2.svg",
+      "sha256": "6531622b5f79eeb1e1fdb572b96ae60fa205368216a93c20abf71066a5edb06e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/21c15cc260-c8-phantom-create-blocks.svg",
+      "sha256": "d039db170f0a013fde9b3bd170c3777fe4332b4689c7fd272b74d6309766d19a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/325b78714d-nx8_upgrade1.svg",
+      "sha256": "b0c4cdcc209bcf224aeceee2a4bbf06aab3feab8fb552f190c8fe9710e9ba06a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/47ccf80358-nexus-controlfactor3.svg",
+      "sha256": "37985c08a673a292f15c70a1d47bdb57cca2f64136f20cb31a0e33daf4aee933",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/4b7beec41e-c8-phantom-pareidolia.svg",
+      "sha256": "d3428fd71e96eed12099ef37b7442a1f4eb2e169c1b3814ad10944ab0c527f60",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/5f35afb278-axis-4th.svg",
+      "sha256": "2b3759b9bf4838717b971672b13d420d42e2cf7354996336e6b9766a6b26bd57",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/66974a1c21-nexus-p4s.svg",
+      "sha256": "d9ba7a19ac4e283824b59895ee1256502460dd322a5ba98de74170eb4a0052e9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/6b71ac380d-nexus-controlfactor2.svg",
+      "sha256": "526b5ea390dbe04ecb3fae27c3ffb4e88c1b52fef030c035df7465b535958fa6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/a2ddbf1325-c8-distinguish-kicchiri.svg",
+      "sha256": "af4c676cc414b91b6ccc2755927e543cff7548d6fdd78c8c4f760f8e4a48e94e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/a422b1137d-c8-tonality-categorization.svg",
+      "sha256": "ff8375505c8094e40715773ec7086e0c8aae3ff62fbfd9f06687a3c429bf9ae6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/caec7b0bcc-c3-f-nexus-mediant-2.svg",
+      "sha256": "9a2807d96c0cbee9da21fcaa9a0ce3af7fe26dbeeebc9ea66077db04ef853e1a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/db4c878b46-nexus-108.svg",
+      "sha256": "af1bf7928501160806beefd7b202ccc1b69e63bcb909e67488433ccb95a78701",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/dc943d7bfd-nexus-thinking.svg",
+      "sha256": "bca8799b30579879a689a74905db1b237ed7a293e68c3fffaadfffe5453f0f39",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/dfcd29ad37-1-2_2onkai_good.svg",
+      "sha256": "6f31d6999264045bd5f26f4f39337c31ad9c4785fc4d0f69b1f35031cb4d0fbe",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/e3b1467d98-c1-popular-intermediate.svg",
+      "sha256": "59dea97be2b2a3e78b52eb6fbe0716ca21fb5a953d415840feeef3948c37a75c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/e3f7a7e291-clockwise-flight.svg",
+      "sha256": "cc027a3645ae841d0ae8d02b5adbd1237d0408138a1041bb83e84c65c69223b0",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/e7fc648f5a-c87-NRT-powertower-maj7.svg",
+      "sha256": "0a733665ab3882d31594b52458ed393e19099dc98f3a6464e8961c32de08b6a9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/71/images/f1d88e2a94-c8-phantom-function-relative.svg",
+      "sha256": "4a9385ecb6e5c2b678ca6d62c327a3dfe8a746aa38ec9db0035ad2bff3211b86",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/0a25fcc9b2-c8-enharmonic-simplified.svg",
+      "sha256": "79716e4ea6d5caf32ec5529fc19406076603fffaa7cbaa2839b9cc52c4fed30e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/1416835664-c8-V7-TT-Respell-correct.svg",
+      "sha256": "c52a03906a291d5d3ffa845bfada040e4e3859313e50db07dd6711805ecbf68c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/158bfeaf83-c8-aug6-real-chordnames.svg",
+      "sha256": "e6372c52d500b33318a9cbea8948bc2f90d8202884a0074d207f39b34dd01fc7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/1ada9c7bf5-c8-V7-TT-Respell.svg",
+      "sha256": "fa2668d251d5e535cfb0c4a0befac559c2ad7c5d385d4d91c2630e3d13d327bf",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/2fc3a7f47f-c8-bII-tt-napoli-border.svg",
+      "sha256": "eb9d4560a9db83419c23dacedafeb25ce6f236efac63cee22c40de59c6d24b72",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/436ce67cda-c7-tritonesub-scale-lyd-b7.svg",
+      "sha256": "1c89e3bdbb247d5958082d33f821589c9e455264cba98abf35fdac617a12a95e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/456b5e8593-cst-keys-superloc.svg",
+      "sha256": "74c5f5514d706855aaaeafe5b93e8d78c7b69ed2d7cef00818734a39c63c58bd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/45fcc308ec-Key-Cdim7-plain.svg",
+      "sha256": "807fc4bae902b2dc700b2f7cd25188b874ee17229b0f5e765a66fd429b593ed6",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/4c1b54eeb4-c8-aug6-ttsub-compari.svg",
+      "sha256": "ea2e2131fae697e5930eebdb69d5e56323cbbc141070b63c3f1bf5d5bc2e6441",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/51306669b0-c7-tritonesub-scale-neapoli-M7.svg",
+      "sha256": "ed4505b96c5875220eba9d938da6b938189be1f2e341a178a22ee01640bc7126",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/53b5dc04d8-c7-aug6-to-7th.svg",
+      "sha256": "05e21c72d1d2c93871cd9579512c3dc4cb1df66f40842decf7928457e88d5475",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/56d8979fc6-c8-wholetone-aug6.svg",
+      "sha256": "5c3477160828959136ce79b2d59a98462fe514a173dddcdac12f27cbfaf0e4cd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/5e67cb8ca9-c8-aux-dim7-birth.svg",
+      "sha256": "ddbe68f014e9e7946c6571436c59619bc8b41e4e4a49f7b29421d7c0cfa21592",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/79dd2736e2-c7-tritonesub-scale-Aneapoli.svg",
+      "sha256": "a226005f0e01ffb3fcd31059b44409b836e4157f1e89244b7c21c31e422084b7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/79ff3b3a0e-c8-bII-mode-environments.svg",
+      "sha256": "94662749a1f0eead02a42c03999e0cc821a1fd8cceb03ce24c711de5cf136df3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/7b1fcc6080-berkleebook-dim7.png",
+      "sha256": "911f4dce51a9f524d9324e9082bb021ae51e8d391442983077f9c4bc41b69431",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/873177253d-c8-dim4-dim8.svg",
+      "sha256": "8b621c9536f3d47a6e4aedfc9798b1d8faa825f691a3518d29b85f876ccb201d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/8ec4ec7615-cst-wholetone.svg",
+      "sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/9a3ea461e8-c8-minor6-flatfive.svg",
+      "sha256": "900d9119b9e6fdacaff9f64cc6383fdb1ac7f5df4ded4b5f01c3c886881aa4ab",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/9c9ef647a9-c7-tritonesub-scale-neapoli.svg",
+      "sha256": "f1d434548496c36661c6aae28e88081628a31b57ae99f4c1dcd4de9b90dae731",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/a43a766887-dim7-Gisdim-o11.svg",
+      "sha256": "c1bf1896745fd66ceae8aea68a8d835f5f5b12e442529942350d80c22ba20273",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/ae57b724f5-cst-keys-altered.svg",
+      "sha256": "c51cb93d77aea25b154837b535af154efa62cf4fc56b32ab1032272ef5285e7a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/b82776ad93-c8-vii-o3rd-symbols.svg",
+      "sha256": "0578fd71e55528b309c5822b059e4eb2d61da77aa0d80a0171b2d495bf8cc3ed",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/c665c9a95e-c7-tritonesub-scale-cis-pd.svg",
+      "sha256": "ffa7264cd98b237ad84fac53b6f488d55f5ea3352dbca372346909e507327c92",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/c6920caa96-c7-tritonesub-scale-neapoli-unknown.svg",
+      "sha256": "71cf94d2cd4541ef22fda4758059a5ecdf888d083c68c4ff31a3bdbadac15489",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/d36a192798-c8-neapolitan-full.svg",
+      "sha256": "44bde43bd0618f9901055ad14bd891629a5f2e6ad067c429bccb91cdb092558f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/d59c9bf5e6-c8-III7-cancel.svg",
+      "sha256": "feaece525ae6ba0da8b866ae9a44707d628969e1a7577fc87a5860238273dffa",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/d63963a169-berkleebook-bluenote.png",
+      "sha256": "a4460f4bc3a79f118b51d2303c2885a9c46090f095b68257a2e7d80109f89a2f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/d7836c544b-c8-arabic-diatonic-chords.svg",
+      "sha256": "af685afce068359e837fe601204a58970ed3e75b888f45017dba2282e4bf4ad8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/dd24714fa8-c8-equivocal-hiphop.svg",
+      "sha256": "d60d15cdc06bcbe677db0133586c1a01e2c8118a8db4797a7ffd238cf8ffc2c9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/e393f06ee4-cst-hm7.svg",
+      "sha256": "42ec0f2cd1cda31fbab61ffb96b65c9d97fe70490aba3d705c9223246b4dc779",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/72/images/fadea06e6e-c8-V7-TT.svg",
+      "sha256": "5002758f0697f49fcd9242e0b6704dd5bcd3acf76ebd9ed5d452ba80b8b58dcb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/126eecc092-vogler-equivocation.png",
+      "sha256": "021bf5e4639e086480fe8de822a59330f25bd922690517cee02870529da9d0e3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/141c78304d-cst-dim.svg",
+      "sha256": "f5b14b535bff9aa7453ea4143164e818fcc30f4cc2f4178bcecb0fdcada8927e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/14e49c0820-c8-monosemy-vs-polysemy.svg",
+      "sha256": "4d2a59194fbb8ca22a8a56fc49cf2a9bce528f02882f70cd2387f00e9ac16b25",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/4cabb36ce7-c8-C-mixo-sayonara0.svg",
+      "sha256": "dd91ecea4159ed0415b4f9d132097e8af41c1027cad7c1760c31587670447be4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/5cc66d8a6c-c8-polysemic-nazo.svg",
+      "sha256": "0570793c94a21e91fbaad7ffcb727cc8edd0bace47120a09f132f7eaee7c4878",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/63af5c6936-c8-C-mixo-sayonara1.svg",
+      "sha256": "55e8e442b33627405f7ca02e7e1261534ef2b77b41374048e31d99957cdd885a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/6d0de3d185-C4-modulation-sayonara-melo.svg",
+      "sha256": "446e67bdc968f1e57eaaa138e9daf9529cfe97511656c6ef0c54cb5697a2f6c2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/9d4dff7c4d-c7-modu-dim7.svg",
+      "sha256": "9020bdea6c5b193d3e267e23fc15dd69613a3795ca16da28efcd240043b4c3aa",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/a77ea1315e-C4-modulation-bokunoguitar.svg",
+      "sha256": "c0b847bf9265d281fa97df1728169f2070aa6b8d057d232a32c0f32aa906147a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/b958ec25e7-c8-c-sayonara-ra.svg",
+      "sha256": "9d722bc2477eb2304c679d301f70b0c1cf4bdcbd60b751efc14dace18a4222d2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/b96ae5e938-c8-bokunoguitar-pivot.svg",
+      "sha256": "2317c22cd9418322a51ac3a7dc65406f79e7dc9163f56bd869d1e7eabb9cc40e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/cbf8e2bc6b-c8-c-sayonara-yo.svg",
+      "sha256": "53f9a505487a8ce777ef9dd7ca667d4fc25aaf320b92d70d6f3fd35a072a00bc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/cd7ffbea3f-c8-3processes-toward-monosemy.svg",
+      "sha256": "24590437fdd9d26ae6241aa28a87e578ff4d5976d67a79055948a4a536770055",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/d272fc2b80-1868-ouseley-modulation.png",
+      "sha256": "59639180b6b423734fbbc5b9efd8b047223c2b469c9cf9a9333c35b45d8f2e48",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/dcd02f4900-C4-modulation-sayonara.svg",
+      "sha256": "08ca0ca2c842f5d18b24936dfbe25d9a0fbf82f442654ea6821db7c90642f512",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/73/images/debfd6211a-c8-c-pivot-and-eigen.svg",
+      "sha256": "ec6c9a99061179bb59ba078033a783ce3ca7000f29a40a3574a89a14cd30e825",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/03b601e7ee-c7-compare-ii-and-dd.svg",
+      "sha256": "4b4c623a3dfea2be7054e7b5e2172febd0e58fb0466744fd561b91986edbb637",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/0d2e051a96-c7-modu-dim7-enharmonic.svg",
+      "sha256": "0f4318d66dc1d869b1dd02fcc4f62b18481a9d0cb519e3b9940bf1942832d5b5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/162e41cc08-c7-augsixth.svg",
+      "sha256": "b9c299104181795f95017e900dcc3cfd811d5d485c137dc970400cb6fd2686da",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/1a97323b92-c8-enharmonic-similarity.svg",
+      "sha256": "4ae413b98a0e99ea52ae81adb7ae09cd315861d758974ba20938739e6bd123ce",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/1add48cdec-c8-D9-transition-types11.svg",
+      "sha256": "a96e1f280a9701ce6a03bc361c96e7499d04b4d0ffa7e77f994bf75a3c798b9d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/1d57a20089-c1-popular-monism-yurayura.svg",
+      "sha256": "4e832d9e1311fea0f46651828dc12c721c97f1ff2d5f477b12ab2af0e81756f6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/253b3a70ae-c8-bisemic-balancing.svg",
+      "sha256": "440248b516bd35d98053ab9370cdf3318237d7d126feecd8ffc8d2bc100b8f8a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/36c62115ca-c8-polysemy-Is-EE.svg",
+      "sha256": "91ebd2c8ee840f154697577722140954b83025e1841c40eaa42f65ad6ddca358",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/3c88e3f599-c8-ambiguous-ninchi-dochi.svg",
+      "sha256": "c29c933a034780b8fa5a65791aa7613ce1cfe608474b9916278dbc33cb94e7b5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/3d112c79db-c8-EE-transition.svg",
+      "sha256": "faada760cdf12e9ad9ec6e72d9a22a65182fc11b8b03581a2912214bf8658704",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/3dae7c70ea-c8-D9-transition-types02.svg",
+      "sha256": "cad019b9fe8dcacaf0adbca0bed9902d16e6e7171dc266a43f7e264cc58fef71",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/3f17c38545-c7-neapolitan-double-interpretation.svg",
+      "sha256": "f923dab56470628e3036ce518f29d15ba7b2e89dffd518ed54b4961f41b7dbba",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/5840912eaf-c8-ambiguous-D7.svg",
+      "sha256": "781794456b1e65a8fd1db1124dd941f7771dd1fc840e15b88aad71d00be6a5a9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/6325dc7f91-c8-interval-context-strength.svg",
+      "sha256": "0f52c0d0b658890fd68f10fd701a3ae21b34500b7bfea9694e5763bf3d1993e8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/6cfcc5f18e-c8-ambiguous-sodofare.svg",
+      "sha256": "0e183527432c415603c05de25760d8d62009b8582d262d1dc3aabcbe36df85cd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/6d0de3d185-C4-modulation-sayonara-melo.svg",
+      "sha256": "446e67bdc968f1e57eaaa138e9daf9529cfe97511656c6ef0c54cb5697a2f6c2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/75d986e989-c8-D9-transition-types0.svg",
+      "sha256": "034bd55a3e9b3e9b486a8bc2298d7370e450adb5cfebdc1e8ea7289e200c4114",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/85a6836efb-c8-polysemy-sus4-slash.svg",
+      "sha256": "f0dc5a06dfafa8a5e8f494e5ed75cc996540cddfdf348cb314a0a35200e837cb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/8bc3a32594-c8-Is-EE.svg",
+      "sha256": "af2cd75b65deea087f9d76105d37a2badf976e17bdad0b6fbca8aa00c32fea61",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/8e78c4c2c7-c8-monosemy-polysemy.svg",
+      "sha256": "2c4bf451cfb428f351bc874ae021b72c5f9aadc57a5ce3b56dc795a7099f7658",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/9cb618aa61-c8-polysemy-inversion.svg",
+      "sha256": "9aca0b4a8b88b323a4292264149050c1b7727548c8582f69b142e10c6ca74b02",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/a1fd1853f4-c8-polysemy-rootless-ws.svg",
+      "sha256": "cd5bd8e8cf44d54abee24ebac4d3cbf53a403a7f8777942c60617bce6465b003",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/a3abaec38b-c8-ambiguous-paradox.svg",
+      "sha256": "307a56bb2ff63b1fed07a2f8233893ce1564d543827fc1569a6b1300bb66309a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/a93138148b-c8-polysemy-suspend-symbols.svg",
+      "sha256": "57782d9ac4c5bee521de9b4fd3ffe6e04fae9ba766cb3fec030c120fd09e0ccf",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/a99b1dc70c-c8-key-so-la.svg",
+      "sha256": "8f6b5a5f7bc491da38e0a72c617a6ce48dc6cdc2ef51e030507f92ba8988de06",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/acbd0cfa89-c8-polysemy-double-interpret.svg",
+      "sha256": "6a2d3fbaaa623447dce82e8a274e1b9cb7d697092b5f93cf0c7821d44444e4f4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/b5e476b93c-c8-ambiguous-D7-or-Fis7.svg",
+      "sha256": "2dc5b235c13d5542f404027de1ffecb1e81c97f6bc05bc38cc13d09af1e6dc3d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/bad264b0d7-c8-ambiguous-kongou-resolution.svg",
+      "sha256": "a1011871b18fb415924950354a7005ba3c5980e69229e9ca1d18f2132ca5a0ee",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/c04f44b601-c8-polysemy-type-pivot.svg",
+      "sha256": "a46390a62814591a439ad58bcf0fbf7ce78a4d58cb5a711478a8074da62bba44",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/cd1405f73d-c8-D7b13-as-piovt.svg",
+      "sha256": "fc783d1294cb4e9d0fbe47b7bf922a038c341e88ed2efbf1487fc094b315d4f3",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/d589832bd7-c8-polysemy-rootless.svg",
+      "sha256": "45e162ed104c46611715ee8b1c4a24cf542f08099acec79c95710846c9bd2ba4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/da146c5d22-c8-ambiguous-D7-0.svg",
+      "sha256": "a816fe90485b165a60b576c5bc54ee94b4d90400170860efaf71171d0185132e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/debfd6211a-c8-c-pivot-and-eigen.svg",
+      "sha256": "ec6c9a99061179bb59ba078033a783ce3ca7000f29a40a3574a89a14cd30e825",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/eef84580f7-c8-transition-types.svg",
+      "sha256": "b2744f6f9cc5ffd3bacc04bdb0bde22d3569487559706c095542a787aa169851",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/f786f12d92-c8-ambiguous-battle.svg",
+      "sha256": "c207b384788e912546c12b20984084ac2b731d884ac0f2ae02851e1e6a606b5f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/f7e18d40b5-c8-polysemy-suspend-application.svg",
+      "sha256": "ee156596ecced901ce2849132b84daa98e9a93f0436b1d9e5c7f70b6ef752627",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/f7e8a6270e-c8-ambiguous-battle2.svg",
+      "sha256": "2a62738e71ebe2106e7dd9556a391c6540863c6ded3923c7a8bfbdab6e6cc285",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-cross-school/74/images/fd7c30c4f3-c8-polysemy-type-neapolitan.svg",
+      "sha256": "9d8b48d45c7406de4326886e4f43243735eed39f525a7120c0060e1aaf8f0247",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "prior_prose_recovered_exactly": true,
+    "unrelated_published_units_unchanged": true,
+    "duplicate_annotations": 0
+  },
+  "limits": [
+    "助理目視核對，非獨立人工審校。",
+    "未在 Obsidian 實際逐頁檢視。",
+    "第 103 單元〈明解和聲法〉與〈和聲——理論與實習 I〉書封的作者名單、分工等細字，受縮圖解析度限制，未能全部可靠辨讀；已在圖下註明。"
+  ]
+}

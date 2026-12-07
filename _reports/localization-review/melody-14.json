@@ -1,0 +1,519 @@
+{
+  "section": "melody",
+  "unit": 14,
+  "review_notes": [
+    "完整比對水平／垂直、奇偶度數、各曲風例子與宇多田光樂句及替代音列，譯文資訊完整。",
+    "2026-12-01：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/14-body.md": "e3211f1d113c91b906d9e585509ec0c3ce05b35e15915a72591ab8231b398437",
+    "_sources/melody/14-translation-template.md": "784bab5fae81d17b612f4e040922e9ea192914dfbbcf148b7403c2f3a0edc8c6",
+    "_sources/melody/14-zh-draft.md": "dac5d88494d0969127ccbed34c2867c59e16a32f1c81baa63dd8455eddff0e74",
+    "03-旋律篇/02-旋律與和弦/zh-TW/14-旋律的水平與垂直.md": "ae1d2201cd18a301d50ebf5c832ee0f1a6e00d0459bb8879e41f42b058933f1b"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.609253+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/14-body.md",
+      "sha256": "e3211f1d113c91b906d9e585509ec0c3ce05b35e15915a72591ab8231b398437"
+    },
+    "template": {
+      "path": "_sources/melody/14-translation-template.md",
+      "sha256": "784bab5fae81d17b612f4e040922e9ea192914dfbbcf148b7403c2f3a0edc8c6"
+    },
+    "draft": {
+      "path": "_sources/melody/14-zh-draft.md",
+      "sha256": "dac5d88494d0969127ccbed34c2867c59e16a32f1c81baa63dd8455eddff0e74"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/14-旋律的水平與垂直.md",
+      "sha256": "ae1d2201cd18a301d50ebf5c832ee0f1a6e00d0459bb8879e41f42b058933f1b"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい言葉を知る*」回です。",
+      "translation": "這一回要*認識新的用語*。",
+      "source_sha256": "cb5fda474041e7ea291ec2ee8dfbf4efa44dc5f0597d32be6068d05573fdf0f4",
+      "translation_sha256": "53fa70cf43777e244b6a75502e60de654f07062859c8042d96e20d46ba6986e5"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "メロディメイクのうえで極めて重要な、コードとメロディの関連性について論じます。I章ではコードと独立してメロディだけで理論を展開しましたが、そこから大きく一段階レベルアップしていくことになります。",
+      "translation": "我們要談的是旋律創作中極為重要的課題：和弦與旋律的關係。第一章先把和弦放在一旁，單獨討論旋律；現在要在那個基礎上，再往前進一個層次。",
+      "source_sha256": "53d783f5eb944f0133fa99279567bf4eb52fb630856a3f35691325ee4e00dd91",
+      "translation_sha256": "f591b7cdb946e9be74c03e61ff969a90c914ef5b5338e30c18308657e70eec6a"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "この章を読み進めるには、先に[コード編I章](SQPROTECTED004TOKEN)を修了している必要があります。",
+      "translation": "閱讀本章前，請先完成[和弦篇第一章](SQPROTECTED004TOKEN)。",
+      "source_sha256": "1026b31a9afffa52f33298ecc36bef9540389fc789ca6a55394dd713359eb250",
+      "translation_sha256": "becfa5bab6be5468e0a962c28787c624bda31287637eceb167ab4029f37dd053"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”100,100,100,100,100,100,100″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop、爵士、古典、影視配樂、電子、流行、搖滾均為 100。",
+      "source_sha256": "731b69e2db79cf1f959648e6dbed28c71b02cf9d4b0bba5bcbcd63632451d3c4",
+      "translation_sha256": "c3ea249e5d643f89ecfe026ab276b2bf7490fe82d765461dc04abf4dc816bfc0"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "## 1. 垂直的に見る",
+      "translation": "## 1. 從垂直方向觀察",
+      "source_sha256": "9712f66e3c836222a83ce51313c9fa1eac79d6ba09ebb0459647f16e3925b64a",
+      "translation_sha256": "bc06bec7426217b08daae9d2d7362c2acb89b016e8913dc99e8d73800a4f084e"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "I章では、まずコードと切り離してメロディの性質について学ぶということをしました。しかしこのII章では、いよいよコードとメロディをセットに考えて、その関係性に踏み込んでいきます。",
+      "translation": "第一章讓我們先不考慮和弦，認識旋律本身的性質。第二章則要把旋律與和弦放在一起，進一步探討兩者的關係。",
+      "source_sha256": "1d2e04f439d1aa6100e1978c3eeb0f42569e8d6a20aef54616986d47250a041d",
+      "translation_sha256": "4efc2cf982a293950a4890b9f2c91f5ae1df6614495986ec909f377df7faabc2"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "「調性引力論」では、「収束・発散」や「ストライド跳躍」、また「傾性とその解決」など、主に*メロディの動き方*に注目してきました。",
+      "translation": "在調性引力論裡，不論是收束、發散、跨越跳進，或傾向性與解決，我們主要關注的都是*旋律如何移動*。",
+      "source_sha256": "a8a50c9f71bf6a4f3394d4998325720a9470f746ee7938191002cc4c2b2b8974",
+      "translation_sha256": "7557f4d222207ef3d972d46d9b437b6f3dc79db390c99ffa32c064cf5ba79cf2"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜終止與跨越\n> 由左至右：「跳進上行收束（加上終止）」「級進下行收束（加上終止）」「跳進下行發散（加上跨越）」。str.＝跨越（Stride）。\n> <!-- sq-image-note: melody-14-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "ae7dd5237356849e1eea1c541389cc0e66cc929aacca458cc8e259091b970a7d"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "これは、メロディを「ヨコの流れ」で見ているということですよね。これに対して、コードとメロディの関係性を論じる際には、メロディの「タテの位置」が重要になってきます。",
+      "translation": "也就是從旋律的橫向流動來看。相對地，討論和弦與旋律的關係時，重要的是旋律在當下的縱向位置。",
+      "source_sha256": "3e0ee25346132fcaf6b634883de3f38d3331a8f24f2189a135e22c1e2d013559",
+      "translation_sha256": "f657356659a986c3140507b5a9bac5d7ab0997370be4bcfcb264fa4776366c42"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "こんな感じで、コードとメロディとの度数関係をII章では見ていきます。この「ヨコ」と「タテ」は、音楽理論の世界ではしばしば**水平的<sub class=\"eng\">Horizontal</sub>**、**垂直的<sub class=\"eng\">Vertical</sub>**と表現されます。専門用語と言うほどではなく、比喩として使われる程度ですが、これからはこの「ヨコとタテ」をしっかりと区別して論じていくために、この「水平・垂直」という言葉をひとつの「理論用語」として採用することにします。",
+      "translation": "第二章會像這樣，觀察旋律音相對於和弦的音程度數。音樂理論中，常把橫向與縱向稱為**水平（Horizontal）**與**垂直（Vertical）**。它們未必算嚴格的專門術語，通常也只是比喻；不過，為了清楚區分這兩種觀察方式，本教材接下來會把它們當作理論用語使用。",
+      "source_sha256": "3363ba1681701381e9a75606a632988bd45ee6610748248b08443b2bb90a42de",
+      "translation_sha256": "05e91b22db21cfc590c4b064b8fcae813156723565e31eb208fa2bf0b92ad20a"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "- *メロディの水平的側面*  \n  メロディのカーネル、キーの中での傾性とその解決、中心音から近づいたり離れたりする動きなど。\n- *メロディの垂直的側面*  \n  その時に鳴っているコードとの度数関係。",
+      "translation": "- *旋律的水平面向*：旋律的 Kernel、調內各音的傾向性與解決，以及接近或遠離中心音的移動等。\n- *旋律的垂直面向*：旋律音與當下和弦之間的音程度數關係。",
+      "source_sha256": "6268fa816b24b70d04723a641c4cd0ad6e0e93ec5042f64e2299523da505990b",
+      "translation_sha256": "2f63f3e9c52392fa468b438eb3030bb0c9ba129def9dbc52d30b8f091e139d50"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "## 2. 奇数と偶数",
+      "translation": "## 2. 奇數度與偶數度",
+      "source_sha256": "a3e35ad8db8dba184ae69aadb87f47fd041f88b8b87f0333aa89807a789343f0",
+      "translation_sha256": "9a804e780ec1ea3bd00a5931717aabb26b9a27bbc0ac245c0e4f8e1581980b62"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "メロディを垂直的に分析するさいの“物差し”になるのが、*度数*です。基本的なコードであるメジャーコード・マイナーコードにおいてはRt3<sup>rd</sup>5<sup>th</sup>がコード・トーンとしてあります。この3音が非常によく協和する(澄んで響く)のに対し、２・４・６・７度の音は*何かしらの濁り*を生みます。",
+      "translation": "垂直分析旋律時，用來衡量的尺就是*音程度數*。基本的大三和弦、小三和弦，由根音、三音、五音組成。這三個和弦音非常協和，聲響清澈；相較之下，二、四、六、七度音會帶來*某種程度的混濁或摩擦*。",
+      "source_sha256": "98ff796fc161157bc6e549c64ba1c173485b3ac2f999a9b91569c9171a9ca36c",
+      "translation_sha256": "030838d8b6265210c3cd35256eea1c7463f16ec0443619fa7dec6c58189abbb9"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜相對和弦的位置與混濁感\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。圖中根音、三度、五度、七度下方「濁りなし」＝沒有混濁；二度、四度、六度下方「濁りあり」＝有混濁。此為原圖的概括分類。\n> <!-- sq-image-note: melody-14-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "442a3cbfe9705fe8952cdbbdcf4ae985fe382352464d82e61250dbd3daa6c3fa"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "7度の音は、「濁り」はあるのですが、2・4・6度の濁りと比べると許容しやすく、ちょっと微妙な立ち位置にいる度数です。また、1〜7各度数の響きはもちろん違っていて、それぞれの「*意味合い*」も「*濁りの度合い*」も違います。",
+      "translation": "七度音雖然也有摩擦，但比起二、四、六度更容易被接受，位置有些微妙。當然，一到七度各有不同聲響，帶來的意味與混濁程度也不相同。",
+      "source_sha256": "31fa2a1b85b107859c229a92eec84ecd39d4dfa569114af8cefb3254d6d249fb",
+      "translation_sha256": "6e457879b6e207e57e8f2a3b2aa505b78225c83fe0232a0053f2fcee6ab04d79"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "例えばコードの3<sup>rd</sup>は明暗を決定する音、5<sup>th</sup>は無色透明なんていうのは、コード編のはじめの方でも説明しましたよね。度数による質感の差は、2・4・6度にもあります。度数の偶奇というものを区別し意識することで、「垂直的な作曲」というのが新たに出来るようになります。",
+      "translation": "例如，和弦三音決定明暗、五音近乎無色透明，這些在和弦篇開頭已介紹過。二、四、六度之間，同樣也有質地差異。開始留意奇數度與偶數度的區別，就能進一步展開「垂直方向的作曲」。",
+      "source_sha256": "95d752e45d49e2943637621ae3684ac87540c349baf60e79fdc6cc3c77d91ceb",
+      "translation_sha256": "da420db994b3761d7779aa5f7ca4477263b5744da9214c7cecaf7a4d4e96d797"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "I章の段階では、そこまで細かく言うと窮屈になっちゃうし、コード理論も知らない前提だったので、こういうところは解説しないままでした。II章ではコードの知識をメロディ理論に持ち込むということで、あからさまに一段階レベルアップする形になります。",
+      "translation": "第一章如果連這些細節一起講，容易讓人覺得綁手綁腳；而且當時並不預設讀者已懂和弦，所以暫時沒有處理。第二章把和弦知識引入旋律理論，學習層次也會明顯提高。",
+      "source_sha256": "6df35f8344ecd85ff72a323b4972e08a663a8c61e5f4b0a585f7219b4f38b53e",
+      "translation_sha256": "b8cb38ebb3c23158292b39ed2f1e87bb354d6fb7c3328ec7927bd3427797ff8c"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "## 3. ジャンルごとの傾向差",
+      "translation": "## 3. 不同曲風的傾向",
+      "source_sha256": "8beecd8571c80de06997fcb4f8b70b0341e672c0cbb660c0cc6933d9686f9be4",
+      "translation_sha256": "31cfbaa6eb77a8ed214f8e1c9ac81d5ffbb7d03ffd015a4ecc686eeefccd7e83"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "水平的側面と垂直的側面、どちらを重視するかはジャンルによって大きく異なります。",
+      "translation": "比較重視水平還是垂直面向，會隨曲風而有很大的差異。",
+      "source_sha256": "4c9c21a31c3dea3ccbd9f1207b95fccdcc2064f1d7855a6895f3f2bbe54a87d9",
+      "translation_sha256": "79e7588a24c1e06d3ff0310c7ae5847aebe5cad3dea12ad3e225ddb6be03bad0"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### クラシック",
+      "translation": "#### 古典音樂",
+      "source_sha256": "d145e9563401683a71eac6ea17e39e57618602f27c310789af1786f88af8bfe6",
+      "translation_sha256": "b19d02c95168b70077eda48582e0c388903718ddfe26d3b192d4aa89ae9a6754"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "特に古典クラシックは、垂直の意識が最も顕著で、濁りを伴う偶数度の音は使い方にルールが細かく決められているほどです。例えば「アイネ・クライネ・ナハトムジーク」のメインフレーズは、全て奇数度のコードトーンで作られています。",
+      "translation": "尤其是古典時期的音樂，垂直意識非常鮮明，甚至對帶有摩擦的偶數度音訂有細緻的使用規則。例如〈弦樂小夜曲〉的主要樂句，全部由奇數度的和弦音組成。",
+      "source_sha256": "a4ff0c3d81468807347d6a553926e93b8a1571a7f67db90362b2696d9da77268",
+      "translation_sha256": "0198af10249f7fcf07034caa8c970f08b92e313ce0c1435ba42459bc72b36b27"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "コードトーンだけのフレーズは、濁りがなく澄んでいます。クラシックが垂直指向であるのには音響的な理由もあって、残響が比較的長いコンサートホールでの演奏だとか、オーケストラの様々な音色でのアンサンブルというのを考えた時、濁りを混ぜるという行為が抱えるリスクが大きいというのもあります。",
+      "translation": "只使用和弦音的樂句，聲響清楚、沒有混濁。古典音樂偏重垂直關係，也有聲學上的原因：在殘響較長的音樂廳演出，或由管弦樂團許多不同音色合奏時，加入混濁音響所承擔的風險也比較大。",
+      "source_sha256": "a26e806598bd4a6b5f5b81b06365c9808b448c21433ec8b921be67d9e6471881",
+      "translation_sha256": "b310b0d1fe10969e78a823b8b4843de74b5b73bae1a8ce1653c9b966eb67f469"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "#### ジャズ",
+      "translation": "#### 爵士樂",
+      "source_sha256": "e32c79ae1de0088980fc5e0ce028eba8bd247c73ff2fc06db5130ee713b5a8c9",
+      "translation_sha256": "bbf4dd9b0e186e4c90c0433c2490a34db924a32a09071d4eaa1090f576952a48"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "ジャズも、(ジャズ内のジャンルにもよりますが)基本的に垂直指向が強いです。次々と変わるコードに合わせて音を選び、コードの響きがよく伝わるように演奏するというのが基本になって理論が作られています。",
+      "translation": "爵士樂雖然也要看細分曲風，基本上仍有很強的垂直傾向。依照不斷變換的和弦選音，讓演奏清楚傳達和弦聲響，是許多相關理論的基礎。",
+      "source_sha256": "074095f34748126aeb3de4ab317f76ed3e2375a20ca0cd9abe8334925a41e263",
+      "translation_sha256": "fbe9c4ddd4838f664fa19ff3e63ca9048f666bb3cda439ed34fba41d1c49a073"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "垂直指向でメロディを作ると、必然的にコードの明るい/暗いといった響きの違いが表にクッキリと現れることになります。そのためカラフルな印象、情緒的な印象、上品な印象などをもたらしやすい傾向にあります。",
+      "translation": "以垂直思維寫旋律，和弦的明暗差異自然更容易浮現，因此往往能帶來色彩豐富、情感細膩或優雅的印象。",
+      "source_sha256": "5e389e8eaed1027e21fb7bbf7fce49b06a313e7e5dd7c30c19c9b56a1aa99083",
+      "translation_sha256": "70d18947578ca706e82101e3adaf971d0582c6914e140eb93aeb374dbcd97a6a"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "#### ポピュラー音楽",
+      "translation": "#### 流行音樂",
+      "source_sha256": "ddd2b7da74868dbbcf37256e08c85b47ee057a251b24a62f3d031656d974d1c1",
+      "translation_sha256": "07a6dd4f9bf82921bae971855047ee3c1c3216ac99bc3beaa1af8e8ed08db9a7"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "したがってポップスでも、情緒的なバラードやカラフルなサウンドを求める場合には、垂直的なメロディが有効です。",
+      "translation": "因此，流行歌曲若追求抒情慢歌的情緒，或豐富多彩的聲響，垂直型旋律就很有效。",
+      "source_sha256": "0e518b257c8b0e54cdaf7128b6b01179f42921c17ec9a6ce8a3dd3022e5f4059",
+      "translation_sha256": "0b2168dba32d99318ef2cc952941dce85c8f99a587f587c62163f45c953b8d61"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "上はポップスからの一例。「サラバ、愛しき悲しみたちよ」も垂直なメロディの典型です。コードの変化に合わせてメロディも音の高さが変わっていくような構図になっていて、メロとコードが歩調を合わせているのが分かります。",
+      "translation": "這是流行音樂的例子。〈サラバ、愛しき悲しみたちよ〉也是典型的垂直型旋律：和弦改變時，旋律的音高也跟著調整，兩者步調一致。",
+      "source_sha256": "c4b55ae4f6a711a1172e7bc01f103de329460dfbad49f3b9d5ca187fb9a6b7ef",
+      "translation_sha256": "7945b1ffa78ec549cbbabd876c6e9b2e567401b18110d379df00d34816c445b7"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "垂直志向のメロディはコードトーンを意図的に拾っていくため、結果としてメロディだけを聴いてもそこに幾らかのコード感が断片的情報として立ち現れ、ある程度コード進行を感じられるのも特徴です。この点において、メロディ単体でも聴き映えがしやすいということが言えるかと思います。  \n垂直的なメロディはコードをメロディ自身も伝えることができる。ただしコードに振り回されて肝心のメロディラインが微妙になってしまうと、本末転倒です。だから垂直なメロディメイクは、上級者向けとまでは言わないにせよ、中級者レベルの方法論と言えます。",
+      "translation": "垂直型旋律會刻意選取和弦音，所以即使只聽旋律，也會從零星線索感覺到某種和弦進行。這讓旋律單獨呈現時，也比較容易有完整的聽感。\n\n換句話說，旋律本身也能傳達和弦。不過，如果一味追著和弦跑，反而讓最重要的旋律線變得不好聽，就本末倒置了。因此，垂直型旋律創作雖然未必只有高手才能做，至少可說是中階程度的方法。",
+      "source_sha256": "e070e577e29a638d33e008b760e4f20683df051615a85b4922c4d5ad94f99387",
+      "translation_sha256": "32d196d9df1518e1b5209a8ab343fc4a50c6f3a9d3838091476f88b65db2aa90"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "対して、ロックやダンスといった近代的な分野では、水平指向のメロディメイクが重要なカギになります。あまりコードに合わせ過ぎると、お行儀がよくって逆にカッコ悪いふうに聴こえてしまう可能性すらあります。",
+      "translation": "相對地，搖滾、舞曲等較現代的領域，水平型創作往往才是關鍵。太過順著和弦，甚至可能顯得過度規矩，失去原本的酷勁。",
+      "source_sha256": "ec7a20d7b5ea2d1346fdcdfc87874b70f075bbd99e7e53b73b4b8fd1881f524e",
+      "translation_sha256": "aa93f3a5b4e80c8701e9b35f321bb35b064a35b9cea84f3dbfd5bb70e65b3e5c"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40,
+        41,
+        42
+      ],
+      "source": "宇多田ヒカルの「道」は、水平指向の典型例です。Bメロなんかほぼ一音でやり通してますし、「It’s a lonely」連呼のところなんかも分かりやすく水平的なメロディメイクがなされています。  \n具体的に言うと、3回目の「It’s a lonely」からコードが変わっているのに、メロディは「ミミレド」というフレーズをリピートしています。コードがIVからVに進んでコードトーンのメンバーが全とっかえになっているので、垂直思考の作曲ならここでメロディも上か下にずれて、「レレドシ」や「ファファミレ」とするところです。  \n変化がなくて単調といえば単調ですが、でもここは変にコードに沿うよりも*同じフレーズを連呼された方がなんだか説得力があります*よね。繰り返し訴えかけている感じが、よりよく伝わっています。",
+      "translation": "宇多田光〈道〉就是典型的水平取向。B 段幾乎一路使用同一個音，反覆唱「It’s a lonely」的位置也很明顯。\n\n具體來說，第三次重複時，和弦已經改變，旋律卻繼續唱 Mi、Mi、Re、Do。和弦從 IV 走到 V，和弦音成員全部換掉；如果採取垂直思維，這裡可能會把旋律往上或往下平移，改成 Re、Re、Do、Si，或 Fa、Fa、Mi、Re。\n\n說它缺少變化也沒錯，但在這裡，比起勉強配合和弦，*反覆訴說同一句旋律，反而更有說服力*，也更能傳達一再呼喚的感覺。",
+      "source_sha256": "e94f4cd3cdd1e803ce9283c619c309180e6f672277c2a0024f25b921bf27ba34",
+      "translation_sha256": "4c1e7c79014f7848234b4ed4158fec714cd222a9fe7ac5f41eb7ba99d0d03cbe"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "水平志向のメロディは、コード感の提示をメロディが担うことを放棄してコード隊に丸投げし、代わりにキャッチーなフレーズの繰り返しや面白いリズムの提示といった方面に全振りすることによって聴き手を惹きつけることを選択したものと言えます。",
+      "translation": "水平型旋律把交代和弦的工作交給伴奏，自己則專心靠好記的樂句反覆、有趣的節奏等方式吸引聽眾。",
+      "source_sha256": "e80ae71e8477bf26931c7275a9a9bac48f7647e6729445dc7dd8f5b06bb2f12b",
+      "translation_sha256": "d3fc60c6d1404405ccf0ebcff198db88efb949a23481a97ed12d6247f3a2fc8e"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "ですから垂直・水平は、どっちがイイとかどっちが上等とかいう話ではありません。ジャンルや曲のテーマによって変わります。ただやっぱり、水平な目線で見ても垂直な目線で見ても素晴らしいようなメロディは、名曲に仕上がることが多いですね。",
+      "translation": "所以，水平與垂直並沒有誰比較好、誰比較高級，要看曲風與歌曲主題。不過，無論從水平或垂直角度都表現出色的旋律，確實經常能成為好作品。",
+      "source_sha256": "fdc11de78d607a57c37e5b2a01c13f45bfd6ef9507dffdeb0f72d19a0e280b4e",
+      "translation_sha256": "c7669bc2d937ceb0a62c043ede2a3dfbf78a3ef54642c604d17ac4691c884414"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "だから水平オンリーの作り方から一歩先へ進み、コードとの関連性も意識できるようになっていく。そして必要に応じてそれを使い分けられるようになれば、やっぱりそれが最強です！ それがII章の目標です。",
+      "translation": "從純粹的水平寫法往前一步，開始意識到和弦關係，再依需要靈活選用，創作能力自然會更完整。這就是第二章的目標！",
+      "source_sha256": "85044f3b5dcb9e3f8449b4025a16109d3f9305be4e926d3394e11810c9e30afd",
+      "translation_sha256": "4596a87df3cbcf00667dbcc70b73e20ae70c709bbe652b3cfc83f6dd9b0a1184"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "- メロディは「垂直」「水平」という2つの視点で観察することができます。\n- メロディラインの作りを垂直指向的だ・水平指向的だとざっくり分類することもでき、ジャンルによる好みの差がここにもあります。\n- 垂直的なメロディは、コードの響きをよく引き立て、おしなべて情感が豊かになります。\n- 水平的なメロディは、コードよりも旋律自体の内容で表現が左右されます。\n- 2つを上手く使いこなすのが、良いメロディ作りのカギとなります。",
+      "translation": "- 旋律可以從垂直與水平兩種視角觀察。\n- 旋律寫法也能概略分為偏垂直或偏水平；不同曲風對兩者各有偏好。\n- 垂直型旋律能凸顯和弦聲響，通常有較豐富的情緒色彩。\n- 水平型旋律的表現，較仰賴旋律自身的內容。\n- 能靈活運用兩種思維，是寫出好旋律的關鍵。",
+      "source_sha256": "1350c12f0c2f15dc55e699b7ca2465cbe9ac7ff2ad654baf082e7922508e44d4",
+      "translation_sha256": "6ed58e5996d16e89a56f1f3017b356dc043665b9bee13a3680abf880f1b15605"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

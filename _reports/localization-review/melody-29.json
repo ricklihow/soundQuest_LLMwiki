@@ -1,0 +1,1041 @@
+{
+  "section": "melody",
+  "unit": 29,
+  "review_notes": [
+    "逐段確認明朗與搖滾兩種用法、所有音列、四類和弦與同主音小調比較；保留作者未見實例的原意。",
+    "2026-12-01：目視核對原圖，新增 6 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/29-body.md": "97b9724080a593b3867a7ea6c9845012cd779eb244215f5099a7eb27bbaac7cd",
+    "_sources/melody/29-translation-template.md": "69c75917036fe89a2d59030a135cb813a98309b844a5bd2d5032f6d02600f431",
+    "_sources/melody/29-zh-draft.md": "f672c66f81fb4bfa4137e288aed4ed45db21b52034ad8ab32cc0e98892793bcd",
+    "03-旋律篇/03-音階探索/zh-TW/29-混合利底亞調式.md": "0b20cbb3b286acfd83bd1e41f95b9aacd819c05f19bb126f495c8f52a874e501"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.731827+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/29-body.md",
+      "sha256": "97b9724080a593b3867a7ea6c9845012cd779eb244215f5099a7eb27bbaac7cd"
+    },
+    "template": {
+      "path": "_sources/melody/29-translation-template.md",
+      "sha256": "69c75917036fe89a2d59030a135cb813a98309b844a5bd2d5032f6d02600f431"
+    },
+    "draft": {
+      "path": "_sources/melody/29-zh-draft.md",
+      "sha256": "f672c66f81fb4bfa4137e288aed4ed45db21b52034ad8ab32cc0e98892793bcd"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/29-混合利底亞調式.md",
+      "sha256": "0b20cbb3b286acfd83bd1e41f95b9aacd819c05f19bb126f495c8f52a874e501"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい音階を知る*」回です。",
+      "translation": "這一回要*認識新的音階*。",
+      "source_sha256": "2a08319b1c684c42d321497ce6eb9999de7c74e6e2a0b7c47b259b904c9ea551",
+      "translation_sha256": "08e8aef43e13342a9d20c435790241176ad5e7875ee538dd2ae4f86b46c274fb"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "前回に引き続き、「教会旋法」を学びます。ここで学ぶ「ミクソリディア旋法」は、前回のドリア旋法とは異なり、明るいタイプの旋法です。ポップスやロックにおいて活用されているユニークな旋法を知ることができます。",
+      "translation": "延續教會調式，這次的混合利底安，不同於上一回多利安，屬於明亮的類型。它在流行與搖滾中都有獨特用途。",
+      "source_sha256": "3003ca027d119d4288c4c35cf772704ef3ecfd34b46a243679e2a566a1685248",
+      "translation_sha256": "25e8d13da0c10638b0fe2e9b747f888c72898505e3eb716f1389b2ce13c23c37"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”40,20,0,40,30,40,50″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 40、爵士 20、古典 0、影視配樂 40、電子 30、流行 40、搖滾 50。",
+      "source_sha256": "93b338105ae5d9119d0c77d2f56aadd3f004f571ccb055ac7e6e696bcd12ac74",
+      "translation_sha256": "4d7fa371ed4659029d1878c98b24bb35f58529c34688bace3f0e3ef2a90272e0"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "今回紹介するのは、ドリア旋法と同様、ポピュラー音楽で頻繁に活用されている、「**ミクソリディア旋法**」です。",
+      "translation": "這次介紹的**混合利底安調式（Mixolydian）**，和多利安一樣，是現代音樂的重要材料。",
+      "source_sha256": "90b9a95ab2008d42401ff38965434a9fb3e7ecedaf1f9939a960f63d05e35833",
+      "translation_sha256": "4729089d7f6dac35f36856ea688bcfb9bf821899ecf519ca089e4abc451b4154"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 1. ミクソリディアの構造",
+      "translation": "## 1. 混合利底安的結構",
+      "source_sha256": "8f9c933b6c60999822eb85dc4b0390220ace5b1c5ec283cd40ed41cbccc86afa",
+      "translation_sha256": "2de4f513ebe3f86c50574e02e445f60c4835611db4627cd56b67689f6048dd4e"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "まずは前回同様、似ている音階と比較して、構造の違いを確認します。ミクソリディア旋法は、どちらかというと長音階に近いので、「*Gメジャースケール*」と比較します。",
+      "translation": "先與相近音階比較。它比較接近大音階，因此拿 *G 大音階*來看。",
+      "source_sha256": "c4a0f9906fcd78704f3d4fbb8ee2b9f232510a1217e60ddd77d7244748b74bbb",
+      "translation_sha256": "682f42fb9839c494e1a839fbc487b22ac1a5767ff1b2df73eddd2d99a7c1a1b9"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜中心音相同，音階不同\n> 上方：G 混合利底安調式；下方：G 大音階。兩處人物都說：「我是領頭的！」箭頭指向各自的中心音 G。\n> <!-- sq-image-note: melody-29-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "8980e812c09ceb06cdbb54bcb6fede14e8e74ec02a8d191494a5227b1bf534de"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "見比べると、7番目の音が異なっています。「**メジャースケールのシの音を半音下げたもの**」がミクソリディア旋法ということです。",
+      "translation": "差異在第七音。**把大音階的 Si 降低半音**，就是混合利底安。",
+      "source_sha256": "c83381f7c64f468433166b01a971581bebc8dbd2501ba401dc3f43bfae649f12",
+      "translation_sha256": "724b3615435f7a1c2dbe55b1e0ab8a2b1fe05a29d9b83088908f1fef31a4033b"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "この変化はいったいどんな曲想を生み出すでしょうか? これまでの知識から、推測してみてください。",
+      "translation": "這個改變會帶來什麼表情？可以先根據前面的知識推想。",
+      "source_sha256": "3e18bcd78eaaeaac615e4c68b3d3ec32c4cd4881a3ad3fcbcfc478d1b58b4cd2",
+      "translation_sha256": "d484c49ef45e223048487e3f1c58ade41d4f507b3b79aa36f7234196fa9cf0d2"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "## 2. ミクソリディアの曲想",
+      "translation": "## 2. 混合利底安的表情",
+      "source_sha256": "6da780ed733a6e917bc99641a0af4a1e6d38b815daddd53febbb5a4fb081f980",
+      "translation_sha256": "023f81bf2c7d9361e616c0975416f049a8e32237ac4941748083dc2b1372cffc"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "I章のカーネル論を思い出すと、シは「導音」と呼ばれる音。主音へのなめらかな解決を生み出し、メロディに終止感をもたらしてくれる大事な音でした。マイナースケールはそのためにわざわざ人工的にソをシャープさせてまで導音を作ったんでした。",
+      "translation": "Kernel 理論說過，Si 是導音，會平順地解決到主音，形成終止感；小音階甚至為此特地升高 Sol。",
+      "source_sha256": "cc8adb02684f30cc759877f141af820246551111fe21ad535ef2cb8e8a427ec7",
+      "translation_sha256": "91145ad60124fcd3fa21530d5ce40ebf1be3cc75148d178ede37190a4986bb15"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "ミクソリディア旋法は、その*貴重な半音関係を自ら捨てている旋法*です。半音関係が全音関係に変わるのですから、*野生み*や*力強さ*を印象付けるのに適した音階となります。場合によっては、アッケラカンとした*明朗さ*を想起させることも。それでは、実際の音楽をみてみましょう。",
+      "translation": "混合利底安卻*主動捨棄這個珍貴的半音關係*。半音變全音後，便適合表現野性與力量，有時也會帶來毫不扭捏的明朗。直接聽聽。",
+      "source_sha256": "c593e8e7b6aaad530ae7174a3114dbe610e2d790fbef0cc56cf5481508442b30",
+      "translation_sha256": "7b426dd5b637326d96f52cf422b4dba0cff0282d14cf7d8efd3dee9de2023d46"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "### ポップ風の活用",
+      "translation": "### 流行風格的運用",
+      "source_sha256": "9ea5f6552bfdb98a444705f927f9e0da6b350236f7c3b54ca170017dab1aa4ff",
+      "translation_sha256": "a3528e4add6fceb9d4d56ad04c3a3cab10a43b04dab7350c5b8da7da2793cec4"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "こちらは、ミクソリディア旋法の「明朗さ」を活かした典型的な例です。普通のメジャースケールでは出せない奇妙な明るさを醸し出しているのがわかると思います。  \nメジャースケールに戻したものも、聴いてみましょうか。",
+      "translation": "這是活用明朗感的典型，帶有一般大音階不容易產生的奇特亮度。再聽改回大音階的版本。",
+      "source_sha256": "ba2db3e2efb1018ceb0cf95edcc0861f70d8ee1d93a78c8bd6a831e3b7388151",
+      "translation_sha256": "0ea9c60b32f677e031afde4c6447d5f27c9424c5d1ba0cf9bec35e984f244942"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "ちょっとなんだか、クラシカルすぎますね。単調で面白くない。逆に言えば、ドリア旋法やミクソリディア旋法といった教会旋法には、シンプルでもきちんと聴かせられるだけの魅力を備えているということです。",
+      "translation": "是不是突然有些過於古典、單調？換個角度，調式本身就有足夠魅力，即使配置簡單也能好聽。",
+      "source_sha256": "87e3eeef0937b84714e749ccec58645fd1896b0a376db6334c05ac97194b0a24",
+      "translation_sha256": "9c360eb5344dbe8ded943fd67c6f8f7877eef17abeec46059230f175317e1324"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "#### 実際の曲例",
+      "translation": "#### 實際歌曲",
+      "source_sha256": "5e25dfc3a44bfa3e7f77fefd009a227cf6017a4b7e8a54254548f663ca76be69",
+      "translation_sha256": "5115809748c71628356db31ba7eb3c84e6f473ae7348154b5adde75be1a642f2"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "この「明朗さ」は、明るいポップスやゲーム音楽でよく活用されます。",
+      "translation": "這種明朗，常用在活潑的歌曲與遊戲音樂。",
+      "source_sha256": "3c91ffe3230a4288706d385b11b56ca0301083b019087305a043a32e5ab94301",
+      "translation_sha256": "d9084cbcaee325cde609485ce46bc950f4b1cadab607a537e40c369bcb774bf6"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED028TOKEN)",
+      "source_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4",
+      "translation_sha256": "d7a7ba2d98411d01361c41a8044a2ca541aa1e54f999cfaef095a34b20a28da4"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "いずれも、クラシック時代にはない雰囲気の明るさを作り出していますが、それはミクソリディア旋法のパワーなのです。",
+      "translation": "它們都呈現不同於典型古典大小調的明亮，混合利底安是其中的關鍵。",
+      "source_sha256": "0415b628fdfbd943779499c9e3e5afc72e8b6027c1f1e7d4a165928dfca0b811",
+      "translation_sha256": "8bbd32d63bd767356a75a02610afc9a3017484dc54b640900620ae03c5a83a6e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "### ロック風の活用",
+      "translation": "### 搖滾風格的運用",
+      "source_sha256": "c3e62a4594dcf704687863f1d998562519d0946c74030d23901680ad1131389c",
+      "translation_sha256": "a7a6524d3173ec95d498e78d477faaf54d0bc7ab0b1aa72a0b1943869a2f801c"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "上ではポップ風な活用でしたが、「シがシ<sup class=\"symbol-accidental\">♭</sup>になることによる全音段差の力強さ」が特徴ということで、豪快なロック系音楽とも相性ぴったりです。",
+      "translation": "Si 降成 Si♭ 後，與中心之間的全音也很有力量，因此同樣適合豪邁搖滾。",
+      "source_sha256": "d65fe892db192f308e95bdd51029bd4347de027c8a1e81d526080116b8ea637f",
+      "translation_sha256": "913c73fb3a620b2a480c8912ca3d1fc7f5763b54914d9a49913d088da3637b51"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "こういったギターリフで活用されます。トーナル・センターのすぐ下が全音になったおかげで、大胆で力強く勇猛な雰囲気が生まれました。こちらも比較実験として、普通のメジャースケールに戻したバージョンも聴いてみましょう。",
+      "translation": "這類吉他 riff 利用中心下方的全音，帶來大膽、勇猛的感覺。再聽一般大音階版本。",
+      "source_sha256": "b116d052b6f491f6c1fda100068746d4a66e24ebe6e8e6c883f5f5758ffd3086",
+      "translation_sha256": "2127155367ed8719d17b5e74fc1603ab63254b42e1c13b7877edd2f95094cd66"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        30
+      ],
+      "source": "途端に大人しく、ポップな感じになってしまいました。サウンドとうまく合致していません。聴き比べてみると、ミクソリディア旋法の独特なサウンドがよくわかります。",
+      "translation": "突然變得溫順、偏流行，和原本音色不那麼搭。比較後，就能聽出混合利底安的性格。",
+      "source_sha256": "ce6869b77731cec8e22e5d5f27b4ab9941b6b65b5d9d311dbb4632bd49efb9f1",
+      "translation_sha256": "4f54fcd1560c101e7d349f75e320acb76a565317e4a8688b41fe329940eee88d"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### 実際の曲例",
+      "translation": "#### 實際歌曲",
+      "source_sha256": "5e25dfc3a44bfa3e7f77fefd009a227cf6017a4b7e8a54254548f663ca76be69",
+      "translation_sha256": "5115809748c71628356db31ba7eb3c84e6f473ae7348154b5adde75be1a642f2"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        32
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED029TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED029TOKEN)",
+      "source_sha256": "ce3f2f2733c728e0b0056c711813d84c1a71b7c68240d9f2666071cb0a972a9a",
+      "translation_sha256": "ce3f2f2733c728e0b0056c711813d84c1a71b7c68240d9f2666071cb0a972a9a"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "やはり、普通のメジャースケールでは作り出せないレベルの「大胆さ」が感じられますね。とりわけロックでは、「シ<sup class=\"symbol-accidental\">♭</sup>→ド」のモーションをベースが担当することで底から力強さを演出し、一方でメロディではド-ミ-ソの明るいメジャーな雰囲気を出すというような役割分担も見られます。",
+      "translation": "確實有超出一般大音階的大膽感。搖滾也常讓低音負責 Si♭→Do，從底部製造力量；旋律則用 Do、Mi、Sol 呈現明亮的大三和弦，形成分工。",
+      "source_sha256": "556d6a058e05133675c79d3898194aca1582ffd726738c87a9df721b963c01a9",
+      "translation_sha256": "d713db64bfd65f32ff1adef777ec6c6f23503176f3896d37644c57c89fb08185"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "## 3. ミクソリディアの用法",
+      "translation": "## 3. 混合利底安的用法",
+      "source_sha256": "b478fa0810c29861af67da48cb38c6f85ca9dea93f54c0b2e33bd718382637ed",
+      "translation_sha256": "eed002d373a772178e319020b98b19d2e6561093b58679d078a0c92e14921905"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "さて、ここからは前回と同様、曲中でミクソリディア旋法を適切に用いるために必要な知識を入れていきます。まずは話を分かりやすくするために、中心音をC音に移してもう一度ミクソリディアの並びを見てみましょう。",
+      "translation": "接著學習實際安排。先把中心移到 C，方便觀察。",
+      "source_sha256": "aff07da155f6081c7f89f05f6bdfbaf54422df720f34fbf794cf3923fbfd10d5",
+      "translation_sha256": "db56446a2fea00f31dfb617013e5036c979e5369e71051cd6e9401435b9c6829"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "「第vii音を半音下げる」ですから、こういうことになります。この「フラットした第vii音」が、ミクソリディア旋法とメジャースケールの違いを決定づけるものですから、これを「*特性音*」と呼ぶんでしたよね。一応楽譜でも確認すると、こうです。",
+      "translation": "降低第七音，就是這個排列。這個降低音決定了它與大音階的差別，因此稱為*特性音*。樂譜如下。",
+      "source_sha256": "618401e2136e8a20dfeeddab3f08f356f80851017aaab5db5d9a435767bd49cd",
+      "translation_sha256": "2158d8ee05047e089bff431bbef58fcbd798fd229687b4081b5831992781d13b"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "♭がひとつということは、何の調と同じだか覚えていますか? 思い出せなければ、「五度圏」を確認してみてください。",
+      "translation": "一個降記號，是哪個調的音組？想不起來可以查五度圈。",
+      "source_sha256": "6ab827aeeadfb915e5c5468215ed462ca620758f5dd76c918a92c4991bf6a808",
+      "translation_sha256": "6e64a58ec11de888065feb303e06aba2fc337545248eb5adead4b0ca0839563c"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "*Fメジャーキー*ですね！ ですからまた「C音を中心にさせたいメロディと、勝手にF音を中心にしちゃうコードたち」という争いが起きるのかと思いきや、意外とそうでもありません。**よっぽど変なコード使いをしない限りは、きちんとC音を中心に感じさせることが可能**です。この点に関してミクソリディアは、ドリアよりも利用がかんたんです。",
+      "translation": "答案是 *F 大調*。不過，這次不太容易發生中心被搶走的情況；**只要和弦沒有明顯引向 F，通常就能維持 C 中心**。這點比多利安好處理。",
+      "source_sha256": "493ec2b412bc405836bfeac58600243eabc8c6b69a010f4deb52fe4bfd8c086c",
+      "translation_sha256": "e4c12989db071be7d61122db09deac94aee91e5167390b4a8a89c2ad63acb5fa"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42
+      ],
+      "source": "### マイナースケールとの類似性",
+      "translation": "### 與小音階的相似",
+      "source_sha256": "ee95f93f2cfee0ce594008d7a3a114a4d51b24f72aa448354c3b21887952d339",
+      "translation_sha256": "b3d68ff842f20c9d05708e02236f492aae54d83a80307115382623bbdaeb0a27"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        43
+      ],
+      "source": "ミクソリディア旋法の使用においては、むしろ*マイナースケール*との親近性を意識することが重要です。",
+      "translation": "更值得留意的，反而是它與*同主音小音階*的接近。",
+      "source_sha256": "fc7ada6a64df6defc9a734cdcf3ccb5be7d6c7db05e582e0aad7374b45e260e0",
+      "translation_sha256": "435f70fb8ce985e57578e33b941d3ecf9cbf21d8a4f3b07cfeac6779b6cb2485"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜C 大調、混合利底安與小調\n> 由上至下：Cメジャー＝C 大調；Cミクソリディアン＝C 混合利底安調式；Cマイナー＝C 小調。\n> <!-- sq-image-note: melody-29-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "b41cb124d4925dbaed062b40085cfc17dcfa3bb960307e138346ba908e4b1c63"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "こうやって見比べると確かに、シ<sup class=\"symbol-accidental\">♭</sup>音というのは「Cマイナーらしさ」を司る音のひとつであるとも言えます。ちょっとさっきのロック音源を、ミクソリディア旋法からマイナースケールに変えたヤツも用意して、もう一回並べてみますね。  \nSQPROTECTED011TOKEN\nSQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "translation": "Si♭ 也是 C 小調的重要成員。再把剛才的搖滾例子改成小音階，一起比較。\n\nSQPROTECTED011TOKEN\nSQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "source_sha256": "575792314b45376fba55690edf6737746d39c942c1ec5f8c97b117c1bc099395",
+      "translation_sha256": "5be1b084a5d55eb30ad38384c6670fb1a9c8f51a369ad51aea90cd1185efbf43"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "上から順に、メジャー、ミクソリディア、マイナー。なるほど確かに、「大胆さ」「力強さ」という観点でいえば、マイナーとミクソリディアには共通するものを感じます。もちろんミとラの♭があるぶんコッチの方がかなり憂鬱に感じられますけど。  \nもっと言うと、ミ・ラの音を全く鳴らさなかったら、「ミクソリディア」と「マイナー」は区別がつかないということになりますね。",
+      "translation": "由上而下是大音階、混合利底安、小音階。大膽與力量方面，後兩者確實有共同點；只是小音階另有 Mi♭、La♭，因此陰鬱得多。\n\n如果完全不演奏 Mi 與 La，兩者甚至就無法從這些剩餘音判別。",
+      "source_sha256": "1eea2c04ef7113b39bc27de55ba7ea8b61b9638be6c835063ee4c76b1b08bda7",
+      "translation_sha256": "e6edbdb3fb473e14b4bd10bd039b71036f65d7dc8c96497d4107fd7f3b289d32"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        50
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        51
+      ],
+      "source": "こちらは実際にそれをやってみた例。マイナーほど暗くはなく、確かにミクソリディアほどアッケラカンともしていない、「ただただ大胆」という感じに仕上がっていますね。非常にロックらしさがあり、これはこれでよい。まあそのような前提認識をふまえたうえで、具体的な作曲法を見ていくことにします。",
+      "translation": "這是實際省略的例子：不像小調那麼暗，也不像混合利底安那麼明朗，留下純粹的大膽，很有搖滾味。帶著這個理解，再看配置。",
+      "source_sha256": "b6d0ce0bbcdbe5a530c02edb00110795c536e495fddc88263136b93f761f69a1",
+      "translation_sha256": "e52cbc9098a174845893d784cbd66e9aa76e8c184a956ea35f9cb86b65af8e50"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        52
+      ],
+      "source": "### コード使いの配慮",
+      "translation": "### 和弦的安排",
+      "source_sha256": "3810782d575803a93a9ca9b6c0d41e835bab8321973e9ed2ef948ba7df09b601",
+      "translation_sha256": "2d8d35c3626d2c532ab8f62da16ae1d8b44f2b0e7efe2fb470bfe6f3f8904adf"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        53
+      ],
+      "source": "ドリア旋法と同様、とにかく大事なのはIの和音をたくさん使うこと。それによって、キー・トニックの位置をしっかり認識してもらいます。また、この時ミの音をきちんと鳴らし、「マイナーとは違うんだぞ」とアピールしてあげることが、ミクソリディアらしさを出すには重要なことです。",
+      "translation": "和多利安一樣，多用主和弦 I，能讓中心更明確。同時清楚演奏 Mi，表明這不是小調，也是凸顯混合利底安的重要方法。",
+      "source_sha256": "b8bebd01937a4b31ddccc27d46eba2e5c43ae9537cf35fb152fab564535ab062",
+      "translation_sha256": "eebd258d185e90a58f13c585138b636144900ab5f5a0ebdbaa08d7f28b0f8cdc"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        54,
+        55
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜與小音階的關鍵差別\n> 「マイナースケールとの決定的な差別化要素」＝與小音階形成決定性區別的要素。箭頭指向圖中的 E。\n> <!-- sq-image-note: melody-29-015 -->",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "a882aa21a0fdf401fd4cef7bcbd7b392ff7a6c57639b1035dd3fff605a5a13ff"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56
+      ],
+      "source": "ただもちろん、ついさっきの音源みたくロックさを出したいのであれば、あえて鳴らさずメジャーとマイナーの間に行くというのも大いに結構ですけどね。",
+      "translation": "當然，如果想要剛才那種搖滾感，刻意避開三音，停在大小調之間，也完全可以。",
+      "source_sha256": "2664552cf66929c3f5e74d880e36ebaeae43e75e873817d31efc67613bb1d8a2",
+      "translation_sha256": "cbb93b74751bf11bfb0ebca34501bcf7306fc1d1aae3c3da68f9c8aadebc7f94"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        57
+      ],
+      "source": "## 4. ミクソリディア旋法の理論",
+      "translation": "## 4. 混合利底安的理論",
+      "source_sha256": "17a6d11defbc8b701279fa3121e6d508a9885e066b5c45349194b784fa62b3f0",
+      "translation_sha256": "cceda133e59f1c5a64527d0a8fb28eca17e20ba6fbecfc819a5b7d1bf99814b3"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        58
+      ],
+      "source": "では、また前回同様４つの分類でコードの用法をまとめますね。",
+      "translation": "同樣用四類和弦整理。",
+      "source_sha256": "04ebb4095d2aa8f19fba5f9ed956da095ecbc8d8d959e984fb80cca7ed94a75b",
+      "translation_sha256": "a5abbc3f962bf0dc67f9427b56ed1ed6cf4e9338f776ab0dc258305fa7a21be9"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        59
+      ],
+      "source": "### 共通コード",
+      "translation": "### 共通和弦",
+      "source_sha256": "a815e3994e163f4fb55039ea376fc912227d096d866a46ec79b86a7133c5b1df",
+      "translation_sha256": "e7b497629ff9020b76ce003109d9da642655d2b13a9480572a58bf028a810689"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        60
+      ],
+      "source": "特性音で♭がついても影響されず、メジャーキーから変わらぬままのコードが、「共通コード」です。",
+      "translation": "特性音降低後，仍與原本大調相同的和弦，稱為共通和弦。",
+      "source_sha256": "8c500c6003d8fc069dfc93facbad3e3c31eecb173ba15691b0e7dabac0745afd",
+      "translation_sha256": "bb9e874c6006612f83c753d82af86063289d192696c6a8bc4caf6280ee32cf16"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        61
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        62
+      ],
+      "source": "ミクソリディア旋法が、メジャーキーと共有しているコードは、この4つです。圧倒的に多用するのがもちろんI、ついでIVです。",
+      "translation": "共有四個，最常用的是 I，其次 IV。",
+      "source_sha256": "f6de42a15c843e06357642a43333a0be7f0c943c99c1699fbc289d8223026b78",
+      "translation_sha256": "9a9f300ae17d25d2b8b52eabe9905cbfbae750a9f599c1add32044aa1df6e721"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        63
+      ],
+      "source": "一方、II<sub class=\"symbol-quality\">m</sub>とVI<sub class=\"symbol-quality\">m</sub>は実際のところあまり使われない印象です。理由はいくつかあって、まず「大胆で明るい」というミクソリディア旋法のキャラクターに、このマイナーコードがイマイチ合わない。それからVI<sub class=\"symbol-quality\">m</sub>については、ルートのラと特性音のシ<sup class=\"symbol-accidental\">♭</sup>とが強い濁りを生み、絡みがあまりよくないという事情もあります。",
+      "translation": "作者的印象是，IIm、VIm 較少使用。一方面，小三和弦不一定符合大膽明亮的性格；另一方面，VIm 的根音 La 與特性音 Si♭ 相距半音，摩擦較強，搭配不容易。",
+      "source_sha256": "6217ab9606fc1497d1821dd02c4800a531771ea246c12d4fab47220dc62754cb",
+      "translation_sha256": "3572c6032309ba40fbb6dab413a58d217b922024343579c19409fe86d90fb099"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        64
+      ],
+      "source": "### 特性コード",
+      "translation": "### 特性和弦",
+      "source_sha256": "67dc01f7e3c8688fed49f6ae5fa4fbc64e4c178481e08419499a43206ccf185a",
+      "translation_sha256": "db21b86f0b6eb0efd10480e39661ed6a38bc90bde335ef6ff6341446acc1bb70"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        65
+      ],
+      "source": "ミクソリディア旋法の特性音は、フラットしたvii度。それを含み、実践利用できるものが「特性コード」でしたね。ミクソリディア旋法の特性コードは、2つあります。",
+      "translation": "含降低第七音、又適合實作的，是特性和弦，這裡有兩個。",
+      "source_sha256": "f0525589f9cab16d2c4b928e4e971bccfab8410348404588356b0d798841e9fa",
+      "translation_sha256": "a91cb2d8dd5316323dc8b50fcee22293b0a86ee61f03adcd3b8b00a3362d7e34"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        67,
+        68
+      ],
+      "source": "どちらもよく使いますが、勝手がいいのは<sup class=\"symbol-accidental\">SQPROTECTED018TOKEN</sup>VIIの方ですね。もうミクソリディア旋法の曲は、Iと<sup class=\"symbol-accidental\">SQPROTECTED019TOKEN</sup>VIIをリピートするだけで全然成立します。  \n変にシャレたコードを使っても、ミクソリディア旋法の持ち味である「大胆不敵さ」が無くなっていくので、あまり余計なことはしない方がいいのです。",
+      "translation": "兩者都常見，其中更方便的是 <sup>SQPROTECTED018TOKEN</sup>VII。只要反覆 I 與 <sup>SQPROTECTED019TOKEN</sup>VII，就能成立。\n\n太刻意加入花俏和弦，反而可能削弱大膽無畏的特色，不必過度加工。",
+      "source_sha256": "6b9f6c0b3b32f439ec78a49171a993b681a601eeb3ab73a6294cb9c7d8d2a95b",
+      "translation_sha256": "fbae4e29491945c476ad1839edac8ccea82b2f1d1af5feb7bd324004b1d9fcfa"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "### 変性コード",
+      "translation": "### 變性和弦",
+      "source_sha256": "5dc0cad851ba03b17526780a2d34c2f9ea981132336a660feb73d39b122c3405",
+      "translation_sha256": "0f1ea8874e42f65402b149c6dbcb294966d325d028f04660315bd061e8da8ec4"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70
+      ],
+      "source": "特性音によって使いづらくなってしまったコードを、「変性コード」と呼ぶのでした。ミクソリディア旋法には、変性コードがひとつあります。",
+      "translation": "因特性音改變而較難使用的變性和弦，這裡只有一個。",
+      "source_sha256": "982c9357f516066854cde3200d33c799074fe467e2b3153561a20c060c278379",
+      "translation_sha256": "40fba7a836c189cd8ed630315c10d20000105803e71bb9bff3a20232470e22d3"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        71
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        72
+      ],
+      "source": "こちらですね。この不安定な和音は、せっかくの「大胆で明朗」なミクソリディアの雰囲気を大きく損ねることになりますから、まあ使われているのは見たことがありません。",
+      "translation": "它的不穩定會明顯削弱明朗豪邁的氛圍；作者表示，自己沒有見過實際使用的例子。",
+      "source_sha256": "9e359e6a0e910e0d4b86c5e733dc55dc0f9842dabe4681cf05bd2c557b24c173",
+      "translation_sha256": "75d6db0b38a9180539aa5c7b184a18b0c467a76dce214b8985e61be5e65762da"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        73
+      ],
+      "source": "### 補助コード",
+      "translation": "### 輔助和弦",
+      "source_sha256": "9fa545160f8b6ab6d2eed3e8c1144a135b0f6252c83970f0145df9e879bcbbc2",
+      "translation_sha256": "caa967d437e1d28c85dbcaf166d9543fe89d8b9abac2eb854cd4d3f148dc0a78"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        74
+      ],
+      "source": "さらに臨時記号を用いて、彩りをプラスする存在が「補助コード」。ミクソリディア旋法には、補助コードと呼べそうなものがふたつあります。",
+      "translation": "再用臨時記號增加色彩的，是輔助和弦。這裡可考慮兩個。",
+      "source_sha256": "14b6a023160551eef440bb498e83517f68b111c83cc7a481fb96a4cedb5bbcde",
+      "translation_sha256": "c4198b4abf4439cceb975ec6a6e4af55ab93f5396660e2b8368ce81307ad8361"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        75
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        76
+      ],
+      "source": "Cマイナーキーの方から持ってくる、<sup class=\"symbol-accidental\">SQPROTECTED022TOKEN</sup>IIIと<sup class=\"symbol-accidental\">SQPROTECTED023TOKEN</sup>VIのコードですね。ミクソリディア自体がシにフラットというパラレルマイナー系のサウンドをもたらす音階なので、こうした同様のパラレルマイナーコードを合わせることで自然に表現の幅を広げられます。",
+      "translation": "也就是從 C 小調借來的 <sup>SQPROTECTED022TOKEN</sup>III 與 <sup>SQPROTECTED023TOKEN</sup>VI。混合利底安本來就因 Si♭ 而帶有同主音小調材料，再加入其他同主音小調和弦，也能自然擴充表現。",
+      "source_sha256": "b923b323b65df098f49cdc56cc5002a2a0045a7d702a12c91724cc77c65564ce",
+      "translation_sha256": "6635f618ee573fbf5124a3f3ed5af14e04c1b9c3471142a56db2d76b4aab99dc"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        77
+      ],
+      "source": "そんなわけで、Iと<sup class=\"symbol-accidental\">SQPROTECTED024TOKEN</sup>VIIが基本、お好みでIVとV<sub class=\"symbol-quality\">m</sub>を使う。これで十分すぎるというのが、ミクソリディア旋法の世界です。",
+      "translation": "因此，以 I、<sup>SQPROTECTED024TOKEN</sup>VII 為基本，再依需要用 IV、Vm，就已經很足夠。",
+      "source_sha256": "8e848906fab56f258bfe1450db2380ee8994802127c0d4d37c7d9878c2b1d039",
+      "translation_sha256": "15d91ae8600dd25ee5dafc0a87c56ec18aa6001f821266bb142887a15d0ce422"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        78
+      ],
+      "source": "### ポップ/ロックのコントロール",
+      "translation": "### 控制流行感與搖滾感",
+      "source_sha256": "8b4976ccef9af695d6fa884618d16291b74b3701d0b8c7a96910850ba984c854",
+      "translation_sha256": "3ed187fd6375ca57448dd784729983416f3a165dd962eb33de5d9369aaf4d67c"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        79,
+        80
+      ],
+      "source": "先述のとおり、よっぽどFキーっぽい作りをしない限りは、Cミクソリディア旋法の楽曲がF音にトーナルセンターを奪われることはまあありません。「CメジャーとCマイナーの中間くらいなんだなぁ」という認識を持ってメロディメイクをすれば、大丈夫でしょう。  \nただ、ミクソリディアの構成音のうちどこを多く使い、どんなラインを使うかによって、「奇妙な明るさ」なのか「ロック風の力強さ」なのかの印象が結構変わります。",
+      "translation": "除非刻意寫得很像 F 大調，C 混合利底安通常不容易失去中心。大致以介於 C 大調與 C 小調之間的材料來理解即可。\n\n不過，常用哪些音、怎麼安排線條，會明顯影響它偏向奇特的明亮，還是搖滾的力量。",
+      "source_sha256": "b229ac5e383a62b5152d5c82ba64dc4f3006be63bbb269d584d3b7e68c141a6d",
+      "translation_sha256": "7f88fc1e82c0f0d880f897ccdd90c1897cfc2084dedd3d35feffb86a7542b306"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        81,
+        82
+      ],
+      "source": "SQPROTECTED025TOKEN",
+      "translation": "SQPROTECTED025TOKEN\n\n> [!note] 圖內文字譯註｜不同風格的旋律構成\n> 左半「ロック風の構成」＝搖滾風格的構成；右半「ポップ風の構成」＝流行音樂風格的構成。\n> <!-- sq-image-note: melody-29-025 -->",
+      "source_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc",
+      "translation_sha256": "09fe734676c489843e3d8de28f799ee38926bf3775cc1bab78fcf9a1bdab4398"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        83
+      ],
+      "source": "すでにお分かりのとおり、マイナースケールとの共通音である「ファ・ソ・シ<sup class=\"symbol-accidental\">♭</sup>・ド」などを使うと、より短調らしくなり、それが力強さへと繋がっていきます。",
+      "translation": "多用與小音階共通的 Fa、Sol、Si♭、Do，會更接近小調，也帶來力量。",
+      "source_sha256": "11a7a15edc8a79189512b6dc214a7ae9e0ad58a9bf253a75a4837885fab502cc",
+      "translation_sha256": "9bae5ea1a4e2c1150a3d478d0fbb20b5da8f42c1245675a928f46c358cea4420"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        84
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED030TOKEN)",
+      "source_sha256": "514f8ed71a61895996cca28a76a1836c92354c4f95d7d638688bf4cebb3e5b4a",
+      "translation_sha256": "514f8ed71a61895996cca28a76a1836c92354c4f95d7d638688bf4cebb3e5b4a"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        85
+      ],
+      "source": "こちらディープパープルという有名なロックバンドの代表曲ですが、全体的にミクソリディア旋法が使用されています。Aメロでは「ソ・シ<sup class=\"symbol-accidental\">♭</sup>・ド」を中心に動き、「ミ」が全く登場しないので、事実上メジャーとマイナーの中間のような、まさにパワーコード的かっこよさを生み出しています。",
+      "translation": "這首 Deep Purple 代表作，整體採用混合利底安。A 段以 Sol、Si♭、Do 為主，完全不出現 Mi，形成介於大小調之間、很像強力和弦的酷勁。",
+      "source_sha256": "8c88a60974560e32c537c43260cd6e74fc0dee275ca0724fd700245c4612135e",
+      "translation_sha256": "65311e7932f11b0fac52b1143c4ffcc6e26fa98bee805486fa829fb540052db7"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        86
+      ],
+      "source": "一方で上譜右側の「シ<sup class=\"symbol-accidental\">♭</sup>・ド・レ・ミ」というラインはかなり特徴的で、*すべて全音差*になっていますが、これが「異常な明るさ」を生み出す要因になるのです。メジャースケールの場合、全音差が3連続するのは、ファ〜シの区間ですが、両端のファとシが強傾性音で外に引っ張られていくため、この4音を中心にしてラインを構成するのはまあ珍しい出来事です。",
+      "translation": "相對地，Si♭、Do、Re、Mi 是*連續三個全音*，會帶來特別的明亮。一般大音階的連續三個全音是 Fa～Si，但兩端都是強傾向音，往外拉，因此少以這四音作為主軸。",
+      "source_sha256": "8036dcd111ecc02c8ecd36ef98d5cd40793cdba5739908ccc172d087552a3760",
+      "translation_sha256": "a070ea447e9e55cfa381401b89e0b8ec85043d85266bcde60666258e24ef20b5"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        87,
+        88
+      ],
+      "source": "SQPROTECTED026TOKEN",
+      "translation": "SQPROTECTED026TOKEN\n\n> [!note] 圖內文字譯註｜傾向性\n> 兩處「傾性」都表示「傾向性」，沿橘色箭頭分別指向較低、較高的穩定音。\n> <!-- sq-image-note: melody-29-026 -->",
+      "source_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab",
+      "translation_sha256": "c3e3b6a4969c7f65af606ec53a75852aee16a50113f7563d4bb8e7dae70542ff"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        89
+      ],
+      "source": "特にIの和音上では困難。それゆえメジャースケールの音楽ではこの「3連続全音」が目立った立ち回りをすることはほとんどありませんでした。",
+      "translation": "尤其在 I 和弦上，更不容易這麼寫。",
+      "source_sha256": "678a06f3a3af93fef88b7843d48f463b8e2a0fed5f5939920a971b5505018378",
+      "translation_sha256": "9f5806aeb2f25b485b5b90c9605092d1d31b3e843228dee7fd5e548be9aab433"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        90
+      ],
+      "source": "しかしミクソリディア旋法の場合、「シ<sup class=\"symbol-accidental\">♭</sup>・ド・レ・ミ」は実にバランスの良いメンバーとして機能します。両端のふたりも、シ♭は中心音であるドへの上行は自然な「終止」として感じられるし、ミは弱傾性音(そのうえ明るさを象徴する音でもある)ですから、この4人を使ったIのコード上でのメロディメイクは、ミクソリディア旋法ではスタンダードな構成です。",
+      "translation": "混合利底安卻不同。Si♭ 上行到 Do，很自然地形成終止；Mi 則傾向性弱，又代表明亮。這四個音在 I 上搭配得很平衡，是常見寫法。",
+      "source_sha256": "88ba3e84f38665161ef2253a9d8fce39d190cc91ad98fc38fc1baa43c45e71a5",
+      "translation_sha256": "6203dbe0cf6f4b0869b794fd417bc3629e1b5759ab24f90af9a997e3211333c4"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        91,
+        92
+      ],
+      "source": "SQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED027TOKEN\n\n> [!note] 圖內文字譯註｜混合利底安的旋律傾向\n> 「終止」＝終止；「弱傾性」＝弱傾向性。原圖將 B♭→C 標作終止，E 上方另標弱傾向性。\n> <!-- sq-image-note: melody-29-027 -->",
+      "source_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8",
+      "translation_sha256": "455f9967fa3fecc742064bf6334cf105f1aacb26614a5b924401a74e2a63097e"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        93
+      ],
+      "source": "この「連続全音」が前面に現れてくると、「聞き慣れない奇妙なポップ感」へと繋がってきます。たとえば「シ<sup class=\"symbol-accidental\">♭</sup>→ド→ミ」なんていうフレーズは、「シ<sup class=\"symbol-accidental\">♭</sup>→ドの明朗な全音差」「シ<sup class=\"symbol-accidental\">♭</sup>-ミの奇妙な増4度」「ミの明るさ」など、ミクソリディア旋法のキャラクターが詰まったラインですね。",
+      "translation": "當連續全音突出，就容易形成陌生而奇特的流行感。例如 Si♭→Do→Mi，同時包含全音的明朗、Si♭ 與 Mi 的增四度奇異感，以及 Mi 的亮度，濃縮了這個調式的特色。",
+      "source_sha256": "e67981a1a957c10aeea7771885ef28a6547761bafa8182fd97ac2e6a2a9d1ad3",
+      "translation_sha256": "e1abf06a16aa96c7fc72567f6186eb1b1032375b673f0bbc3fba9d04e7bd173c"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        94
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED031TOKEN)",
+      "source_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821",
+      "translation_sha256": "56ed46c445a24180040e1bba385ef5be0ed936c27de9a805b1b32bf358323821"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        95
+      ],
+      "source": "こちらはテクノ界の帝王クラフトワークの楽曲。「シ<sup class=\"symbol-accidental\">♭</sup>→ド→ミ→ファ→ミ」というフレーズが中心になっています。「ポップな方のミクソリディア旋法」が全開で演出された結果、かなり奇妙なサウンドに仕上がっています。",
+      "translation": "Kraftwerk 這首作品，以 Si♭→Do→Mi→Fa→Mi 為中心，充分展現偏流行的混合利底安，也因此有很奇特的聲響。",
+      "source_sha256": "7582d07678824a93083158fe0bf91b7cb035c4924b28ed8f93a935591e60be36",
+      "translation_sha256": "795f0069f6404d5ee0a13306e15431f2a290e09476302d154de45330f5ba3632"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        96
+      ],
+      "source": "この「ロック系ミクソリディア」と「ポップ系ミクソリディア」の節回しの違いを注意すれば、「ロック風の大胆なメロディを作ろうとしたはずが、なんか不思議なポップ風になってしまった・・・」などという事態は避けられます。",
+      "translation": "留意搖滾型與流行型的線條差別，就能避免本來想寫豪邁旋律，卻不小心變成神奇活潑的效果。",
+      "source_sha256": "379f980068cf55afbda433a094fc1cd58c1af5cbd47e7e3634c0fe05f00385a4",
+      "translation_sha256": "4576d3ee5866e36caf63f99aad667285b03035d3ea608d5ce843dcd39f7d48f7"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        97
+      ],
+      "source": "教会旋法は、曲全体に使ってもよし、特定パートにだけ使うのもよし。民族調のドリア旋法と、明るさ・大胆さのミクソリディア旋法。この2つを選択肢に加えることで、曲作りの幅はさらに広がっていくでしょう。",
+      "translation": "調式可以用整首，也可以只用在某一段。把民族風的多利安，以及明朗、大膽的混合利底安加入選項，創作空間就更寬了。",
+      "source_sha256": "7e41d8ad2ef2d8b256f8c75b6a0cf4c39fac0bb07ac22e00d3719476ee93ca13",
+      "translation_sha256": "65673855f684730698625d11f9750e6627ceeb081b2abe904d70cc8b18fbc339"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        98
+      ],
+      "source": "## 今回のまとめ",
+      "translation": "## 本回小結",
+      "source_sha256": "1de573b48627e1a5fd6f38e624e391b10d1570be75a5b7906d57cf8812c0e9e1",
+      "translation_sha256": "48a57ff95451b065d951ffb41d74541e2b5eac213eb798c41c7604b0b9ef13bf"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        99
+      ],
+      "source": "- ドリア旋法と同様に、ポピュラー音楽との親和性の高いのが「ミクソリディア旋法」です。\n- ミクソリディアは、長音階の第vii音を半音下げたもので、力強さや明朗さをもたらします。\n- ミクソリディアはメジャーとマイナーの狭間にあるような音階で、第iii音の使用頻度が明るさに大きく影響します。",
+      "translation": "- 混合利底安與現代流行、搖滾有很好的相容性。\n- 它是大音階降低第七音，能帶來力量或明朗感。\n- 它介於大小調之間，第三音的使用頻率，會明顯影響亮度。",
+      "source_sha256": "4b16e2f8d648c60e24f98c62917713b3559e20c3eaa36ea51dc56fc7c8455eaa",
+      "translation_sha256": "0ad3669f0969c10e5dadb261b7eb6aa247ee4c3bdd4d2ebd99bd588cc57fcbb5"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

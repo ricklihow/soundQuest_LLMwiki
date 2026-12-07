@@ -1,0 +1,564 @@
+{
+  "section": "prerequisite",
+  "unit": 2,
+  "review_notes": [
+    "イロハ／ABC／唱名起源、完整聖歌、升降記號表、等音的調律差異、八度編號三種慣例及三則註腳均逐段核對。",
+    "保留拉丁歌詞的唱名教學用途，另補中文譯註；八度編號差異改回未限定相差一個八度，與原文一致。",
+    "2026-11-29：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/02-body.md": "e24fb29fffb8b7970f0be1f91ca6ae42a74ab517199358cae7ac250caca2d002",
+    "_sources/prerequisite/02-translation-template.md": "41a2b7cd3b730dfbe8f540fa6237eb612069cab313678953a953626156ea26d6",
+    "_sources/prerequisite/02-zh-draft.md": "987675920613a5ae5ec5e50a9e32365fa66af9c58818225ced1cb39c1e4fa0f7",
+    "02-準備篇/zh-TW/02-認識聲音的名稱.md": "68d861a79f255bad5a7eb095a2755ebdd7f608e9fde0d66a877385e5232528ed"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.397068+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/02-body.md",
+      "sha256": "e24fb29fffb8b7970f0be1f91ca6ae42a74ab517199358cae7ac250caca2d002"
+    },
+    "template": {
+      "path": "_sources/prerequisite/02-translation-template.md",
+      "sha256": "41a2b7cd3b730dfbe8f540fa6237eb612069cab313678953a953626156ea26d6"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/02-zh-draft.md",
+      "sha256": "987675920613a5ae5ec5e50a9e32365fa66af9c58818225ced1cb39c1e4fa0f7"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/02-認識聲音的名稱.md",
+      "sha256": "68d861a79f255bad5a7eb095a2755ebdd7f608e9fde0d66a877385e5232528ed"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 色々な名前",
+      "translation": "## 1. 各種不同的名稱",
+      "source_sha256": "4c25f4dc62aaee06b8ba306fcbeb02a5858cc57c328595f2a6aa53ac16f11721",
+      "translation_sha256": "00874075f1b7a36fd87a4d4586c7568e61a489d9efff6aca7b56952beb1a8078"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "音楽理論の勉強のスタートとして、はじめに整理しておきたいのが、*音の名前*に関する知識です。音の名前といえばもちろん「ドレミファソラシド」が思い浮かびますが、でもコード進行の話になると「C-F-G」のようにアルファベットが登場したり、「ハ長調」「ト短調」なんて風にカタカナが登場したりしますね。この辺りを整理してから進んでいきたい。",
+      "translation": "開始學樂理，首先要整理的是*聲音的名稱*。你可能先想到 Do、Re、Mi、Fa、Sol、La、Si、Do，但講和弦進行時，又會看到 C–F–G 等字母，日文還有「ハ長調」「ト短調」這些寫法。先釐清它們，再繼續往下。",
+      "source_sha256": "4871b7ad62ab9d9224c050729d8851dd376c4738029accce8e62b6a7162ce3c3",
+      "translation_sha256": "9378c9e4d5be3a780fe9154c9785f653edd0a202a49f68fa6b4691556e8467a6"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ドレミ、ABC、イロハはそれぞれ同じような音の高さを表す表現法です。3つをまとめて表にしましょう。",
+      "translation": "Do–Re–Mi、ABC，以及日文的イロハ，都是表示音高的方式。把三者整理成表格如下。",
+      "source_sha256": "c10028f2065e480a344a32e4f512ca1e78d449bd6bc3e505b3af8b7ea4b95456",
+      "translation_sha256": "772ccab9dfb41a52e7aab6dfb3c3c14de6d6e68cd43cee4e12033590fd37ee42"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3,
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜日文唱名與音名的對照\n> 由左至右：\n> | 日文唱名 | 台灣常用寫法 | 英文字母音名 | 日本式音名（保留原字） |\n> | --- | --- | --- | --- |\n> | ラ | La | A | イ |\n> | シ | Si | B | ロ |\n> | ド | Do | C | ハ |\n> | レ | Re | D | ニ |\n> | ミ | Mi | E | ホ |\n> | ファ | Fa | F | ヘ |\n> | ソ | Sol | G | ト |\n> | ラ | La | A | イ |",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "41a07e739641c41a0929e75509c6cbe86f0795fe27548b9c18c23db7d130b548"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "「A」＝「イ」＝「ラ」で、あとはそこから順に対応していきます。**アルファベットのスタートであるAが、ドではなくラだ**ということを覚えてください。",
+      "translation": "A＝イ＝La，其他音再依順序對應。請記得：**字母的起點 A，對應的是 La，不是 Do。**",
+      "source_sha256": "54b65a7137375304d3b37afb73d525773f72719231d5e8ff88f0914e90c70bbb",
+      "translation_sha256": "1cbdcc6f757eb8ca1a3e148c7f75c2de8a4790bcfe66a182a23d1005500c7399"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "### イロハ",
+      "translation": "### 日文的イロハ",
+      "source_sha256": "99a26ca25e931bea905d22891739d40c78b3781b668203cd3d100d879d0f6d35",
+      "translation_sha256": "dbe01085da29c57c27a9ec3d291cf1f022b635fb67371b76f3d50b0e70985ab3"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "イロハは、言うまでもなく古い日本で編み出された呼び方ですね。「ハ長調」や「ト音記号」といった言葉で見かけることが多い。日本の学校の音楽教育でこのイロハがまだ使われているために生き残ってはいますが、*ポピュラー音楽界でこれが使われることはほとんどありません*。アイウエオが当たり前の今となってはABC以上に順序が分かりにくいですね。このサイトでも、一切使わない方針で進めていきます。",
+      "translation": "這是日本早期採用的命名方式，常見於「ハ長調」（C 大調）、「ト音記号」（高音譜號）等名稱。因為日本學校音樂教育仍在使用，才一直保留到現在，但*流行音樂界幾乎不用*。對已習慣現代五十音順序的人來說，甚至比 ABC 更難掌握次序。本站也決定不使用這套名稱。",
+      "source_sha256": "0b9437ad856966cbdf9ab7d75f425bb45fca5d5e0a3652e462e165ff4a1bf47f",
+      "translation_sha256": "4d6478bbcb9b202cd30cd3f96eb415429d92a42e65807d4ec9c7393db632f0d0"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "### ABC",
+      "translation": "### 字母音名 ABC",
+      "source_sha256": "b645031ba6445040b381e6c5ebdb258fecad9cc64320d7c26b514c8273a8c3e8",
+      "translation_sha256": "b7fd611bb98e7e8c6cdd620407ef11e7d9877091aa614a072b3332835e66abcd"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "その「イロハ」のヨーロッパ版に相当するのが、「ABC」で、これが欧米でのスタンダードということになります。日本では、音の名前といえばドレミですが、コードの名前などについてはこのABCを元にした名付けが使われています[^sq-1]。",
+      "translation": "相當於日文イロハ在歐洲的版本，就是 ABC，也是歐美的標準用法。日本談單音時常用 Do、Re、Mi，但和弦命名則以 ABC 為基礎[^sq-1]。",
+      "source_sha256": "1810348a2f53ef2053d9a97c872045ea14582af3fb2a5f990c873249af0db1f3",
+      "translation_sha256": "c3a1082bcffba514e382564d44884e4506c299cf2ad9364bccb7ca405f8cc8c8"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "このABCは「コードの名前」にだけ使うと思っている人もいるかもしれませんが、これはそもそも「音の名前」であり、結果として「コードの名前」にも使われるようになったという歴史の流れがあります。",
+      "translation": "有人可能以為 ABC 只用來命名和弦，但歷史上，它本來就是音名，後來才也被用於和弦名稱。",
+      "source_sha256": "f2d59895c44e03d638522c2bcee5c3ca89aed7ae385f52cd12ec0cb7b0f26e21",
+      "translation_sha256": "8eaca908abb369a9d0afb641bb72273f8e26eeb3b8083e802fe09375ed81d678"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11,
+        12
+      ],
+      "source": "SQPROTECTED001TOKENJoseph Gehot, “A Treatise on the Theory and Practice of Music in Three Parts”, p11 (1786)",
+      "translation": "SQPROTECTED001TOKEN\n\nJoseph Gehot，《A Treatise on the Theory and Practice of Music in Three Parts》，第 11 頁（1786）",
+      "source_sha256": "13fc5ffab7c75fa23e38826ab038c248649cc41c006605e383d5304b7286b1c9",
+      "translation_sha256": "756fae611e87c736528c0800deda6f8bcffacd7961d962c7a6984effdfcdba83"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "こちらはやや古めの資料。ご覧のとおり、鍵盤の一音一音にABCがあてられているのです。このサイトでも、しばらくは馴染みのあるドレミを使いますが、少しずつ「a音」「c<sup class=\"symbol-accidental\">♯</sup>音」といった英語表現に移行していきます。",
+      "translation": "這是一份較早的資料，可以看到鍵盤的每一個音都配有字母。本站初期也會先使用大家熟悉的 Do、Re、Mi，再逐漸改用「A 音」「C♯ 音」等字母表示。",
+      "source_sha256": "a807913a217c2fc9330a73377ffd96a0729f7c93004b327801fc3fbe61206897",
+      "translation_sha256": "a673f4b703f461010a0a8900cd94e67b574ea1ba85ac765ef311f5244ae19b7a"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "### ドレミ",
+      "translation": "### 唱名 Do、Re、Mi",
+      "source_sha256": "8a426e11dfbfcf2cf73cecbcf639a17bc2d4cd0fb77b1a21610cb4b059882dea",
+      "translation_sha256": "beb039e173c7f10a8e51f949ca65280e09013a83ca3ca73d71cf43ee4cc03aa8"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "では我々が親しんでいるドレミはどこから来たのかというと、11世紀イタリアの*グイード・ダレッツォ*という音楽理論家のアイデアが元になっているとされます。彼はラテン語の宗教歌の中から、各フレーズの始まりがちょうどドレミ…と綺麗に上がっていく曲を見つけました。",
+      "translation": "至於熟悉的 Do、Re、Mi，據說源自 11 世紀義大利理論家*阿雷佐的圭多*的想法。他在拉丁文宗教歌曲裡，找到一首每句開頭的音恰好依序上行的歌。",
+      "source_sha256": "0ce9decb47c547f9e3fa168f9fa994bba86d8dfa16c78ff72927f47bfc2ea151",
+      "translation_sha256": "28f6aa92229313a656c017cedcdfd25bf481aa119c46987fa748724b2d7b9933"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "その歌と歌詞がこちら。",
+      "translation": "歌曲與歌詞如下。",
+      "source_sha256": "b9250d0f8f29815005b2b1b718a35dc506ebf6c78833072c3b0bf793e7b07427",
+      "translation_sha256": "be4db606e267736d1175633fbc513d62574305da18616d76bae9d7e3bbca0aed"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "> *Ut* queant laxis  \n> *Re*sonare fibris  \n> *Mi*ra gestorum  \n> *Fa*muli tuorum  \n> *So*lve polluti  \n> *La*bii reatum  \n> *S*ancte *I*ohannes",
+      "translation": "> *Ut* queant laxis  \n> *Re*sonare fibris  \n> *Mi*ra gestorum  \n> *Fa*muli tuorum  \n> *So*lve polluti  \n> *La*bii reatum  \n> *S*ancte *I*ohannes\n>\n> 〔譯註：歌詞大意是「聖若翰，為使你的僕人能以舒展的聲帶，歌頌你事蹟的奇妙，請除去我們不潔嘴唇的罪」。上方保留拉丁文，是為了對照唱名所取的音節。〕",
+      "source_sha256": "656e6b98ae3cf1753653d5e471bbf37c5081ca800bdfec20ed1fd0844575cf3c",
+      "translation_sha256": "3b143945b5b1eecb4ef1872ba422cd3758b891214afda43ea5162ac447b5d926"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "この歌を歌えるようにしておけば、いつでもすぐに音の高さが確認できるじゃないか! という発見です。これが次第に発展し、**各フレーズの頭文字「Ut,Re,Mi,Fa,So,La,Si」が音の名前として使われるようになりました。** ですから「ド」は大昔には「Ut」と呼ばれていて、これは後に歌いやすさのために置き代わりました[^sq-2]。",
+      "translation": "他的發現是：只要會唱這首歌，就能隨時確認音高！後來逐漸演變成，**用每句開頭的 Ut、Re、Mi、Fa、So、La、Si 來稱呼音**。因此，很久以前 Do 其實叫 Ut，後來為了好唱才改名[^sq-2]。",
+      "source_sha256": "d0033dbe21cd8efe33f4938e7c12d9b4de6450d1086678267bcd2e49ec3731d2",
+      "translation_sha256": "f5b93bd510f5c09fc2d9e46f2fcd647fac3d764d53e0c3b9f35f28ecbfb8d1c6"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "ドレミは歌詞から取られたこともあって、歌いやすいというメリットがあります。加えて音楽理論をまとめるうえで非常に重要な役割も担っていて、それはもう少し後の記事で紹介することになります。",
+      "translation": "這套名稱取自歌詞，因此有容易唱的優點。它對整理樂理也有重要作用，稍後的文章會再介紹。",
+      "source_sha256": "35270018b4d5b9c0751c67101132dcafb671eef5ea1414699d57c9d1b1a821ff",
+      "translation_sha256": "a870650bf8b46d18ca1d5c6ea04e46997d0f609ee9dc9bee3b011cdb6b2efff5"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21
+      ],
+      "source": "## 2. シャープとフラット",
+      "translation": "## 2. 升記號與降記號",
+      "source_sha256": "254c20d25c53131d9862d3c2a333f556f21b3fca674a6ac8f5a1d7dc6c87b928",
+      "translation_sha256": "a22bb4978f3ec042f0163486f88366afec21bbae61168c30c813598e2e0de1ac"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        22
+      ],
+      "source": "「ドレミ」と同じくすっかりお馴染みの音楽用語で「シャープ」と「フラット」がありますが、これは英語です。せっかくなので、これらの日本語版もここで述べておきたいと思います。",
+      "translation": "和 Do、Re、Mi 一樣熟悉的 sharp、flat，其實是英文。既然談到名稱，也一起介紹日文的對應用語。",
+      "source_sha256": "523d0e90e4704fc1fb89967c400a1a274cd18e892716c38c6e5fcd86ffd06f34",
+      "translation_sha256": "2b05310557d51caf562fa46939e82f82022b52c44e8c9ba56ed5eb050863569d"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "シャープとフラット",
+      "translation": "升記號與降記號",
+      "source_sha256": "8e2739cc5fe03af0d4f5d32726cdcce197d752a46340fa7aaffe74636bea4db1",
+      "translation_sha256": "4dff3a03d9bb401a992a4ebfd95b0a95f2250a06cbb691c46ba995480f99e5a3"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "| 言語 | ♯ | ♭ |\n| --- | --- | --- |\n| 英語 | シャープ | フラット |\n| 日本語 | 嬰(えい) | 変(へん) |",
+      "translation": "| 語言 | ♯ | ♭ |\n| --- | --- | --- |\n| 英文 | sharp（日文音譯：シャープ） | flat（日文音譯：フラット） |\n| 日文 | 嬰（えい） | 変（へん） |",
+      "source_sha256": "d9bdba60936b8dbafa3b1936d0f9938911f4787a895ca20c52de69904a8fbd50",
+      "translation_sha256": "ba71a069446673b84e639a122f466c5cafb84c0b6dde89ae1ca2205f028cd2e2"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "ですからたとえば「F<sup class=\"symbol-accidental\">♯</sup>」は日本語で言うと、「嬰ヘ」となります。こちらについてもやはり、日本語は使わない方針でいきます。",
+      "translation": "例如 F♯，用日文音名就叫「嬰ヘ」。本站同樣不採用這套日文名稱。台灣一般稱「升 F」。",
+      "source_sha256": "db56df5bf7857fbc2680f00f37c0c1f7ddf6fef01b82510d4cfb1dfc80efdc94",
+      "translation_sha256": "c249e7979cf2a8c666ef44b5f038f17c7fd9351a02d1685c96fe19cb7a16dd6e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "### 異名同音",
+      "translation": "### 等音",
+      "source_sha256": "ec715ba0e61ee093b4d1fe7cef77b6ac93b1384cfb59f677ba709da73dc1a0d6",
+      "translation_sha256": "9617df4b30f19a0e00e3b9d08552f07b90d5faa7f98e13f1b371a36257ed21b3"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "ちなみに、「ソ<sup class=\"symbol-accidental\">♯</sup>」と「ラ<sup class=\"symbol-accidental\">♭</sup>」のように、音楽の世界ではひとつの音を複数の言い方で表すことができます。このような関係を、**異名同音<sub class=\"eng\">enharmonic/エンハーモニック</sub>**であるといいます。",
+      "translation": "例如 Sol♯ 與 La♭，音樂裡同一個音可以有不同名稱。這種關係，稱為**等音（enharmonic；日文作「異名同音」）**。",
+      "source_sha256": "2a51eb1c3b800834a9fb619fbdb4ade6cd92704c84d1a4ce7b91bbf13cc24078",
+      "translation_sha256": "2651bdd94f5696b8cd367043caa0ba1364cb39a5d7aab07fbf16d2a8b183f5aa"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28,
+        29,
+        30
+      ],
+      "source": "SQPROTECTED002TOKEN「ソ<sup class=\"symbol-accidental\">♯</sup>とラ<sup class=\"symbol-accidental\">♭</sup>は異名同音」",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜同音異名\n> 「ソ♯ もしくは ラ♭」＝「Sol♯，或 La♭」。兩種名稱指向圖中同一個黑鍵。\n\n「Sol♯ 與 La♭ 是等音」",
+      "source_sha256": "4ff383e087621dbf7411c68ea6a238ab0d32709fa5891be5cf3e2c559f7cde9a",
+      "translation_sha256": "90fd0e929db2b8566733dfce783e495afc52a71c6a54fd1095ccf73a097209e6"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31
+      ],
+      "source": "こうやって鍵盤がポンと置いてあるだけだったら、どちらで呼んでも何の違いもありません。ただ実際の楽曲においては、「今はこういう流れ、こういう状況だから、こっちで呼んだ方がふさわしい」という分別があって、楽譜ではそういう分別に基づいて音をきちんと書き分けます。",
+      "translation": "如果只是單獨擺一個鍵盤，怎麼叫都沒有差。但在實際樂曲中，會依當下的進行與情境，判斷哪種名稱更適當；樂譜也會據此區分寫法。",
+      "source_sha256": "6965334d89254c6d997e38ff2a14d8eba97c145756249b989e395818d80b16b8",
+      "translation_sha256": "b84eb7c4b765076ee1c752888835d9354e13a08ae727600ce0b140e469816837"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        32
+      ],
+      "source": "それこそヴァイオリンやボーカルのように音の高さを無限に細かく調整できる楽器においてはどちらで書かれているかによって微妙に違う音をとるだとか、採用する調律(チューニング)のシステム次第ではどちらかによって実際のピッチが微妙に変わるとか、そういった高度な次元のトピックも絡んできたりして、ここはなかなか奥の深いところです。",
+      "translation": "對小提琴、人聲等能連續微調音高的樂器，寫成哪一種名稱，有時會影響實際採取的細微音高；使用不同調律系統時，兩種名稱對應的實際音高也可能略有不同。這些都涉及更進階、很有深度的問題。",
+      "source_sha256": "cfd85bc1a770088fc775680a5718ee8df670e9369d97893530bee45c8073df60",
+      "translation_sha256": "a6f264ae3fdc902e3f9c62f6b099380f9e9d6d72ad0b6aef87d39109eae5060f"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        33
+      ],
+      "source": "とはいえ異名同音をどう書き分けるかは、これから理論の知識を入れていく中で並行して学んでいくことになるので、現状はまだ何も気にしなくてかまいません。",
+      "translation": "不過，等音應該怎麼區分書寫，之後學樂理時會一併學到，現在還不用操心。",
+      "source_sha256": "a5119435064021bac4826958a4122e00dd434f0d3c67351fa33bb8021d263637",
+      "translation_sha256": "52a97de0133252aa76155e1073637e0316542c5f4b31cf1fc0b827c3dc59b35e"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        34
+      ],
+      "source": "## 3. オクターブへの番号づけ",
+      "translation": "## 3. 為八度加上編號",
+      "source_sha256": "7c2478a4c2813281f8b9819d48368d463da611773bc9b8052da7dabc103b45aa",
+      "translation_sha256": "2acbcc59c8302f659d07a016d99b3b452959d3bf0c366f3477e85c4f91cd6845"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "音名それ自体には、どの高さのオクターブかという情報は含まれていないので、たとえば「ラ」の音とか「A」の音とかいっても、それが実際にどの高さなのかは分かりません。そこでDAWをはじめとした各環境では、**数字を使って高さを表現する**という方式がとられています。",
+      "translation": "音名本身不包含八度位置，所以只說 La 或 A，還不知道實際指哪一個音高。因此，各種環境，包括 DAW，都會**用數字表示八度位置**。",
+      "source_sha256": "899a04d76069d2a489fd3c19588a9f3554440b172ef7a5d060eea4982f2cdbe7",
+      "translation_sha256": "35b0434d6b16ebcebceec97a32c0330ef3dcde746cfdf7a2400263513c8e30a7"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "SQPROTECTED003TOKENBitwig Studioの場合",
+      "translation": "SQPROTECTED003TOKEN\n\n以 Bitwig Studio 為例",
+      "source_sha256": "e6c0768ed579295a4fa7cb0a7b2599942e2ad4359ebde757e4bf2930f23464cb",
+      "translation_sha256": "a63673a682752233b7ef2ecd87409ae6c81472b9cddba07af2e79886169c9632"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "たとえば*C3*より1オクターブ高い音だったら、それは*C4*と呼ぶ。そんなふうにして音の高さの違いを区別するわけです。ただし注意点があって、**番号のつけ方の規格が統一されていない**のです。",
+      "translation": "例如，比 C3 高一個八度的音叫 C4，就是這樣區分。不過要注意：**編號慣例並沒有統一。**",
+      "source_sha256": "48142c414cd3d526f20e35dc73b938cdf30bec3a51b55eff10788f5aa2be7ab6",
+      "translation_sha256": "695fbd21df63586826a1b43a30f1078dc6ef40d3390586702774dc6a96af5fa7"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED004TOKEN\nSQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED004TOKEN\nSQPROTECTED005TOKEN",
+      "source_sha256": "f70472f728f7be6ddf4dfe28e68bd127eeaa7541ba941a6bf23b211aa3101f4f",
+      "translation_sha256": "f70472f728f7be6ddf4dfe28e68bd127eeaa7541ba941a6bf23b211aa3101f4f"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        40
+      ],
+      "source": "たとえば88鍵のピアノで見て真ん中くらいにいるこのドの音、通称を**中央のド<sub class=\"eng\">Middle C</sub>**というのですが、そもそも*これをCのいくつと呼ぶのかが定まっていません*。メジャーなところでは、これを「*C3*」と呼ぶ勢力と、「*C4*」と呼ぶ勢力がいます。",
+      "translation": "88 鍵鋼琴中間附近的這個 Do，俗稱**中央 C（Middle C）**，但*它究竟叫 C 幾，並沒有一致的命名方式*。常見的兩大派分別叫它 C3 或 C4。",
+      "source_sha256": "79ee97245c212a88c347586fe81053c4e64ca68c5fb5d5d091d46fdcf2b94c1a",
+      "translation_sha256": "ac8709202d44635a81033af051d865a5eb1dd0ae75e334cea532447963e229bb"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "| 表記 | 採用してるところ |\n| --- | --- |\n| C3 | YAMAHA, Apple, Native Instruments, Ableton Live, Cubase, Studio One, Pro Toolsなど |\n| C4 | Roland, Korg, Sibelius, Dorico, Melodyne, SPNなど |\n| C5 | FL Studioなど |",
+      "translation": "| 寫法 | 原文列舉的採用者 |\n| --- | --- |\n| C3 | YAMAHA、Apple、Native Instruments、Ableton Live、Cubase、Studio One、Pro Tools 等 |\n| C4 | Roland、Korg、Sibelius、Dorico、Melodyne、SPN 等 |\n| C5 | FL Studio 等 |",
+      "source_sha256": "06b87b5e085fecd89a7b391954e25d3d631c5d812a3513bb2731224fcd7eb405",
+      "translation_sha256": "d2b2d27487c5e6c074592005ecc03a3c8db3fc899c82014b322062e7a2f4b5e2"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "「C4」と呼ぶ方式は、アメリカの学会でSPN(科学的音高表記法)と呼ばれる表記方式として支持されているため、アカデミック界隈ではこちらが採用されていることが多いはずです。一方で、DAWの世界で優勢なのはご覧のとおり「C3」の方です。",
+      "translation": "把它叫 C4 的方式，受到美國學術界以「科學音高記號法」（SPN）支持，因此學術場合較常採用；而依原文列舉，DAW 裡較多使用 C3。以上整理反映原文的軟體慣例，實際顯示也可能受版本與設定影響。",
+      "source_sha256": "b6fbdfb29e5fd315274304397f6ebca19493cb733f6f7370c34023e23c8e2b80",
+      "translation_sha256": "4544affd528b180e9689fba533f696b2fb8bb173fe635f1223d27e59a12618df"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "このせいで、たとえばDAWそのものとDAW内で開いたソフトとで表示される数字がズレるなんていう事態が起きえます。設定で変更できるソフトも増えてきているようですが……ことによってはコミュニケーションの際に誤解が生じる可能性もあるので、統一されていないという事実は頭の隅に置いておくといいでしょう[^sq-3]。",
+      "translation": "因此，DAW 本身與裡面開啟的軟體樂器，可能把同一個音顯示成不同的八度編號。有些軟體能調整設定，但溝通時仍可能誤會，最好記住「顯示編號並不統一」這件事[^sq-3]。",
+      "source_sha256": "45a6eee7b584b4560266abd3c997470f3c58083758df80de26c1e92e8edf102d",
+      "translation_sha256": "93c68e878f49d84b7ebc120f8605a722c458deb95d4a9031ebf34abe72178dd0"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "そんなわけで色々と話はありましたが、覚えておかねばならないことは多くないです。音楽理論では「ドレミ」だけでなく「ABC」でも音の高さを表記すること。そして「ラ」にあたるのが「A」であること。これさえ押さえてもらえたらオッケーです。",
+      "translation": "雖然說了不少，真正需要先記住的不多：樂理除了 Do、Re、Mi，也會用 ABC 表示音高，而且 La 對應的是 A。掌握這點就可以了。",
+      "source_sha256": "d3fe3e201f80d99b76ea315951004be13e45a5c66b9f6eeb89b00eaf4d404479",
+      "translation_sha256": "3613afe2ebe63b8dd9ab4fef713824bdbdb9873a09cd1b4910d7504065b943e8"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "- 音の名前には場面によって色々な言語が使われますが、ポピュラー音楽では英語を使うのが普通です。\n- ラテン語の「ドレミ」にも、音楽理論をまとめる上での役割があり、また再登場します。\n- 英語の音名で「ラ」に相当するのが「Ａ」だということだけ注意してください。",
+      "translation": "- 音的名稱會依場合使用不同語言，流行音樂通常使用英文字母。\n- 源自拉丁文的 Do、Re、Mi，對整理樂理也有作用，之後還會出現。\n- 特別注意：La 對應的字母是 A。",
+      "source_sha256": "2a9e9defb2eb7a164c8d407c27397291a831ab70277f3a5f45a8c3cd46cf2f35",
+      "translation_sha256": "fcfc6b5bf5e29e88e3b06bfd351cf575a0e58c23a853862c5f5246730cd3eaad"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "[^sq-1]: ただし発音は国ごとに異なっており、例えばドイツなら「C」は「ツェー」と発音されます。合唱やオペラ、クラシック等の分野ではこのドイツ語読みの方が一般的だったりもします。",
+      "translation": "[^sq-1]: 不過，字母的讀音因國家而異，例如德文 C 讀作「tsé」。在合唱、歌劇、古典等領域，也常使用德語讀法。",
+      "source_sha256": "0525772e89a58c1541f1db323e89dba52c2bc47eb393c56c15e0c973b8189c1f",
+      "translation_sha256": "f1f7282b7d1b366872a34520b8d80d901191e90defbe81230c7744b731dc7e78"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "[^sq-2]: ut→doの置き換えが起きたのは、17世紀ごろのイタリアにてと言われています。”Do”はラテン語で「主」を意味する”Dominus”からとられたという説が有力です。また「シ」についても元々は存在せず、彼の死後かなり経ってから追加されたもので、これもまた17世紀ごろのことだといいます。  \n    また、「Ut queant laxis」の作曲者はハッキリしておらず、グイード自身が作曲したという説もあります。",
+      "translation": "[^sq-2]: 據說 Ut 改為 Do，發生於 17 世紀左右的義大利。較有力的說法認為，Do 取自拉丁文「主」Dominus。Si 原本也不存在，是圭多去世很久之後才加入的，據說同樣在 17 世紀左右。另外，〈Ut queant laxis〉的作曲者並不確定，也有認為由圭多本人創作的說法。",
+      "source_sha256": "d5903a8e5cd1e9dfbc1301d18fdc7de2744cf7e2330c8ddf97273581df00e2de",
+      "translation_sha256": "a2f5bad12d562c063bd7c7faeab6623d8fa1347493574bf111e315ff83c86823"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "[^sq-3]: ###### 外部の表示と内部の仕組み\n    \n    こんなに数字がバラバラでは機器間のデータのやりとりに何か不都合が生じないのか、疑問に思った人もいるかもしれません。しかし実はDAWや楽器ソフト、ハードウェアキーボードなどの各種機器では、たとえ画面上で「C3」と呼ぼうが「C4」と呼ぼうが、内部のプログラムではMiddle Cを「*60番*」という番号で管理しています。この「Middle C = 番号60」というルールは規格として明確に定められていて、各社ともこれにはきちんと従っているため、データのやり取りには支障が出ないのです。この電子楽器間の演奏データのやりとりを支えているデジタル通信の規格は「*MIDI*」といい、1980年代に日本のヤマハ、ローランド、カワイ、コルグと、アメリカの楽器メーカー2社の計6社が協議してまとめたものです。MIDIについては、藤本健さんの[こちらの記事](SQPROTECTED007TOKEN)が分かりやすいです。",
+      "translation": "[^sq-3]: **顯示方式與內部機制**\n\n    編號這麼混亂，設備交換資料時不會出問題嗎？其實，不論畫面顯示 C3 或 C4，DAW、軟體樂器、硬體鍵盤等，內部都以*編號 60*管理中央 C。「Middle C＝60」有明確規範，各家遵守，所以不影響資料交換。支援電子樂器交換演奏資料的數位通訊規格，叫作 *MIDI*。依原文說明，它在 1980 年代由日本 Yamaha、Roland、Kawai、Korg，及兩家美國樂器廠商，共六家公司協議整理。藤本健的[這篇文章](SQPROTECTED007TOKEN)介紹得很清楚。",
+      "source_sha256": "727cf61c3ba219862229bf5dc8291a774a9f12fed8f86eb4351def7f3b37c89e",
+      "translation_sha256": "36f136464ac921a80ad624e2866c32dfe76b8b583a4fd70201d19835851d0d04"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

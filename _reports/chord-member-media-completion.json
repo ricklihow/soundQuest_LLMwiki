@@ -1,0 +1,273 @@
+{
+  "updated_utc": "2026-11-18T08:52:29.208421+00:00",
+  "status": "complete",
+  "authenticated_pages_imported": 29,
+  "affected_units": 15,
+  "previous_unresolved_occurrences": 93,
+  "remaining_placeholders": 0,
+  "chapter_units_verified": 48,
+  "imported_pages": [
+    {
+      "unit_id": "VI-02",
+      "page": 1,
+      "before": 4,
+      "after": 0,
+      "source_html": "_sources/chord-jazz/02.html",
+      "cached_html_sha256": "d97c2fe2292ef7773cb7b7e88390cd96aed75f49236263a7ae75b609b05da2c7",
+      "provided_html_sha256": "548c39a3477231eeb55a5c6466298b3f551d806dbb6e4594cd68a66f036fe1c0"
+    },
+    {
+      "unit_id": "VI-03",
+      "page": 1,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-jazz/03.html",
+      "cached_html_sha256": "37f2a9ce7583880206edb722dc29e3e870de6dd7ea24f3078ab06824edacac01",
+      "provided_html_sha256": "e8093c309ff12ce3cf85d473bed380c9ba7dfc419b4178b26485fb607f0cd987"
+    },
+    {
+      "unit_id": "VI-10",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-jazz/10.html",
+      "cached_html_sha256": "cd6644e86619c23dfdaee0ed9d75e90390291401c6dbced798331a2917c21004",
+      "provided_html_sha256": "62fab13f57a9ef7682caf8daf68e44cf690a7e51cae66da3619325bf71fd814d"
+    },
+    {
+      "unit_id": "VI-15",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-jazz/15.html",
+      "cached_html_sha256": "a6d8d3fdeba81e0a41450c0afd9df2bc19bf926ba9438df7688fa6198bc590f5",
+      "provided_html_sha256": "f9fcb741ea3e61f6520980dcacf585622327df0c73e1d4f3b7c2fdebead6cec5"
+    },
+    {
+      "unit_id": "VI-17",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-jazz/17.html",
+      "cached_html_sha256": "3316139d5ef35b0f7fe4efc2c589c2f7540aac7604d6cadd1ca0576db89956d0",
+      "provided_html_sha256": "24760de07812cd24b8b51d864c4bde669d4a0ac1abf5623174f8809ebbd131dc"
+    },
+    {
+      "unit_id": "VII-01",
+      "page": 1,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-classical/01.html",
+      "cached_html_sha256": "de94f9e2dbfbfac8f63b00765d5d1ef43e224ad2c89a81eaf1a93c553094681c",
+      "provided_html_sha256": "3a8a97ef04fc4fd6da3e2a9ffed294f6b67c2993b04fe623b4969768b6b047ae"
+    },
+    {
+      "unit_id": "VII-01",
+      "page": 2,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-classical/01-2.html",
+      "cached_html_sha256": "b6404092715efecdcfba16b68ced8ac2db2385f40fabf7a001c46d4a4212bb63",
+      "provided_html_sha256": "c0d2d07443529194ac42387c1030cae0d9f66278b433b1ed23b8b35de40c2b5f"
+    },
+    {
+      "unit_id": "VII-01",
+      "page": 3,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-classical/01-3.html",
+      "cached_html_sha256": "65d5524b1cb458acda11850b53a06fdfdcd1c23e3daf13336c2262739b2041ed",
+      "provided_html_sha256": "9e2e5d2496e25d8f791bb3ce229fd2a46a28cada0f511fdaf82a26cde3633115"
+    },
+    {
+      "unit_id": "VII-03",
+      "page": 1,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-classical/03.html",
+      "cached_html_sha256": "68ebab711fba20cc9fc1d82c90fd6e32ec87767bfc2bc661a9dcaba19c52eaac",
+      "provided_html_sha256": "179a28733bb59658cde172a97a0c87697b2e0ac9e7e7a784d135764a561040d3"
+    },
+    {
+      "unit_id": "VII-03",
+      "page": 2,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-classical/03-2.html",
+      "cached_html_sha256": "1084cfa2cf2e1beb8a489c5384e4a0c99938e8c7666aafce5b12527686b6f237",
+      "provided_html_sha256": "2faee6af901774e5b9f68695707f2046430c3eaca180b433d7eca01310f55ee3"
+    },
+    {
+      "unit_id": "VII-04",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-classical/04.html",
+      "cached_html_sha256": "27f287927f0e34da5ae84f9758616d687bb130fe11cd935c506338598ea73ceb",
+      "provided_html_sha256": "09e812e9734f6ae37b569be853b8fb866ea252227409fb2a1e0a22c6fda3a503"
+    },
+    {
+      "unit_id": "VII-04",
+      "page": 2,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-classical/04-2.html",
+      "cached_html_sha256": "04c8c3bc8fb5e5cce42e6e82a418c0d69245e9a494b7f65b2a1e2ec727d3c6c7",
+      "provided_html_sha256": "ba03f89a3300acdf8c8ad498a00e36dbebb289d475809ff40909a36c8c452446"
+    },
+    {
+      "unit_id": "VII-10",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-classical/10.html",
+      "cached_html_sha256": "e579a22a28ad4824fe6f4a9b79e7d9e5a9b6bda38ac080d2bb2c0ea9f7de24fe",
+      "provided_html_sha256": "537fb363ddab151acffb848a5c95ac7f2c7aa5cde2fe1f533496311ee4c40959"
+    },
+    {
+      "unit_id": "VII-13",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-classical/13.html",
+      "cached_html_sha256": "44c367928bf51566ae73e0105b19cd527a992f7645dd89b6608363fd2415deb5",
+      "provided_html_sha256": "7b16de85f01879986342d1a2bca163fbdc357e4ad877f74f451862d23e844a78"
+    },
+    {
+      "unit_id": "VII-15",
+      "page": 1,
+      "before": 7,
+      "after": 0,
+      "source_html": "_sources/chord-classical/15.html",
+      "cached_html_sha256": "00006dd5c5b73535a6505a6471df283911f190117a341787dde4fd475140d932",
+      "provided_html_sha256": "be413bfe6803b1e8e05776ec82d76bf13d8532a73a7f8186e7b1844f49bbb993"
+    },
+    {
+      "unit_id": "VII-15",
+      "page": 2,
+      "before": 7,
+      "after": 0,
+      "source_html": "_sources/chord-classical/15-2.html",
+      "cached_html_sha256": "a9fb63df9442fbef159c41cfba9956eb98743833e6fba0d39ccd2322da06a289",
+      "provided_html_sha256": "dcebcf1213f35f573ecebdb32f5b41c3d03c8676f668fa036a3a467fe980a7f4"
+    },
+    {
+      "unit_id": "VII-15",
+      "page": 3,
+      "before": 7,
+      "after": 0,
+      "source_html": "_sources/chord-classical/15-3.html",
+      "cached_html_sha256": "c4624028c574cd63de9521761c04cd0d5e678e8a77144cc7cbda764945539ead",
+      "provided_html_sha256": "9b7cdf06a020ca57b3ef7c62baae162e26d060922dac39f0a3719699d4342a72"
+    },
+    {
+      "unit_id": "VII-15",
+      "page": 4,
+      "before": 7,
+      "after": 0,
+      "source_html": "_sources/chord-classical/15-4.html",
+      "cached_html_sha256": "a33ad8e62942a99e36556789a7102eaeb133582523e0e6713dd8fe6967c8b414",
+      "provided_html_sha256": "20d248c107f8133c90078a5984835b4c71563d8b3dedf1d5b1bb5536b1f7e5d9"
+    },
+    {
+      "unit_id": "VIII-65",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/65.html",
+      "cached_html_sha256": "3b9728e91f139474cf5d50b3611549bd96f804f00623637055a32817b3371b3c",
+      "provided_html_sha256": "67a3b29ddf4fd2fcbe378d5a47e4260a432a67671adf250ee011d3b9a817c5e4"
+    },
+    {
+      "unit_id": "VIII-65",
+      "page": 2,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/65-2.html",
+      "cached_html_sha256": "c2adcf2658553b61f435431d33d7cb47ea89e638a7e403cf0338f20e7e141253",
+      "provided_html_sha256": "b82c68763d0ecac049193293edc9b6f599181531f63729ed6e326552b7596c10"
+    },
+    {
+      "unit_id": "VIII-67",
+      "page": 1,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/67.html",
+      "cached_html_sha256": "f1771779af6b41a3b190a21b5706ffadeb6cb6b006b2ee44c6a67bcc393fa016",
+      "provided_html_sha256": "b439ae9da2950aeccf9661d5f18a1b2d3f59d392f1d590ac6ef471bd945499ca"
+    },
+    {
+      "unit_id": "VIII-67",
+      "page": 2,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/67-2.html",
+      "cached_html_sha256": "0216d080b574c43d45c768d7307c2fb70e5850de1f3abe8063b2b5454a5e6654",
+      "provided_html_sha256": "1942f2c3975dc98419814e06db31412ae5f6da28168336229bf8bfa7d085eec5"
+    },
+    {
+      "unit_id": "VIII-67",
+      "page": 3,
+      "before": 6,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/67-3.html",
+      "cached_html_sha256": "9efbd95ec0bb946aca32b1d62029f0a520bc376c601a942b35d6e99492537a26",
+      "provided_html_sha256": "c578d1fc5eacc89ed0c78781ccda528cef88b8f1019da5a13116882fdd1b15b1"
+    },
+    {
+      "unit_id": "VIII-68",
+      "page": 1,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/68.html",
+      "cached_html_sha256": "aee86f283655ea544b2b2a48d5ca6033a64f1d8e70fcd3f71b75680d2dc6f4e1",
+      "provided_html_sha256": "0bf97d5c0b23b8b5076168580f4ff973df1a0c33815af8609f3f8ba76098a785"
+    },
+    {
+      "unit_id": "VIII-68",
+      "page": 2,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/68-2.html",
+      "cached_html_sha256": "502cf0a726f927a76b219d862554a32552241e098d7dedc7e58a056547361411",
+      "provided_html_sha256": "f27d00b49e3349a84c260d0b0930890ff22174b72489f7e4bd0b031cea3a46a0"
+    },
+    {
+      "unit_id": "VIII-68",
+      "page": 3,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/68-3.html",
+      "cached_html_sha256": "b40c17bd1c796141a78fc6596425342298a347c8d680cf87d7a74ad507101aaf",
+      "provided_html_sha256": "30431a0ae249bd26ec6f08e78070da41c7eeedd214df9909afca1cb09c9310f2"
+    },
+    {
+      "unit_id": "VIII-68",
+      "page": 4,
+      "before": 2,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/68-4.html",
+      "cached_html_sha256": "f3c71c36da3fd39fd584206512749813c2f502ad828f24a83cd27c27c5806f98",
+      "provided_html_sha256": "2fa9b45e705e58aef7ab06647a4d4d1edf5e4213681b136558df268c700b13c2"
+    },
+    {
+      "unit_id": "VIII-72",
+      "page": 1,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/72.html",
+      "cached_html_sha256": "31f96b1d16a2ac3664c09786d41a6dec440f30915dec334ed6cb22b02038b389",
+      "provided_html_sha256": "80c38b286136daf9194e7c63a48ec39f0c726cfcc660ef2943d7dd135403256a"
+    },
+    {
+      "unit_id": "VIII-72",
+      "page": 2,
+      "before": 1,
+      "after": 0,
+      "source_html": "_sources/chord-cross-school/72-2.html",
+      "cached_html_sha256": "d9f0e827080ef4372a7ba1352222eb3e7e700ccd5953dd70ec4685a9d6ec22d7",
+      "provided_html_sha256": "b6ccfe22ac3dd153798e6dc09ccac89b06203c5802c4ba894a833c4f834ea9d6"
+    }
+  ],
+  "external_video_policy": "Actual third-party player URLs retained; network required, not downloaded MP4 files."
+}

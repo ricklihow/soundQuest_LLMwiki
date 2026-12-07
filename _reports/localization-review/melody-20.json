@@ -1,0 +1,365 @@
+{
+  "section": "melody",
+  "unit": 20,
+  "review_notes": [
+    "完整比對七音的摩擦、V 上 Fa、三首作品與 Shell 的實作建議及註腳；補回夢から定位。",
+    "2026-12-01：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/20-body.md": "b60739ac090cdf6116537c84725368f43da194b50a0408e57bfef237b65eca47",
+    "_sources/melody/20-translation-template.md": "f60b47929ea495f7f949641a6dc2a8712e9cb221a0ae5963a93932492dee7d2f",
+    "_sources/melody/20-zh-draft.md": "8a065d31008c5a60346f82e114ecca48cbd5c480f2a485d342af423d1f85d399",
+    "03-旋律篇/02-旋律與和弦/zh-TW/20-7th Shell的用法.md": "c2f470c2cbb7ff3bd3d8584b475f44f43c5d5073bdb9e0768b53289d41c97298"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.662897+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/20-body.md",
+      "sha256": "b60739ac090cdf6116537c84725368f43da194b50a0408e57bfef237b65eca47"
+    },
+    "template": {
+      "path": "_sources/melody/20-translation-template.md",
+      "sha256": "f60b47929ea495f7f949641a6dc2a8712e9cb221a0ae5963a93932492dee7d2f"
+    },
+    "draft": {
+      "path": "_sources/melody/20-zh-draft.md",
+      "sha256": "8a065d31008c5a60346f82e114ecca48cbd5c480f2a485d342af423d1f85d399"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/20-7th Shell的用法.md",
+      "sha256": "c2f470c2cbb7ff3bd3d8584b475f44f43c5d5073bdb9e0768b53289d41c97298"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ここまで4回に渡って「シェル」について解説してきたわけですが、ここでラストになります。最後は、*7thシェル*の紹介です。",
+      "translation": "前面幾回持續介紹 Shell，現在來到這一系列的最後一種：*7th Shell*。",
+      "source_sha256": "473201e68f451297bb3752bcc2d11ace7760c16e04fb8f175b6861917f4bd72c",
+      "translation_sha256": "53520bf9fabdadb3ebd903de0e2418591ec20901b755bc9d7ccd724b02f088d7"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 7thシェルの特質",
+      "translation": "## 1. 7th Shell 的特性",
+      "source_sha256": "572723a6d2eb0c1d4e929555fdac2ca72c503fb4e463c9af7e3e7a0fbc35a3e6",
+      "translation_sha256": "0451abf6873e3f810f74223ea15b9d6aa7126eb6fcf6d637db0cf0699aa02cb4"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "7<sup>th</sup>は1,3,5と違って**「濁り」を生み出す特別な存在**です。大人っぽい雰囲気や、切なさを出すのにはぴったりの存在です。3<sup>rd</sup>と並んで活躍する選手と言えますが、濁りをプッシュするシェルなので、3<sup>rd</sup>よりは生きる場面が少しだけ限定されます。",
+      "translation": "七音不同於一、三、五音，是**會製造混濁與摩擦的特殊存在**。它很適合成熟的氛圍或惆悵感，和三音一樣是重要角色；但因為它會凸顯摩擦，適合的場合又比三音稍微受限。",
+      "source_sha256": "c159417baf65c89774905ee5726029407af6e10b6721178403e7142e59929c13",
+      "translation_sha256": "c5ba2f163846ecedfdd1e3eaabc67c31641f21b11801640891acaf3302d77505"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "#### Vのときには注意",
+      "translation": "#### 在 V 上使用時要留意",
+      "source_sha256": "cdb36792645e56f02e5aa3ccdcbb432abdb603ba169d955d1a984bf72e896ec0",
+      "translation_sha256": "835748ab7c52160ec2e204f0ff26f32dbb04e4cfb23b31247a1910434ef449a3"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "やはりカーネルの影響というのは常にあるもので、IVやII<sub class=\"symbol-quality\">m</sub>では7thシェルとして乗るのが無傾性の音なので使いやすいですが、Vの時には7thシェルが「ファ」の音になるので、この強烈な不安定さはかなり使いどきを選びます。",
+      "translation": "Kernel 的影響始終存在。IV、IIm 上的七音，對應到沒有傾向性的音，較容易運用；V 上的七音卻是 Fa，強烈的不穩定感就很挑場合。",
+      "source_sha256": "739cb4b658cdcaece41120d87ac63a11d43323e71dd769683a6f5849c89ad1e7",
+      "translation_sha256": "8558d6e2084df32a542eec52e349407e8b36fb541effcb438242ac629c625371"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜七度位置的例子\n> ICD＝和弦內音級；7th＝七度位置。圖中三個旋律音都標為七度，底下和弦依序為 IV、IIm、V；顏色依原圖保留。\n> <!-- sq-image-note: melody-20-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "1ad602bedebeecc5a750dbc4f638c4961be00c598636803252136782c4c0f653"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "V上のファはかなり強力な揺さぶりとして機能するので、使うときには心得て使う必要があります。「諸刃の剣」とも言えるこの7thシェルですが、特にIVIに乗せたときの美しさは代わりの効かないものがあります。",
+      "translation": "V 上的 Fa 能帶來很強的牽動，使用時必須有所意識。7th Shell 像一把雙面刃；不過，它搭配 IV、I 時的美感，也有難以取代之處。",
+      "source_sha256": "ac7613c358621f15a02382f0cd3a3ac6d085d331dd743241e0f7e9d100ac77e6",
+      "translation_sha256": "b6d20a930e6e86bca234418156e1cadb64d6eb638f7532a8d2893a0bf87c796b"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 2. 7thシェルの実例",
+      "translation": "## 2. 7th Shell 的實例",
+      "source_sha256": "20314de7b35f787a774ce95b99ff16c0fb9610616590eccfa9eabfdf837a6f7c",
+      "translation_sha256": "ebf15f4cc1ed159d0dbd217a118de799147897a8fc6500a1b5441a084338c75f"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "ここからはまた、実際の楽曲での使用例を見てみます。",
+      "translation": "接著看看實際歌曲的用法。",
+      "source_sha256": "0001b67da026ecf0ac3b4abb8baed6e66ce773a68bad2f9607d2ecd1032e0d50",
+      "translation_sha256": "82934842e594d60fc64c64dc486dbba2879fbd825e09a718a6aa82a31307282b"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "#### Mr.Children – HANABI",
+      "translation": "#### Mr.Children – HANABI",
+      "source_sha256": "e9c6ccc4bf79ce64b9bcb5272438145a856043afc54752098573ab0e6a5133b9",
+      "translation_sha256": "e9c6ccc4bf79ce64b9bcb5272438145a856043afc54752098573ab0e6a5133b9"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED003TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED003TOKEN)",
+      "source_sha256": "f53e90e5f4e32c6e0ebe23a68d963fefd670b0c384be12f4f6a6f06792437d5a",
+      "translation_sha256": "f53e90e5f4e32c6e0ebe23a68d963fefd670b0c384be12f4f6a6f06792437d5a"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "1:39からのサビに注目。コードも日本人好みの進行で、メロも冒頭から7<sup>th</sup>の音を5連打しているという、まさにJ-Popの粋を集めたような曲です。ミスチルの桜井さんは意外にも理論派だそうで、彼と交流のあるスガシカオ氏が自身の著書の中で、「ルートに対して何度の音を気持ちよく聴かせるか、その好みがメロディを決定する」という旨の話を桜井さんから受けたと述べています[^sq-1]。",
+      "translation": "注意 1:39 起的副歌：和弦是日本流行音樂偏好的進行，旋律一開始又連打五次七音，彷彿集結了 J-Pop 的精華。依菅止戈男書中所述，櫻井和壽曾向他談到，相對於根音，偏好讓哪個度數舒服地響起，會決定旋律的樣貌；看來櫻井也頗有理論意識[^sq-1]。",
+      "source_sha256": "80842dae410c24e6613a5a0a0318d09a58aede4bb79b7b23ff3ca493d9bf3c5e",
+      "translation_sha256": "c37e73d244b25547093f20ec7b26908772252d6d3d18584bbb87c60fc85f6cbb"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "#### 初恋の嵐 – 初恋に捧ぐ",
+      "translation": "#### 初恋の嵐 – 初恋に捧ぐ",
+      "source_sha256": "8c35838e49d13b4ed666f36f1d6f10d81566707f0b03a0d8b88017882fd29a9b",
+      "translation_sha256": "8c35838e49d13b4ed666f36f1d6f10d81566707f0b03a0d8b88017882fd29a9b"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED004TOKEN)",
+      "source_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94",
+      "translation_sha256": "99d46d125dcdcbefd2848dc5adf69dd7223ea6eb9fdfeae44e814e38eecd8c94"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "サビ後半、「夢から」のところで、IV→Vと動く進行の両方で7thシェルを取っています。例の「V+7thシェル」で強烈なファが生じているわけですが、ここはその不安定さが完璧に活かされていて、心に訴えかけてくるメロディに仕上がっています。やはりポピュラー音楽の作曲というのは、歌詞やテーマに対していかに曲想を合わせていくかが重要。この曲は全体的に3<sup>rd</sup>と7<sup>th</sup>がよく使われていて、演奏は素朴ですがメロディはとてもカラフルです。",
+      "translation": "副歌後半「夢から」（從夢中）的位置，和弦由 IV 走向 V，兩者都採用 7th Shell。於是 V 搭配七音所產生的強烈 Fa，就在這裡出現；它的不穩定感被充分利用，成為能觸動人心的旋律。\n\n流行歌曲創作的重要課題，正是如何讓音樂表情貼合歌詞與主題。這首整體經常使用三音與七音，演奏雖然樸實，旋律卻很有色彩。",
+      "source_sha256": "21134819a60c0ea5f12767d165b00a86219caca2fa6c61bac945c1e44ff0596e",
+      "translation_sha256": "b09a490095df4714a5d979d219c620301544896ec4ab8ff39be455bb55698e39"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "#### Piazzolla – Oblivion",
+      "translation": "#### Piazzolla – Oblivion",
+      "source_sha256": "59ab8d4a1296b103ce8cbd8994ed56ce73a813cb26b7213796d0d488ac6a8224",
+      "translation_sha256": "59ab8d4a1296b103ce8cbd8994ed56ce73a813cb26b7213796d0d488ac6a8224"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "アストル・ピアソラという20世紀のアルゼンチンの作曲家の作品です。ぜひ最初から聴いていただきたいですが、ともあれ1:36〜の盛り上がりの部分にご注目ください。心の奥を揺さぶられるような、ものすごい情感を持ったメロディが展開されます。「理屈抜きに素晴らしい!」と言いたいところですが、その陰にはやっぱりちゃんとした理屈があります。",
+      "translation": "這是二十世紀阿根廷作曲家阿斯托爾・皮亞佐拉的作品。很推薦從頭聽，這裡先注意 1:36 起的高潮：旋律蘊含強烈情緒，像是搖動內心深處。雖然很想直接說「不用理論也知道它太棒了」，背後仍有值得理解的結構。",
+      "source_sha256": "3221de73726aa77d79ecd5b42fda29d187fccb29ab3f657a45996616ee1cc2a9",
+      "translation_sha256": "c72b125bb21cd5e2eeab12cb64a594e5daea89260b952d6ace96aef1365903a2"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED002TOKENÁstor Piazzolla.”Oblivion”. 中盤のメロディ(Aマイナーキーに移調)",
+      "translation": "SQPROTECTED002TOKENÁstor Piazzolla〈Oblivion〉，中段旋律，移調至 A 小調。\n\n> [!note] 圖內文字譯註｜譜例中的兩種音程\n> 橘色圓圈「7度」＝七度；藍色圓圈「3度」＝三度。圓圈標出旋律與當下和弦的音程關係。\n> <!-- sq-image-note: melody-20-002 -->",
+      "source_sha256": "6cd60bf73b7a4aedba92a725458920b969732b4f66cfc025ac49fbb8621098d7",
+      "translation_sha256": "f2642d7b7326b06d31ca627c1618be88bf8f758a2f0d8011793a596fccc45681"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "上図のように、伸ばすところが*みな綺麗に7度*になっています。加えて、小節頭は*ほぼ3度*で一貫しています。シェル編成が極めて美しく、それでいてメロディラインとしても情熱的な雰囲気を持っていて、理論的に組んだと感じさせないようなところがすごくて、まさに天衣無縫の境地といったところです。",
+      "translation": "如圖，長音*全都漂亮地落在七度*；此外，小節開頭又*幾乎統一為三度*。Shell 配置非常優美，旋律線本身也充滿熱情，卻絲毫沒有硬套理論的痕跡，十分自然。",
+      "source_sha256": "ae6dbe687eb7f6261167d091546e96eb21d91949e961239d3d29560c80ab2eab",
+      "translation_sha256": "4a0a4b08836709a94fc046f2efa664d5bd5d6147e38af9274e05cd40a7aac728"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "3rdシェルで例に挙げた「サラバ、愛しき悲しみたちよ」 にしてもそうですが、シェルに統一性のあるラインは聴き手の耳にスッと入りやすく、理解しやすく覚えやすい。ひいては心に残りやすいメロディとなります。",
+      "translation": "先前三音範例〈サラバ、愛しき悲しみたちよ〉也一樣：Shell 有一致性的旋律，容易進入聽眾耳中，便於理解、記憶，也更容易留在心裡。",
+      "source_sha256": "ff1aad4c5c3f2cd8563111fed812a874de1093e2eecb6dc6db5d6fb876628ca3",
+      "translation_sha256": "da2d747e731cf5b45a5b05260fc8182956c76202826a8a2a8172920f24f50028"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "この曲は、徹頭徹尾うつくしい流れで作られた素晴らしい曲です。こうして楽譜で「タネ明かし」みたいなことをすると、「3<sup>rd</sup>と7<sup>th</sup>を使えばこうできるのか〜」と思ってしまいますが、そうでもありません。当然これまでにやった「上昇・下降」や「跳躍・順行」「全音・半音」「終止・跳越」そして横のリズム等々も含めて完ぺきに動いてこそこの圧巻のメロディなのであり、知識・経験・感性の結晶とでも言うべき作品です。",
+      "translation": "不過，把樂譜拿來「揭密」，不表示只要用三音與七音就能寫出同樣的作品。上行與下行、跳進與級進、全音與半音、終止與跨越，再加上橫向節奏等因素，都要配合得恰到好處，才有這條令人折服的旋律。它可說是知識、經驗與感受力的結晶。",
+      "source_sha256": "751f4d253900c91934f9221eef377d38fdc6a1b91931cb0d978a9ad14862a22c",
+      "translation_sha256": "169e9265c0c5461fbdd25273ff03455faf93201808c59f13a7af672872d4cd34"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "## 3. シェルの気にしかた",
+      "translation": "## 3. 如何留意 Shell",
+      "source_sha256": "694e52a2bb6756637d2c75972df977cc144feb548d0dcd08518861747e925b1d",
+      "translation_sha256": "89023424412262430acdd6e64d397b3acd566ce7ab4ec43c248ec8670f0e4d57"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "さて、これでRt・3<sup>rd</sup>・5<sup>th</sup>・7<sup>th</sup>それぞれのシェルが持つ特徴を確認できました！ この「シェル」という概念は、メロディ作りにおいて極めて決定的な要素です。これまでの曲例を見ただけでも、シェル編成の巧さがメロディを魅力的にしているということは見えたかと思います。これもまた、*世間一般では「センス」として片付けられてきた部分の正体のひとつ*なのです。  \nといってもこれは決して、曲作りにセンスなど関係なく理屈だけで良いものが作れるという話ではありません。結局シェルは表現したい内容をいかに音にするかという表現力に関する理論ですから、そこに明確な正解はなく、感覚的な判断も必ず要求されます。しかしそうだからこそ、理論的にこれを把握し、既存曲の分析を通じてシェルへの理解を深めることがセンスの向上に繋がる、才能と思われがちな部分を努力しだいで補えるということです。",
+      "translation": "到這裡，我們已確認根音、三音、五音、七音各種 Shell 的特色。Shell 對旋律創作具有決定性的影響；前面的歌曲，也能讓人看出巧妙配置如何增加吸引力。這正是*過去常被籠統歸為「品味」或「天分」的能力之一*。\n\n這並不代表作曲不需要感受，只靠理論就能做好。Shell 討論的是如何把想表達的內容化為聲音，因此沒有唯一正解，也必須仰賴感性的判斷。正因如此，理解理論，再分析既有作品，才能提高敏銳度，讓原本被視為天分的能力，也能透過努力培養。",
+      "source_sha256": "5ef4d0d6841a8ca77e142658f24aeb510123e7592cee96083a3357ba3fbdf630",
+      "translation_sha256": "2a0d5e84977f84430b2102f20b756826a26425fc845a8848c4520660a7dd1095"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29,
+        30
+      ],
+      "source": "作曲の際にシェルの構成を考えながらメロディを作るのが難しいという場合には、まず伴奏の方で、情緒豊かにしたいときは3<sup>rd</sup>と7<sup>th</sup>をトップに据え、シンプル・ストレートにしたいときはRtと5<sup>th</sup>を中心にするなど、活かせそうなところを見つけて意識するとよいでしょう。  \nそしてこういう度数感覚、和音感覚がよく馴染んでくれば、それは必ずメロディ作りのセンスに良い影響を与えます。習熟すれば、自分の出したい曲想にどんな度数が適しているのかが感覚で分かってくるようになるはずです。",
+      "translation": "如果寫旋律時，同時考慮 Shell 太困難，可以先從伴奏練習：想要情緒豐富，就讓三音與七音位在最上方；想要簡單直接，就以根音與五音為主。先找能實踐的地方，有意識地運用。\n\n這種度數感與和聲感越熟悉，越能正面影響旋律創作。熟練後，你應該就能憑感覺知道，想表現的音樂性格適合哪個度數。",
+      "source_sha256": "c6d799497b7db13972e63ed320ec2ed2251560a86d3ca103e90fa24fe5ba8db1",
+      "translation_sha256": "eb7b582d0412666c163049a72e71c18715213f7713c7ce4d3d20447dc418cc95"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "- 7thシェルはサウンドに濁りを与え、それが多くは「大人っぽさ」や「切なさ」に繋がります。\n- 特にVのときに7thシェルを使うと、非常に不安定なサウンドになるので、使いどきを選びます。\n- 表現内容に合わせて最適なシェルを選びながら、かつカーネルやモチーフの動きも自然で魅力的であることが、良いメロディの指標といえます。",
+      "translation": "- 7th Shell 為聲響增加摩擦，通常能帶來成熟或惆悵感。\n- 尤其在 V 上使用，聲響很不穩定，需要挑選合適時機。\n- 配合表達內容選擇 Shell，同時讓 Kernel 與動機的發展自然、有吸引力，是好旋律的重要條件。",
+      "source_sha256": "e0c779d74e90c72452f6807f4fdac888ed79d23ff60119521dfa68bea61efc74",
+      "translation_sha256": "f6a12eb47709885b073bb0f79dcd96d4e1d33cc2b8200af75b03b4e5bf95f1b8"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "[^sq-1]: スガ シカオ. 「愛と幻想のレスポール」, 位置No.203. Kindle 版.",
+      "translation": "[^sq-1]: 菅止戈男《愛と幻想のレスポール》，Kindle 版，位置 203。",
+      "source_sha256": "4d42be06cddd92865f6b74c0967896e1f645b63b44da2170caefab4bbde241a7",
+      "translation_sha256": "9e7665c2e23a524b26d4460d238c3117579c4757eb774bc4c7a3991bc18965b1"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

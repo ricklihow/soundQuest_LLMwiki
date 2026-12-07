@@ -1,0 +1,2006 @@
+{
+  "section": "melody",
+  "unit": 22,
+  "review_notes": [
+    "完整比對全部和聲分類表、奇偶組合、八度與距離配置、半音模仿、歌曲與三則註腳；補回四個歌曲段落定位與作者對理論的感想。",
+    "2026-12-01：目視核對原圖，新增 13 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/22-body.md": "7c66a075a101e2f1f63ba6d5f8a584682b076fc635536077ebd4f9bd86f01790",
+    "_sources/melody/22-translation-template.md": "67a9d64234694ba5e0fc3dd944bcd7d08082c269b38043568c94922138d84b28",
+    "_sources/melody/22-zh-draft.md": "097a62153ec89ee3adcacc74889c0efaa697519050cb0c2fdbe903aba47d6180",
+    "03-旋律篇/02-旋律與和弦/zh-TW/22-合聲的基礎理論.md": "b9f9515787b92b7bb79a2ce49ceaff8e52de8ffc5e2a9f7c522a28617cd5f402"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.675654+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/22-body.md",
+      "sha256": "7c66a075a101e2f1f63ba6d5f8a584682b076fc635536077ebd4f9bd86f01790"
+    },
+    "template": {
+      "path": "_sources/melody/22-translation-template.md",
+      "sha256": "67a9d64234694ba5e0fc3dd944bcd7d08082c269b38043568c94922138d84b28"
+    },
+    "draft": {
+      "path": "_sources/melody/22-zh-draft.md",
+      "sha256": "097a62153ec89ee3adcacc74889c0efaa697519050cb0c2fdbe903aba47d6180"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/22-合聲的基礎理論.md",
+      "sha256": "b9f9515787b92b7bb79a2ce49ceaff8e52de8ffc5e2a9f7c522a28617cd5f402"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "「シェル」という概念を知ることで、ハーモニーとメロディとの関係性というのが分かってきました。ここでそろそろ、メロディを補強する「ハモリ」の付け方を、理論的に理解していきたいと思います。",
+      "translation": "認識 Shell 後，和聲與旋律的關係逐漸清楚了。現在來從理論理解，如何替主旋律配置和聲聲部，讓它更有表現力。",
+      "source_sha256": "1096d3d1a7c700251e65d119e869c0e7138eebe4ef54326c4c5ef685991d5819",
+      "translation_sha256": "7ebdb8359b1fc19dff382b63b6b6dca436b0bb074ff70db2b2f0afa7a11115c9"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "メインメロディに対するハモリの乗せ方というのは、「合いの手を入れる」とか「ロングトーンを伸ばす」とかもありますが、今回はポピュラー音楽で最も一般的な、「*メロディにぴったりリズムや歌詞を揃えて、音程だけ変える*」タイプを扱います。",
+      "translation": "和聲可以用呼應句、延長音等不同方式加入；這次討論流行音樂最常見的一種：*節奏與歌詞緊貼主旋律，只改變音高*。",
+      "source_sha256": "65d9c0274046503282a85e006442ef82d0132b09e609ef22de33af9ea5d66435",
+      "translation_sha256": "939573fca3b1d99639b43e2740bde1bcc5340884e020864c9ed07621aceb7e30"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "## 1. シェルの偶奇とハモリ",
+      "translation": "## 1. Shell 的奇偶與和聲聲部",
+      "source_sha256": "bf0121d175a2c41152c71f6cce4ab3142f07930385cd8ddb9140eeedba275dd0",
+      "translation_sha256": "6f3685fae52c2eada350383eebe612b24be160a166d6118df561d318db06f235"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "ハモリを論じるにあたってカギになってくるのが、「*シェル*」です。シェルの概念を取得したことで、ハモリ論は非常に分かりやすくなります。",
+      "translation": "關鍵就是 *Shell*。掌握它之後，和聲聲部的原理會好理解許多。",
+      "source_sha256": "062e4cf131f573c6e02f0ddd0185a362b0c1a2f8f73498893ea72dee4351bf72",
+      "translation_sha256": "541adbfab1f5c4136a8201439a12785778a384b8a756e60126401093e92eb699"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜和弦位置與傾向性\n> Root＝根音；3rd／5th／7th＝三／五／七度；2nd／4th／6th＝二／四／六度。「傾性を弱める」＝減弱傾向性；「傾性を強める」＝增強傾向性。七度另以中間色標示。\n> <!-- sq-image-note: melody-22-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "ebb67ddda62c0648eef58514d583f8b95a8aff6eac191390677edd062aa3c6e9"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "2章前半では、奇数度のシェルは傾性を下げ、偶数度のシェルは傾性を高めることを確認しました。「7度は他の奇数シェルと比べるとちょっと濁りはある」というのもポイントでしたね。",
+      "translation": "第二章前半確認過，奇數度 Shell 會降低傾向性，偶數度則會提高；七度雖屬奇數，仍比其他奇數度多一些摩擦。",
+      "source_sha256": "19dab93d53e196fc40d27702790b245618512cab8594ba657ad15d316c0ecb39",
+      "translation_sha256": "98cd282a9b40493f4f502b57f1d9d2698cd24cef88cc6d2d3e1592d02069db10"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "ハモリとて「副旋律」ですから、この理論は当然あてはまります。",
+      "translation": "和聲聲部也是副旋律，所以同樣適用。",
+      "source_sha256": "5e3b0c87106c1f5607d86e4431e0815765c354ca925007754c523374c39ede30",
+      "translation_sha256": "1b44ed8e2ac8973b46406fab7ec2f449eb9179188136bc24974fefb8e7fdaddb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "メインメロがそうであるように、長く伸ばす音、小節頭の音といった目立つ音については、シェルの偶奇をきちんと注意してあげることが望ましい。メインメロディとハモリの偶奇状況の組み合わせは、4とおり考えられます。",
+      "translation": "和主旋律一樣，長音、小節頭等醒目的音，最好留意 Shell 的奇偶。主、副旋律的組合共有四種。",
+      "source_sha256": "56e82e501ba5d0979fdaa55b3d23959891cec6f90ac9bc9341f3533ef3bf2ca7",
+      "translation_sha256": "1c28f36edb883f8fe32fbe297b9617e57fd87be309ff21b24c3aea7dbf68b53d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9,
+        10
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜主副聲部的奇偶組合\n> 黑色實心音符「主」＝主旋律；空心音符「副」＝副聲部。o＝奇數度，e＝偶數度。由左至右的主／副組合為奇／奇、奇／偶、偶／奇、偶／偶。\n> <!-- sq-image-note: melody-22-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "525409bb02dadaace04dbd1a0dfc4a4feb2ae2b98a8ff1221e223c34077cd69b"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "表でまとめると、以下のようになります。",
+      "translation": "整理如下。",
+      "source_sha256": "95b9c363a70d06915d72cef037d5b082c5ef16a0af302aebc9bb88c621cdcc06",
+      "translation_sha256": "a95c7f3afce8f4663b54cb5221943bf59092237e4dc8dbe3142f1eec0a935448"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "| パターン | 主・副 | 使いやすさ | 説明 |\n| --- | --- | --- | --- |\n| ① | 奇・奇 | ◎ | 両者ともに安定状態 |\n| ② | 奇・偶 | × | メロの安定をハモリが崩す形 |\n| ③ | 偶・奇 | ◯ | メロの不安定をハモリが支える形 |\n| ④ | 偶・偶 | △ | 両者そろって不安定 |",
+      "translation": "| 類型 | 主／副旋律 | 易用程度 | 說明 |\n| --- | --- | --- | --- |\n| ① | 奇／奇 | ◎ | 兩者都穩定 |\n| ② | 奇／偶 | × | 和聲打破主旋律的穩定 |\n| ③ | 偶／奇 | ○ | 和聲支撐不穩定的主旋律 |\n| ④ | 偶／偶 | △ | 兩者都不穩定 |",
+      "source_sha256": "e1816d69b1795f62fa282ebcbad7be2eaa6fb8273c20e6bf062604ae9c6a14d8",
+      "translation_sha256": "0b7c44a7e8d601bf9febc3ef2958ab8c99b750f998b8ce0f0b9fc1a4c5568443"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "簡単に言ってしまえば、**大事な箇所のハモリは奇数シェルにしておくのが安心**という一言に集約できます。④のような「ダブルで不安定」はまだ曲想表現として活用できますが、②のように「メロは落ち着いているのにハモリがかき乱している」という状態はマイナスに働く可能性もあって、その効果をよく理解する必要があります[^sq-1]。",
+      "translation": "簡單說，**重要位置的和聲聲部，選奇數度 Shell 比較安心**。④的雙重不穩定，仍能作為表情手段；②卻可能讓本來安定的旋律被副聲部攪亂，需要理解效果再使用[^sq-1]。",
+      "source_sha256": "8ff3401cd5ece4ef88c152b44c2069fc92bb242e7b0d8d0506e0b020b13cee04",
+      "translation_sha256": "fc416a8caf94d889ce5234c97f18d920929e14b100e4d3e7b40be52d35e8d86c"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜奇偶音級與穩定感\n> 原圖分組：根音、三度、五度標為「穩定」；七度為「稍微不穩定」；二度、四度、六度為「不穩定」。o／e 分別表示奇數度／偶數度。\n> <!-- sq-image-note: melody-22-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "568f33ba665bf42aac097005897c223ec0d9fbef4952c87e47edd7bb710df957"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        16
+      ],
+      "source": "まずハモリ単体について、メロディと同様の偶奇意識を持つこと。これがスタートラインです。",
+      "translation": "第一步，就是像對待主旋律一樣，單獨檢查和聲聲部的奇偶關係。",
+      "source_sha256": "77fe9bd723d815d469d8592014217d3eb5c49cb8e2266320b22b4875420fc84e",
+      "translation_sha256": "a2a867dbb93a3cadf75d672233721338a078a856e6e08f383383a41d6eeeaf0c"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "#### カーネルも大事",
+      "translation": "#### Kernel 也很重要",
+      "source_sha256": "1aaa4c088a5dfc5737fd06f3c5933fbb76e68a4629ead5f433ede5a893461023",
+      "translation_sha256": "372dc8030eebc6288a81274d4d53d2790013e032805cffa2566220135ffcb415"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "もちろんシェルだけでなく、**カーネルの存在**も忘れてはいけません。メロディ理論でやってきたこととは全て、「副旋律」であるハモリにもあてはまります。ですから例えば強傾性音であるファ・シには多少プラスで注意を要するときがありますね。これについてはもう少し後の方で確認しましょう。",
+      "translation": "當然，不能只看 Shell，還得記得 **Kernel**。旋律理論介紹過的內容，也適用於副旋律。因此，Fa、Si 等強傾向音，有時需要多留意；後面會再確認。",
+      "source_sha256": "77f5d6568446b70e76ea8d1796ef19ae6520580a36781a2ac317bba068344d00",
+      "translation_sha256": "d62494f2c6b33f8a648b0c96c3b4e9da9a7a482d8f6bb14f2fe081085b6064d9"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "## 2. 度数関係のクラス分け",
+      "translation": "## 2. 音程關係的分類",
+      "source_sha256": "5ca4457e0f3137df6f8e7ca43b81373b64fe17dad748ae8b760c7260b0bae3f5",
+      "translation_sha256": "ae5ff90fc4c5a80ceca57f7611ac1a06a1021865468019c3cae1c0a128293e69"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "ハモリの単体としての安定感とは別に、ハモリならではのポイントとなるのが、もちろん*メインメロディとの距離関係*です。",
+      "translation": "除了和聲本身是否穩定，另一個特有重點，就是*它與主旋律的距離*。",
+      "source_sha256": "be9fd4e71f025d01b29499ca3fa45f64a4bd7386d47d15c34534bdab690fc5b1",
+      "translation_sha256": "61100bd6ea26b9917c82ce9fb1d6838b2df932198adc2eb7c08cef9b270074c7"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "ハモリは基本的に、メロディの*上下移動に合わせて寄り添う*、つまりは等間隔を保って移動するのが基本です。",
+      "translation": "基本做法，是*跟隨主旋律上下移動*，大致維持固定的音階間隔。",
+      "source_sha256": "ac2d618de2fcd0cc29a33db37d827e82a8a7999e186b18a9d5ea08f07fae2c79",
+      "translation_sha256": "dba10c6a690554d9f36a9941af589d165db8c04f347f59e5ea44af423408f3a2"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "もし「ハモリの音はコードの構成音から選ばないといけない」と思っているようであれば、それは違います。確かに目立つところではコードトーンを使うのが安心ですけども、どちらかというと優先事項は、**メロディラインの動き、その輪郭を補強してあげること**にありますので、上譜のように、コードとの兼ね合いよりもメロディに寄り添うことを優先するのが基本になります。",
+      "translation": "如果你以為和聲只能選和弦音，那並不正確。醒目位置選和弦音確實比較安心，但更優先的工作，是**強化旋律線的動作與輪廓**。因此，如譜例所示，基本上先讓副聲部貼著旋律走，而不是每一音都只顧和弦。",
+      "source_sha256": "4a016486a866240d1ccf9b736e7d546dca0ba59fbd78eb10986834a558517364",
+      "translation_sha256": "765ef5dc3e4145d07e66d00f89aee4b37062c93d31d97cdf843780454e023798"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "もちろんサウンドの関係から一時的に間隔をずらしたりもしますが、「基盤とする距離」というものがあって、それをどうするかがまず最大のポイントとなるわけです。",
+      "translation": "當然，也會為了聲響暫時調整間距；不過，先決定基本距離，仍是首要課題。",
+      "source_sha256": "05d8033e152932f8a0b62b77fa5f646e9661b194bf843afa3b2d65cae15937e1",
+      "translation_sha256": "18510a0e2ea074f2827321929b378a947f64e5242c013841c37740549930b0ae"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "### 3つのクラス",
+      "translation": "### 三大類",
+      "source_sha256": "ecce2acfd34fc2456aa819868cc87075ddc8b528c0431fa9c9f0d0f8102552f9",
+      "translation_sha256": "8a87948a21fccf53f8dfe5e1e490ca931de9bdc932bc82e198bda14ac6e1daa9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "この距離については、まず大別すれば*たったの3クラス*に分けることができます。",
+      "translation": "這些距離，先粗分成*三大類*即可。",
+      "source_sha256": "41d9cd8651bc5a5644a5c8c5cda62d5b557fb26d370eeebc17a281e1896e5326",
+      "translation_sha256": "1e186a2b4881e0805d06b131cc4c420c1be2720673cddb66e26ae2351303fa30"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "*2°上下・3°上下・4°上下*の3つです。それぞれ、周波数比率の関係から次のような音響的特徴を持ちます。",
+      "translation": "也就是*上下二度、上下三度、上下四度*。由於頻率比例不同，各自具有以下聲響特色。",
+      "source_sha256": "3dd15dbde365bc39ca84c8c22093d1cfd4a92588d44c58b0962c659d9a042276",
+      "translation_sha256": "f3c45932646d7774db0e9b23e76e8cba5f318d4c574b0c61f141bd12fc4f8999"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "| クラス | 特徴 |\n| --- | --- |\n| 2° | 濁っている |\n| 3° | 柔らかく、彩り豊か |\n| 4° | 硬く、澄んでいる |",
+      "translation": "| 類別 | 特徵 |\n| --- | --- |\n| 二度 | 混濁、摩擦強 |\n| 三度 | 柔和、色彩豐富 |\n| 四度 | 硬朗、清澈 |",
+      "source_sha256": "913c7629f089f71ec3ca029f96ccb3cf175cf9b519bbf65dc876e7254480a51e",
+      "translation_sha256": "eb13c9d3cec18b6d63bac0c07fafe033e8286b7c1115d4dcdbd9977402550ad2"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "ハーモニーが持つ質感については、このようにしばしば「柔らかい・硬い」という形容が用いられます[^sq-2]。 微妙なニュアンスの捉え方は人それぞれですけどね。",
+      "translation": "和聲的質地，經常用柔、硬來形容[^sq-2]；至於細微語感，仍會因人而異。",
+      "source_sha256": "9fba14984c509790510859201a6adee14d246df343288caabb61f021916efcb8",
+      "translation_sha256": "a96c5e9bcb4a7bcaaf551dbf4da16ab3eec74ba2fe5cb160480da008521601e2"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "#### 5°以上との対応関係",
+      "translation": "#### 與五度以上音程的對應",
+      "source_sha256": "26954a4e5ea57427c57473326359cae5d6b3fa356d5154bdfba4c12788b952f0",
+      "translation_sha256": "b846374a0e3409920632e7a69f9ee4631e1ef1a34d2687c1f1f3acb7e79c5cc6"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "5°以上の音程については、既に上で紹介された音を*オクターブ移動*することでこれが得られます。",
+      "translation": "五度以上的關係，可以把前面介紹的音*移動八度*得到。",
+      "source_sha256": "04391eaf35cac8dba6c55c66821d8c0b454eb09b1bd3e663cd18b211f9d9d768",
+      "translation_sha256": "4064112a6854289efb827d3cf89e16c1995107a513669376c14ad816c0c17375"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜把上方和聲移到下方\n> 「把上方和聲降低一個八度，變成下方和聲。」圖中上二度→下七度；上三度→下六度；上四度→下五度。\n> <!-- sq-image-note: melody-22-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "e54bec0aed4d26b012ddbc02484e3ed120c425d99d1959dbac510aef31e26d1f"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜把下方和聲移到上方\n> 「把下方和聲升高一個八度，變成上方和聲。」圖中下二度→上七度；下三度→上六度；下四度→上五度。\n> <!-- sq-image-note: melody-22-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "ffb979fc7776807668bf8de0f827af970f1e9f9633636b79570552360a8142e8"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "**7°は2°の、6°は3°の、5°は4°の親戚**と捉えると理解がスムーズに運びます。もちろん周波数比率は変化しますので、サウンドの意味には多少の違いが生じます。ですけども、まずは「大きく分けたら3クラス」という形で覚えることで、見通しをよくしてからスタートしようということです。",
+      "translation": "把**七度看成二度的親戚、六度看成三度的親戚、五度看成四度的親戚**，會比較容易理解。頻率比例改變後，聲響意義當然不會完全相同，但先掌握三大類，能讓起步更清楚。",
+      "source_sha256": "c55fb50f37916e5a6c450ca3dc23005f6935c6b1978bdc12863ab1549173314d",
+      "translation_sha256": "5842cc71f4fc1faf7d22e68b0cb44a89c51c8c1313fc0c0df7b252aec06e392c"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜和聲音程的質地分類\n> 原圖以「濁、柔、硬」概括三類質地：混濁、柔和、硬朗。右側「近」「遠」表示聲部距離較近或較遠。上下箭頭表示副聲部在主旋律的上方或下方。\n> | 質地 | 較近的配置 | 較遠的配置 |\n> | --- | --- | --- |\n> | 混濁 | 上／下二度 | 上／下七度 |\n> | 柔和 | 上／下三度 | 上／下六度 |\n> | 硬朗 | 上／下四度 | 上／下五度 |\n> <!-- sq-image-note: melody-22-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "8eb7a1bc8bf988add5654aa128357ed53db30ff2f113b718e17d2a3b15281f8f"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "例えば最初は「3度上」でハモろうとしたけど、高すぎて歌えなかった。そうしたら1オクターブ下げてみようと。そうすると度数関係は「6度」に変わるわけですが、単にオクターブ下げただけなのですから、そこには“柔らかい”という度数の質感がいくらか共通した形で現れるということです。",
+      "translation": "例如原本想唱高三度，卻因為太高而唱不上去，於是降一個八度，便成為低六度。雖然度數不同，但只是八度位移，因此仍保有一部分共同的柔和質地。",
+      "source_sha256": "76a5adb197b181196f1f55da8c559d5a125443c9b74532cf67a70f4398b5ed06",
+      "translation_sha256": "8af7e98ecd109149cbdb8fbf4a24e81ee207e30196ca9883af3c3b988cd695c1"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "### トライトーン",
+      "translation": "### 三全音",
+      "source_sha256": "fb1b18b7a2a85cdbf469cd887249723ff2cddc9a52099620a775a8e8e5be8dfd",
+      "translation_sha256": "9b8bc6e3297370a5ee27151b447ce6d192247b0dd6723e3b6c06661afcf1134e"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "ただし、4度や5度といっても、それが「ファとシ」のペア(6半音)だった場合、それは「トライトーン」と呼ばれる非常に強い濁りをもった音程です[^sq-3]。",
+      "translation": "不過，四度或五度若是 Fa 與 Si 這一組、相距六個半音，就屬於摩擦很強的**三全音**[^sq-3]。",
+      "source_sha256": "d34f6ec34a83405f5cadd972b61fe2c7a3af49a2189a105c3abf6a39d54d04e7",
+      "translation_sha256": "54c0bfb30425c5fedfb40377bba1d903036fc121ff045092ca4cdc7fcc33ab1e"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "このハーモニーはもちろん「硬く澄んでいる」などと言えるものではなく、注意して使う必要のある「特別枠」として認識してください。この記事でいう4度・5度は、このトライトーンではないノーマルな4度・5度を指します。  \nまた「クオリティ・チェンジ」などで臨時記号がついた場合には「ファ-シ」以外でもこの「トライトーン」が発生しうるので、そこは随時要注意ということになります。",
+      "translation": "它不能歸入硬朗清澈的一般類型，應視為需要特別留意的例外。本文所說的四度、五度，若無另行註明，都是不含三全音的一般四度、五度。\n\n而且，當和弦性質改變等情況引入臨時記號時，Fa、Si 以外的音組也可能形成三全音，需要隨時檢查。",
+      "source_sha256": "cdfafc768a632216f0ab37e0055cc43381e83b97b4b44783f66fc5550874065f",
+      "translation_sha256": "f2d5517d3038c5b6ac72d753264a9efc6daeca4c7c040fa949e78bb3b0c3acc5"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "## 3. 基本は3°クラスから",
+      "translation": "## 3. 先以三度類為基本",
+      "source_sha256": "82c3afa8c50b97e5c419b23547c2ae4310a72ccfbce8685d3c01a818561403e9",
+      "translation_sha256": "26bd7ca69b49eb062d3f6687b0349c852ba181f05d70de7390782b15d74f85d8"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "3つのクラスは、使いやすさに大きな差があります。**圧倒的に使いやすいのが、「柔らかさ」を持っている3°クラス**です。",
+      "translation": "三類的易用程度差很多。**帶有柔和感的三度類，明顯最好用。**",
+      "source_sha256": "007266385f3a4b5e409c0477f96def10a55ed58d91610f3bc5ac3b15fe3c42f7",
+      "translation_sha256": "fe6ee0059c30531b439489126331d7f4309dc1809e8f3ac6af846df012fba462"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜四種柔和配置\n> 標題「柔の配置」＝柔和配置。欄位「近」「遠」為較近、較遠；列標「上」「下」表示上方、下方。較近為上／下三度，較遠為上／下六度。\n> <!-- sq-image-note: melody-22-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "0e77bc82b41cda7dd63fdd26850b0d380f9df2d14735fe8fef8b03e5dfd230e5"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        50
+      ],
+      "source": "使い勝手に関して本当に*圧倒的*な差があります。コード理論にそこまで詳しくない現段階では、「*常にこの3°クラスをメイン*とし、先述のシェルの偶奇関係で問題が発生したときには、*ずらして4°を使う*」という方法論さえ持っていれば、それで十分基本的なハモリは完成させられます。まずはこの「柔の配置」を使ってハモリのシステムを見ていきましょう。",
+      "translation": "在目前和弦知識還不算深入的階段，只要掌握「*以三度類為主；若 Shell 奇偶出現問題，就暫時移成四度*」，已足以完成基本和聲。先用這些柔和配置，理解整套系統。",
+      "source_sha256": "365df48445be18c48ca77c613a0658ed0d508214db5946c3062a9c9e60cde709",
+      "translation_sha256": "da9f77e21ea67ab8c45b4c55e7e672c03ac6b78fbdd725b500edd73e9a9bd67d"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        51
+      ],
+      "source": "### 「柔の配置」4種を聴き比べる",
+      "translation": "### 比較四種柔和配置",
+      "source_sha256": "3a2941a5152e50a0541727fd4003c76c61a220085b4e23b1a7b455ebf6ead894",
+      "translation_sha256": "720edfffd9f6f0e5b2db8dc70b61f9bb8c402a209c668973c4a81cbfe087e1ba"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        52
+      ],
+      "source": "はじめに簡単に、4種の「柔の配置」を聴き比べます。",
+      "translation": "先聽四種配置。",
+      "source_sha256": "6be22bb93697afd1d0817992e5aa118a2074d888c1a7bc3be1a9d60ee649a4c0",
+      "translation_sha256": "78107fbfa5fbaf552594e3fb9a75973e91a61b20b27dad01e8e8632f82d00107"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        53
+      ],
+      "source": "ハモリなし",
+      "translation": "沒有和聲：",
+      "source_sha256": "7b4f90c4c4b0e2faf87e03f071a14c94d6de797873c50bf9533555bc394c3526",
+      "translation_sha256": "3ef58530780cf620f04e4406f4931aa03e5168fb273fdfe29e8b014661b699de"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        54
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        55
+      ],
+      "source": "3度下のハモリ",
+      "translation": "低三度和聲：",
+      "source_sha256": "d5a83971510392018612ac0fecb6f96df0094daf375cf05f883d33271863bfd3",
+      "translation_sha256": "1196565e38c426c12575db42ae2fe8296a354620ec13ef54019319bfe1498c07"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        56
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        57
+      ],
+      "source": "3度上のハモリ",
+      "translation": "高三度和聲：",
+      "source_sha256": "551cdc66dc8d5739f3846cdae0760872f4ef1cbebe55b6071ac9d47c3d4c127c",
+      "translation_sha256": "db1034a5b56eec22a685c4170d393841e06f182fd446015744d56cda0e32e7e6"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        58
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        59
+      ],
+      "source": "6度下のハモリ",
+      "translation": "低六度和聲：",
+      "source_sha256": "9e47281dbf51af2eb96196ee22a638ad4d29a5beb00de7931be78a2a877bcb31",
+      "translation_sha256": "e9a98d692a48822a47440463f094ae38e1c695ba05b04d6574c60512ce6c3c0b"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        61
+      ],
+      "source": "6度上のハモリ",
+      "translation": "高六度和聲：",
+      "source_sha256": "f88b84c6b0eef0c94c700536acf7d07bad7f70b9b79c2c7db2d0c7ce57cda20c",
+      "translation_sha256": "38239169d10d3de402c57c9770256010472ada7ab70149078af080deccba4e08"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        62
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        63
+      ],
+      "source": "聴くとハッキリ分かりますが、「6度上」は*メインメロディよりも圧倒的に高い位置で歌うことになる*ので、どうしても目立つし、何よりサビなんかではもう音域が足りないということで、**実際に使われることは稀である**はずです。今回の例だとこれで成立しているとは言い難い。男女でのデュエットなんかでは、このようなパターンもありえるかもしれませんね。",
+      "translation": "可以清楚聽出，高六度*比主旋律高出很多*，既搶眼，副歌時也很可能超出演唱音域，因此**實際上較少使用**。這個範例也很難說效果理想。不過，男女對唱有時可能採用這種配置。",
+      "source_sha256": "02f8201730dd6fa86e7224e97987a1b1020a8b80e42a72ddf1cbcc241949051f",
+      "translation_sha256": "fa5c3684f59d63ed7c86b5696d3b49de592bb83998f4948eb9774b0258e56b96"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        64
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED038TOKEN)",
+      "source_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7",
+      "translation_sha256": "9f8070757100d9cf97534180fae09a12af37a1379fbc4529ae671f8da1b673a7"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        65
+      ],
+      "source": "こちらは実際に男女デュエットで6度ハモリをしている例。男声の方を主ととれば「6度上ハモリ」と言えますが……パワーの均等なデュエットなので、どちらが主とも言い難いですね。",
+      "translation": "這就是男女以六度對唱的實例。如果把男聲視為主旋律，就是高六度和聲；但兩人地位相當，其實也很難分誰主誰副。",
+      "source_sha256": "ac88844e8bb19dd55d0493a657a39c4c3ee5ab58b85d64b765be141f4c11bae8",
+      "translation_sha256": "db5bf436678b21615e1bc86ccfd7cc35ae98c8aa89f2d4dcf19826dc697fc5b3"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        66
+      ],
+      "source": "ですから「柔の配置」の中でも実際には「3度下」「3度上」「6度下」、この3つだけがメインウェポンということになります。",
+      "translation": "所以柔和配置的主要選擇，實際上是低三度、高三度、低六度這三種。",
+      "source_sha256": "0a220760f692ab65815d064a5caec8b9e5f0690082f95319bf34d7bee0406571",
+      "translation_sha256": "9166deacdd08c8e88c1f42f3352f3d5d536347783fee486fe7ccdd5401d284f1"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "### 上下について",
+      "translation": "### 上方與下方",
+      "source_sha256": "f2f5c9c6fefffdf78364da11b5d124e077d098975cf24c930c32e64acf3f57a9",
+      "translation_sha256": "6092994f76db5c6645c3680b466efb5c0352025c4f56125b6fa25d3920f2fbca"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "ハモリの位置どりは「上下」と「遠近」という価値観を元に2×2の4とおりに分かれるわけですが、まず「上下」についてはそれぞれ次のような特徴を持ちます。",
+      "translation": "配置可依上下、遠近分成四種。先看上下的差異。",
+      "source_sha256": "4c69bead707541dfbcb6a65ce5b1897cb70fd6bd690443cb7eccb5c819a249f7",
+      "translation_sha256": "a0e1c0a2d4c981579d899c218ca9e01845a3080fbd0a075f0df88fac7992bcad"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 下の配置 | 下からメロディをそっと支える形。控えめでメロディを邪魔しない |\n| 上の配置 | 上に花を添える形。きらびやかだがメロディを邪魔しうる |",
+      "translation": "| 配置 | 特徵 |\n| --- | --- |\n| 下方 | 輕輕從下方支撐，較含蓄，不易干擾主旋律 |\n| 上方 | 在上方增添光彩，較華麗，也可能干擾主旋律 |",
+      "source_sha256": "c0a0fd0a015fa3104b4a437ae9d3b248e187ca1297c437f6ee5939d1714ffdd1",
+      "translation_sha256": "a47dbd8887bb520c05aa04c990849a90441d5de6ddaddb45bba95023c45870eb"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        70
+      ],
+      "source": "どちらかというと多用されているのは下の配置、いわゆる「下ハモ」の方だと思います。「上ハモ」は華やかさが魅力なのですが、一方で**主の旋律を食ってしまう可能性がある**ので、音量のバランスに気をつける必要があります。",
+      "translation": "作者認為，下方和聲使用得比較多。上方和聲雖華麗，卻**可能搶走主旋律的注意力**，因此需要留意音量平衡。",
+      "source_sha256": "e3ada5ce53a0eb605482ed62560ae2c7f185780b619d37a28d7eb9d849648b69",
+      "translation_sha256": "ced61ae388208827411d3aad7b705faa3ceb812e020e676d7ee0529bcec6aa73"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        71
+      ],
+      "source": "### 遠近について",
+      "translation": "### 較近與較遠",
+      "source_sha256": "b329c0183d0691aa59530e394811eef1fd11a87ee808c6447821744a14722405",
+      "translation_sha256": "edb25741151c6e3405ceb6613bfe93c7f16547974ce9562379802bea98352893"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        72
+      ],
+      "source": "「遠近」については、“ボーカル隊”がどれくらいの音域を占有するかを意味しますから、メロディラインの輪郭、その広さのようなものを決定づける要素だと考えてください。",
+      "translation": "遠近代表整個人聲群占用多少音域，也影響旋律輪廓與寬度。",
+      "source_sha256": "1563f0634a742f31f39a72881eea4f699cdfd1274ee6410d6864f550ea8270cf",
+      "translation_sha256": "a9d5cd432424d13944d2a0bd65f712fdcae6dd0bd245d6a6bc92ca56c08a02c9"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        73
+      ],
+      "source": "|  |  |\n| --- | --- |\n| 近の配置 | メロディに密度を与えてラインをクッキリ見せる |\n| 遠の配置 | メロディに広がりを与えてラインをリッチに見せる |",
+      "translation": "| 配置 | 特徵 |\n| --- | --- |\n| 較近 | 增加密度，讓線條更清楚 |\n| 較遠 | 增加展幅，讓線條更豐富 |",
+      "source_sha256": "b9f383e7e2d576949f02c4feab0c91bfdd13c184a224af65f86641adb9f887a6",
+      "translation_sha256": "332afa537a45b9805d3b5c83c533ffa0e01f7c71b3d1060d9f31cc99be0f3528"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        74
+      ],
+      "source": "どちらもラインが“太く”なるわけですが、「密集した太さ」と「広がった太さ」という違いがあるわけです。",
+      "translation": "兩者都會變厚，但分別是密集的厚度與展開的厚度。",
+      "source_sha256": "31fdf52dee6cc5b7e311bc899ae5ed854f1291d9e6e668062be0ec7b33834d52",
+      "translation_sha256": "b40d1edf15f7caaa81f97f0473c30317ceef7e405c59571d86a19a3613527d83"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75,
+        76
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜聲部距離的聽感\n> 左側「近の配置」＝較近的配置：「重視輪廓」。右側「遠の配置」＝較遠的配置：「重視寬廣感」。附註：「本圖僅為示意。」\n> <!-- sq-image-note: melody-22-015 -->",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "7877be7bcf471c5e8fcb4b45c52a40da199289347de9d89727d4ceb499189cf2"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        77
+      ],
+      "source": "少し感覚的な表現になりましたが仕方ない。基本的にはメロディラインをハッキリ聞かせるために「近の配置」が取られることが多く、「遠の配置」の方が変化球になるかと思います。",
+      "translation": "這些描述難免比較感性。一般為了清楚呈現旋律，多用近距離配置；遠距離則較像變化手法。",
+      "source_sha256": "f4e97cdf6ba50fa88d6c03ac910c1a25b14984c4cd4de4345e74fc3beedd2861",
+      "translation_sha256": "11b85917bdaf8a4de49d4cd6a97ad02cc60185ee6e1ad7c4b6c908f38ec70464"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        78
+      ],
+      "source": "#### 配置の人気度",
+      "translation": "#### 常用程度",
+      "source_sha256": "ff566b33ef492938df6d39bbcf1ea6120ac09bba0460ef21967da1e1c44edee2",
+      "translation_sha256": "9768f9ff343d6885067442a2efac86283fe799485e096f50aef70c391aa7e7f6"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        79
+      ],
+      "source": "「柔の配置」となる4人の特徴をまとめると、次のようになります。",
+      "translation": "把四種柔和配置整理如下。",
+      "source_sha256": "f97a42c2711f8123fac448bd6a8e87c43f2ce262daee5e98ddc500f5091f5a23",
+      "translation_sha256": "5fe3fa989cba4e260d4963651f0104250ded0e6cb33e95d5c883e1ac5ffaf1a7"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        80
+      ],
+      "source": "| 度数 | 配置 | 特徴 | 使いやすさ |\n| --- | --- | --- | --- |\n| 3°↓ | 下・近 | 控えめで密度がある | ◎ |\n| 3°↑ | 上・近 | 華やかで密度がある | ◯ |\n| 6°↓ | 下・遠 | 控えめで広がりがある | ◯ |\n| 6°↑ | 上・遠 | 華やかで広がりがある | × |",
+      "translation": "| 音程 | 配置 | 特徵 | 易用程度 |\n| --- | --- | --- | --- |\n| 低三度 | 下、近 | 含蓄、密集 | ◎ |\n| 高三度 | 上、近 | 華麗、密集 | ○ |\n| 低六度 | 下、遠 | 含蓄、寬廣 | ○ |\n| 高六度 | 上、遠 | 華麗、寬廣 | × |",
+      "source_sha256": "392c62ae42c28e7151969f866b825817babb56a941525f8bdd868954a1e48c6f",
+      "translation_sha256": "62b0d85e703b5594c73b8c71c38f891b7ee83f74b6abd4a33c80d3fcad7a8dc2"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        81
+      ],
+      "source": "これを指針にして、あとはカーネル/シェルの面から調整をしていくというのが基本コースという感じですね。",
+      "translation": "先依此選擇，再從 Kernel、Shell 角度調整，就是基本流程。",
+      "source_sha256": "780ef0ef44ce3645d33e57d56b4f0475e27fcc9dd98e709a3f47d4e769d5c390",
+      "translation_sha256": "e8c9e1f50847560e02d48374d1debb2b578f410d67ce80225b40d10e02059278"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        82
+      ],
+      "source": "### 強傾性音の取り扱い",
+      "translation": "### 強傾向音的處理",
+      "source_sha256": "a01f2b2bf9ee48ef33c9e48bd97ef552e6f1b3be81757cb1e48710e9879f4646",
+      "translation_sha256": "a62cddbef6efe78fc3910839f219deb15c2201c1087ad94a1a3dff52c1aaee99"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        83
+      ],
+      "source": "3度さえ保っていれば基本OKという話になりますが、一方で一時的に3度から外れた方が音響的に良い結果を得られる場合もあります。ひとつは*カーネル*の目線からで、強傾性音のファやシによってハモリが目立ちすぎることを避けることが考えられます。",
+      "translation": "三度通常好用，但有時暫時偏離三度，效果會更好。其中一種原因來自 *Kernel*：避免 Fa、Si 等強傾向音讓和聲過度突出。",
+      "source_sha256": "8f018bb91de3537930e89ee23d02963d026b7f4700aac2d4dd481a1a7128966c",
+      "translation_sha256": "94122c12f0219610f4553911c81023355d7bd25a9db9cae0f2618496602c3688"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        84,
+        85
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜上方和聲的突出程度\n> 左側「穩定音 Do」：「不太引人注意」。右側「強傾向音 Fa」：「相當引人注意」。\n> <!-- sq-image-note: melody-22-016 -->",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "ffca2d12005f0174e920fb0fb7b0fe886a90084a68a55112ec07ae0a32b89153"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        86
+      ],
+      "source": "左のようにドが3度上からかぶさる分には、安定音ですから特に何の問題もありません。しかし右のようにファが3度上からかぶさってくると、「ファ特有の揺さぶり」をハモリの方が発揮する、メインメロディの上でそれをやるということですから、その情感が邪魔になる可能性があるということです。",
+      "translation": "左圖的高三度是穩定音 Do，沒有太大問題；右圖換成 Fa，副聲部就會在主旋律上方展現 Fa 特有的牽動，這股情緒可能造成干擾。",
+      "source_sha256": "a9ae2bdeb2f1652f7011e9d08e7200cbf7a14f0cc3b476391d81b397a95a977d",
+      "translation_sha256": "c5a442d83cf0649d377ff2dada136f16e424a9c149e77346a5485b631ccffc00"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        87
+      ],
+      "source": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED017TOKEN\nSQPROTECTED018TOKEN",
+      "source_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605",
+      "translation_sha256": "caa4870c1c1bf0f202114c35cf5495dcbc31b9090fb4bfac785946f18c692605"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        88
+      ],
+      "source": "こちらが実際にありそうなパターン。メロがレで伸ばしているところに、ファがかぶさる。かなり強い情緒ですよね。あるいはこれはシェル目線で見て、ハモリが7<sup>th</sup>を取るのは濁りが強すぎるのだという言い方もできるでしょう。どちらにせよ、これが悪目立ちして嫌だなというときには、**4°に変えて回避する**という対策を打ちます。",
+      "translation": "這是常見的情況：主旋律延長 Re，上方疊上 Fa，情緒很強。也能從 Shell 理解成副聲部的七音摩擦太強。若它突出得不合適，就可以**改成四度避開**。",
+      "source_sha256": "20d8c5c5ad32c2571b552e431cbc407ece96f1427dce0ad7741f6484ff6db561",
+      "translation_sha256": "11ad23bae68ca4846fa0e3027754f2bcdac2496105803f7f67539e0246651c46"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        89
+      ],
+      "source": "SQPROTECTED019TOKEN\nSQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED019TOKEN\nSQPROTECTED020TOKEN",
+      "source_sha256": "b9a0c7b6e6fdf65b87b997afca6e9153bc1a5d9c8f29c47fbd67c8d7b7280aa4",
+      "translation_sha256": "b9a0c7b6e6fdf65b87b997afca6e9153bc1a5d9c8f29c47fbd67c8d7b7280aa4"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        90
+      ],
+      "source": "過度な情緒が消えて聴きやすくなりました。この「レ-ソ」の4度のハーモニーから「硬さ」のようなものをぜひ感じてもらいたいところです。しかしここだけ配置が変わって硬くなるという“不揃いさ”もあって、必ずしもこちらが良いとも言い切れない。そうなると、もう最初から「上ハモ」じゃなく「下ハモ」にしとけば丸くおさまったのかなとも思います。",
+      "translation": "過度的情緒減少了，聽起來更順。也請試著感受 Re、Sol 四度和聲的硬朗。不過，只有這裡改變配置，也造成不一致，未必一定更好；或許一開始就選下方和聲，會更容易處理。",
+      "source_sha256": "1b934e356ebe290f20fa6debe4ba16099695128241592e5f28e6457141539736",
+      "translation_sha256": "7465f6c4551653fcee646d7b97e888b7c7182fd9da4d814fc34fbf9d83377398"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        91
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        92
+      ],
+      "source": "これもアリですよね。カーネルも含めた多角的な視点から、どのハモリがふさわしいか決めていくわけです。",
+      "translation": "這也是可行方案。需要把 Kernel 等不同角度一起考慮，再決定合適的聲部。",
+      "source_sha256": "cae73c9c9de392767d09b6a5868406ff7b9fd34779bdd5ef35c2c7f47cc5d2b2",
+      "translation_sha256": "f8c6db15a952ae75020d4be0f9226abe594c4296cc9c3daa91840ac33cca71b5"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        93
+      ],
+      "source": "#### オクターブ移動で配置変更",
+      "translation": "#### 用八度位移改變配置",
+      "source_sha256": "35c0b0bab1bb651639b5897dce2e8c9ec53516b2db569d2832d2c995140ce807",
+      "translation_sha256": "e52691f0135fd683fed6ecae0115a3da001a2977f410d011cd20c1252bc8f0a4"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        94
+      ],
+      "source": "あるいは別の方策として、**3度上のハモリをそのままオクターブ下げれば、6度下のハモリへと早変わりします**。",
+      "translation": "另一種方法，是**把高三度和聲直接降一個八度，變成低六度**。",
+      "source_sha256": "5b374a96537e974dc55657ca75160c7cc86c0ed13d48e7840cfce6a7b8eeb999",
+      "translation_sha256": "6666bb5fb5f89af93705e07776adcfc7746b7e53ea9048f39c7862457ba515a7"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        95
+      ],
+      "source": "SQPROTECTED022TOKEN\nSQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED022TOKEN\nSQPROTECTED023TOKEN",
+      "source_sha256": "7e328b48aecaec574796c5a09fa66f144695429acaf004f17fc24687b41330a6",
+      "translation_sha256": "7e328b48aecaec574796c5a09fa66f144695429acaf004f17fc24687b41330a6"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        96,
+        97
+      ],
+      "source": "単にオクターブ下げただけですから、*カーネル/シェル等の関係性は「3度上」のときと完全に同一*です。だから今回だと最後は強傾性音のファで伸ばしているわけですが、やっぱり下にいるぶんそれが目立ちにくいですね。  \nつまり、「3度上」のカーネル/シェルを気に入ったんだけど、目立ちすぎてどうしよう…というときの代替案としてこの「6度下」があると覚えておくとよいです。",
+      "translation": "因為只移動八度，*Kernel、Shell 的關係與高三度時完全相同*。這個例子結尾仍延長強傾向音 Fa，但到了下方，就沒那麼搶眼。\n\n因此，如果喜歡高三度的 Kernel、Shell，卻覺得太突出，可以考慮低六度。",
+      "source_sha256": "23189f8a9f4fff3b02319ad3ff1564016ed9c542b3b1afeb70ca96a86899224b",
+      "translation_sha256": "d6fb79f1e980f35aa4035eedfc61d0b22efabca6acdfd2be84a806062113013f"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        98
+      ],
+      "source": "#### ファ回避の実例",
+      "translation": "#### 避開 Fa 的實例",
+      "source_sha256": "b5b17aad133015d6247d523c4392ce76e23bed37dc15b189e639d71ad70967f0",
+      "translation_sha256": "ea17c2251965d3c912d62680edf1d70dd911df37a17ada076a3920facce43832"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        99
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "source_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e",
+      "translation_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        100
+      ],
+      "source": "“I Don’t Want To Miss A Thing”はファを避けて通るハモリが見られる典型例です。 サビの直前(1:07- “treasure”)とサビの始まり(“don’t want to close my eyes”)のメロディに注目してください。どちらもコードはVで、メインメロディは「ミ→レ」と動きます。これに対し3度上を基調とするハモリは「ソ→ファ」と動きそうなところを、「ソ→ソ」と同音を維持しています。",
+      "translation": "〈I Don’t Want to Miss a Thing〉有典型的避開 Fa 的和聲。注意副歌前 1:07 起的「treasure」（珍惜），以及副歌開頭「don’t want to close my eyes」（不想閉上雙眼）：兩處都是 V 和弦，主旋律走 Mi→Re。原本以高三度為基礎的副聲部，理應唱 Sol→Fa，卻改成 Sol→Sol，維持同音。",
+      "source_sha256": "21ddad799320e3ffc32daa9d1bbfb55e5d111cf10bc111238ca85f2109efb52d",
+      "translation_sha256": "095a00b88718efa9f565899dfc9a1780cbb825f0e39be2d8fc374a70775265ad"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        101,
+        102
+      ],
+      "source": "SQPROTECTED024TOKEN",
+      "translation": "SQPROTECTED024TOKEN\n\n> [!note] 圖內文字譯註｜主旋律與副聲部\n> Key: D＝D 大調；Main＝主旋律，實心音符；Sub＝副聲部，空心音符。mi、re、so 分別是 Mi、Re、Sol 的相對唱名。\n> <!-- sq-image-note: melody-22-024 -->",
+      "source_sha256": "98c44150f89e88456d22b77ff239218fee950117039a916ad0bd0a9c4fada09e",
+      "translation_sha256": "b79815e294895e5a8e490d8c4612f8bee23741ca8cb2e3149c5988d45eab37e8"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        103
+      ],
+      "source": "どちらの場面も盛り上げを作っていきたい場面なので、強傾性音でありVにおける7<sup>th</sup>という濁りの度数でもあるファによってパワフルさが減じられてしまうことを忌避し、代わりに安定音でありまたVのコードに対して最も何も着色をしないRtであるソの音を維持することが選ばれています。",
+      "translation": "這兩處都需要增加力量，因此避開同時是強傾向音、也是 V 七音的 Fa，以免力量被摩擦削弱；改保留穩定的 Sol，它又是 V 的根音，不會加上額外色彩。",
+      "source_sha256": "e7685a344fe756833c1a08c72648f20fdd6984076101e0f34518372e6dc5f3b7",
+      "translation_sha256": "59cff25cb71a9f1343edc9ed9d2479a7b09e8d2765ec004788e3cad9c46c82ab"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        104
+      ],
+      "source": "## 4. 奇数シェルの取り方",
+      "translation": "## 4. 如何安排奇數度 Shell",
+      "source_sha256": "dc86365a5a11b6930245aaa4f8348412b9e61eecced7da61a3effde0e4f7a73f",
+      "translation_sha256": "2c290adf01af017403b433eee366b3d5ae330d94ea5169d7586aeaacc79a4238"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        105
+      ],
+      "source": "ほか、メインメロディの中で**特に大事なところで気持ちいハモリになる**ように逆算していくメソッドも考えられます。",
+      "translation": "也可以先決定**主旋律重要位置需要什麼和聲**，再往回推配置。",
+      "source_sha256": "4934dbd03e288a41c30e5d9918ceb2a2e0d0d1f71c3aa57b5743fab515e5258a",
+      "translation_sha256": "81d72ef88fc91be2702dd8f4d3c65ad549a198ebeb62579dd50d89d313ba7179"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        106
+      ],
+      "source": "例えばサビの始まりは「3度下」が良さそうだったけど、そのままだとサビ終わりでハモリが偶数度になってしまって、綺麗に終われない……なんてことは起きえます。そういうとき、ゴールからの逆算の意識が大切になります。",
+      "translation": "例如副歌開頭適合低三度，但一路保持，到結尾卻變成偶數度 Shell，無法清楚收束。這時就需要從終點反推。",
+      "source_sha256": "4df01b44d05874bca094354522db54fd39df7d8640735ee5141783b6c624086f",
+      "translation_sha256": "74994627e1e0a5e7c3721442532932e7ddf8f3fb53fccd3b971f6c2b21f0b144"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        107
+      ],
+      "source": "3度上下ハモリの場合は、どんなパターンが要注意になってくるでしょうか？",
+      "translation": "高、低三度各有哪些需要注意的組合？",
+      "source_sha256": "d212be8c6028feb08c3fb65b3c756917f67ed21d642d6373440e28d83a33a589",
+      "translation_sha256": "1f061646797b2838675647c30129cdeeb17276184d0f80f2ea2c4c7a4688d5ec"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        108
+      ],
+      "source": "SQPROTECTED025TOKEN",
+      "translation": "SQPROTECTED025TOKEN",
+      "source_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc",
+      "translation_sha256": "4a39929a9a0c4708fa3eb386484ed7d9fbab668be9354b50d8b151b28cb011bc"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        109
+      ],
+      "source": "こちら、黒く塗りつぶしたのがメインメロ。その3度上下にハモリをつけたとき何の音になるかの確認で、色をつけたのが要注意の箇所です。改めて表でまとめると、次のようになります。",
+      "translation": "黑色音是主旋律，上下三度則是可能的副聲部；彩色處是要留意的位置。整理如下。",
+      "source_sha256": "9b634e603bf1a08bff207cc90255769db738bb57a3bc12eacf0124bbb4dd5c9a",
+      "translation_sha256": "75981964d3439a1ffde15df9eda5234e422510c8eeb6c0769c527fc308e0e06a"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        110
+      ],
+      "source": "| シェル | 3度下 | 3度上 |\n| --- | --- | --- |\n| Rt | △ 6th | ◎ 3rd |\n| 3<sup>rd</sup> | ◎ Rt | ◎ 5th |\n| 5<sup>th</sup> | ◎ 3rd | ◯ 7th |\n| 7<sup>th</sup> | ◎ 5th | △ 2nd |",
+      "translation": "| 主旋律 Shell | 低三度 | 高三度 |\n| --- | --- | --- |\n| 根音 | △ 六音 | ◎ 三音 |\n| 三音 | ◎ 根音 | ◎ 五音 |\n| 五音 | ◎ 三音 | ○ 七音 |\n| 七音 | ◎ 五音 | △ 二音 |",
+      "source_sha256": "11fb452cc259f68768007c99c371f4e45f207736f7371054f6b410493cf73a5e",
+      "translation_sha256": "ea28687f487e44e218e334315c2046f27d6c12dcc2f4e79db23f2139fc8b0980"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        111
+      ],
+      "source": "こうして見ると、**3<sup>rd</sup>シェルはハモリ構築においてもイージーである**ことが分かります。エースはとことんエースなのです。",
+      "translation": "可見，**3rd Shell 在配置和聲時也很好用**，不愧是王牌。",
+      "source_sha256": "f134fbc1656ba11050a73b6deb2de6600a082199d6f7a67762628725f46b27d1",
+      "translation_sha256": "017a8bf7af64ce4fe2a301d700ea98284de6497fddb912f97f7561874a30baea"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        112
+      ],
+      "source": "#### 要注意の音をチェック",
+      "translation": "#### 檢查需要注意的音",
+      "source_sha256": "a902187cc6f50934993492c6cdb6d193813adf414fb91846c939559a0eeb634e",
+      "translation_sha256": "c2d2ea2eecf085dfc9127f1f77fde690de74022199af82539005400f80786d9b"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        113,
+        114
+      ],
+      "source": "まずRtに対する下ハモが6<sup>th</sup>になる。これはかなり安定感を阻害するので、使いどころを選びます。それからメインが7<sup>th</sup>の時上ハモをすると2<sup>nd</sup>になってしまう。これも随分サウンドが不安定になるので、効用を理解して使う必要があります。  \nそれから5<sup>th</sup>の時には上ハモが7<sup>th</sup>になります。7<sup>th</sup>は奇数度ではありますけども、いくらかの濁りがあることは事実なので、曲中のどれくらい安定感が欲しい場面なのかという状況次第によっては、避けた方がいい場合がときどきあります。",
+      "translation": "首先，根音下方的三度是和弦六音，會明顯影響穩定感，需要挑場合。主旋律是七音時，高三度則成為二音，也會很不穩定，必須理解用途。\n\n另外，主旋律是五音時，上方三度會成為七音。雖屬奇數度，仍有一定摩擦；如果當下需要很高的穩定性，有時也應避開。",
+      "source_sha256": "7ddc7624674891b6c5e5d24dfc3c8be0541499c8f1b5d508ad8564724f433498",
+      "translation_sha256": "858a475d5452cddd408c676ef653f27c611391e02274f52853e892457bccdff5"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        115
+      ],
+      "source": "「偶数シェルハモリ」がどれくらい自然/不自然になるかはカーネル差や「詳細度数」レベルでの分析が必要で、詳しくはIV章で扱うことになります。現段階では「**偶数ハモリは要注意、やってみてピッタリだと感じるとき以外は、ずらして4°にした方が安心である**」くらいの認識がちょうどよいかと思います。",
+      "translation": "偶數度 Shell 的和聲到底有多自然，還得考慮 Kernel 與更細緻的音程品質，第四章才會深入。目前可以先記成：**偶數度和聲要留意；除非實際聽來很貼切，否則移成四度通常較安心。**",
+      "source_sha256": "767f192858b8ff664778339fb11da8f86b7a11ea3f238409e7032082572a6a0f",
+      "translation_sha256": "ca22ed6fc1eb7fde0713a928f8232aa0284de2bfc366d5fddd7a30144cfb181c"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        116
+      ],
+      "source": "ただ念のためもう一度確認しておくと、短めの音だったり強調されていない音であれば、偶数だろうが奇数だろうが問題ありません。長い音、目立つ音のときに、こういう偶奇意識が大切になるということです。",
+      "translation": "再次提醒，短音或不突出的音，無論奇偶通常都不必過度擔心；這些判斷主要用在長音與醒目位置。",
+      "source_sha256": "2270086ad1d79d36f53efc9b2d56c7bd385d177d8e10f8c9e50ffa2775d8b78e",
+      "translation_sha256": "d53a46edc392f77a38a4aac9c7a4447a3461d4381c67b08263693ec74c1c8084"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        117
+      ],
+      "source": "### 実例で確認",
+      "translation": "### 用實例確認",
+      "source_sha256": "2b7a87dd82924b3c9d9079ea185e6e9d8706cfc064ab10a43495e8f4dcdbf01d",
+      "translation_sha256": "9bd6f270027dde1b3f30deaed9c02de28ff5b38259ff0ecf41437fd2b14bc678"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        118
+      ],
+      "source": "ハモリについて学ぶには、実際の楽曲から丁寧に耳コピをするのが一番でしょう。ジャンルや編成によって、7<sup>th</sup>の濁りをどこまで許容するのかなどには違いがあります。",
+      "translation": "學習和聲，最好仔細聽寫實際歌曲。不同曲風與編制，對七音摩擦的容許程度也不同。",
+      "source_sha256": "892a7c95adc12f309d85454655d72e1d5c7ef34a9416513f499b0f054db17c13",
+      "translation_sha256": "aa5382d45276efaeef296caf3594d51f3312f219332469e7b7974d69bbfd155d"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        119
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "source_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca",
+      "translation_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        120
+      ],
+      "source": "ゆずの『栄光の架橋』は、ハモリの選択システムが非常に明確な例です。サビは基本的に「3度上」のフォーメーションですが、メロが5<sup>th</sup>シェルのとき、ハモリは7<sup>th</sup>を避け、4度上のRtで“硬の配置”をとります。",
+      "translation": "柚子〈栄光の架橋〉的選音規則很清楚。副歌基本採高三度；但當主旋律是 5th Shell，副聲部就避開七音，改用高四度的根音，形成硬朗配置。",
+      "source_sha256": "f79fa21b9783b35c9c24f8a4cc65aacd2bf05d3d86f45ecd48708772cc998c34",
+      "translation_sha256": "52501490930f08fe621d3adda0f1b1132e7ce962b89148b7b8bc28e3c3a99c91"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        121,
+        122
+      ],
+      "source": "SQPROTECTED026TOKEN",
+      "translation": "SQPROTECTED026TOKEN\n\n> [!note] 圖內文字譯註｜〈栄光の架橋〉的上方和聲\n> 上方註記：「下方是主旋律，上方是和聲。」歌詞片段意為「走到這裡，才有此刻」；保留原圖截取的音節位置。\n> 人物：「若覺得七度的混濁感礙事，就用『硬朗』的配置。」R＝根音位置，5＝五度位置。\n> 出處：〈栄光の架橋〉（可譯為〈通往榮耀的橋梁〉）；作詞、作曲：北川悠仁。\n> <!-- sq-image-note: melody-22-026 -->",
+      "source_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab",
+      "translation_sha256": "d219a31036d95e5c902c2835368e3e8eaaaa52ffdbfe6f0e6b23fd342130b323"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        123
+      ],
+      "source": "7<sup>th</sup>の濁りはジャンルによっては何の問題もないものですが、今回のようなストレートなフォークソングでは、力強いメッセージ性が削がれてしまいます。ここで配置を崩して4度ハモで対処するのは、間違いなく最適な選択でしょう。",
+      "translation": "七音的摩擦在某些曲風完全沒問題，但這種直接的民謠歌曲，可能因此削弱訊息的力量。這裡改成四度，作者認為是很合適的選擇。",
+      "source_sha256": "ac8b4ef7fc40741bab4fbda1c7e4eca4a2faa31d4d7c3fe0f31b52fda275f0a8",
+      "translation_sha256": "72be79009a65a91fd23f8f8a8f65ce26a863f0a932654cff0c80082fe3af76ff"
+    },
+    {
+      "source_block": 110,
+      "target_blocks": [
+        124
+      ],
+      "source": "そして、締めのフレーズである「架け橋へと」は、メインメロディがIのRtシェルという、完全にドッシリとした終止をして終わります。ハモリは基盤に「3度上」をチョイスしたことで3<sup>rd</sup>として乗っかる形になり、非常にきらびやかなサウンドでサビを終わらせることができています。",
+      "translation": "最後收束句「架け橋へと」（走向那座橋梁），主旋律以 I 的 Root Shell 穩穩終止；因為副聲部以高三度為基礎，這裡便落在三音，能以華麗的聲響結束副歌。",
+      "source_sha256": "a7f03b8a6e2e11da452acb0918990406d5d98429f8e0672b8ed1fa8e884f8b7c",
+      "translation_sha256": "e337f97972649cb552895ff1c2d4932e90c73e7ce1435fb272e19b9f782aa046"
+    },
+    {
+      "source_block": 111,
+      "target_blocks": [
+        125
+      ],
+      "source": "「3度下」だとこの最後の最後で“硬”の配置による回避処置が必要になってしまい、どうも締まりが悪い。このラストをいかに良く聴かせるかという観点からの逆算で「3度上」を基盤に選択した可能性も十分に考えられます。こんな風に、聴かせどころを元にハモリの上下を決めると、迷うことが減るでしょう。",
+      "translation": "若選低三度，最後反而得再用硬朗配置避開偶數度，收尾可能沒那麼俐落。作者推測，也許正是為了讓結尾好聽，才反推選擇高三度。從重點位置決定上下配置，能減少猶豫。",
+      "source_sha256": "f6cd443344a6adad522f7ca18cec7e00945b33ec7180cbca5af99842e1e88f78",
+      "translation_sha256": "a64cfdee5d3ac71330fe793a88e7d8b3297a3e42291b5aa98232cc1a656c934a"
+    },
+    {
+      "source_block": 112,
+      "target_blocks": [
+        126
+      ],
+      "source": "### 基本配置の変更",
+      "translation": "### 改變基本配置",
+      "source_sha256": "b97152894b58ec004adea50346da61a5f4dea5f083a52947c0d3f4e2c418ee24",
+      "translation_sha256": "5ef22564689735559df2e31647afd58ebf2ce97b76fa6cc9d2f0b3a0581c0def"
+    },
+    {
+      "source_block": 113,
+      "target_blocks": [
+        127
+      ],
+      "source": "上例のように、1つのパートの中では1つの配置を基本として動くのが、一番やりやすくて安定した形です。途中で基本配置の変更を盛り込もうとすると、ちょっとレベルが上がります。",
+      "translation": "一個段落維持一種基本配置，最容易也最安定；中途改變，難度就會提高。",
+      "source_sha256": "e6486cd647faae7520205923fda21ab69bcf35dcf17a6f8ed5d08eaabf8dec6f",
+      "translation_sha256": "2e5242e28f1332e429268d839c4b43d92112d68f312da4c3f1a816308041ee04"
+    },
+    {
+      "source_block": 114,
+      "target_blocks": [
+        128
+      ],
+      "source": "#### 遠近の変更",
+      "translation": "#### 改變遠近",
+      "source_sha256": "e43610ccd3f251cb610e4676948a5333938c4ab3149f4637d88061a3061333d4",
+      "translation_sha256": "b1047e19acdf271d9c0d73c977297e817d4f7b78fcf8946424a5b38fc3e5a0ea"
+    },
+    {
+      "source_block": 115,
+      "target_blocks": [
+        129
+      ],
+      "source": "とはいえ、3°から6°、6°から3°のような*遠近だけの配置変更*であれば、さほど難しくはありません。**メロディにぴったり寄り添うのを一時的にやめて、違う方に動けばいい**のですから。",
+      "translation": "不過，三度改六度、六度改三度等*只改遠近*的做法，並不太難：**暫時不要緊跟主旋律，往不同方向移動即可。**",
+      "source_sha256": "cbf7c40bb70b2b96fd8acd189aba1d6ed4bf4b4c5145846d57b19b1c30477bc3",
+      "translation_sha256": "e5dd65555ca688706b68d390de5c830215698cbaedd0c92ac4cd30a84cbc9e20"
+    },
+    {
+      "source_block": 116,
+      "target_blocks": [
+        130
+      ],
+      "source": "SQPROTECTED027TOKEN\nSQPROTECTED028TOKEN",
+      "translation": "SQPROTECTED027TOKEN\nSQPROTECTED028TOKEN",
+      "source_sha256": "30355e1cd8acf7ddf62f59ad629514fd27728682ad832e273ff33a03ca710a49",
+      "translation_sha256": "30355e1cd8acf7ddf62f59ad629514fd27728682ad832e273ff33a03ca710a49"
+    },
+    {
+      "source_block": 117,
+      "target_blocks": [
+        131
+      ],
+      "source": "例えば3°で下ハモをしている時には、**メインメロが上行する瞬間が距離変更のチャンス**です。なぜなら上行それ自体が、下側にいるハモリから距離を広げるような動きであるので、ここでハモリが足並みを揃えず逆に下行すれば、少ない動きで一気に二者の距離を広げることができるわけです。サビ前で「ちょっと広がりを出したいな」なんて時に、ハモリがスッと動いて「遠の配置」をとる……なんていうのは非常におしゃれなやり口です。",
+      "translation": "例如低三度和聲，**主旋律上行時，就是拉開距離的好機會**。主旋律本來就在遠離下方聲部，副聲部若同時下行，只需要很小的動作，就能迅速增加距離。副歌前想擴大展幅時，讓副聲部輕輕移到遠距離，是很漂亮的做法。",
+      "source_sha256": "55c06f7303d2afc6e4f2bf66eeb112da86726761992ec97f200b7e2e5c15a8ac",
+      "translation_sha256": "f34ea6a1b6d771721c4b670a86223a81de44b7f2d64ff31ae26cd182e2c1bbed"
+    },
+    {
+      "source_block": 118,
+      "target_blocks": [
+        132
+      ],
+      "source": "ただ、いきなり3°から6°への転換が急といえば急であるのと、傾性音のファを無駄に踏んでしまったのがちょっと心残りです。微妙に音を変えて、他のパターンというのも考えられます。",
+      "translation": "不過，三度立刻跳到六度略顯突然，也多踩了一個傾向音 Fa，稍微可惜。可以再改幾個音，試別的版本。",
+      "source_sha256": "73b2a7e34276f1530c2a04bbdec37fa27a5cd3448243d92708d1eb55bc1090ca",
+      "translation_sha256": "43ffb74498c45175060bef315200323f2b1d2ea22dcdecb6fc5f47de5c82821b"
+    },
+    {
+      "source_block": 119,
+      "target_blocks": [
+        133
+      ],
+      "source": "SQPROTECTED029TOKEN\nSQPROTECTED030TOKEN",
+      "translation": "SQPROTECTED029TOKEN\nSQPROTECTED030TOKEN",
+      "source_sha256": "d5aa58c8e5085e58ee99121dda164a9e24fec9a5728e8cf2ce12fc57b80fd34b",
+      "translation_sha256": "d5aa58c8e5085e58ee99121dda164a9e24fec9a5728e8cf2ce12fc57b80fd34b"
+    },
+    {
+      "source_block": 120,
+      "target_blocks": [
+        134
+      ],
+      "source": "こちらではいきなり3°から6°へ変更するのではなく、間に“硬”の4°を挟んでから6°へ至った例。途中で傾性音ファを避けるのに“硬”の5°ではなく“濁”の7°へ進んだのは、ちょっとしたチャレンジです。縦のハーモニーとしては濁り強めなのですが、ハモリ自身のラインが「ファソミレ」という聴きやすいメロディになることを今回は優先しました。",
+      "translation": "這裡先從三度經過硬朗的四度，再抵達六度。途中為避開 Fa，沒有選硬朗的五度，而是挑戰摩擦較強的七度。垂直聲響雖較混濁，這次卻優先讓副聲部形成好聽的 Fa、Sol、Mi、Re 線條。",
+      "source_sha256": "e40fabec878749c580bbc211e855dcdd50901916f7c2bc4915869227a97733b5",
+      "translation_sha256": "c906285478d35eba279a5ef5c15ffc3581b3d2ebaa5ee0ed210843e4c0512e7b"
+    },
+    {
+      "source_block": 121,
+      "target_blocks": [
+        135
+      ],
+      "source": "ハモリが配置変更をする時には、**ハモリ自身がちょっとしたメロディラインとして成立する**状態になっているのが望ましいです。あまりにも“度数の奴隷”みたいになってカクカク動いていると、どうしても歌の魅力というものが削がれてしまいますからね。「歌心」というのがハモリでも重要です。なので今回は“濁”の配置になってでもハモリ単体の有機性を優先しました……が、この辺りは本当に明確な正解のないところでもあります。",
+      "translation": "改變配置時，最好讓**副聲部本身也能成立為一條小旋律**。如果一味服從度數、移動得僵硬，歌唱魅力就會降低。副聲部也需要歌唱性，因此這裡即使增加摩擦，仍優先照顧線條的自然感。當然，這些取捨沒有唯一正解。",
+      "source_sha256": "712f345ba21beafd033ba578c7c49e097ae3e33dca898d24ab6ee3a2cc47a344",
+      "translation_sha256": "268e2f868b69a94522eea559d609fb2230032f706db63f83821c04be6db65d19"
+    },
+    {
+      "source_block": 122,
+      "target_blocks": [
+        136
+      ],
+      "source": "#### 上下の変更",
+      "translation": "#### 改變上下",
+      "source_sha256": "f5af0ccd880ebe714290226212a70bc3484d905c9a3c68ffcf85acb47730ade8",
+      "translation_sha256": "fb5c6405114f80cdec081ddf21c48be916413666def23600bb83783cb197f277"
+    },
+    {
+      "source_block": 123,
+      "target_blocks": [
+        137
+      ],
+      "source": "一方で、「上ハモ」「下ハモ」をチェンジしようとしたら、これは*メインメロを跨ぐ必要がある*ため、難易度が大きく上がります。実践で利用されることが少ないので、ここでは紹介を割愛することにします…。",
+      "translation": "若要把上方和聲改成下方，或反過來，就*必須跨過主旋律*，難度明顯提高。實務上較少使用，這裡先不展開。",
+      "source_sha256": "cb7c9e739d2764fe720525bb83cfc993ca59504cb60a88efe76dba06ccb59daa",
+      "translation_sha256": "69e364ca6f899d5c2ac5d47f11494554e1c36254887edb7210af80d079f2430f"
+    },
+    {
+      "source_block": 124,
+      "target_blocks": [
+        138
+      ],
+      "source": "### 半音進行の模倣",
+      "translation": "### 模仿半音進行",
+      "source_sha256": "a7dac2c0b0adfe0b1283e073b9be76dbda6d5f432b9d290f6ea07d91ca4a567c",
+      "translation_sha256": "b59a1f778448a24c103a397412654730835795a72fdd399b2172f08a241a5bc3"
+    },
+    {
+      "source_block": 125,
+      "target_blocks": [
+        139
+      ],
+      "source": "ひとつだけ、特殊なケースを補足しておきます。",
+      "translation": "再補充一個特殊情況。",
+      "source_sha256": "48ca968768dd1204b822788875fac1ae3facb8a32372c4c0d27b6ece94311459",
+      "translation_sha256": "9e2273c9981b6e0dd2f05d8201508378937d79a8cfa85c07198451e9a674001b"
+    },
+    {
+      "source_block": 126,
+      "target_blocks": [
+        140
+      ],
+      "source": "SQPROTECTED031TOKEN  \nSQPROTECTED032TOKEN",
+      "translation": "SQPROTECTED031TOKEN\nSQPROTECTED032TOKEN",
+      "source_sha256": "affa73258b07145f8ab0a465f82510fd3a663cb0ec7b0b6dee67fa62e344396e",
+      "translation_sha256": "72d57162c25c66bf2f7a696c5f45258437de89e09a4e2ed57ee48f7f006d69e6"
+    },
+    {
+      "source_block": 127,
+      "target_blocks": [
+        141
+      ],
+      "source": "こちらは「ドシド」「ファミファ」という半音の動きが美しいメロディラインなのですが、ハモリには少し問題があります。ハモリは「ラソラ」「レドレ」という全音の動きをしていて、見ようによっては*せっかくメロが演出している半音のなめらかさを、ハモリが邪魔している*とも言えますよね。",
+      "translation": "主旋律以 Do、Si、Do 和 Fa、Mi、Fa 呈現優美的半音移動；副聲部卻是 La、Sol、La 與 Re、Do、Re 的全音移動，可能反而干擾了主旋律的半音滑順感。",
+      "source_sha256": "c8af9feee4276a35ef05c1286956f144ebe134692fd8e505996c8031da7b208a",
+      "translation_sha256": "6e50afcc78ecd3eff425fa0d8cf52ed99217414ef01d52a38007192c9dac0f8f"
+    },
+    {
+      "source_block": 128,
+      "target_blocks": [
+        142
+      ],
+      "source": "これが不適切に感じられる場合、**「本来の音階から逸脱してでもメインメロディの半音動作をハモリが模倣する」という選択を取る**ことができます。",
+      "translation": "如果覺得不合適，可以選擇**讓副聲部模仿相同的半音動作，即使因此暫時離開原本音階**。",
+      "source_sha256": "639b5c662437ffcaac3c18e8ad43c75b4d4285eab5f3170674aa0ffa44344268",
+      "translation_sha256": "5744cc908ff4ed3aeeba0c3ec664005c9f4c5d1d1fbc6345cb0f9f9e683a6ec2"
+    },
+    {
+      "source_block": 129,
+      "target_blocks": [
+        143
+      ],
+      "source": "SQPROTECTED033TOKEN  \nSQPROTECTED034TOKEN",
+      "translation": "SQPROTECTED033TOKEN\nSQPROTECTED034TOKEN",
+      "source_sha256": "391a51bd4841c225110e4f7209fe552d6ad442e5bb08f53f6f5ea17b9ec8f3e6",
+      "translation_sha256": "92648b4bef8de25f95a942a00a75d7058a860c72a92ebb5e3174afa7b7098424"
+    },
+    {
+      "source_block": 130,
+      "target_blocks": [
+        144
+      ],
+      "source": "臨時記号がついているとは思えないくらい自然に聴こえますよね。それはもちろん、*「主旋律にぴったり寄り添って邪魔をしない」という正当な目的から生まれた手段であるから*です。これはいつどんな時もできるチョイスではなく、変に目立ってしまうリスクも当然ありますが、いずれにせよこうして「あえて逸脱することが正解である」時もあるというのは知っておくとよいです。",
+      "translation": "聽起來相當自然，幾乎不覺得加入了臨時記號；原因就在於，它服務的是*貼近主旋律、避免干擾*這個合理目標。這不是隨時都適用，也有過度突出的風險，但值得知道：有時刻意偏離，反而是合適選擇。",
+      "source_sha256": "d3f237bce05908d47c4928a797b0d5195422a37e6aa0d7281b5d44be7b094632",
+      "translation_sha256": "3e37f4e7bcafd6cb0a062ee6414209bf46012138d21086a866a18e426b48b010"
+    },
+    {
+      "source_block": 131,
+      "target_blocks": [
+        145
+      ],
+      "source": "## 5. 応用的ハモリの紹介",
+      "translation": "## 5. 進階和聲聲部",
+      "source_sha256": "e76e16ab6439c555a3e0f3f7757a5f719f71c22634890e34d5c517aeea546b10",
+      "translation_sha256": "e0398e34b2079ec6a0de78e5c747ddab2bd98ce9e69bec3b115b0ce7bf925dec"
+    },
+    {
+      "source_block": 132,
+      "target_blocks": [
+        146
+      ],
+      "source": "そんなわけで、「*基本は全て“柔”の配置、それも3度が楽。カーネル/シェル面で問題のある場合には、3度には4度、6度には5度という“硬”のオプションがすぐ隣にあるので、そちらに逃げる。*」という、これさえ実践できればポップスのハモリ基本型はマスターです。",
+      "translation": "基本原則可以整理成：*以柔和配置為主，三度最方便；Kernel、Shell 出現問題時，就改用鄰近的硬朗選項，三度改四度、六度改五度。*能做到這些，就掌握了流行音樂的基本和聲寫法。",
+      "source_sha256": "6e94a7f455217aa0f55f7915b66f643d9e6404c4ba8adcd70533db6425752a34",
+      "translation_sha256": "59886242a15f9465b4d2aa51b23dde066a74734f02b38a74d23536d4fb84942e"
+    },
+    {
+      "source_block": 133,
+      "target_blocks": [
+        147
+      ],
+      "source": "ここからはおまけとして、そうでない応用的な形をとったハモリをいくつか紹介します。",
+      "translation": "下面再介紹幾種不同的應用。",
+      "source_sha256": "05d74ef147a83b8b28a1e75ae521ad6ea7bad9cb00fbb5fb458dea4885f3cf34",
+      "translation_sha256": "5c5b68961e2f8b31979e442e89c7e289a53fdf58c0c68d1e705af571b949ad7c"
+    },
+    {
+      "source_block": 134,
+      "target_blocks": [
+        148
+      ],
+      "source": "### 5度のハモリ",
+      "translation": "### 五度和聲",
+      "source_sha256": "a1905ca41603837eaf6dabfae79b436607dd9117216a2b7e1428846f4a2d1a0e",
+      "translation_sha256": "61fee78d0d507638e4f79561adba17889b42c64dda5d02e68af8fbb22e99bb04"
+    },
+    {
+      "source_block": 135,
+      "target_blocks": [
+        149
+      ],
+      "source": "4度・5度は“硬”の配置ですが、特に5度の方はその硬さが顕著です。まして同一人物での多重録音でのハモリだと、「5度キープハモリ」は硬すぎて効果が微妙になってしまう場合もあります。しかしそのような硬めの質感がマッチする場面というのもあります。",
+      "translation": "四、五度都偏硬，五度尤其明顯。同一人疊錄時，一直保持五度可能太僵硬，效果未必理想；不過，也有適合這種質地的場合。",
+      "source_sha256": "589aac1685a7677e7bbf887f5898fa4b71e6114d5d86c2981501e7f785b8ebd5",
+      "translation_sha256": "100f322047b17f5e6bb74f06e05206f0880eee0d4a693b70590c41d415a543bd"
+    },
+    {
+      "source_block": 136,
+      "target_blocks": [
+        150
+      ],
+      "source": "###### 椎名林檎と宮本浩次 – 獣ゆく細道",
+      "translation": "###### 椎名林檎と宮本浩次 – 獣ゆく細道",
+      "source_sha256": "e2bb3e54e60b51935edb0bf06da053d668e6506532f48f1d1761b9efb1169035",
+      "translation_sha256": "e2bb3e54e60b51935edb0bf06da053d668e6506532f48f1d1761b9efb1169035"
+    },
+    {
+      "source_block": 137,
+      "target_blocks": [
+        151
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "source_sha256": "1a214459ab33d6bc0e1fc228e705f98f855964bd76658e05cf02fe4034e80025",
+      "translation_sha256": "1a214459ab33d6bc0e1fc228e705f98f855964bd76658e05cf02fe4034e80025"
+    },
+    {
+      "source_block": 138,
+      "target_blocks": [
+        152
+      ],
+      "source": "男女のデュエット曲です。43秒あたりの「右往左往している」のところで、2人が5度でピッタリとハモリます。これだと「3度ハモリ」ほどのカラフルさはないわけですが、まさにこのMVのような「モノトーン」の調子を出したいのであれば、選択肢に入ってきます。この曲では男声と女声という質感差・音域差が硬さを和らげてくれていますね。",
+      "translation": "這首男女對唱在約 43 秒的「右往左往している」（正東奔西跑、手足無措）處，兩人精準以五度疊合。色彩不如三度豐富，但如果希望像 MV 一樣呈現單色氣質，就能考慮這個選項。男女音色與音域的差異，也稍微柔化了硬度。",
+      "source_sha256": "a5a3551265c09e82b484b6379ff9d87f0ef08ba1ffc1e471a4ffdb74453d20b9",
+      "translation_sha256": "7ff08f636727b794de718d5f5b1e0c811283311085713862a2cff35feba85fcc"
+    },
+    {
+      "source_block": 139,
+      "target_blocks": [
+        153
+      ],
+      "source": "###### Perfume – セラミックガール",
+      "translation": "###### Perfume – セラミックガール",
+      "source_sha256": "708e3a54a23c82190bab3ac86c99ac6dc318e0ecc675333a5002dc70be60cb51",
+      "translation_sha256": "708e3a54a23c82190bab3ac86c99ac6dc318e0ecc675333a5002dc70be60cb51"
+    },
+    {
+      "source_block": 140,
+      "target_blocks": [
+        154
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "source_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8",
+      "translation_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8"
+    },
+    {
+      "source_block": 141,
+      "target_blocks": [
+        155
+      ],
+      "source": "その硬質さを逆手に取って、電子音楽ではロボット・ライクなテイストのハモリを作る際に5度が選択されることがしばしばあります。Perfumeの「セラミックガール」はAメロ全体を通じて顕著な5度上ハモリが散見されます。このロボットぽさは、もちろんオートチューンの効果もありますが、「5度ハモリ」という理論的側面も寄与しているのです。",
+      "translation": "電子音樂也會反過來利用五度的硬質感，製造機器人般的和聲。這首 A 段經常出現高五度和聲；機械感除了來自 Auto-Tune，也和五度配置有關。",
+      "source_sha256": "2960d0451d06c07d078f921124addce63a539a4d99cee8cda02dfbabd4662d05",
+      "translation_sha256": "d0ec03f27fc9bcd687964d1151ffef400524e9bc5bc2344502315ef2bafb1e4a"
+    },
+    {
+      "source_block": 142,
+      "target_blocks": [
+        156
+      ],
+      "source": "#### 古典派クラシックと5度ハモリ",
+      "translation": "#### 古典時期音樂與五度和聲",
+      "source_sha256": "0feb05d7f7b21a44559fa38db8316b60891c4b695007d61713c986b03f8b0785",
+      "translation_sha256": "a6c09bb7f2dadffb687e2042e8a42c42c57572615c05124def46931935f128fb"
+    },
+    {
+      "source_block": 143,
+      "target_blocks": [
+        157
+      ],
+      "source": "古典派クラシックでは、このような「5度キープのハモリ」は原則的に使われません。クラシカルな合唱曲風のハモリを作りたい時には、このようなハモリ方は避けた方がよいでしょう。",
+      "translation": "古典時期的音樂原則上不採用這種持續保持五度的寫法。若想寫出古典合唱風格，最好避免。",
+      "source_sha256": "76a04fd91ea2b78a271f4fe1a71745b456d7e9719bb4cb92b6759f5ba6dfcfd7",
+      "translation_sha256": "363a879fb8870fe57ce9f5027301a2656e3349406c2f309b80b6967b83cd17fc"
+    },
+    {
+      "source_block": 144,
+      "target_blocks": [
+        158
+      ],
+      "source": "###### 春に – 木下牧子(作曲)",
+      "translation": "###### 春に – 木下牧子（作曲）",
+      "source_sha256": "08feb9b902540299df61e2815ae806dda56aed918aaebadc10832675f9f824c6",
+      "translation_sha256": "9df494ab288c901d8bcf358dcdcaf71d9d0884641553ec1e8002c32b0783a9f4"
+    },
+    {
+      "source_block": 145,
+      "target_blocks": [
+        159
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED043TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED043TOKEN)",
+      "source_sha256": "b27d623d7a76d22d27a26de111bb91af4d1bcad7a6ac673e4f004e0006bfa471",
+      "translation_sha256": "b27d623d7a76d22d27a26de111bb91af4d1bcad7a6ac673e4f004e0006bfa471"
+    },
+    {
+      "source_block": 146,
+      "target_blocks": [
+        160
+      ],
+      "source": "こちらは三声の合唱ですが、全体を通じて5度キープの動きが(単なる同音連打のメロディを除いて)ほとんど存在しないことが分かりますし、そして3度・6度の「柔の配置」がどれほど中心的役割を果たしているかも分かります。",
+      "translation": "這是三聲部合唱。除了單純重複同音的旋律，幾乎找不到一路保持五度的移動；也能聽出三度、六度的柔和配置有多重要。",
+      "source_sha256": "98d78c682525635b928911541882505c29064c8ad0b95658b2de58a1da4c5bda",
+      "translation_sha256": "d4cf7a8a12e86695e07058705d760f507b958148ee86fde90072f3e5e59fa558"
+    },
+    {
+      "source_block": 147,
+      "target_blocks": [
+        161
+      ],
+      "source": "### 1度・8度のハモリ",
+      "translation": "### 一度與八度和聲",
+      "source_sha256": "518608b7205499cd1c3f07c2626da3956b8fcf09660b2b8167b3a80b71524925",
+      "translation_sha256": "0c77645b2ace490993164bb2205fd8b94de281f6b2665f730195daf3fcbaa28b"
+    },
+    {
+      "source_block": 148,
+      "target_blocks": [
+        162
+      ],
+      "source": "ここまで触れてきませんでしたが、もちろん**メロディと「全く同じ音(ユニゾン)」や「オクターブ上/下」でハモる**こともあります。質感としては、5度よりもさらに硬く澄んだ、一体感のあるサウンドになります。",
+      "translation": "當然，也可以**和主旋律唱完全相同的音，或高、低一個八度**。這會比五度更硬、更清澈，也更有一體感。",
+      "source_sha256": "a6a769f28f4719c302eb5e1df80c0fc28600e4cba5274b683c5d53203d77def1",
+      "translation_sha256": "6f21a1502d5c2d79a5747f09090d6bed824e836948250ca9caa72aaacb294c76"
+    },
+    {
+      "source_block": 149,
+      "target_blocks": [
+        163
+      ],
+      "source": "###### 相対性理論 – テレ東",
+      "translation": "###### 相対性理論 – テレ東",
+      "source_sha256": "7f98fd90953f3b5d5f4cbf682d315f1cf0dac753e97165e7523c2b755aff7557",
+      "translation_sha256": "7f98fd90953f3b5d5f4cbf682d315f1cf0dac753e97165e7523c2b755aff7557"
+    },
+    {
+      "source_block": 150,
+      "target_blocks": [
+        164
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED044TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED044TOKEN)",
+      "source_sha256": "2cca03d6a002a83278f315ce2fccdb89d26069a564db4950f336578d1f1761ad",
+      "translation_sha256": "2cca03d6a002a83278f315ce2fccdb89d26069a564db4950f336578d1f1761ad"
+    },
+    {
+      "source_block": 151,
+      "target_blocks": [
+        165
+      ],
+      "source": "こちらはサビで男声がオクターブ下からハモリます。どことなくモノトーンさの漂う曲ですので、変にカラーを付加しない8度ハモリがぴったりですね。一方で終盤ではメインボーカルとオク下のハモリそれぞれに対して3度上のハモリを加えて、合計4声で盛り上がりを作っていて、ハモリを展開構成に活かしているという点でも注目すべき一曲です。",
+      "translation": "副歌由男聲在低八度加入。歌曲本來就略帶單色氣質，不增加其他色彩的八度和聲很合適。到後段，又在主唱與低八度聲部各加一條高三度，形成四聲部來提高熱度，也展現了和聲在段落發展上的作用。",
+      "source_sha256": "a8ba6bb76dafe5200bc7b9f7f0ec7af6fb2133f7ed0828edb47438f5c19b4fe2",
+      "translation_sha256": "1cc9fce7a150265f91016cd42bddc91158d7b65b6449ae15f253cdb53677563d"
+    },
+    {
+      "source_block": 152,
+      "target_blocks": [
+        166
+      ],
+      "source": "### 2度・7度のハモリ",
+      "translation": "### 二度與七度和聲",
+      "source_sha256": "2747de2dd30012a8cf9f85c94691653fa778e630706b609b22a99a7dde56cd66",
+      "translation_sha256": "5b67da88ffab16f037a255fffef0f5c96d52afc026d9d01e3764826d29644081"
+    },
+    {
+      "source_block": 153,
+      "target_blocks": [
+        167
+      ],
+      "source": "強い濁りを生み出す2度・7度のハモリは、完全に上級者向けです。しかしその濁りがいかに美しいものであるかは、今少し垣間見ておきましょう。",
+      "translation": "摩擦很強的二度、七度，屬於進階用法。不過，先感受一下它們能有多美。",
+      "source_sha256": "039f82895d99c322acfb0ee14d485409a34c53b4d2f7cdfcb64492859ad5c986",
+      "translation_sha256": "371bbb404ca1a31bca1487352318406a992e6228fbe33726e44e253838ad6604"
+    },
+    {
+      "source_block": 154,
+      "target_blocks": [
+        168
+      ],
+      "source": "###### Bon Iver – Woods",
+      "translation": "###### Bon Iver – Woods",
+      "source_sha256": "3f011ba60308824c02c14243e2de1a98e70c3314cb430d13b1c62bff1ccfb0c8",
+      "translation_sha256": "3f011ba60308824c02c14243e2de1a98e70c3314cb430d13b1c62bff1ccfb0c8"
+    },
+    {
+      "source_block": 155,
+      "target_blocks": [
+        169
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED045TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED045TOKEN)",
+      "source_sha256": "26ebc5762f754502d7ca87867d08101c4bd29a5b15fb3ce53bd576828aa4a542",
+      "translation_sha256": "26ebc5762f754502d7ca87867d08101c4bd29a5b15fb3ce53bd576828aa4a542"
+    },
+    {
+      "source_block": 156,
+      "target_blocks": [
+        170,
+        171
+      ],
+      "source": "こちらはアカペラ曲で、独唱から始まって、単一のフレーズのリピートの中で少しずつハモリが増えていくというユニークな構成の曲です。3周目でハモリが3声になるとハーモニーが複雑化し、2度や7度のハモリが随所に見られるようになります。  \nコード編I章では「濁りは旨味」という話がありましたが、当然ハモリでも同じことは言えます。適度に差し込まれた濁りはフックとして耳を引く効果もあるので、そういうのを活用できるステージまでいくと、「本当に理論を勉強してよかった、センスだけではここまで絶妙なバランスは組めなかった」と感じることが増えるはずです。",
+      "translation": "這首無伴奏作品從獨唱開始，在同一句反覆之中，逐漸增加聲部。第三輪出現三聲部時，和聲開始複雜化，各處可聽到二度、七度。\n\n和弦篇第一章說過，混濁也能是風味，和聲聲部同樣如此。適度加入摩擦，也能成為吸引耳朵的記憶點。等到能靈活運用的階段，你應該會更常覺得：「學理論實在太值得了；只靠直覺，沒辦法把平衡拿捏得這麼細膩。」",
+      "source_sha256": "38f116c2bba95fcc2ef66846b62824db7b2886e289ffbce330c5311441130dcf",
+      "translation_sha256": "0aab99499ebb489c652b17b12fd0002d6e4a4ac611ee931e5da68671857e7d76"
+    },
+    {
+      "source_block": 157,
+      "target_blocks": [
+        172
+      ],
+      "source": "このような複雑なハーモニーの構成法については、コード編の知識と、メロディ編ではV章の内容で押さえていくことになります。",
+      "translation": "這類複雜和聲的構成，會結合和弦篇知識，以及旋律篇第五章的內容來理解。",
+      "source_sha256": "2db18a1f26caf1a8d8f737d550cfff6337c9cc6e3dd26dc454c1c793c3e8c149",
+      "translation_sha256": "e5e55e9a9dad5dbd3b9ca96d821b35827de649d9de8203725abc91822d89096a"
+    },
+    {
+      "source_block": 158,
+      "target_blocks": [
+        173
+      ],
+      "source": "### メロディに沿わないハモリ",
+      "translation": "### 不跟著主旋律移動的和聲",
+      "source_sha256": "3eb2a886dcabe0b1229075cf2d2cacad749c08ba20fdadf1acddc9cacfcf487e",
+      "translation_sha256": "3a90e33e1be56122ad7cf194a8c4f2180e89d0234925131d5140342dce441bb5"
+    },
+    {
+      "source_block": 159,
+      "target_blocks": [
+        174
+      ],
+      "source": "この記事では定番型である「メロに沿うハモリ」を中心に解説しましたが、現実には**メインメロディとは独立した動きをするハモリ**というのもやはりあります。「メロディと逆向きに動く」とかはかなり高度ですが、ド・ミ・ソのような安定音にハモリを固定して歌い続けるというワザは簡単かつ効果的です。",
+      "translation": "本文主要介紹貼著主旋律走的典型，但也有**獨立移動的副聲部**。與主旋律反向運動比較進階；不過，把副聲部固定在 Do、Mi、Sol 等穩定音上，卻簡單又有效。",
+      "source_sha256": "9d39e63f39e4e581caea9ff4d3f34c65f11a3bcf48f2c24357f4e89b91449d56",
+      "translation_sha256": "db4383761fbc3c416998dde9e98f02c7253ef4ae01ac28d07c0ba55143419475"
+    },
+    {
+      "source_block": 160,
+      "target_blocks": [
+        175
+      ],
+      "source": "###### サカナクション – 『バッハの旋律を夜に聴いたせいです。』",
+      "translation": "###### サカナクション – 『バッハの旋律を夜に聴いたせいです。』",
+      "source_sha256": "1a9c8de32610b5fcb87722964c7ce7ca64836664cd0b534faacdb594337b71d1",
+      "translation_sha256": "1a9c8de32610b5fcb87722964c7ce7ca64836664cd0b534faacdb594337b71d1"
+    },
+    {
+      "source_block": 161,
+      "target_blocks": [
+        176
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED046TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED046TOKEN)",
+      "source_sha256": "8ea88120d410d405338c8effe8e234b4b745628ec0232776c833f24b7b73bcd0",
+      "translation_sha256": "8ea88120d410d405338c8effe8e234b4b745628ec0232776c833f24b7b73bcd0"
+    },
+    {
+      "source_block": 162,
+      "target_blocks": [
+        177,
+        178
+      ],
+      "source": "こちらはAメロにコーラスを乗せて盛り上げるという特殊構成の曲ですが、「バッハの旋律を夜に聴いたせいです こんな心」〜「君の顔を思い出したよ」のセクションで、左右からブワッとコーラスが重なっているわけですが、その音がほとんどミ・ソの音に固定されています。  \n一見単調かと思いきや、**メインメロディが動くたびに度数関係が変わるので、結果として非常に豊かなカラーを提供してくれる**という、なんだかチートみたいな効果をこの「固定ハモリ」は持っています。",
+      "translation": "這首以在 A 段加入合唱來提高熱度，結構很特別。從「バッハの旋律を夜に聴いたせいです こんな心」（都是因為夜裡聽了巴赫的旋律，才有這樣的心情）到「君の顔を思い出したよ」（想起了你的臉）這個段落，左右兩側湧入的合唱，幾乎固定在 Mi、Sol。\n\n乍看單調，但**主旋律每次移動，兩者的音程關係就跟著改變，反而能持續提供豐富色彩**。固定和聲竟有這種近乎作弊的效果。",
+      "source_sha256": "54b261cf850ea0a33bc93389e19ef5110ef7e36fd8bfa56ef19b56e3b0a6ad41",
+      "translation_sha256": "5bd2f9763981a20acd8aef8320ce0d89a754d569d0e238d16c9f274754831792"
+    },
+    {
+      "source_block": 163,
+      "target_blocks": [
+        179,
+        180
+      ],
+      "source": "SQPROTECTED035TOKEN",
+      "translation": "SQPROTECTED035TOKEN\n\n> [!note] 圖內文字譯註｜不動的副聲部\n> 人物說明：「明明完全沒動，卻做了各式各樣的工作。」下方數字與向下箭頭依序表示主旋律下方四度、三度、二度、六度、五度。\n> <!-- sq-image-note: melody-22-035 -->",
+      "source_sha256": "f55e331a2dbd4b6845d886a03619530d70f1c41fa03fd69564e72c56acf2e039",
+      "translation_sha256": "bb2f322f3fa11e9f18acfb6ab0425fab3b93e5c4fd8bfd727674bf5fe6fccb57"
+    },
+    {
+      "source_block": 164,
+      "target_blocks": [
+        181
+      ],
+      "source": "何もしてないのに、メインメロが動いてくれるから勝手に配置変更されて「濁・柔・硬」が全て楽しめるフルコースです。このやり方は、「濁」のところが問題なくサウンドしているかだけは気をつけた方がいいですね。",
+      "translation": "副聲部不動，主旋律自己就會讓配置改變，混濁、柔和、硬朗都能出現。不過，要特別檢查摩擦較強的位置，是否仍符合想要的聲響。",
+      "source_sha256": "90ca3afb3bb0f9caa95f1eaa7cf1740fbeb2eae71229a293c41ceed925c20a83",
+      "translation_sha256": "03c98f8cf6acb26f6340d852f7fcdb444efd0fc5a65f19460718d87988aa7895"
+    },
+    {
+      "source_block": 165,
+      "target_blocks": [
+        182
+      ],
+      "source": "### まとめ",
+      "translation": "### 整理各種配置",
+      "source_sha256": "298414f6934779afdf9b848c51d2920b9d0c6729891017247ab0e9a5b18dee28",
+      "translation_sha256": "6c19f624d499386638735ffe0eb3b0820813d8dcb3683ace9710b608e52111b3"
+    },
+    {
+      "source_block": 166,
+      "target_blocks": [
+        183
+      ],
+      "source": "さて、改めてハモリの位置どりをまとめるとこうなります。",
+      "translation": "最後，重新整理和聲聲部的位置。",
+      "source_sha256": "2c3d488e07ba0874a2f87b39fc649537e1b978a098fe649fee565030075116e6",
+      "translation_sha256": "afb7d2346043c9e9234c381335c9e7c54742f5dd419b6ba6980ea0a1a77d6ee1"
+    },
+    {
+      "source_block": 167,
+      "target_blocks": [
+        184,
+        185
+      ],
+      "source": "SQPROTECTED036TOKEN",
+      "translation": "SQPROTECTED036TOKEN\n\n> [!note] 圖內文字譯註｜完整的和聲音程分類\n> 「濁」＝混濁：近距離為二度，遠距離為七度。「柔」＝柔和：近距離為三度，遠距離為六度。「硬」＝硬朗：近距離為四度，遠距離為五度。「澄」＝清澈：近距離為同音，遠距離為八度。各類都可放在主旋律上方或下方。\n> 下方「トライトーン」＝三全音，另外列出，不歸入一般四度／五度的硬朗類型。\n> <!-- sq-image-note: melody-22-036 -->",
+      "source_sha256": "b19758f4a92a066f45b0250c229bfc5ba2af1a20aadefad0afb8ed7094e20f84",
+      "translation_sha256": "733e7f7a0460f6dc586e4dc82daa383ba29c96245ea15a731ccea79a3dfc00ec"
+    },
+    {
+      "source_block": 168,
+      "target_blocks": [
+        186
+      ],
+      "source": "「ユニゾン・オクターブ」と、「ファ-シのトライトーン」まで含めると、全部で5クラスということになります。この分類意識と、カーネル/シェルの知識を合わせれば、その状況に最適なハモリがあてられるはずです。",
+      "translation": "把同音、八度，以及 Fa、Si 的三全音也納入，就共有五大類。結合這套分類與 Kernel、Shell 知識，就更能替當下情境選出適當的和聲。",
+      "source_sha256": "d97505a1769d9ed0cade28be073f178ba8f375daa9836e26c1bdfb2f8f77378d",
+      "translation_sha256": "280a7db85a167187f21a864378f4107635aa65ee2a67a267a8ef200cce9a316a"
+    },
+    {
+      "source_block": 169,
+      "target_blocks": [
+        187
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 170,
+      "target_blocks": [
+        188
+      ],
+      "source": "- ハモリを構築するにあたっては、ハモリ自体の位置どり(カーネル/シェル)と、主旋律との度数関係の2つが鍵になります。\n- 主旋律との度数関係は、「2-7」「3-6」「4-5」「1-8」そして「トライトーン」の5つに大別すると分かりやすいです。\n- 3度・6度によるハモリが定番で、これを基盤にして、うまくいかないところだけ4度・5度にずらして対応するのが最も基本的なスタイルです。",
+      "translation": "- 配置和聲時，重點是副聲部自身的 Kernel、Shell，以及它和主旋律的音程關係。\n- 音程可大分為二／七度、三／六度、四／五度、一／八度與三全音五類。\n- 最基本的方式，是以三度、六度為主，只在不合適的位置改成四度、五度。",
+      "source_sha256": "72441762ed2352c913fda62d82504fc8faa4b61f0070769d7a91f72f442cc441",
+      "translation_sha256": "e1b6c62adae24f6c70be0e607bd5bffae26c44f2f018db7f1bf19941a3c04d18"
+    },
+    {
+      "source_block": 171,
+      "target_blocks": [
+        189
+      ],
+      "source": "SQPROTECTED037TOKEN",
+      "translation": "SQPROTECTED037TOKEN",
+      "source_sha256": "76a4edaf8a06085978ff53131ebd2c3ce43dc0c39e08fc95e5d63f2eb7091a4d",
+      "translation_sha256": "76a4edaf8a06085978ff53131ebd2c3ce43dc0c39e08fc95e5d63f2eb7091a4d"
+    },
+    {
+      "source_block": 172,
+      "target_blocks": [
+        190
+      ],
+      "source": "メロディ編 II章はここで修了です！ おめでとうございます。次にどの編へ進むか、あるいは制作や分析の期間を設けるかを考えながら進んでください。",
+      "translation": "旋律篇第二章到這裡完成！接下來可以考慮進入其他篇章，或先安排時間創作、分析，讓這些概念真正變成熟悉的聲音。",
+      "source_sha256": "32061692082292bbc4c1d750c2acbe3146b10682635908da3b112f7c0f76b33b",
+      "translation_sha256": "2698308c3c4c0a3df625b0593a4f6a08e065535b1b5a293966c21841a133c494"
+    },
+    {
+      "source_block": 173,
+      "target_blocks": [
+        191
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 174,
+      "target_blocks": [
+        192
+      ],
+      "source": "[^sq-1]: 例えばコード編III章以降で学ぶような特殊な濁りを持つコードにおいては、メインメロが綺麗で安定した音をとり、ハモリがその濁りの音をとるというようなストラテジーも十分ありえます。",
+      "translation": "[^sq-1]: 例如和弦篇第三章以後介紹的特殊摩擦和弦，也可能讓主旋律維持清楚穩定，把帶摩擦的音交給副聲部。",
+      "source_sha256": "1858016a83459c100e44cb198b64c2f71d509ba8d74e2a83abeaa492ba10e3a0",
+      "translation_sha256": "0155e3c0cdd62411fc4f39bb3c3ba2a7fc911cdd4185cfb6e2906e143be6639a"
+    },
+    {
+      "source_block": 175,
+      "target_blocks": [
+        193
+      ],
+      "source": "[^sq-2]: 林達也 “新しい和声”",
+      "translation": "[^sq-2]: 林達也《新しい和声》。",
+      "source_sha256": "c40b614151597ecb97e8ed3a10699fc34317b941676b12c01459639c1aed1741",
+      "translation_sha256": "90c91cc1b8cab8d91c44cb8c14e8c69ae9ff0cac631240888fcf99f5f5bab760"
+    },
+    {
+      "source_block": 176,
+      "target_blocks": [
+        194
+      ],
+      "source": "[^sq-3]: 「トライトーン」の濁りについては、コード編II章の「[二次ドミナント](SQPROTECTED047TOKEN)」の方で詳しく解説しています。",
+      "translation": "[^sq-3]: 三全音的摩擦，詳見和弦篇第二章的[次屬和弦](SQPROTECTED047TOKEN)。",
+      "source_sha256": "86f99beff6243adbfacfa8b2633b64b3e60aca89b352ba08b958f720b9dffcb7",
+      "translation_sha256": "7b41a2b61122545bf2506468cf45cf4833373b70376b4681ce1ce4914e9f3a9b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

@@ -1,0 +1,541 @@
+{
+  "section": "melody",
+  "unit": 26,
+  "review_notes": [
+    "完整比對全音音階音效、近代作品、音程限制、編曲與屬七用法；補回兩樂團的原文分類。",
+    "2026-12-01：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/26-body.md": "a7bf397727f9796ad5c95d692c4dfbb947756353b1770022c5cd76b25c555c1d",
+    "_sources/melody/26-translation-template.md": "df3ad85ad131fe155e216deb63968b904548ded11113dc1edb9fbf8af1a89b81",
+    "_sources/melody/26-zh-draft.md": "c578678d4f6ff33fe460f572f5937a6059e5098e1f35e941189028ca5d395c9a",
+    "03-旋律篇/03-音階探索/zh-TW/26-全音音階.md": "ab26c22fecf954d11f3cf0fec0d5befad4c1b350ee088c54322ce0c99e66d873"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.706163+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/26-body.md",
+      "sha256": "a7bf397727f9796ad5c95d692c4dfbb947756353b1770022c5cd76b25c555c1d"
+    },
+    "template": {
+      "path": "_sources/melody/26-translation-template.md",
+      "sha256": "df3ad85ad131fe155e216deb63968b904548ded11113dc1edb9fbf8af1a89b81"
+    },
+    "draft": {
+      "path": "_sources/melody/26-zh-draft.md",
+      "sha256": "c578678d4f6ff33fe460f572f5937a6059e5098e1f35e941189028ca5d395c9a"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/26-全音音階.md",
+      "sha256": "ab26c22fecf954d11f3cf0fec0d5befad4c1b350ee088c54322ce0c99e66d873"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ここまでメロディ理論の中心には「半音」がありました。I章ではファ・シの特殊性にスポットライトをあて、このIII章では臨時記号を利用してでも半音の段差を作り出してきました。しかしこの回でやるのは、その正反対。半音関係の存在しない音階を新しく紹介します。",
+      "translation": "到目前為止，半音一直是旋律理論的核心。第一章聚焦 Fa、Si 的特殊性，第三章甚至用臨時記號來創造半音。這次卻要反過來，認識完全沒有半音關係的音階。",
+      "source_sha256": "90a43a04457e04825c23ddaae3a0bbe6ce9fdafbed12f8d43c2b25f4efc42dd3",
+      "translation_sha256": "34d6d629ec722721c04fade19433ac36657550fb28bf72f114efe2c8e6cbf98d"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. ホールトーンスケール",
+      "translation": "## 1. 全音音階",
+      "source_sha256": "34753d0af5e3e69c083bff08f68ef93bedc12b0cc420d84f39d60ce76685611f",
+      "translation_sha256": "21bf4738b49cf12343f3b9ed5f83c68a383e2028910e5014bcd8ba60f6fa9013"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "半音関係を消した音階といえばファ・シを抜いた”四七抜き音階”がありましたが、今回はもっと極端。全ての段差を全音差にした、その名も**全音音階<sub class=\"eng\">Whole Tone Scale/ホールトーン・スケール</sub>**です。",
+      "translation": "消除半音，先前有省略 Fa、Si 的五聲音階；這次更徹底，把每一格都改成全音，稱為**全音音階（Whole Tone Scale）**。",
+      "source_sha256": "9454373353aabcbf4e0c7f6b0eb6c633b1cd09bf48a14cfe09a33084b2264515",
+      "translation_sha256": "dce4834c950995d6c70cce40f737e886887e46ab211417c67d573c1998ccc967"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "SQPROTECTED000TOKEN  ",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "e3e0b90e8621a2bf82882153033170a74999b09d940b041a06f73e6706547861",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "まあ音階というのはどれをとってもユニークな存在ですが、この「すべて全音差」というのがとりわけ特殊であることは、何となく想像がつくでしょう。",
+      "translation": "每種音階都有特色，不過，所有間距都相同，確實格外特殊。",
+      "source_sha256": "1449b09eccba5c8d2681c7904946f84b34e8771198fb087813d1da5257047a4e",
+      "translation_sha256": "0e5ef553527e997f249e26e2eb7386eab0bbd5d926bbae527bbd847049962196"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "### 「全全音」の特異性",
+      "translation": "### 全部都是全音的特殊性",
+      "source_sha256": "f7945390d2321f721f613402f24953de0e92f5a9159c98df90fce7c04ec503de",
+      "translation_sha256": "c780f3c2bc1b1f45e1777cdf5f2ccb0f5dcb44adc9c5a5a384e12ae6d558a214"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "音階というのは本来、全と半の組み合わせによって様々な情感が生まれるもの。たとえば「長音階」では「シ・ド」と「ミ・ファ」の半音差がもつパワーを活かすことがメロディメイクにおいて重要という話をメロディ編でしました。",
+      "translation": "音階通常透過全音、半音的組合產生各種情緒。例如大音階，Si、Do 與 Mi、Fa 的半音力量，就是旋律創作的重要材料。",
+      "source_sha256": "432cd1a01148c15aa7eed48ba22b1764e7300ea19d31d38263c89d3c4e775f03",
+      "translation_sha256": "e43390ba47baf63fde5c8e3bc878e56ad8de143d557a68b7b2649a51447d9638"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "全音音階にはそういう情緒が全くありません。1オクターブを機械的に6等分すると出来上がる、極めてシステマティックなスケールなのです。そのせいなのかは不明ですが、このスケールは**「無機質」「無重力」「非人間的」「SF」「魔法」といった雰囲気を演出するのにぴったり**で、そういった意図でたびたび用いられます。この音階をただ順次上行していくだけでもうそのような雰囲気を出すことができます。",
+      "translation": "全音音階卻沒有這種關係，而是把一個八度機械式地等分成六份。或許也因此，它**很適合無機質、無重力、非人類、科幻、魔法等氛圍**，經常被如此運用。只要逐級上行，就已經能產生這種感覺。",
+      "source_sha256": "94f7ee0f8fd0688fa6d9c5818cbe78b1247ce9bf941b22a9e2b889ccffff0e58",
+      "translation_sha256": "45fd084e31837c0ef777ecd47a960f42e102db48bbac0323ba43977712b5bd2a"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "テレビやゲームの効果音なんかでもよく使われるので、知らずのうちにこのスケールを耳にしたことがあるかもしれません。",
+      "translation": "電視、遊戲音效也常用它，你可能早就在不知不覺中聽過。",
+      "source_sha256": "0f5efcb9ffdf50e8c0b0c3a300f02b655dd41cd89280ced911c740bcab6a57c7",
+      "translation_sha256": "adc1a1327ca0235fcb56569c24e033be0ff5416224068285276fcb5bcd675415"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "例えばポケットモンスター スカーレット・バイオレットでポケモンのタイプを変化させる不思議なちから「テラスタル」を使用したときの効果音が、ホールトーンスケールを駆け上がっていくフレーズになっています。効果音作家にとってこの音階は、必須の知識と言えるものです。また効果音だけでなく楽曲の音階としても、不気味な雰囲気のBGMを作るのにピッタリです。",
+      "translation": "例如《寶可夢 朱／紫》中，使用讓寶可夢改變屬性的「太晶化」時，音效就是快速上行的全音音階。對音效創作者而言，這是重要材料。除了音效，也很適合寫神祕、詭異的背景音樂。",
+      "source_sha256": "aa3e52d39d8a7c85cc844d433d3c3430ce7e21f78244621fa1c3512e755580da",
+      "translation_sha256": "958f8a5e584f4e9202872cc2b0bd04392c29531c616284425d6a9e7aa1b50399"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "こちらは「世にも奇妙な物語」の「猿の手様」という不思議サスペンスストーリーのBGMとして使われた一曲。不思議で不気味な感じの演出としてホールトーンスケールが使われている、まさに典型例と言えます。",
+      "translation": "這首曾用作《世界奇妙物語》〈猿の手様〉的配樂，正是用全音音階營造神祕與不安的典型。",
+      "source_sha256": "3f79858e51ff38dbe674b96122ae0fc2e2821d6e0849d11ceb081926f552ce32",
+      "translation_sha256": "6deafac803f91314ec1c906064c1058bf6dba777d833e5739fcc8af953e21c1c"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "## 2. 近代クラシックとの関係",
+      "translation": "## 2. 與近代古典音樂的關係",
+      "source_sha256": "dd68a0079e6280d6b2e02a59e10c196c850af5c4458b1450d747b84343a92edc",
+      "translation_sha256": "8bc129e118429cc0322fb72e4399b6d3635d524e8a630554b31994dbbc65570c"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "ホールトーンスケールは、近代クラシックにおける重要なキーワードのひとつです。古典派・ロマン派の時代に築き上げた従来の調性音楽を超越する目的で、ドビュッシーやバルトークといった作曲家が積極的に用いていたのです。",
+      "translation": "全音音階是近代古典的重要關鍵字。德布西、巴爾托克等作曲家，為了超越古典與浪漫時期建立的傳統調性音樂，積極使用這些材料。",
+      "source_sha256": "0054af956c15fb0e2712f8bb26270c73e0d7a075f809693378401a7393f70ed3",
+      "translation_sha256": "4a64943edd8a494204aaca6ff57727d62b38e8fef7706590e98f001451af6e1d"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "こちらはホールトーンの奇妙さを巧みに生かしたドビュッシーの楽曲。迷路に迷い込んだような雰囲気が漂うのは、ホールトーンスケールの力です。",
+      "translation": "這首德布西作品巧妙運用全音音階的奇異感，讓人彷彿走進迷宮。",
+      "source_sha256": "ef2fcc705a07fcc341268485d5790ecbf5a2ec8617b0844f7954d2f88fe930a8",
+      "translation_sha256": "d7f3fdeab0559749b64c02997801d0347028be06957c19cc84a6c034709cb65e"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED010TOKEN)",
+      "source_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a",
+      "translation_sha256": "22badd61b60e7d125b7fb8d353552dcdac050b515c7ecacfe03832a1d28f994a"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "こちらがバルトークの使用例。もうタイトルに全音音階って入っていることからもお判りのとおり、一曲まるまるホールトーンスケールというテーマで作られています。",
+      "translation": "這是巴爾托克的例子，連標題都點出全音音階，整首便以它為題材。",
+      "source_sha256": "68d08d8944dadb078874f7fd1864801d825ea63e4dec2d6ad067e20f1243330e",
+      "translation_sha256": "14868a58bae52688574ea9aa37a438e08771d72aa3abe20406d59536aa274d0d"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "また、古くはモーツァルトが「[音楽の冗談](SQPROTECTED011TOKEN)」という曲で、ヴァイオリンのフレーズに全音音階を用いています。これはタイトルのとおり、演奏のヘタなヴァイオリン奏者をからかうような意味合いになっています。",
+      "translation": "更早以前，莫札特也在[〈音樂的玩笑〉](SQPROTECTED011TOKEN)中，讓小提琴使用全音音階，呼應標題，帶有戲仿不熟練演奏者的意味。",
+      "source_sha256": "ea2eb1c9928613006c2b19f24b17c3c58d842a12599b1f88c2a48de3ef69cd86",
+      "translation_sha256": "727a9bd7ebbf0408093653f41c852ac1bb37004ab1e9ba61d33841ef39f11ae5"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "## 3. ポピュラー音楽での例",
+      "translation": "## 3. 流行音樂中的例子",
+      "source_sha256": "ed8aa7b06bf9d8fbeead5a6fa6ac45e112cd79f38e9bf3b019250327d1d1bfa9",
+      "translation_sha256": "04273378b77554bc03ea1af555c466bd5e5fe915b1f2064cdcc0ffed0fb9e503"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "極めて特徴的で曲想が限定されるため、ポピュラー音楽で使われることは多くありませんが、やや前衛的な方向性を狙ったプログレッシブ・ロックなどではたまに見かけます。",
+      "translation": "因為特色太鮮明、適合的表情較受限，流行音樂較少使用；不過，追求前衛的前衛搖滾等曲風，偶爾會出現。",
+      "source_sha256": "cb90de17137ab2841ab2872b3c193695912315c483835b93ec78775e925bcd70",
+      "translation_sha256": "6346afb7daa3cb84506ac70573dc0844b3e7fc899c89ebc71caf59475ce9f48e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "こちらは「プログレバンド四天王」に数えられるキング・クリムゾンの楽曲『Fracture』。全体的に全音音階のフレージングが多く見られます。",
+      "translation": "這是名列作者所稱「前衛搖滾樂團四天王」的 King Crimson 作品〈Fracture〉，各處可見許多全音音階樂句。",
+      "source_sha256": "d07dc456cd135b89cf2a5cc1abb7f0ff4e653d8e33395a0ab313d6a45f6b4798",
+      "translation_sha256": "6f45e239e6deb891f9591e626b08643061317419ecb38edbc2e32ecadc6d8586"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "こちらも「プログレバンド四天王」のひとつ、ピンク・フロイドの楽曲『Dogs』です。ソロの終盤の展開作りで、ホールトーンのフレーズがスパイスとして使われています(13:56~)。",
+      "translation": "同樣名列「前衛搖滾樂團四天王」的 Pink Floyd，其作品〈Dogs〉在獨奏後段約 13:56 起，拿全音音階作為轉折的香料。",
+      "source_sha256": "3abe155893979e936164d389653890158a94019520f7bb237b78e2be7db6b784",
+      "translation_sha256": "a47d4ddced313e750af232c71bff98b2144c8dcece38f9971da662f69b173a31"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "## 4. 編曲",
+      "translation": "## 4. 編曲",
+      "source_sha256": "855ea3c44bac7187718b3c30165732ee15eb109277c04afbb4aaeacaee071d8a",
+      "translation_sha256": "855ea3c44bac7187718b3c30165732ee15eb109277c04afbb4aaeacaee071d8a"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "それにしてもいざホールトーンスケールを使おうと思ったとき、コードやメロディラインをどう構築していけばいいのか分からないですね。でも実は、とりあえず全パートでホールトーンを使ってさえいれば、後はなんとなくフレーズやバッキングを重ねていくだけで曲としてちゃんとした形になります。",
+      "translation": "實際要用時，可能會不知道該怎麼寫和弦與旋律。不過，只要所有聲部都採用同一組全音材料，再疊上樂句與伴奏，通常就能形成完整的音樂。",
+      "source_sha256": "70e9df45b12477849d77f992051701345e2824d708943e163581cbcc12586468",
+      "translation_sha256": "f7d01929049a5f53b80a7e8b2b16b5ef3e58f8913b07c76ec1cc4ca94c7bda3c"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "こちら、一応トーナル・センターがC音ということを意識しつつ、あとは適当に音を重ねていったサンプルです。その時その時のコードが何になるかなどは、全く気にしていません。  \n音楽理論はどこいったんや！と思うかもしれませんが、理論的に見ればこそ、あまり深く考えても仕方がないことが分かります。",
+      "translation": "這個範例稍微以 C 為調性中心，其餘大致自由疊音，沒有逐一思考當下是哪個和弦。\n\n這不代表理論失蹤了；反而是從理論看，就知道不必硬套原本的框架。",
+      "source_sha256": "1ed88be9d725099781198fde347b4bbaad76f9fd41f6723245165f04ea5a9cf9",
+      "translation_sha256": "56c4a9b6351bf9619ba9449d185f0fcce3fe065682d292c29285a780bd1a8a67"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "まずコードの構築に関して、音階上にはメジャーコードやマイナーコードの5<sup>th</sup>を作る[7半音]の距離関係がひとつもありません。ホールトーンは全ての音が全音刻みですから、半音数でいえばどんな2音を組み合わせても偶数の距離しか発生し得ません。だからそもそもスケールの構成音だけでは、聴きやすいメジャーコード/マイナーコードは絶対に作れない。しかもトライトーンは頻繁に発生するため、不安定な状態が当たり前になっています。この点からして、これまで学んできた「メジャー/マイナーキー環境における緊張/弛緩の理論」に頼れないことが分かります。  \nその一方で半音差の関係は絶対に生じないため、どう積んでも許容できないような強烈な濁りもなかなか発生しません。結果として、任意に音を積めばそれだけでもうホールトーンのサウンドは演出され、逆にそれ以上の差異や個性は生み出しにくいのです。",
+      "translation": "首先，全音音階沒有相距七個半音的音組，無法形成一般大、小三和弦的完全五度。因為所有音都間隔全音，任選兩音，半音數只會是偶數，所以無法只靠音階內音組成普通大、小三和弦。三全音又很常見，不穩定成了常態；原本大小調裡的緊張、放鬆模型，就不容易直接套用。\n\n另一方面，音階裡也不會出現半音碰撞，因此較難產生極端刺耳的緊密摩擦。結果是隨意疊音就很有全音特色，但要再做出更細緻的差異，也不容易。",
+      "source_sha256": "3469ef3f78e2e2a3ce24d0cf34ad4dd9adb469050b9a0ffba8d0c2b7963a8cdf",
+      "translation_sha256": "17fadb45d7ecbac590e4646706f5ae78fcd4b8d10537104cbed72c8305dba546"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        35
+      ],
+      "source": "SQPROTECTED004TOKENコード種は限られ、風変わりなコードばかりできる",
+      "translation": "SQPROTECTED004TOKEN可形成的和弦種類有限，且大多個性特殊。",
+      "source_sha256": "22278bab3410f6b8f020b316e61964f34f05e5f2405d0c03360eb007cb442d07",
+      "translation_sha256": "fcff39463d1a6fd7fd5f09a81a290322abf7ff8ad1d0e4f2c126bea8586d7409"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "またベースラインの進行においてもやはり従来の機能和声論が通じる音階ではなく、作れる展開や表現は限定的です。やれるのは「主音か、そうでないか」という意識のもと安定/不安定をいくらか調整するくらいではないでしょうか。  \nメロディのライン作りに関しても、「均等６分割」という性質上、正直どうやったってホールトーンスケールのサウンドになります。メジャースケールならファとシをどこに挿すかで個性が決まりましたし、その解決の動きが重要になりましたが、ホールトーンにはそういった要素が希薄です。こちらについてもやはり主音の意識と、あとは上行/下行のどっちにするか、順次/跳躍のどっちにするかくらいしか曲想や展開について理論的にアプローチできる部分がありません。",
+      "translation": "低音進行同樣不適合套用傳統功能和聲，能做的發展比較有限，或許主要是利用是否停在預定中心音，調節一些穩定感。\n\n旋律也一樣：八度等分為六份，怎麼寫都容易帶有全音色彩。大音階可以靠 Fa、Si 的位置與解決來形成個性，這裡卻缺少這些要素。除了中心音意識，上行、下行、級進、跳進等，也就成了主要的理論觀察角度。",
+      "source_sha256": "6469e138d4340a565edf186312ae0a5196ffbcd3426047594e8fac00d8723a1c",
+      "translation_sha256": "6fe0826245004059ce8c0167eb277d82d061a0cff9d3ee4be64e66e79b098285"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "このようにもろもろ考えますと、あまり従来理論の介入する余地がなく、気ままに作っていくしかないという話になります。強いてポイントを挙げるとすれば、トライトーンの音程がいちばん分かりやすく奇妙さを出してくれるということ、長3度によるハーモニーでメロディに「3度ハモリ」を構築してメロを補強する技は引き続き使えること。このあたりは編曲上のカギになってくるかと思います。",
+      "translation": "因此，傳統理論能直接介入的部分較少，不妨自由嘗試。若要抓幾個編曲重點，三全音最容易顯示奇異感；而以大三度疊一條平行和聲，仍然很適合強化旋律。",
+      "source_sha256": "9d9d34399b063bd62b2bc9c1e7f4f7246031f2ec3b36e3b66c82d2624ff8b53a",
+      "translation_sha256": "d318dc5f300f9e6af4c0fa76d064896889b25e127fba3cbae9b1a457babf5258"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39,
+        40
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜全音音階中的音程\n> 左側「増四度関係」＝增四度關係；右側「長三度関係」＝大三度關係。\n> <!-- sq-image-note: melody-26-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "cb2035a9579514191821212e56f79ce07534ed0556522cbce5caabe3bd2bfe24"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        41
+      ],
+      "source": "特に3度ハモは、一見すると聴き慣れた三度堆積の音楽観に沿っていながら、その実ずっと長3度オンリーで短3度が登場しないため、ホールトーンの異常な雰囲気もしっかり出してくれるという、実にバランスのいい存在です。",
+      "translation": "三度和聲乍聽像熟悉的三度堆疊，但因為一路都是大三度、不出現小三度，仍能保留全音的特殊氣氛，是兼顧熟悉與陌生的好方法。",
+      "source_sha256": "ea698dfcdd65a661d4aa3b38728e4a7e1d8bee9302cb29f16316dddbc3937372",
+      "translation_sha256": "0ac9b06169ff234f419a6ed9e03524957bd1e4b2ed9b091526a1c1386978ffff"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        42
+      ],
+      "source": "### 瞬間的ホールトーンの場合",
+      "translation": "### 短暫使用全音音階",
+      "source_sha256": "4256af8b227da50608572637701833f5e1edcb3fff9d6910ffc12a098c8ac809",
+      "translation_sha256": "bfbc84982f0b930bea365e566bea83b5a66aa75f91e23086d61d990da38a9344"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        43
+      ],
+      "source": "単一のコード上で飛び道具的にアクセントとしてこの音階を用いる場合は、基本的には長3度・短7度の音程を構成するので、*ドミナントセブンス系*のコードの時に使うのが最も簡単です。V<sub class=\"symbol-quality\">7</sub>や、二次ドミナントのII<sub class=\"symbol-quality\">7</sub>III<sub class=\"symbol-quality\">7</sub>などです。",
+      "translation": "如果只在單一和弦上，短暫把它當作重點效果，最容易搭配的是*屬七類和弦*，例如 V7 或次屬和弦 II7、III7，因為它本身包含大三度與小七度。",
+      "source_sha256": "b877173adedce9156ab0c633d90e7b41001a59ddd7e1ac670d68c89fb2636b64",
+      "translation_sha256": "37e46610a97e08959b34360002ba8060c64d9b8aa3f611757a31016138fd762e"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜G 全音音階\n> G Whole Tone Scale＝G 全音音階；下方 Gaug7 保留作為和弦代號。\n> <!-- sq-image-note: melody-26-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "add4c2da435b21ada5ea2afd86ad19c53a957f028a42d6dd3856c76159aec4fd"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "ただし完全5度はなく増5度なので、ホールトーンスケールと完全に調和させるなら、コードクオリティは「オーグメンテッド・セブンス」という、コード編III章で扱う応用コードを使う必要があります。もちろん、ホールトーンを使う瞬間だけコード理論のことを忘れて思いっきり逸脱するというのも面白いと思いますが。",
+      "translation": "不過，它沒有完全五度，只有增五度。若希望和弦也完全貼合，就要使用和弦篇第三章才介紹的增五屬七和弦。當然，也可以只在這一瞬間大膽偏離，享受不同的聲響。",
+      "source_sha256": "844c9d279833f277bdde08df6e81bccd2eb18ad7d7f20d42785c4f8e865850a7",
+      "translation_sha256": "ac47ecd30e21de86c699f0ada224407e2881d141c67b457fe92fc57b9dccc2d3"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "- 段差がすべて全音差である6音から成るスケールを「ホールトーンスケール」といいます。\n- 段差が均等であるために、メジャースケールにおける「ファ・シ」のような“鍵を握る傾性音”が無く、トーナル・センターへの引力構造のようなものが希薄です。\n- その性質から、奇妙な感じやSF感を演出するのに最適です。",
+      "translation": "- 六個音、相鄰間距全部是全音的音階，稱為全音音階。\n- 間距相等，缺少像大音階 Fa、Si 那樣的關鍵傾向音，對中心音的引力結構也較淡。\n- 因此，很適合神祕、奇異或科幻的氛圍。",
+      "source_sha256": "90ebeb711b23a91b27b82a704c3716175d77f639d3e11d13ad387b8bd5353a70",
+      "translation_sha256": "b8f9745cc68a9bea9b90e6df7aec793280a5236d8f93fea2e8dbf7e8c6410706"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}

@@ -1,0 +1,74 @@
+{
+  "schema_version": 3,
+  "unit": 2,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv1/monism/"
+  ],
+  "counts": {
+    "img": 6,
+    "audio": 2,
+    "iframe": 3,
+    "video": 0
+  },
+  "footnotes": 1,
+  "headings": 8,
+  "text_fragments_checked": 94,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://embed.music.apple.com/jp/song/5914781&app=music&at=1001lKWt",
+    "https://embed.music.apple.com/jp/song/1437784571&app=music&at=1001lKWt",
+    "https://open.spotify.com/embed?uri=spotify%3Aplaylist%3A4X4Cw4ivbjdU2g3m42fLNI"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/1-3_major.svg": {
+      "path": "_assets/chord/02/images/e02fa2a0f8-1-3_major.svg",
+      "relative": "../../../_assets/chord/02/images/e02fa2a0f8-1-3_major.svg",
+      "bytes": 3895,
+      "sha256": "bbbf661855301360b9edc958daa85ea7431a66e36c43c11714fcd58f5a9b3e52"
+    },
+    "https://soundquest.jp/files/svg/1-3_minor.svg": {
+      "path": "_assets/chord/02/images/6866bdcf48-1-3_minor.svg",
+      "relative": "../../../_assets/chord/02/images/6866bdcf48-1-3_minor.svg",
+      "bytes": 4237,
+      "sha256": "37244d22c29f2a6bb5fc0cac751934bbae5eaedddc0a26eda51de47b425f034a"
+    },
+    "https://soundquest.jp/files/svg/c1-classic-dualism.svg": {
+      "path": "_assets/chord/02/images/0443973df9-c1-classic-dualism.svg",
+      "relative": "../../../_assets/chord/02/images/0443973df9-c1-classic-dualism.svg",
+      "bytes": 21104,
+      "sha256": "a52af697747f3d140ae4a7d6a0f37c8db4403cc4fc28cd603779958f7ec824ff"
+    },
+    "https://soundquest.jp/files/svg/c1-popular-monism.svg": {
+      "path": "_assets/chord/02/images/b7192aa034-c1-popular-monism.svg",
+      "relative": "../../../_assets/chord/02/images/b7192aa034-c1-popular-monism.svg",
+      "bytes": 8933,
+      "sha256": "6d5f6e1a3caf2730a150fde86b72a092f1ddcbb23aff47dd8b3408b42d40850a"
+    },
+    "https://soundquest.jp/files/svg/1-3_twins.svg": {
+      "path": "_assets/chord/02/images/9bcfbb91da-1-3_twins.svg",
+      "relative": "../../../_assets/chord/02/images/9bcfbb91da-1-3_twins.svg",
+      "bytes": 12237,
+      "sha256": "1d3fb3b0401fcc7c58a6d253ae1faeade5937fee44a0c681e4ce1abdc038cdc7"
+    },
+    "https://soundquest.jp/files/svg/c1-popular-intermediate.svg": {
+      "path": "_assets/chord/02/images/e3b1467d98-c1-popular-intermediate.svg",
+      "relative": "../../../_assets/chord/02/images/e3b1467d98-c1-popular-intermediate.svg",
+      "bytes": 4278,
+      "sha256": "59dea97be2b2a3e78b52eb6fbe0716ca21fb5a953d415840feeef3948c37a75c"
+    },
+    "https://soundquest.jp/files/audio1/1-3_major.mp3": {
+      "path": "_assets/chord/02/audio/19e4a52f32-1-3_major.mp3",
+      "relative": "../../../_assets/chord/02/audio/19e4a52f32-1-3_major.mp3",
+      "bytes": 116278,
+      "sha256": "3d75a21d7140729f3973c37e83db67e2a3ff27342093e8f83fc1153693a5ddb3"
+    },
+    "https://soundquest.jp/files/audio1/1-3_minor.mp3": {
+      "path": "_assets/chord/02/audio/a4469a44a8-1-3_minor.mp3",
+      "relative": "../../../_assets/chord/02/audio/a4469a44a8-1-3_minor.mp3",
+      "bytes": 174375,
+      "sha256": "bc2542e957732151a2e62f231dd8087da645402a6952487a16ffa589d2e57029"
+    }
+  },
+  "failures": [],
+  "chord_pipeline_version": 1
+}

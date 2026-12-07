@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "videos": [
+    {
+      "path": "_assets/prerequisite/10/video/8e5b2c9a10-p-spectrum-example-music.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1766,
+          "height": 1076
+        }
+      ],
+      "format": {
+        "duration": "23.466000",
+        "size": "23085520"
+      }
+    },
+    {
+      "path": "_assets/prerequisite/10/video/e296fa62f1-P-tuner-220Hz.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1990,
+          "height": 1096
+        }
+      ],
+      "format": {
+        "duration": "9.633000",
+        "size": "3042378"
+      }
+    },
+    {
+      "path": "_assets/prerequisite/10/video/a0cc4d2533-bass-freq-analyze.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2520,
+          "height": 1580
+        }
+      ],
+      "format": {
+        "duration": "5.433000",
+        "size": "3788877"
+      }
+    },
+    {
+      "path": "_assets/prerequisite/10/video/258f6eadc7-P-tuner-noise.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1766,
+          "height": 1096
+        }
+      ],
+      "format": {
+        "duration": "5.133000",
+        "size": "1256914"
+      }
+    },
+    {
+      "path": "_assets/prerequisite/10/video/f499e869da-p-pitched-snare.mp4",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 2160,
+          "height": 1726
+        }
+      ],
+      "format": {
+        "duration": "9.333000",
+        "size": "7401989"
+      }
+    }
+  ]
+}

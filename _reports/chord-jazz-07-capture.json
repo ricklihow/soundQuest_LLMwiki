@@ -1,0 +1,322 @@
+{
+  "schema_version": 3,
+  "unit": 7,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv6/ttj-voicing-and-voice-leading/",
+    "https://soundquest.jp/quest/chord/chord-mv6/ttj-voicing-and-voice-leading/2/"
+  ],
+  "counts": {
+    "img": 26,
+    "audio": 23,
+    "iframe": 4,
+    "video": 0
+  },
+  "footnotes": 4,
+  "headings": 26,
+  "text_fragments_checked": 211,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://www.youtube.com/embed/IQUlzcK5px4?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/7hDx1WY4jhY?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/Db544szuDGI?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent",
+    "https://www.youtube.com/embed/GndKCw9-3jg?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/ttj-ii-V-I-qualities.svg": {
+      "path": "_assets/chord-jazz/07/images/52bb96baea-ttj-ii-V-I-qualities.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/52bb96baea-ttj-ii-V-I-qualities.svg",
+      "bytes": 33090,
+      "sha256": "0bebac561f5b5964c69da953b5632ad7fe40e86ada5e7affd07833afaeff87c4"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-37-73.svg": {
+      "path": "_assets/chord-jazz/07/images/0cf5fdebd6-ttj-voicing-37-73.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/0cf5fdebd6-ttj-voicing-37-73.svg",
+      "bytes": 54257,
+      "sha256": "441d33747f71d0d0f4a397cb084978b9ab8452a5409668c906c49bc2e17146c5"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-nexus-5th.svg": {
+      "path": "_assets/chord-jazz/07/images/0f55969384-ttj-voicing-nexus-5th.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/0f55969384-ttj-voicing-nexus-5th.svg",
+      "bytes": 62541,
+      "sha256": "77da500362f4784658cd1101056654a28bafe3aba418ab61c4f871b6e8a07475"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-nexus-5th-domidomi.svg": {
+      "path": "_assets/chord-jazz/07/images/99beb16acc-ttj-voicing-nexus-5th-domidomi.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/99beb16acc-ttj-voicing-nexus-5th-domidomi.svg",
+      "bytes": 68113,
+      "sha256": "41e1a2a1b88f9fc8221ae0d525a07876c0ce72e791ef47d8c3129ea641bf0f87"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-nexus-2nd.svg": {
+      "path": "_assets/chord-jazz/07/images/4baebedf47-ttj-voicing-nexus-2nd.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/4baebedf47-ttj-voicing-nexus-2nd.svg",
+      "bytes": 66482,
+      "sha256": "8442b6cef02a79dea8225ae7aba19dd142d4c6f3f3a0396c1518fd1df6d589a5"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-nexus-3rd.svg": {
+      "path": "_assets/chord-jazz/07/images/3d9aa83f3c-ttj-voicing-nexus-3rd.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/3d9aa83f3c-ttj-voicing-nexus-3rd.svg",
+      "bytes": 66895,
+      "sha256": "f1a14f216be58427fec125c442a004763ec04047acd78234c89a6163c05c62aa"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-stacking.svg": {
+      "path": "_assets/chord-jazz/07/images/4634395ce4-ttj-voicing-stacking.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/4634395ce4-ttj-voicing-stacking.svg",
+      "bytes": 55095,
+      "sha256": "059427ad96d58572a5e9f246cb4b2265352cd2c21e909430f49d3a5de249c6fc"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-2514-stack12.svg": {
+      "path": "_assets/chord-jazz/07/images/ae4a2133d6-ttj-voicing-2514-stack12.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/ae4a2133d6-ttj-voicing-2514-stack12.svg",
+      "bytes": 62604,
+      "sha256": "16b4e5c86494591d99363496c07618e2d238bb8754cf51c4eeae7a0645a3d111"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-2514-stack42.svg": {
+      "path": "_assets/chord-jazz/07/images/73dcd76c7f-ttj-voicing-2514-stack42.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/73dcd76c7f-ttj-voicing-2514-stack42.svg",
+      "bytes": 62478,
+      "sha256": "2ed5a7a025ecf210e0c4bcfe55a3a75aad01216d458c308298b7d30986632ae9"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-stacking9.svg": {
+      "path": "_assets/chord-jazz/07/images/dfa861b4af-ttj-voicing-stacking9.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/dfa861b4af-ttj-voicing-stacking9.svg",
+      "bytes": 55658,
+      "sha256": "0fe42d8db6b85b05bdd67dd329464a365eecf6d5f47b2d7cb8514179ea240190"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-variation.svg": {
+      "path": "_assets/chord-jazz/07/images/f619db93ab-ttj-voicing-variation.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/f619db93ab-ttj-voicing-variation.svg",
+      "bytes": 81703,
+      "sha256": "2c1538c7f788f32e2e0af2cea1098098f12d1b74d201ffa0308ed32c89b20501"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-variation2.svg": {
+      "path": "_assets/chord-jazz/07/images/ffe36dd61a-ttj-voicing-variation2.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/ffe36dd61a-ttj-voicing-variation2.svg",
+      "bytes": 65885,
+      "sha256": "e61d29eece361052f7ee20add01aa481651569150c9750cde371f78dc605af9a"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-variationーdominant.svg": {
+      "path": "_assets/chord-jazz/07/images/20ea50fb10-ttj-voicing-variation_dominant.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/20ea50fb10-ttj-voicing-variation_dominant.svg",
+      "bytes": 90695,
+      "sha256": "5db1d2c654bee648146bc924d02f50e05fa60c85db099d84cb731400947e962e"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-tensionabove.svg": {
+      "path": "_assets/chord-jazz/07/images/dc9f8fcfb9-ttj-voicing-tensionabove.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/dc9f8fcfb9-ttj-voicing-tensionabove.svg",
+      "bytes": 54667,
+      "sha256": "42ecdfc1563a8ef2fc42bd3f2084c2c67a36324237cafacff0cbc8d56629cc37"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-7th-LH.svg": {
+      "path": "_assets/chord-jazz/07/images/d044918630-ttj-voicing-7th-LH.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/d044918630-ttj-voicing-7th-LH.svg",
+      "bytes": 86138,
+      "sha256": "1fa0873e6624076bbe9be83ab7aa3b923f2d5f23bc991b2167a2adb8be5953cb"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-37-73.mp3": {
+      "path": "_assets/chord-jazz/07/audio/e0738319c5-ttj-voicing-37-73.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/e0738319c5-ttj-voicing-37-73.mp3",
+      "bytes": 381924,
+      "sha256": "5865e70de7f9653284b767d387713a7e82688db1d654c32481d20b99b8f91d1e"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-nexus-5th.mp3": {
+      "path": "_assets/chord-jazz/07/audio/e588745b3d-ttj-voicing-nexus-5th.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/e588745b3d-ttj-voicing-nexus-5th.mp3",
+      "bytes": 323571,
+      "sha256": "f0eea59a774b1c3b6f73344ccadbafc52efac63aeb3069f388ca960c8cc9c6bb"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-nexus-5th-domidomi.mp3": {
+      "path": "_assets/chord-jazz/07/audio/60da13c7a4-ttj-voicing-nexus-5th-domidomi.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/60da13c7a4-ttj-voicing-nexus-5th-domidomi.mp3",
+      "bytes": 207458,
+      "sha256": "5b05baa3e85a14840488ce8c0b3ef629822839dc05bb998f021ebac8de7ff8d1"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-nexus-2nd.mp3": {
+      "path": "_assets/chord-jazz/07/audio/c99f17714a-ttj-voicing-nexus-2nd.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/c99f17714a-ttj-voicing-nexus-2nd.mp3",
+      "bytes": 206839,
+      "sha256": "3a367f4dc128dd657ddb06dcec0fc21e6b84efa5606bf013d7b59b3453782422"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-nexus-3rd.mp3": {
+      "path": "_assets/chord-jazz/07/audio/294b144af5-ttj-voicing-nexus-3rd.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/294b144af5-ttj-voicing-nexus-3rd.mp3",
+      "bytes": 227985,
+      "sha256": "addb5c5657c3f7422c67734777d37e5b4e281020d4b2c35b735afbfb6fb71349"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-stacking.mp3": {
+      "path": "_assets/chord-jazz/07/audio/649ed43830-ttj-voicing-stacking.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/649ed43830-ttj-voicing-stacking.mp3",
+      "bytes": 284102,
+      "sha256": "10ed5b20c51f316e2449fd8367bed832f846c3cc53972d488262c4951a245098"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-2514-stack12.mp3": {
+      "path": "_assets/chord-jazz/07/audio/e8476d41ac-ttj-voicing-2514-stack12.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/e8476d41ac-ttj-voicing-2514-stack12.mp3",
+      "bytes": 193637,
+      "sha256": "0ebdd6f5f5d6c9b22617db2240612931b1743aed772e6e12db64e7f4edfa365d"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-2514-stack42.mp3": {
+      "path": "_assets/chord-jazz/07/audio/5cf3d58c28-ttj-voicing-2514-stack42.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/5cf3d58c28-ttj-voicing-2514-stack42.mp3",
+      "bytes": 204969,
+      "sha256": "1d8395cd88433d8eaa9b47b8db47afd695997197810c748747995ca444f8943a"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-stacking9.mp3": {
+      "path": "_assets/chord-jazz/07/audio/6d67d05f7d-ttj-voicing-stacking9.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/6d67d05f7d-ttj-voicing-stacking9.mp3",
+      "bytes": 293196,
+      "sha256": "bc48990e92c724061b81f32a8fe16f5ffdcf7b61e5274b9d8099e91596f35696"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-variation.mp3": {
+      "path": "_assets/chord-jazz/07/audio/a6470219d3-ttj-voicing-variation.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/a6470219d3-ttj-voicing-variation.mp3",
+      "bytes": 303181,
+      "sha256": "6df6dbeb11ad73564f660bbfecceb8d222a0d5a49d957c546835153dd74ab68a"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-variation2.mp3": {
+      "path": "_assets/chord-jazz/07/audio/36e10e2d07-ttj-voicing-variation2.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/36e10e2d07-ttj-voicing-variation2.mp3",
+      "bytes": 279143,
+      "sha256": "12be5b9be0e164e5d8f4b0cf04b2defd2a5e3e1a1d8723e616943c2d9f79fd3f"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-variationーdominant.mp3": {
+      "path": "_assets/chord-jazz/07/audio/38080dcc0b-ttj-voicing-variation_dominant.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/38080dcc0b-ttj-voicing-variation_dominant.mp3",
+      "bytes": 342156,
+      "sha256": "e0f3f941afbbe5f16cd74a36cb0cf901b7cbbf61605ccf8c72b63a3cca8fe648"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-tensionabove.mp3": {
+      "path": "_assets/chord-jazz/07/audio/ead4906dcf-ttj-voicing-tensionabove.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/ead4906dcf-ttj-voicing-tensionabove.mp3",
+      "bytes": 265173,
+      "sha256": "383a16cab6afe6916475e0844ffef707da46a475b08b26f22663b85a031171ac"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-7th-LH.mp3": {
+      "path": "_assets/chord-jazz/07/audio/1a04aea05f-ttj-voicing-7th-LH.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/1a04aea05f-ttj-voicing-7th-LH.mp3",
+      "bytes": 243706,
+      "sha256": "1bfa4146139072726e382bb11afc85be7625f0697501506d09dec1279ac657cc"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-plain.svg": {
+      "path": "_assets/chord-jazz/07/images/2e80c0d909-ttj-voicing-star-plain.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/2e80c0d909-ttj-voicing-star-plain.svg",
+      "bytes": 45272,
+      "sha256": "e03d164b3d15a1291b00a4c824a2266a47ca8746982ec4aaf49f82b04cafa7e5"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-basic.svg": {
+      "path": "_assets/chord-jazz/07/images/624e535a79-ttj-voicing-star-basic.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/624e535a79-ttj-voicing-star-basic.svg",
+      "bytes": 67844,
+      "sha256": "10b9ee6112c977c526bb46ffff8bfc856d48f0cd34691a33f551f217d7c8694f"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-drop2.svg": {
+      "path": "_assets/chord-jazz/07/images/3054906cc5-ttj-voicing-star-drop2.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/3054906cc5-ttj-voicing-star-drop2.svg",
+      "bytes": 97813,
+      "sha256": "ca7aa7e827f147ce0288fb0a23b571a8510eafcbd908fac73986940ea932d6a3"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-block.svg": {
+      "path": "_assets/chord-jazz/07/images/de047bcb9b-ttj-voicing-star-block.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/de047bcb9b-ttj-voicing-star-block.svg",
+      "bytes": 97437,
+      "sha256": "d76df1dd27377f0ddb88c5e157afdfbf36ae736ec650496649c00362d663ce67"
+    },
+    "https://soundquest.jp/files/svg/M3-approach-note.svg": {
+      "path": "_assets/chord-jazz/07/images/d8e28a1be8-M3-approach-note.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/d8e28a1be8-M3-approach-note.svg",
+      "bytes": 27150,
+      "sha256": "2cfbed5f80434a9bdbddd73c453e3dc47660df087297218b59d7276a2526d118"
+    },
+    "https://soundquest.jp/files/themes/imgs/phai.svg": {
+      "path": "_assets/chord-jazz/07/images/2b459c9b77-phai.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/2b459c9b77-phai.svg",
+      "bytes": 1451,
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-approach-diatonic.svg": {
+      "path": "_assets/chord-jazz/07/images/1a52465059-ttj-voicing-star-approach-diatonic.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/1a52465059-ttj-voicing-star-approach-diatonic.svg",
+      "bytes": 49140,
+      "sha256": "9ee7704c0a4f20f7baf88976c272ec3047da036ebf266063d6968fbcfa302f55"
+    },
+    "https://soundquest.jp/files/themes/imgs/sharp.svg": {
+      "path": "_assets/chord-jazz/07/images/12211c67d1-sharp.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/12211c67d1-sharp.svg",
+      "bytes": 1381,
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-approach-diminish.svg": {
+      "path": "_assets/chord-jazz/07/images/c108dd387d-ttj-voicing-star-approach-diminish.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/c108dd387d-ttj-voicing-star-approach-diminish.svg",
+      "bytes": 50559,
+      "sha256": "9984f5d6f3cbb030627b46cce02544f9fe3a0ed750638d9353e295dd5ed53490"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-approach-dominant.svg": {
+      "path": "_assets/chord-jazz/07/images/643077a731-ttj-voicing-star-approach-dominant.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/643077a731-ttj-voicing-star-approach-dominant.svg",
+      "bytes": 50783,
+      "sha256": "5cc8a80d1b34547d20aff04ca6d914267349dc6a12704847f47df434316fd1ff"
+    },
+    "https://soundquest.jp/files/svg/ttj-voicing-star-approach-chromatic.svg": {
+      "path": "_assets/chord-jazz/07/images/5fcd188a08-ttj-voicing-star-approach-chromatic.svg",
+      "relative": "../../../_assets/chord-jazz/07/images/5fcd188a08-ttj-voicing-star-approach-chromatic.svg",
+      "bytes": 75594,
+      "sha256": "886022fa1d6c466a0a6ab6f7f7c68c06446f279cb6251cddef7ad2293b60dfbd"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-plain.mp3": {
+      "path": "_assets/chord-jazz/07/audio/7128114b88-ttj-voicing-star-plain.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/7128114b88-ttj-voicing-star-plain.mp3",
+      "bytes": 190769,
+      "sha256": "6eab730c089b89ec822ef32df0f8d74c350435eb1404d058b539337974400782"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-basic.mp3": {
+      "path": "_assets/chord-jazz/07/audio/1431f24873-ttj-voicing-star-basic.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/1431f24873-ttj-voicing-star-basic.mp3",
+      "bytes": 239538,
+      "sha256": "78b664478cf76164b8413aa227f9b95038dd4e78afda1a0975e67e590bed70f6"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-drop2.mp3": {
+      "path": "_assets/chord-jazz/07/audio/0e2ff80d89-ttj-voicing-star-drop2.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/0e2ff80d89-ttj-voicing-star-drop2.mp3",
+      "bytes": 234937,
+      "sha256": "b253a62aa34d2594fe5f5253628abb5d6a43f1a421d2dbcede000476a679b37c"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-block.mp3": {
+      "path": "_assets/chord-jazz/07/audio/ff2367f59d-ttj-voicing-star-block.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/ff2367f59d-ttj-voicing-star-block.mp3",
+      "bytes": 227730,
+      "sha256": "cbee413373dad85fd33a710a8ca5f8c55fc70f8bd28cdff2262dd9c92a221f8a"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-block-octave.mp3": {
+      "path": "_assets/chord-jazz/07/audio/63268bd892-ttj-voicing-star-block-octave.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/63268bd892-ttj-voicing-star-block-octave.mp3",
+      "bytes": 227368,
+      "sha256": "ba208b214059ab6bde052682c2fe7ae5814f3afb02359a9ce48a187df3a2971f"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-approach-diatonic.mp3": {
+      "path": "_assets/chord-jazz/07/audio/5c1c0f5ad1-ttj-voicing-star-approach-diatonic.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/5c1c0f5ad1-ttj-voicing-star-approach-diatonic.mp3",
+      "bytes": 131103,
+      "sha256": "32f56cd107679443222b888d0fc7c516ba07349bedd52e7a172679ead873bf26"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-approach-diminish.mp3": {
+      "path": "_assets/chord-jazz/07/audio/1b50308945-ttj-voicing-star-approach-diminish.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/1b50308945-ttj-voicing-star-approach-diminish.mp3",
+      "bytes": 139501,
+      "sha256": "b4a0709557aec839cf3f9dbbf19f0a24a27cbec3045f2368d4716b7ed1ea3240"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-approach-dominant.mp3": {
+      "path": "_assets/chord-jazz/07/audio/97388994a7-ttj-voicing-star-approach-dominant.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/97388994a7-ttj-voicing-star-approach-dominant.mp3",
+      "bytes": 152446,
+      "sha256": "5d6770edeccb51f83dc22067ca588ec82d71a27fa31bbecb9b735a15ce805f96"
+    },
+    "https://soundquest.jp/files/audio2/ttj-voicing-star-approach-chromatic.mp3": {
+      "path": "_assets/chord-jazz/07/audio/437c1c9042-ttj-voicing-star-approach-chromatic.mp3",
+      "relative": "../../../_assets/chord-jazz/07/audio/437c1c9042-ttj-voicing-star-approach-chromatic.mp3",
+      "bytes": 259191,
+      "sha256": "62f30252d0ee15a47401f408565cdcf17f57d699825034b714f8bb00beb99e25"
+    }
+  },
+  "failures": [],
+  "advanced_pipeline_version": 2
+}

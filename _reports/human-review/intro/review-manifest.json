@@ -1,0 +1,317 @@
+{
+  "created_utc": "2026-12-06T09:57:32.949350+00:00",
+  "scope": "intro 0–6",
+  "human_reviewed": 0,
+  "human_reviewer": null,
+  "status": "prepared_awaiting_independent_human_review",
+  "ai_scope": "existing review snapshot and file integrity verified; targeted passages listed in issues examined; not a new full semantic review",
+  "units": [
+    {
+      "unit": 0,
+      "title": "閱讀指南",
+      "review_copy": "_reports/human-review/intro/00-逐段審校.md",
+      "source_blocks": 41,
+      "image_annotations": 1,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/00-body.md",
+          "sha256": "fbc8d431bf3204a102676e2b823dcf09f6cf8db367a4d2b137c5b3a9e6dc1b67"
+        },
+        "template": {
+          "path": "_sources/intro/00-translation-template.md",
+          "sha256": "a6a433a5f803c92558233b276b259d88a7fe3798c430e3a4bb63387654a6503d"
+        },
+        "draft": {
+          "path": "_sources/intro/00-zh-draft.md",
+          "sha256": "72ca4da17e66b1b26c99f41336d4587b89a148d3e9d7b246477a1103f473b950"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/00-閱讀指南.md",
+          "sha256": "78a53094f25890781e47472be4f483be900eaecc7afe3e8656dc61d00869fa33"
+        }
+      }
+    },
+    {
+      "unit": 1,
+      "title": "什麼是音樂理論",
+      "review_copy": "_reports/human-review/intro/01-逐段審校.md",
+      "source_blocks": 71,
+      "image_annotations": 7,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/01-body.md",
+          "sha256": "ca536a3523c5c32a258e0dbe809d7ec32040f88a08dd60d8059f8c46419d41fb"
+        },
+        "template": {
+          "path": "_sources/intro/01-translation-template.md",
+          "sha256": "fb8ec7aeabf14813d902a6171f4fae911f76979464dadcf1fb120c266d632499"
+        },
+        "draft": {
+          "path": "_sources/intro/01-zh-draft.md",
+          "sha256": "a29516ec980d3b0c8293ae4b87ed6ed3c81aad3af11646553bf0f022550c241f"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/01-什麼是音樂理論.md",
+          "sha256": "263d94cb73eb18b23b0d717db8e5ff28aba73f1866e039edfd6cbc8251bc0c59"
+        }
+      }
+    },
+    {
+      "unit": 2,
+      "title": "西方音樂理論的歷史與流派",
+      "review_copy": "_reports/human-review/intro/02-逐段審校.md",
+      "source_blocks": 300,
+      "image_annotations": 7,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/02-body.md",
+          "sha256": "00aefb105227bf83bafb34942ff9ea28759f87fa49d01d6a35df7bda08bf161f"
+        },
+        "template": {
+          "path": "_sources/intro/02-translation-template.md",
+          "sha256": "f3765dadcdea4991f76cdd7a7a524d6cd575c4516794d0aa2aed3db974433067"
+        },
+        "draft": {
+          "path": "_sources/intro/02-zh-draft.md",
+          "sha256": "1d7174c78b289998a690ec1e4133dfd17804ce9d376b69f4286730f92640b8ee"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/02-西方音樂理論的歷史與流派.md",
+          "sha256": "a5bc82e7a0ed758d13033b0ae40110eb3453a7713e60df5b104b1cf48cb878a2"
+        }
+      }
+    },
+    {
+      "unit": 3,
+      "title": "流行音樂理論的流派",
+      "review_copy": "_reports/human-review/intro/03-逐段審校.md",
+      "source_blocks": 52,
+      "image_annotations": 5,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/03-body.md",
+          "sha256": "c24f7f3cb2cb72449e037cce59c0acf0f651704c87f88f922133fffd82b8f9e1"
+        },
+        "template": {
+          "path": "_sources/intro/03-translation-template.md",
+          "sha256": "a2a408244ff633f4019c75e3f8f409236c79675f5d9d1628b5c64f871a1e9f3a"
+        },
+        "draft": {
+          "path": "_sources/intro/03-zh-draft.md",
+          "sha256": "36841b009843287f1b48c3780714dcb673c17dfdcc94a8bdc13bd2635bcfded1"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/03-流行音樂理論的流派.md",
+          "sha256": "1742b93e1f1ee8424dfaa72c635dae2af7d6c7c0a104b1cf3c0a41813f75ace7"
+        }
+      }
+    },
+    {
+      "unit": 4,
+      "title": "學習音樂理論的意義",
+      "review_copy": "_reports/human-review/intro/04-逐段審校.md",
+      "source_blocks": 68,
+      "image_annotations": 4,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/04-body.md",
+          "sha256": "90086018b45a3a09250d10f5c6163c4117f2a119064db378f8f13ae86a530b3a"
+        },
+        "template": {
+          "path": "_sources/intro/04-translation-template.md",
+          "sha256": "62c73c8bab570664ac3eaff6323434bd3f78301bf2e086d4f84029edccff33b2"
+        },
+        "draft": {
+          "path": "_sources/intro/04-zh-draft.md",
+          "sha256": "2258700dbffa7205a595ebd2816740614835442935b651922018589f5fa5d88c"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/04-學習音樂理論的意義.md",
+          "sha256": "5a585b8f02b6121efef4583a59c1d4cb04d26836e56cba6fdc4b1320f97400a9"
+        }
+      }
+    },
+    {
+      "unit": 5,
+      "title": "決定是否學習音樂理論",
+      "review_copy": "_reports/human-review/intro/05-逐段審校.md",
+      "source_blocks": 45,
+      "image_annotations": 7,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/05-body.md",
+          "sha256": "3a61274c878e2d7690120a1d789cca33949108d03c11c556247b3ad1c9ea92c0"
+        },
+        "template": {
+          "path": "_sources/intro/05-translation-template.md",
+          "sha256": "1ff42ad5495ee25cfcb91a993c9c094feeae069d5d4fcc7abcf5818385009f49"
+        },
+        "draft": {
+          "path": "_sources/intro/05-zh-draft.md",
+          "sha256": "264ed9f430292362ddad32278d427100c51125fdc381f7490988c9a55f428380"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/05-決定是否學習音樂理論.md",
+          "sha256": "98479b25c10d01f5e4de76296cd607830bf715e433d4ade968be1226ff04b4be"
+        }
+      }
+    },
+    {
+      "unit": 6,
+      "title": "規劃學習目標與進度",
+      "review_copy": "_reports/human-review/intro/06-逐段審校.md",
+      "source_blocks": 42,
+      "image_annotations": 7,
+      "human_status": "pending",
+      "reviewer": null,
+      "reviewed_at": null,
+      "bound_files": {
+        "source": {
+          "path": "_sources/intro/06-body.md",
+          "sha256": "4bbaf298ae6bda9dc68fcb53783b73fe9513a5abd2c1320223b5786ee751e1fa"
+        },
+        "template": {
+          "path": "_sources/intro/06-translation-template.md",
+          "sha256": "93f0f639c02f85f734c51156ccaf3862dd7d1078983ea971cd74c6c65ec5a161"
+        },
+        "draft": {
+          "path": "_sources/intro/06-zh-draft.md",
+          "sha256": "d642a2932912c3848dc51dde83f0de13078bafdff8a668f6548003c5e967ebfa"
+        },
+        "published": {
+          "path": "01-序論/zh-TW/06-規劃學習目標與進度.md",
+          "sha256": "fd76c9a4c8d0b8ab53daa6918781b972b0c81ed3ae4e01660f400a5f87f59590"
+        }
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "IR-001",
+      "unit": 0,
+      "source_block": 21,
+      "kind": "術語／圖片譯註",
+      "source_excerpt": "パラレルマイナーコード",
+      "current_translation_excerpt": "平行小調和弦",
+      "proposal": "建議改為「同主音小調和弦」。已目視原截圖，片假名 parallel minor 指同主音小調；台灣用語若寫「平行小調」，容易與日文平行調（關係調）混淆。",
+      "assessment": "高；AI 建議，待人審決定",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-002",
+      "unit": 1,
+      "source_block": 67,
+      "kind": "作者語氣",
+      "source_excerpt": "音楽にルールなんてありません",
+      "current_translation_excerpt": "音樂沒有什麼非遵守不可的規則",
+      "proposal": "現譯用「非遵守不可」闡明意思；請決定是否保留這種釋義，或改為「音樂沒有什麼規則」以貼近原文斷言，再由後文說明。",
+      "assessment": "風格決策；非已確定誤譯",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-003",
+      "unit": 2,
+      "source_block": 20,
+      "kind": "指涉／歷史敘述",
+      "source_excerpt": "そこにはこのキリスト教の信仰があるのだとも言えます",
+      "current_translation_excerpt": "或許就能看到這種信仰",
+      "proposal": "建議保留明確指涉「基督教信仰」，例如「也可以說，其根源包含這種基督教信仰」。另請核對「被這種價值觀束縛近千年」譯為「受它影響」是否弱化作者語氣。這是譯文忠實度問題，未進行外部史實查證。",
+      "assessment": "中；待人審",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-004",
+      "unit": 3,
+      "source_block": 25,
+      "kind": "增譯／語氣",
+      "source_excerpt": "これを“正しい型”だとするのはナンセンス",
+      "current_translation_excerpt": "把這當成唯一「正確的模式」並不合理",
+      "proposal": "「唯一」不見於這句原文，建議刪除，避免擴大批評的對象；原文另有上下文，請連同整段判斷。",
+      "assessment": "高；待人審",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-005",
+      "unit": 4,
+      "source_block": 17,
+      "kind": "語氣強度",
+      "source_excerpt": "絶対に絵画の時ほどスラスラとは分析の言葉が出てこないはずです",
+      "current_translation_excerpt": "分析的詞語，應該不會像剛才看畫那樣自然湧出",
+      "proposal": "「絶対に」強調肯定程度，現譯較柔和；請與 IR-002 一併決定教學口吻的強弱尺度。",
+      "assessment": "風格決策；待人審",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-006",
+      "unit": 5,
+      "source_block": 17,
+      "kind": "章節導覽／來源保留",
+      "source_excerpt": "VI章…モダンジャズ理論、VII章…古典派理論",
+      "current_translation_excerpt": "和弦篇第六章…現代爵士理論…第七章…古典樂派理論",
+      "proposal": "本機目錄另有「連接系理論」，可能導致資料夾排序與網站羅馬章號不同。應以網站章號 VI／VII 為準，勿按資料夾第幾個重編；人審核對連結目的地即可。",
+      "assessment": "導覽檢核；不是已確認翻譯錯誤",
+      "human_decision": "pending"
+    },
+    {
+      "id": "IR-007",
+      "unit": 6,
+      "source_block": 25,
+      "kind": "語氣強度",
+      "source_excerpt": "I章までの知識でも十分です",
+      "current_translation_excerpt": "只學到第一章也可能足夠",
+      "proposal": "原文此條件下是「已經足夠」，現譯加入「可能」。建議「如果音樂風格較簡單，第一章的知識就已經足夠」。",
+      "assessment": "中；待人審",
+      "human_decision": "pending"
+    }
+  ],
+  "source_file_hashes": {
+    "_sources/intro/00-body.md": "fbc8d431bf3204a102676e2b823dcf09f6cf8db367a4d2b137c5b3a9e6dc1b67",
+    "_sources/intro/00-translation-template.md": "a6a433a5f803c92558233b276b259d88a7fe3798c430e3a4bb63387654a6503d",
+    "_sources/intro/00-zh-draft.md": "72ca4da17e66b1b26c99f41336d4587b89a148d3e9d7b246477a1103f473b950",
+    "01-序論/zh-TW/00-閱讀指南.md": "78a53094f25890781e47472be4f483be900eaecc7afe3e8656dc61d00869fa33",
+    "_sources/intro/01-body.md": "ca536a3523c5c32a258e0dbe809d7ec32040f88a08dd60d8059f8c46419d41fb",
+    "_sources/intro/01-translation-template.md": "fb8ec7aeabf14813d902a6171f4fae911f76979464dadcf1fb120c266d632499",
+    "_sources/intro/01-zh-draft.md": "a29516ec980d3b0c8293ae4b87ed6ed3c81aad3af11646553bf0f022550c241f",
+    "01-序論/zh-TW/01-什麼是音樂理論.md": "263d94cb73eb18b23b0d717db8e5ff28aba73f1866e039edfd6cbc8251bc0c59",
+    "_sources/intro/02-body.md": "00aefb105227bf83bafb34942ff9ea28759f87fa49d01d6a35df7bda08bf161f",
+    "_sources/intro/02-translation-template.md": "f3765dadcdea4991f76cdd7a7a524d6cd575c4516794d0aa2aed3db974433067",
+    "_sources/intro/02-zh-draft.md": "1d7174c78b289998a690ec1e4133dfd17804ce9d376b69f4286730f92640b8ee",
+    "01-序論/zh-TW/02-西方音樂理論的歷史與流派.md": "a5bc82e7a0ed758d13033b0ae40110eb3453a7713e60df5b104b1cf48cb878a2",
+    "_sources/intro/03-body.md": "c24f7f3cb2cb72449e037cce59c0acf0f651704c87f88f922133fffd82b8f9e1",
+    "_sources/intro/03-translation-template.md": "a2a408244ff633f4019c75e3f8f409236c79675f5d9d1628b5c64f871a1e9f3a",
+    "_sources/intro/03-zh-draft.md": "36841b009843287f1b48c3780714dcb673c17dfdcc94a8bdc13bd2635bcfded1",
+    "01-序論/zh-TW/03-流行音樂理論的流派.md": "1742b93e1f1ee8424dfaa72c635dae2af7d6c7c0a104b1cf3c0a41813f75ace7",
+    "_sources/intro/04-body.md": "90086018b45a3a09250d10f5c6163c4117f2a119064db378f8f13ae86a530b3a",
+    "_sources/intro/04-translation-template.md": "62c73c8bab570664ac3eaff6323434bd3f78301bf2e086d4f84029edccff33b2",
+    "_sources/intro/04-zh-draft.md": "2258700dbffa7205a595ebd2816740614835442935b651922018589f5fa5d88c",
+    "01-序論/zh-TW/04-學習音樂理論的意義.md": "5a585b8f02b6121efef4583a59c1d4cb04d26836e56cba6fdc4b1320f97400a9",
+    "_sources/intro/05-body.md": "3a61274c878e2d7690120a1d789cca33949108d03c11c556247b3ad1c9ea92c0",
+    "_sources/intro/05-translation-template.md": "1ff42ad5495ee25cfcb91a993c9c094feeae069d5d4fcc7abcf5818385009f49",
+    "_sources/intro/05-zh-draft.md": "264ed9f430292362ddad32278d427100c51125fdc381f7490988c9a55f428380",
+    "01-序論/zh-TW/05-決定是否學習音樂理論.md": "98479b25c10d01f5e4de76296cd607830bf715e433d4ade968be1226ff04b4be",
+    "_sources/intro/06-body.md": "4bbaf298ae6bda9dc68fcb53783b73fe9513a5abd2c1320223b5786ee751e1fa",
+    "_sources/intro/06-translation-template.md": "93f0f639c02f85f734c51156ccaf3862dd7d1078983ea971cd74c6c65ec5a161",
+    "_sources/intro/06-zh-draft.md": "d642a2932912c3848dc51dde83f0de13078bafdff8a668f6548003c5e967ebfa",
+    "01-序論/zh-TW/06-規劃學習目標與進度.md": "fd76c9a4c8d0b8ab53daa6918781b972b0c81ed3ae4e01660f400a5f87f59590"
+  },
+  "total_blocks": 619,
+  "image_annotations": 38
+}

@@ -1,0 +1,1103 @@
+{
+  "section": "prerequisite",
+  "unit": 7,
+  "review_notes": [
+    "調／音階／調性定義、六則例句、日文音名對照表、音域與非西方音階、兩次轉調時間與半音數、調號／臨時記號／提醒記號、月光範例與 24 調完整核對。",
+    "補回提醒記號例子中被省略的反問語氣。",
+    "2026-11-29：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/07-body.md": "ba86ef2d5459a0823f4d722a1ae8f3a806a62f8289d6e6da85f4fbcab5e3b1ba",
+    "_sources/prerequisite/07-translation-template.md": "3d61510442560e05644cd47b603837076faacdb932089cef8a7f06e4b7ebe8ac",
+    "_sources/prerequisite/07-zh-draft.md": "5c095516c32ca57faddeaafdd534c9300f9d59058004387ed7db36a8ad0b1d81",
+    "02-準備篇/zh-TW/07-調與調號.md": "46d086683790e9ce0e7dcea1a42e4cb40a285f5bf72ebad689a3ea87c21d4b50"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.429803+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/07-body.md",
+      "sha256": "ba86ef2d5459a0823f4d722a1ae8f3a806a62f8289d6e6da85f4fbcab5e3b1ba"
+    },
+    "template": {
+      "path": "_sources/prerequisite/07-translation-template.md",
+      "sha256": "3d61510442560e05644cd47b603837076faacdb932089cef8a7f06e4b7ebe8ac"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/07-zh-draft.md",
+      "sha256": "5c095516c32ca57faddeaafdd534c9300f9d59058004387ed7db36a8ad0b1d81"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/07-調與調號.md",
+      "sha256": "46d086683790e9ce0e7dcea1a42e4cb40a285f5bf72ebad689a3ea87c21d4b50"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. キー",
+      "translation": "## 1. 調（Key）",
+      "source_sha256": "ae712f4f4ef453d7131130d40477e584932a418011b8255a970aa4a2a41c4598",
+      "translation_sha256": "8a0d08bde52843b11b5be8b6f55705bfbef3bd30bab7e2b4e091675d88286d44"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "[少し前の回](SQPROTECTED022TOKEN)で、「調性」という概念を説明しました。",
+      "translation": "[前面](SQPROTECTED022TOKEN)曾解釋「調性」。",
+      "source_sha256": "41e26b9cb6f2bec39e3c5ca24de7f81654a225668c0fea78281109024a2b6cce",
+      "translation_sha256": "536f413df396338c2231b05d1e45377d601f78a7350b6da1cb38c11167163eb8"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN\nSQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED000TOKEN\nSQPROTECTED001TOKEN",
+      "source_sha256": "7f3a9a25f2af2361daee34e8dd4f54014beff5c28ef759110e2e3ce9c0e71919",
+      "translation_sha256": "7f3a9a25f2af2361daee34e8dd4f54014beff5c28ef759110e2e3ce9c0e71919"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "この曲はラシドレミファソの7音が選抜されていて、中でもラが“センター”に立って軸となり、音楽のフォーメーションを作っている。ただの音波のくせして、音たちはいっぱしに組織的な秩序をもってチームを結成している。この性質を表す言葉が、「調性」です。",
+      "translation": "這首歌選了 La、Si、Do、Re、Mi、Fa、Sol 七個音，由 La 站在中心，形成音樂的隊形。明明只是聲波，卻像一支有組織、有秩序的隊伍；這種性質，就叫調性。",
+      "source_sha256": "c775b6445753d2109d5b9f1e1ed1a86e2b6493a2af5eb9d6e427b87998934945",
+      "translation_sha256": "4366a181a22cf0cfe0f44866c077e05945fcc65a2adafeaa031c57c45333ad46"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "チームを作っているとなると、じゃあこのチーム名を理論上なんと呼ぶかという話になりますね。そこで理論家たちは、あまり余計な言葉を増やさないように、*音階名*をそのままチーム名とすることにしました。  \nラシドレミファソの音階の正式名称は「Aマイナースケール」です。そこからとって、この調性のことは「*Aマイナーキー*」と呼びます。楽曲が具体的に何の音階を使って構築されているか。それを指す言葉が**キー<sub class=\"eng\">Key</sub>**です。例文としては、次のような言い回しをよくします。",
+      "translation": "既然是一支隊伍，要怎麼稱呼隊名？理論家不想多添術語，就直接拿*音階名稱*來用。  \n這組音的完整音階名稱是 A 小音階，所以這種調性就稱為 *A 小調*。用來說明樂曲以哪個音階組織的名稱，就是**調（Key）**。常見說法如下。",
+      "source_sha256": "0bce956234659f1b45445df8692feae5663faedc6d17962c749937dbd8cce188",
+      "translation_sha256": "fad3487b3f1de5749e4327d76926ace310f8bab87aaa5751560faae811256b4d"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "例文1",
+      "translation": "例句 1",
+      "source_sha256": "91047d7c776e8d0f56b16df0cc999a0b81fe7a90e51c1b40112811ebae86ab80",
+      "translation_sha256": "9f96b5b0137ec7fb5ac2c2dffde038f401f5ff7d32fe6fc150c5189aa00301c2"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "この曲は、Aマイナーキーの曲ですね。",
+      "translation": "「這是一首 A 小調的曲子。」",
+      "source_sha256": "addfa3702011fe8fc818844975decca0dec7f95d2793c0f7de09b3340e6c7b88",
+      "translation_sha256": "30865817660fc93bfc41d0831a2ecdaeab5e258f30f1d4e84cc6a4b902a20026"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "例文2",
+      "translation": "例句 2",
+      "source_sha256": "35ee096f363a0062c9a4635dac01567cdd815fa3974e9d625af4eeb4c732f659",
+      "translation_sha256": "553d309cbad695efcd3042c561177ccc9aca8357276730f051fcd68e3d159b9c"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "この曲のキーは、Aマイナーです。",
+      "translation": "「這首歌的調是 A 小調。」",
+      "source_sha256": "5186e95836e544cd0c2199ffbff2de45053f31f4a8651ee6bd7191cc75e707c0",
+      "translation_sha256": "9961ee027074376190f2bffd50a5e6d00be110064f71db7685fe8838f7f1e16b"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "例文3",
+      "translation": "例句 3",
+      "source_sha256": "2382b1ddecab78f573e50c1e30a29fea84020aebc1e1a7331956942aaa9b9eb5",
+      "translation_sha256": "a5573d5b4f69ee17e189aeef54097f9542b33ea60ca1fc5b7138f564361d8c7d"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "この曲は、Aマイナーキーで書かれていますね。",
+      "translation": "「這首歌以 A 小調寫成。」",
+      "source_sha256": "64deddab81235219908c99b9cc1de1a8b3a2c3ca765175dc054c1d822781b8ec",
+      "translation_sha256": "e35f912bf0c72e2944ccd047805b667bbc891395747d8954695cfeecb43e2247"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14
+      ],
+      "source": "どの言い方をしても、意味するところは同じです。",
+      "translation": "說法不同，意思相同。",
+      "source_sha256": "46c1266b0c8ee5258bbf3f19c477a8e7b6adb91ab8d4946d303f785a0c757e30",
+      "translation_sha256": "b5400ca9a1a23ad6460e02f471e440244d2b640dd072c8eb50087e55b1f16e94"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        15
+      ],
+      "source": "#### 日本語の場合",
+      "translation": "#### 日文的名稱",
+      "source_sha256": "9d87081d3d9d923cb4c1661dfe670e40e81d856429166920f488888a471ec5de",
+      "translation_sha256": "46905c5325f7753365fda68676bf706b42acdef5845bbf801a06b98cff1ff889"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        16
+      ],
+      "source": "日本語ではキーは**調**といいます。例えばCメジャーキーだったら、C音は日本語のイロハ音名で言うと「ハ」で、「メジャー」は「長」と訳す決まりですから、全部訳すと「*ハ長調*」となります。同様にしてマイナーキーだったら「*短調*」という。",
+      "translation": "Key 在日文也叫「調」。例如 C 的日文音名是「ハ」，Major 按日文慣例譯為「長」，所以 C major key 叫「ハ長調」；Minor 則譯為「短調」。",
+      "source_sha256": "49b25ec300f800ced501a654a5555a082a826b5c9b84cbb49e2eb718ac7b5745",
+      "translation_sha256": "d3e65f977a5e72f94afdad112a73e00fed4f37d0cbd924c5f6d5526b194c8ec7"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        17
+      ],
+      "source": "| 英語 | 日本語 |\n| --- | --- |\n| C major key | ハ長調 |\n| A minor key | イ短調 |\n| E♭ major key | 変ホ長調 |\n| F♯ minor key | 嬰ヘ短調 |",
+      "translation": "| 英文 | 日文 | 台灣常用名稱 |\n| --- | --- | --- |\n| C major key | ハ長調 | C 大調 |\n| A minor key | イ短調 | A 小調 |\n| E♭ major key | 変ホ長調 | 降 E 大調 |\n| F♯ minor key | 嬰ヘ短調 | 升 F 小調 |",
+      "source_sha256": "39f041706c840d1082645669bd11c7c5db5f7e8a96f8a2bd26ff8f4e6b33df55",
+      "translation_sha256": "f90a6cab25a98ea0b5830fa75af2ce76ae2cc39fed800d2c1a7b0142581c45d4"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        18
+      ],
+      "source": "音楽の授業で聞いたことのある言葉だと思います。ただこのテキストではイロハ音名にはサヨナラを告げているので、以降この言い方をすることはありません。ただメジャーキー/マイナーキーの訳語である「*長調/短調*」は短くて言いやすいので、今後も適宜使っていきますね。",
+      "translation": "日本讀者可能在音樂課聽過這些名稱。不過，本站不再使用イロハ音名，因此不採這套完整稱呼。原文仍會適時用簡短的「長調／短調」；本譯文則對應台灣的「大調／小調」。",
+      "source_sha256": "a11bfa606608c04f15054cb7cba1ba5d7d7a4aa65def7474f0a8e80c452ac76c",
+      "translation_sha256": "f3ff989e7680446c1a71b5d1244ba212da91f31fa308e3c403c841252ff2e5d7"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### スケールとキー",
+      "translation": "#### 音階與調",
+      "source_sha256": "0996e61ffd59dd0494ba28b53d254108116ba0a66bb23ef6ed2e03869a196bce",
+      "translation_sha256": "563241ba412f9d911cc5a574ff8709f23c2baef52feea0ccd8b24f869cc186d2"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        20
+      ],
+      "source": "スケールの名前をそのままキーの名前としているので、この2つの言葉はともすると混同しがちです。改めて確認しますと、スケールは音の集まりを並べたものそれ自体。キーはある楽曲がどのスケールを使って組織されているかという組織の名前です。  \nだから「この曲はCメジャーキーです」はピンと来るけど、「この曲はCメジャースケールです」というのはおかしな感じに聞こえてしまいます。それは「この車は日本製です」が「この車は日本です」になっているのと似たような違和感です。「Cメジャースケールによって構成された曲です」というところまで含めた言葉が、「Cメジャーキー」というわけです。",
+      "translation": "因為調沿用音階名稱，很容易混淆。再確認一次：音階是那組依序排列的音本身；調則是說一首曲子以哪種音階組織而成。  \n因此，「這首是 C 大調」很自然，但「這首曲子是 C 大音階」就怪怪的。就像「這輛車是日本製」被說成「這輛車是日本」一樣。「C 大調」其實包含「以 C 大音階組織的曲子」這層意思。",
+      "source_sha256": "64f1c7c66a14e1f2798998c68792961a6ac81a638ac89d4b447519a606d4b9d5",
+      "translation_sha256": "d21baf4853928368737eb6c152dfb55da0a073bdad437c4d55e53eb28bf8adaa"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        21
+      ],
+      "source": "音階 <sub>(Scale)</sub>",
+      "translation": "音階（Scale）",
+      "source_sha256": "2c47ff52b3eea08be90f6b48e03708b874877f03ec6f8ec674f9e8a5b43c731b",
+      "translation_sha256": "9fd4c6e8212eceea6160e4a03b1e2fb8a32c0e32b30e2e3484671bfdaccf8115"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        22
+      ],
+      "source": "音の集まりを順に並べたもの。",
+      "translation": "把一組音依序排列而成。",
+      "source_sha256": "2b93c4fadfeb7a71362586e4c63c8a4550e1cb7aad7846a709846821ca267338",
+      "translation_sha256": "9642c9545b7e33cab8711431a709dcb0d5b0691e82fd1fb0b12e36c079e7b981"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        23
+      ],
+      "source": "調 <sub>(Key)</sub>",
+      "translation": "調（Key）",
+      "source_sha256": "7a6f0bc92bb313cb708081e8c631bc41c78c82286f2c266c5d7c38f00ab2074b",
+      "translation_sha256": "4c44bb705c822a716fd055729a1f950fa31bee521ad72003f6c7312882cad3cc"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        24
+      ],
+      "source": "楽曲が持つ調性のより具体的な情報を示すもの。すなわち、曲の中心音が何であり、どんな音階構造になっているかの情報。",
+      "translation": "樂曲調性的具體資訊，也就是中心音是什麼，以及採用什麼音階結構。",
+      "source_sha256": "b1921c967e6be3bebf61371bd47372ea2e2c64521b71cb580af021dd499c336d",
+      "translation_sha256": "8b6c7afd6c8965916bb4c77b80dcc625f2d789d8b6c668d2ca127fe32d2e50d6"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        25
+      ],
+      "source": "調性 <sub>(Tonality)</sub>",
+      "translation": "調性（Tonality）",
+      "source_sha256": "6da055adc19d7e0a00a5ba2dbf7819dab4b965a2050c4dbc90d1d2fb67a58023",
+      "translation_sha256": "782ac2c5e2b4bc7ce005e19b79b5a117a083f6abc7253e41349e59401ed726ef"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        26
+      ],
+      "source": "中心音と他の音との間に生ずる、音どうしの組織的な関係。楽曲の中で単一の音が中心的にふるまっていると認識できる状態・性質。",
+      "translation": "中心音與其他音形成的組織關係；能感受到某個音在樂曲中具有中心作用的狀態或性質。",
+      "source_sha256": "176670e3567d89e50afeef2d10074e61f641ad4fd8befbe90a6deef58dff23b9",
+      "translation_sha256": "8eac68c6f973b6649cc23f12f3933beedb509ce797c23cc6e00c1a47412641bc"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        27
+      ],
+      "source": "今はなかなか区別の難しい言葉ですが、これから理論の文章にたくさん触れていくにつれ、「この時はこっちの言葉を使う」というのが判ってくるでしょう。",
+      "translation": "目前可能還難區分，但讀到更多樂理敘述後，就會逐漸知道各詞適合用在哪裡。",
+      "source_sha256": "5249c5844e260bda765e583db04a87e758e9f0fa6894494173479bed4ce9114e",
+      "translation_sha256": "fcfa442cde15f319dab1bb3b54a95b1782d6cb55af0480c56a8b9a37629bc54d"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        28
+      ],
+      "source": "#### キーの上げ下げ・高低",
+      "translation": "#### 升降調與音域",
+      "source_sha256": "ade8bedfe463ee0560c878a18077ec1eb022964055545e275327fbedd1899e35",
+      "translation_sha256": "4e5cd35f921a29b193fea8b40d442811baf52f3b17f7fff203c2d6e0c5676e33"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        29
+      ],
+      "source": "ちなみにカラオケなどで歌を歌う際に、「キーが高すぎる」とか、「キーを上げ下げする」とかって言いますよね。この時のキーという言葉は今説明したキーから来たものです。",
+      "translation": "唱卡拉 OK 時，常說「Key 太高」「升 Key、降 Key」，就是從這個調的概念而來。",
+      "source_sha256": "bcf1703325dda64b116507e8cb09fedbe0b4a0cc1b793ddb6d4f3f43aa17ba80",
+      "translation_sha256": "3965b5a99a855abdacf13408d72b2f8bced82c845fdc550f30d1c9d06fc9ecee"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        30
+      ],
+      "source": "曲全体のピッチの高さを上げ下げするということは、音階を丸ごとずらすということであり、そうなれば音階の名前も変わるし、キーも変わるというわけです。例えばCメジャーキーで作られた楽曲をまるまる全音上にシフトすると、これはDメジャーキーの曲になります。",
+      "translation": "把整首曲子的音高一起升降，相當於平移整個音階，因此音階名稱與調也跟著改變。例如 C 大調整首提高全音，就變成 D 大調。",
+      "source_sha256": "c936abf6e56be3cddee100a4574b84d4c33f63aa3a0c49bd5d0e8b0ca72579fe",
+      "translation_sha256": "c26c8026a8fe344d35b1b5abddba8b8b1d94ab0dc390062605afb51b8ab79140"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜卡拉 OK 的升調\n> 左側：「C 大調」。箭頭：「調高 2 個半音」。右側：「D 大調」。",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "e5d759d06bc09d7ce6bfafe6939b90a622626cf8268cec04ac1eb3f6332c75d0"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        33
+      ],
+      "source": "そうしたカラオケなどの文脈に由来して、このキーという言葉を「*歌の音域の高さや幅*」みたいな意味で理解しているという人も、特に音楽をやらない人では相当数いるのではないかと思います。高い音から低い音まで広く使う歌に対して「キーが広い」と言ったりするのも見かけます。",
+      "translation": "因為卡拉 OK 的用法，不常接觸音樂的人，也可能把 Key 理解成「歌曲的音域高度或範圍」，甚至把高低差很大的歌說成「Key 很廣」。",
+      "source_sha256": "ddd8406fc1de679f6c76d59aefa96e1152d27bc1d84ae7cb7ca01758ff44dcd8",
+      "translation_sha256": "38f1a5f119d700628a8441494a21d5df6531b37e644161fd7e944a46c1a65420"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        34
+      ],
+      "source": "ただ音楽理論の世界の中では「キーが広い」みたいな言い方はなくて、キーとはあくまでも中心音と音階構造の情報を指す言葉です。1オクターブに収まってる歌でも、4オクターブ使ったド派手な歌でも、Cメジャースケールで出来ていたらどっちも同じ「Cメジャーキーの歌」であり、音域の広い・狭いは区別されません。",
+      "translation": "但樂理裡不會這樣說。Key 指中心音與音階結構，不代表音域寬窄。只用一個八度，或跨四個八度的歌，只要以 C 大音階組織，仍同樣是 C 大調。",
+      "source_sha256": "329a5039eba11ab5362e15cba31dedafe7bb3b80db356e5f2df5e1795fc99f34",
+      "translation_sha256": "7ddbb39df707700b2a1f28505bb74c41c459f259e5d8d0e75eb4b9e2d97c3b14"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        35
+      ],
+      "source": "#### 非西洋の音階について",
+      "translation": "#### 非西方音階",
+      "source_sha256": "eb0bd8b3a3009b94953d5597eecb664d7c9e6a94fd994be8b9d8082f7f38d148",
+      "translation_sha256": "af7c75c7bf2738dfa3b2bc87028056686a5bffaeb1b020fa6d584d97321c80ec"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        36
+      ],
+      "source": "なお、音階は数多く存在しますが、「キー」という用語はクラシックの音楽理論で確立されたものである都合上、キーと言えば一般に「メジャーキー」か「マイナーキー」のどちらかで、それ以外は対応範囲外となっています。例えば「スパニッシュ・スケール」と呼ばれる音階がありますけども、それによって作られた曲を「スパニッシュ・キー」と呼ぶことは一般的でありません。「琉球音階」と呼ばれる音階がありますが、その音階でできた曲を「琉球調」の曲とはあまり言いません。じゃあ何て呼ぶのかと言えば、単に「琉球音階の曲」と言ったりします。このあたりはちょっと、クラシック時代の慣習を引きずって不便になっている感じもしますが……仕方のないところです。",
+      "translation": "音階種類很多，但 Key 是在古典樂理中確立的詞，通常指大調、小調，其他音階不一定適用。例如，用 Spanish scale 寫的曲子，通常不叫 Spanish key；用琉球音階，也不常直接叫「琉球調」，而會說「使用琉球音階的曲子」。這有點像沿用古典慣例而留下的不便，但只能先理解它的使用範圍。",
+      "source_sha256": "3729dcabddcdcf4aad1eaed160d828edbe8b20fc985ac8f22f6b8ff2f9290c79",
+      "translation_sha256": "4c73422afffd92981856972a6be83fa9b30b1d9a3bcb912ebb274ca113d4b683"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        37
+      ],
+      "source": "### レラティヴキー",
+      "translation": "### 關係調",
+      "source_sha256": "cbba992147f5f5288bcdcd02aa39573075f4f1770204536204e295472a4fa628",
+      "translation_sha256": "b1261af30fef49d6391e582453d0fb5b36013e8fa968c48d3147da20e23c0192"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        38
+      ],
+      "source": "ところで、CメジャースケールとAマイナースケールはどちらも同じ白鍵7つを使った音階です。この関係性を「レラティヴ」というのでした。",
+      "translation": "C 大音階與 A 小音階，同樣使用七個白鍵，這種關係稱為 relative。",
+      "source_sha256": "4179ff4fce028ee6958b76f53cd4e03d0a6ffa0230383f5bff786b523174a654",
+      "translation_sha256": "f03df8860decf08dd9a2d29d2008f2b5f50535572eaebd5c1cf189edd2f22833"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        40
+      ],
+      "source": "この言葉はキーに対しても使えて、CメジャーキーとAマイナーキーは互いにレラティヴである、**レラティヴキー<sub class=\"eng\">Relative Key</sub>**の関係にあります。",
+      "translation": "這個詞也能用於調：C 大調與 A 小調互為**關係調（Relative key）**。",
+      "source_sha256": "008bd3e675ab488d7a978c8f304d5850dafa577082d9e5bde32ce44304554398",
+      "translation_sha256": "9658c506f26a9c69e1973fc64a0826dc08d0339347654b3d967612516199f0c0"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        41
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        42
+      ],
+      "source": "例文1",
+      "translation": "例句 1",
+      "source_sha256": "91047d7c776e8d0f56b16df0cc999a0b81fe7a90e51c1b40112811ebae86ab80",
+      "translation_sha256": "9f96b5b0137ec7fb5ac2c2dffde038f401f5ff7d32fe6fc150c5189aa00301c2"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        43
+      ],
+      "source": "CメジャーキーとAマイナーキーはレラティヴキーです。",
+      "translation": "「C 大調與 A 小調互為關係調。」",
+      "source_sha256": "15f162d3702a42014d943513bc95977bbfc6e5d237ba41aa30e030325863034e",
+      "translation_sha256": "975a13cd4b9f53a729b1ca533395f1d64f740e34addd8bfdd6ad9cc46383390e"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        44
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        45
+      ],
+      "source": "例文2",
+      "translation": "例句 2",
+      "source_sha256": "35ee096f363a0062c9a4635dac01567cdd815fa3974e9d625af4eeb4c732f659",
+      "translation_sha256": "553d309cbad695efcd3042c561177ccc9aca8357276730f051fcd68e3d159b9c"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        46
+      ],
+      "source": "Gメジャーキーにとってのレラティヴ・マイナーキーは、Eマイナーキーです。",
+      "translation": "「G 大調的關係小調，是 E 小調。」",
+      "source_sha256": "a40213fd071d406b219b5aefb6c13510f552a69e78dbe2c2bf4e52f142c09126",
+      "translation_sha256": "298a60c19b917f95d7aea2571fcfba0256d3351b7597adc71e64de7633396a5e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        47
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        48
+      ],
+      "source": "例文3",
+      "translation": "例句 3",
+      "source_sha256": "2382b1ddecab78f573e50c1e30a29fea84020aebc1e1a7331956942aaa9b9eb5",
+      "translation_sha256": "a5573d5b4f69ee17e189aeef54097f9542b33ea60ca1fc5b7138f564361d8c7d"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        49
+      ],
+      "source": "Cマイナーキーにとって、E♭メジャーキーはレラティヴ・メジャーキーです。",
+      "translation": "「C 小調的關係大調，是降 E 大調。」",
+      "source_sha256": "7d05228af5c4559430b0fe83aadc8af819d169048486194aab4f75a0b71125d0",
+      "translation_sha256": "b64e639f8d4ebc928fccba78e5ff17b9b40b9dad6d8772b0fb0fca9d3ee55216"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        50
+      ],
+      "source": "2つの音階の境目が時には曖昧であるように、この2つのキーの境目もまた、場合によっては曖昧になります。",
+      "translation": "就像關係音階的界線有時模糊，這兩種調之間，也可能不好明確區分。",
+      "source_sha256": "1216eb5230979ef8040cff60505c153ab0d50955cd4abc3810314c2f7bdb0e5a",
+      "translation_sha256": "e2e774fc0b5cc632df5af25f67bfcbd360d1a41fcc750769554f28e54f10f0f6"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        51
+      ],
+      "source": "## 2. 転調",
+      "translation": "## 2. 轉調",
+      "source_sha256": "1df826f90b64d1f02a2d6630d28da06e60731bfcdd6dd513025bb9dee341080a",
+      "translation_sha256": "2f4e409e4daa2233895b8ab974e28197b75ba16b31fefb2e3a913d2c4d3e5b2e"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        52
+      ],
+      "source": "曲の途中でキーが変わることを、**転調<sub class=\"eng\">Modulation</sub>**と言います。キーが変わるというのは、つまりは以下のようなイベントが曲中で起きるということです。",
+      "translation": "曲子進行中改變調，稱為**轉調（Modulation）**。也就是出現下列變化：",
+      "source_sha256": "c42b38e70f463e432cc94507bed63533749438046e69612e1b5e49b3d2abb982",
+      "translation_sha256": "41f3e9fc038117511c64eb8c1cc177362c8df0276241083bc61366a6dad6b005"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        53
+      ],
+      "source": "- メインに使う音階が変わる。(使うコードも変わる)\n- 中心音の位置が変わる。",
+      "translation": "- 主要音階改變，使用的和弦也跟著改變。\n- 中心音的位置改變。",
+      "source_sha256": "28ca36d0e38d1c4599310805aaa3fc7a4a0fe82ec65b46880203f6b3d5b51088",
+      "translation_sha256": "99f8136762886869d929f48a995b3399c41718f942faa9df51712a8200f1666f"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        54
+      ],
+      "source": "特にポップスの歌もので転調を行う典型的なパターンとして、終盤のサビでまるでカラオケのように曲全体の高さを上下にずらすことで、盛り上がりをコントロールするというテクニックです。やはり人間というのは高い声を出そうと思ったら声を張り上げることになりますから、そのぶん迫力があって盛り上がると。だから同じメロディでも途中からクイッとキーを上げることで、パートの繰り返しをしつつもラストにふさわしい盛り上がりを作ることができるというわけです。",
+      "translation": "流行歌曲常在後段副歌，把整體音高像卡拉 OK 那樣升降，控制情緒。要唱高音，往往需要更用力，因此能增加張力。即使重複同一旋律，最後提高調，也能形成適合尾聲的高潮。",
+      "source_sha256": "daec782fb1e35a608b5c54475d0ee1821f1cb5d36eec888332691c2d77f1746f",
+      "translation_sha256": "8ee1d2c5d29ca5ceabeac6787ba264efa02ef8f726966fa4f2699bdea5601659"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        55
+      ],
+      "source": "[YOASOBI「夜に駆ける」 Official Music Video](SQPROTECTED023TOKEN)",
+      "translation": "[YOASOBI〈夜に駆ける〉官方 MV](SQPROTECTED023TOKEN)",
+      "source_sha256": "d4027c88d2a178a56842997e00ed22cc901396772e9c5e140b9d3e2caebf63c1",
+      "translation_sha256": "5e12bd0b9ed2d54da3f94c6d8005f7e63926383bb9034d634cf1b3f7ea9ab0c8"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        56
+      ],
+      "source": "YOASOBIの『夜に駆ける』は、曲の中で2回キーを変えています。1回目はまず落ちサビ(3:12-)のところで、このパートからキーが半音*下*に落ちています。キーを下げればそのぶん落ち着いたトーンで歌えるので、落ちサビの静かな雰囲気がより強調できるという算段です。そして2回目はその後すぐのラスサビ(3:28-)で、下がった位置から再度*3つ上*に上がって一気に盛り上がりを作っています。",
+      "translation": "這首歌轉了兩次調。第一次在較安靜的副歌段落（3:12 起），整體*降低半音*，讓演唱更沉靜；第二次隨即在最後副歌（3:28 起），從剛才的位置再*提高三個半音*，一口氣推上高潮。",
+      "source_sha256": "8630213bec59257ee68e004ad87ac47e0fba8870605745ee3c90e6680c7ecc61",
+      "translation_sha256": "722c3438ff205e01d9065795f16aa72efbc114b1ac9f933df9bb8ed36ff50e27"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        57
+      ],
+      "source": "最後に上がるというのは定番中の定番なのですが、その前で一回わざわざ沈むというのは珍しくて話題になりました。ピアノなどの楽器だと転調は演奏する音階がガラッと変わるので大変なのですが、DAWでの作曲であれば全体の上げ下げは簡単にできることなので、現代では転調はずいぶんトライしやすいテクニックになっています。",
+      "translation": "尾聲升調很常見，但在之前刻意先降一次，比較少見，因此引起討論。鋼琴等樂器轉調後要換一套音階，演奏不容易；DAW 裡整體升降卻很方便，所以現代創作更容易嘗試。",
+      "source_sha256": "d9f2201060b5ac5c26fceb9455d7bc9bb87473dca35082a2da3ab064c7b38d84",
+      "translation_sha256": "ddf791fa061a83babf98a0436d207d4d2e38084dd6f31b5b200fcd8ceb563f1a"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        58
+      ],
+      "source": "ただし、キーが移り変わる瞬間には気をつけないといけなくて、使う音階のメンバーが入れ替わる際に音がグチャっと濁ったり、繋ぎ目が不自然でツギハギしたように聴こえたり、それまでと違う音を取らないといけないからボーカルが大変だったりとか問題が起きることもあります。  \nこの辺りは和音の知識がすごく重要になってくるので、このテキストではコード編IV章で転調について詳しく扱うことになります。それまでは、こういった既存の楽曲を分析して手法を盗んでいってもらえばと思います。",
+      "translation": "但切換瞬間要小心。音階成員換了，可能讓聲音混濁、銜接像拼貼，也可能讓歌手因突然換音而難唱。  \n這很需要和弦知識，因此和弦篇第四章會再詳細說明。在那之前，可以先分析現有歌曲，學習它們的手法。",
+      "source_sha256": "b26cd587c3c0d8df5e202d923bdab7fdb7d835944fd8dc74b440d85e5d6bf4fd",
+      "translation_sha256": "16a47bb70c40a1678fc2d9b3b35305908ed95515d486244c10d841388250e66e"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        59
+      ],
+      "source": "## 3. 調号",
+      "translation": "## 3. 調號",
+      "source_sha256": "faad2da3d88d554333c2107097372e119aa9ed8b80b21c5d6ce3bfbd00f097a7",
+      "translation_sha256": "573e663455810b3428e39a859c4f9dd65144a5ad4df48965a157c4c2788d5051"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        60
+      ],
+      "source": "ここからは、楽譜上で調をどうやって示すかを説明します。",
+      "translation": "接下來看樂譜如何表明調。",
+      "source_sha256": "74044ccd03e62064df4dd86ac102074d5ecce356bfaad16e133f2429ddd1dab5",
+      "translation_sha256": "fe476df10fa05f3da4a22f83d029d93cde8cfaef295a6b9ebe12bab2fed7598e"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        61
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        62
+      ],
+      "source": "こちらはミを中心音に据えた「Eメジャースケール」です。これを中心に作った曲は「Eメジャーキーの曲」と呼ばれることになる。Cメジャー/Aマイナーキー以外の曲では、こうやっていずれかの音にはシャープ/フラットがついた状態が基本状態となります。でもコレって、楽譜を書く人からしたら大変ですよね。Eメジャーキーの曲を楽譜にしたら、あっちもこっちもシャープになってしまいそうです。",
+      "translation": "這是以 Mi 為中心的 E 大音階，用它寫的曲子就叫 E 大調。除了 C 大調、A 小調，多數調都以某些升降音作為基本狀態。但寫譜不是很麻煩嗎？E 大調豈不是到處都要寫升記號？",
+      "source_sha256": "07b4f7123d17f934b20973d23a06452e4241f12b9ef4504c10b5676139717687",
+      "translation_sha256": "bc5484c4f54b576ed63dfa9fc9ab73a79b06fdd3190b58fe4ee13ddfcb438d65"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        63
+      ],
+      "source": "ラヴェル『水の戯れ』",
+      "translation": "拉威爾《水之嬉戲》",
+      "source_sha256": "9a74991c8edc51a0a6b59dc21e6edad8985d58a07fe6d48feabcaa59d0a272ca",
+      "translation_sha256": "74cda091ebf6ba281276112507055c3c4daee7f2ab6cfd596828412de3a19a81"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        64
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        65
+      ],
+      "source": "こちらの楽曲はEメジャーキーの曲ですが、これを楽譜にするともしや……",
+      "translation": "這首是 E 大調，寫成譜難道會變成……",
+      "source_sha256": "9d802fa1a76af9589047e08f43064405ea9607cf3db2fc405990b7319eb58464",
+      "translation_sha256": "d583e994c501c8765f7ba6c0e9e4bdefe5c5a6e7569190fbb32220695630f8a9"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        66
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        67
+      ],
+      "source": "こんなことになってしまうのでしょうか!? ……もちろん、こんな面倒なことやっていられません。そこで、ある取り決めを考案しました。それは、**楽譜の左端にシャープ/フラットをまとめて書いておいたらその音はずっとシャープ/フラットさせる**というものです。",
+      "translation": "這樣嗎！？當然不能每次都這麼費工。所以，人們約定：**把升降記號集中寫在每行樂譜左側，指定的音之後就一直升、降。**",
+      "source_sha256": "1d43a866fd642be78b14c9c1b8d4f0f3429cfe95ff6883ceaffa2c660625cc86",
+      "translation_sha256": "b441214946e25ca099104a2d447a983c2f07737d50956c6ea7564e8169d07857"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        68
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        69
+      ],
+      "source": "音符の横にチマチマ書くことをやめて、最初にドカンと宣言する。それであとは何回出てきても、どんな高さで出てきても、全部シャープをつけてくださいというサインにしたのです。このようにまとめ書きされてキーを指し示すシャープ/フラットのことを、**調号<sub class=\"eng\">Key Signature</sub>**といいます。調号は楽譜のその段のあいだはずっと有効で、逆に言うと各段のはじめには毎回きちんと記しておく必要があります。",
+      "translation": "不再逐個音符標，而是開頭先宣布：這些音不管出現幾次、在哪個八度，都要改變。這種集中寫來指示調的升降記號，就叫**調號（Key signature）**。它在這行譜中持續有效，所以每一行開頭都必須重新標示。",
+      "source_sha256": "9fed242e08a8060a7c54b2116e2535613265198f403227d41f84ada7022d385c",
+      "translation_sha256": "4c789154a67eb7e2f22c3a851f1b363d3baa22533bc5ce4ff543fff481902bec"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        70
+      ],
+      "source": "### 臨時記号",
+      "translation": "### 臨時記號",
+      "source_sha256": "149c7954bce99e8dd6695a82c758498524b6e21b43fb71d9c5481b6118568d70",
+      "translation_sha256": "ab6798845b14b35523de6dac4b0ded30129533b6eb0cc2f6ca353218a53cbf79"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        71
+      ],
+      "source": "一方で、普通に音符の左に個別で置かれるシャープ・フラットは**臨時記号<sub class=\"eng\">Accidental</sub>**と呼ばれます。一時的に異なる音階を使ったり、ちょっと装飾として本来の音階にない音を付け足す時などに、臨時記号は必要となります。",
+      "translation": "單獨寫在音符左邊的升降記號，則叫**臨時記號（Accidental）**。暫時使用不同音階，或加入原音階沒有的裝飾音時，就需要它。",
+      "source_sha256": "e43765c4191f65e4bb24b185f59ae204111b4abd25fdf71ca825a3f97267d9f3",
+      "translation_sha256": "cd53dceed4c3ef78d3d336e133df242efb5a3fecdd9178132d12307d37c0f0b2"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        72
+      ],
+      "source": "調号が全てのオクターブの音に影響し、また段の終わりまでは持続するというルールになっているのに対して、「臨時記号」は*オクターブ上や下の音には影響を及ぼさず*、また*効果も一小節しか持続しません*。",
+      "translation": "調號適用各個八度，也持續整行；臨時記號則*不自動影響其他八度的同名音*，而且*通常只在該小節內有效*。",
+      "source_sha256": "20348ad8270a1630e7c53dd418b352062dd50879f9be04af806eb42f454c6045",
+      "translation_sha256": "3fa88564a50d9c8fbebc5e7c2e489b87c1894c1267d02552d2b6dce0ace7315a"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        73,
+        74
+      ],
+      "source": "SQPROTECTED014TOKEN\nSQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED014TOKEN\n\n> [!note] 圖內文字譯註｜臨時記號的有效範圍\n> 橘色箭頭的「効果切れ」＝「效力到此結束」。\n> 上方藍字：「因為高一個八度，所以不受影響。」右側藍字：「因為跨過了小節，所以不受影響。」\nSQPROTECTED015TOKEN",
+      "source_sha256": "3044c79ff7ca7cddbd07814f4e37904b1c2bc209af4911d925f1ea571a069811",
+      "translation_sha256": "51b5b0302c5d8409ffa408ecfee480bae8a995fc4cc215b648117f9e570fd215"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        75
+      ],
+      "source": "こちらが実際の例。小節線を通過するたびに頭をリセットすることになります。ただ楽譜を読んでいる時にちょっと一瞬迷いが生じたりもするので、読んだ人が迷わないよう念のためナチュラル(♮)を添えることで「もうシャープは終わりましたよ、元に戻ってください」というのを明言する場合もあります。思いやりですね。",
+      "translation": "這是實例，每過一條小節線，就重設臨時記號的影響。讀譜時仍可能一瞬間猶豫，因此有時會貼心加上還原記號 ♮，明說「先前的升音已結束，請恢復」。",
+      "source_sha256": "284d7e8d9d9416722d9be9dd59d58b29ae4c8a75f15b4aea6343d7ff01856cae",
+      "translation_sha256": "60db0d6d0327c746a5f91a6a6da11cb9db3f51e5b935b2c1aa695e233bfaeb12"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        76,
+        77
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜提醒用的還原記號\n> 兩處「念のため」都表示「為了提醒／以防看錯」；箭頭指向提醒用的還原記號。",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "c0419b67be21b76b0e38e8142fd3e5e3dca019b86f556f2b23b855a682d11046"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        78
+      ],
+      "source": "楽譜界ではこれを**親切な臨時記号<sub class=\"eng\">Courtesy Accidental</sub>**と呼びます。ただこの親切心が仇になる場合もあって……",
+      "translation": "這叫作**提醒用臨時記號（Courtesy accidental）**。但好意有時也會弄巧成拙……",
+      "source_sha256": "76acca5d72fb6990a7b7eb72ecad81930499ac9884025fba7cd16a9063156065",
+      "translation_sha256": "69fa152662a1b972279035a77c576407a395796fb5198fd90e9faf3e87dada56"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        79
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        80
+      ],
+      "source": "ちょっと気難しい人",
+      "translation": "有點難伺候的人",
+      "source_sha256": "a6717f86c559bbdebda7c73a83cc094e607abeb6d3405618fe32d56532bea6ec",
+      "translation_sha256": "67e1c5d25ccbddd1e5b8a6801a22f04cbebd55ffe5cb030259079a2381745a8c"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        81
+      ],
+      "source": "なんや、記号書いとるからなんかあるんかと思ったら、ただ普通に弾くだけやん。臨時記号の効力範囲ぐらい分かっとるわ。余計なおせっかいすな。なめとんのかｺﾗ",
+      "translation": "「寫個記號，害我以為有什麼變化，結果只是照常彈！我知道臨時記號的範圍，不用多管閒事啦！你是看不起我嗎？」",
+      "source_sha256": "233d66fc1fc5b23ca5c19e04548b82270cd7f9fdbc0e426acdfcb40f33938342",
+      "translation_sha256": "fbc2a60ffa6f0a3431a2ddbe558ff8af60a891e1ada8757554e8884443703390"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        82
+      ],
+      "source": "ｳｰﾝ、全員を満足させるのは難しいものです。こうした怒られ案件を防ぐために、「親切な臨時記号」はカッコでくくるという人もいます。",
+      "translation": "嗯，要讓所有人滿意真難。為了避免這種情況，有人會把提醒記號加上括號。",
+      "source_sha256": "537d63b798d83d32bde970fffc875765789338094200b03ffbb8b638e5bf2adf",
+      "translation_sha256": "e890d898eb5f6bc35f3d22053d9f36908f21cb8d1c4316676a89288df9c9749e"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        83
+      ],
+      "source": "### 楽譜の良いところ",
+      "translation": "### 樂譜的優點",
+      "source_sha256": "8d5dd7d1899a1aa7f2e94d887d9fd6343ab1c00669892f1f80b04ada46b4ff53",
+      "translation_sha256": "fecf4e4ae58ce2a8728e953bcc894d25760cdfb18eb3d7a8d0d76feda2965dd0"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        84
+      ],
+      "source": "DAW主体で音楽をしている人は、五本線の楽譜よりもピアノロールの方が分かりやすいと思うかもしれません。しかし楽譜にもメリットがいろいろあって、その1つが**キー本来の音とそこから外れた音の区別が一瞬でつく**という点です。",
+      "translation": "主要用 DAW 的人，可能覺得鋼琴捲軸比五線譜清楚。但樂譜也有優勢，其中之一是：**能立即分辨哪些音原本屬於這個調，哪些是外來的。**",
+      "source_sha256": "cf60213323b83bb4bdfa2281a23a511983bb02a1b4a2aacc2868ecc29570adfa",
+      "translation_sha256": "4a3ee8ed64cc85dcaa218b2f236b6c8876a6b28180ab7868135bc0206a1af45a"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        85
+      ],
+      "source": "SQPROTECTED018TOKEN\nSQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED018TOKEN\nSQPROTECTED019TOKEN",
+      "source_sha256": "b187ef5ad6baf3877aabf9cad92d48b3e402098ea63396ceb16edf81fba9c418",
+      "translation_sha256": "b187ef5ad6baf3877aabf9cad92d48b3e402098ea63396ceb16edf81fba9c418"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        86
+      ],
+      "source": "曲を作るときには、一時的にキー本来の音階メンバーとは異なる音を取り入れて曲想に変化をつけることが頻繁にあります。こちらはベートーベンのソナタ『月光』の冒頭をピアノロールで表したものですけども、さて、どの音がキー本来の構成音ではない外部の音か分かりますか？ ……それを見極めるのはちょっとなかなか大変なはずです。これがもし五線譜なら、こうなります。",
+      "translation": "作曲時，常會暫時加入音階外的音，改變氣氛。這是貝多芬《月光奏鳴曲》開頭的鋼琴捲軸：你看得出哪些音不屬於原調嗎？恐怕不容易。換成五線譜就如下。",
+      "source_sha256": "229a38a1d2812c845a7eaeb6a72c989ddce3524668404a692d926f1f7dea7bc5",
+      "translation_sha256": "50dcc19c0aead21fcee6d87a7ab240bda3af9c2a677f42a481a0996ebefce49d"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        87,
+        88
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN\n\n> [!note] 圖內文字譯註｜譜例中的演奏提示\n> 「simile」＝「同樣地演奏／沿用前面的方式」。",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "866efe9bd7861c95a8187345db57d06d0245d25cc8cdbf481c510565ec9da454"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        89
+      ],
+      "source": "下段に臨時記号のナチュラルとシャープが書かれていて、この2つがキー外の音だということが立ちどころに分かります😇😇  \nピアノロールはあくまでも鍵盤上の位置をただ指し示すだけで、それ以上の情報量は何も持ちません。対する五線譜はメジャー/マイナーキーを基本状態として、そこから音楽がどう変化しているかの情報が目に見えるような仕組みになっているわけです。",
+      "translation": "下方的還原與升記號，立刻指出兩個音是調外音😇😇。鋼琴捲軸主要告訴你琴鍵位置，五線譜則以大、小調為基本狀態，讓偏離與變化也能直接看見。",
+      "source_sha256": "1bf9fb88a49bfa7b27655e43405b8a3183a9d5b25617f13f026991063abe7067",
+      "translation_sha256": "e2f6f915fcfcaf3636f162500cf35d9a4024f9ff070e87d379bc033a78018270"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        90
+      ],
+      "source": "この情報量の差は今後コードの理論、メロディの理論を本格的にやっていけばいくほど重大になっていくので、楽譜に不慣れな方もぜひちょっとずつ楽譜に慣れていってほしいのです。このテキストでは、メロディ編I章あたりはまだ楽譜を遠慮ぎみに使いますが、だんだん楽譜による説明が増えていくことになります。  \n音源による説明が多いので音符の種類などをバッチリ読める必要性は薄いですが、どの高さがどの音かという対応関係は積極的に暗記していってほしいところです。",
+      "translation": "這種資訊差異，隨著深入和弦、旋律理論會越來越重要，所以希望不熟譜的人也慢慢適應。旋律篇第一章使用樂譜還較克制，之後會逐漸增加。  \n因為音源很多，不必立刻熟讀所有節奏符號，但音符位置與音高的對應，值得積極記熟。",
+      "source_sha256": "8de42bc44978cf3c08d3b36879bf078df59b83bed05c8a0574e4a238809e4a78",
+      "translation_sha256": "d4b6a06ee86160f85dd8319581fde41befa05986d39338ac815829749bf64b12"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        91
+      ],
+      "source": "### キー判定機としての調号",
+      "translation": "### 透過調號判斷調",
+      "source_sha256": "7a18ddae871c2f5b31b79898f99d9f2bf5a99c18d756cfc4e6fc42119388e9c3",
+      "translation_sha256": "8dd4eb2cf2f0a371007e2970e789f2355de3a172e0e60127cdb79bf56bf4eebb"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        92
+      ],
+      "source": "先述のとおりこのキーというのはクラシック音楽が確立した制度で、取り扱うのはメジャーキー/マイナーキーのどちらかだけです。音は12音あって、キーはメジャーかマイナー。そうするとキーは全部で*24種類*あることになります。そしてこの範囲で考えると、例えばシャープが4つ付くキーといえば、先ほどのEメジャーキーか、さもなくばそれと「レラティヴ」な関係にあるC♯マイナーキー、このどちらかしかありえません。",
+      "translation": "前面提到，Key 是古典音樂確立的體系，主要談大、小調。十二種中心音乘上兩種調式，得到 *24 種調*。例如四個升記號，在這個範圍裡，就指向 E 大調，或它的關係小調 C♯ 小調。",
+      "source_sha256": "f3b3867e8a3bf01c44ea9a7a651fa050458acb8ad270909d5d4b1983bf566a27",
+      "translation_sha256": "a93a79b11a34db0cf664c9333fcab4b2df1fcdad8e0cb4e52a931d3e3b2e72a7"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        93,
+        94
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN\n\n> [!note] 圖內文字譯註｜相同調號的兩個調\n> 上方「Key: Eメジャー」＝「E 大調」；下方「Key: C♯マイナー」＝「C♯ 小調」。",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "c80cdfa7aba50000587edfe56d3c85e26c4e1c7d51a09861e19755d7ef351b58"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        95
+      ],
+      "source": "ですから調号をパッと見たときそこにシャープが“4つ”あるということさえ確認したらば直ちにそれはEメジャー/C♯マイナーキーであるということが分かります。つまり、調号は単に「シャープ/フラットをつける場所を示すもの」というよりも、もっと直接的に**「キーが何であるかを伝えるサイン」として機能している**側面があります。  \nそしてEメジャー/C♯マイナースケールでシャープのつく音はファ・ド・ソ・レの4音と決まっていますから、そこまで暗記している人は調号をじっくり眺めたりしなくてもシャープ”4つ”を見ただけで何の音階を弾けばいいのかすぐに分かります。",
+      "translation": "所以，一眼看到四個升記號，就知道是 E 大調或 C♯ 小調。調號不只是說明哪些音要升降，也是**直接傳遞調資訊的標誌**。  \n而這兩個音階的升音固定是 Fa、Do、Sol、Re，熟記的人只看數量，不必逐一確認位置，就知道該用哪些音。",
+      "source_sha256": "2fded5e75d4c1c717ccadcbcc9e6aec26c387ced692ff63b6cbdc615fe920ec1",
+      "translation_sha256": "00394ec4f5f46cbf927f29c5161c2f579d0b5139aacf00a16744a9b5135ca507"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        96
+      ],
+      "source": "#### キーの判定",
+      "translation": "#### 如何判斷調",
+      "source_sha256": "a947aad4e959d2108fd53a9bfca13e961658cee8770fc35375e3881e3ab64e71",
+      "translation_sha256": "f0c2952fea08032ab21168e251e66ffb01c2201f4e0403faab3622e8516027ac"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        97
+      ],
+      "source": "そういうわけで、楽譜の調号を見ればキーは分かる。でも自分が聴いている曲やあるいは自分の作っている曲のキーを判別したい時にはどうしたらいいのでしょうか？ それには、もう少し先で紹介する*秘密のアイテム*が大いに関わってきます。ですので一旦その疑問は取っておいて、このまま読み進めていってほしいと思います。",
+      "translation": "看譜能從調號判斷，但如果要找正在聽、或自己寫的曲子的調呢？接下來會介紹一項*祕密工具*，很有幫助。先保留疑問，繼續往下吧。",
+      "source_sha256": "3d02bbf9636813b7b218092e3ce06a0afe9368f92d3b1ae699fcf18c923a1025",
+      "translation_sha256": "0e12c727046495a9979c9108f549d612a388ed3495d7d743250565ec8ad74418"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        98
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        99
+      ],
+      "source": "- 楽曲が主として使用している音階の情報を、**キー(調)**といいます。\n- 楽曲中にキーが切り替わることもあり、それを**転調**といいます。\n- 楽譜の各段のはじめにまとめて書かれるシャープ/フラットを**調号**といい、調号からキーを判断することができます。ただし、メジャーキーとマイナーキーのどちらであるかまでは、調号を見ただけでは分かりません。\n- 調号と臨時記号では効力の及ぶ範囲が異なり、臨時記号の方が効力が狭いです。",
+      "translation": "- 樂曲主要音階與中心的資訊，稱為**調（Key）**。\n- 曲中切換調，叫作**轉調**。\n- 每行譜開頭集中標示的升降記號，叫作**調號**。它能指示調，但單看調號，不能區分關係大調與小調。\n- 調號與臨時記號的有效範圍不同，後者較小。",
+      "source_sha256": "0a10752273370600bacbb0d650da0df1d183d7c347915b1c699dbcd96322c831",
+      "translation_sha256": "f89f55df00a66e2ec8c9db101eda04df871ba780b534e6766a87a83233fab4d9"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        100
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

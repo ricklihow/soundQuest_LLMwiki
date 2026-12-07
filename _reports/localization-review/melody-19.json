@@ -1,0 +1,361 @@
+{
+  "section": "melody",
+  "unit": 19,
+  "review_notes": [
+    "完整比對五音性質、IV 與 VIm 的 Kernel、himawari 對照改寫與 American Idiot；修正和弦性質用語。",
+    "2026-12-01：目視核對原圖，新增 1 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/19-body.md": "1c1bdea21509502f1c2683853bf304529d014a1795f9c6d4e490f64d498b9ba5",
+    "_sources/melody/19-translation-template.md": "a47f988ab0adeeb0a29cdff271ea43ef69109aac33e9256b9658d4f3dc047dac",
+    "_sources/melody/19-zh-draft.md": "2e2f0713b3bba15f9437fde844fb9c1f397a61191e41c1a445104f21908156b2",
+    "03-旋律篇/02-旋律與和弦/zh-TW/19-5th Shell的用法.md": "74046209d62aa73c9ad8d86f303c6d811d1a01d9adb4ecf89319addfd7b9ca76"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.657868+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/19-body.md",
+      "sha256": "1c1bdea21509502f1c2683853bf304529d014a1795f9c6d4e490f64d498b9ba5"
+    },
+    "template": {
+      "path": "_sources/melody/19-translation-template.md",
+      "sha256": "a47f988ab0adeeb0a29cdff271ea43ef69109aac33e9256b9658d4f3dc047dac"
+    },
+    "draft": {
+      "path": "_sources/melody/19-zh-draft.md",
+      "sha256": "2e2f0713b3bba15f9437fde844fb9c1f397a61191e41c1a445104f21908156b2"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/19-5th Shell的用法.md",
+      "sha256": "74046209d62aa73c9ad8d86f303c6d811d1a01d9adb4ecf89319addfd7b9ca76"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "Root、3rdときて、次は*5thシェル*について。5thシェルは、3rdほど語ることは多くありませんのでサクッと解説していきます。",
+      "translation": "介紹過 Root 與 3rd，接著看 *5th Shell*。它不像三音有那麼多需要說明的地方，這一回就簡潔地掌握重點。",
+      "source_sha256": "dee4e75df0f17a0505ab4cd0a9a305201fee9341d896b4a496dbeaa7e28e62d7",
+      "translation_sha256": "91d3809b9512634e76b3a0723dedd841b38b9d6c0f8ca1e9b8b863172839cbba"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "## 1. 5thシェルの特質",
+      "translation": "## 1. 5th Shell 的特性",
+      "source_sha256": "197cbdf99506cbab2bd48d02e2741211ff29a5d52f62d1b7b4caee459917237b",
+      "translation_sha256": "24b010df6d309f41060eae47593b62aef35f1b40c724b876f98a8ce8986571bc"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "5<sup>th</sup>は、ルートに次いでストレートで明確なキャラクターを持ちます。またルートよりもずっと高い位置にいるためか、ルートに比べて高揚感を感じるような時もあるでしょう。基本的に“無色透明”であってキャラクター性が薄いので、実際のメロディメイクにおいては5<sup>th</sup>シェルがどうというよりもその時のカーネルの方がなんであるかの方が重要な問題になってくることが多い印象です。",
+      "translation": "五音的性格僅次於根音，直接而明確。因為通常位在根音上方較遠處，有時也會帶來比根音更強的高昂感。基本上，它近乎無色透明，本身的性格較淡；所以實際寫旋律時，往往比起「這是 5th Shell」，當下的 Kernel 是什麼反而更重要。",
+      "source_sha256": "a7a368ba0308ad39718410756315a035d1b5a40f894b091c9a94a3b37cbfc43c",
+      "translation_sha256": "d78467cb4a6d1f59f03300ba74c285015025d55bbcab38195fe0a51b5e51e679"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "#### IV、VImで頻用",
+      "translation": "#### 常用於 IV 與 VIm",
+      "source_sha256": "83a4994425933a5a243553fb8f21a9fbbd9f7bbb50ce9c70e4ec3b98476fe274",
+      "translation_sha256": "4ca9e5a625d707c66d98e1878c81f2e1f46729f01b8718d1787af46226e012ed"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "そのため、5thシェルの出番が多いのは、IVとVI<sub class=\"symbol-quality\">m</sub>のコードです。IVにRoot(ファ)はちょっと情緒が強すぎる時があるし、VI<sub class=\"symbol-quality\">m</sub>にRoot(ラ)もストレートで暗すぎる時がある。そこで5<sup>th</sup>を選んであげると、ちょうど使いやすいドとミの音になるのです。",
+      "translation": "因此，5th Shell 特別常在 IV 與 VIm 出現。IV 的根音 Fa，有時情緒太濃；VIm 的根音 La，有時又太直接、太暗。改用五音，恰好就會得到很好用的 Do 與 Mi。",
+      "source_sha256": "44594a9ea4cf34d7289afff059567e4ba28e81a364d534b6d91f21944b97efe3",
+      "translation_sha256": "9b6d4d907e31ba394e001675217db5adb60c6a28a7dd307e0be7466f298a9583"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN\nSQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜根音與五度位置\n> ICD＝和弦內音級；Rt＝根音位置；5th＝五度位置。圖中比較相同旋律在不同和弦下的角色；和弦代號 IV、VIm 保留。\n> <!-- sq-image-note: melody-19-001 -->\nSQPROTECTED002TOKEN",
+      "source_sha256": "acb6902de85f65e96bbf18bec25c37e06f1ae2b54d0d58884e5edee95518b5d4",
+      "translation_sha256": "d5d6b32ede8c1dba2ec7dd7448b7dc544aae99fbcd94fadb340dca28a5276864"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "例えばサビの頭で、IVに5thシェルでドーンと伸ばせば、主音で気持ちよく響くことになります。",
+      "translation": "例如副歌開頭，在 IV 上以 5th Shell 大方拉長，就能讓主音 Do 舒服地響起。",
+      "source_sha256": "b4a87a6e3ef3b5be9ebd6a8ddb30397a7edb3d4ed6624a978aed4c0eb45f35f9",
+      "translation_sha256": "fa8fbc7b2cdccb3f512943d23bb5304bc732e019036f26becd75920a64a4853b"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED005TOKEN)",
+      "source_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705",
+      "translation_sha256": "00989d6b541ebbf12f943c891e15e98787df4c6593999b74e678d70421712705"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED006TOKEN)",
+      "source_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7",
+      "translation_sha256": "c9855baff9879f4fbaebfad5bb7dcb41c3eb7a3170a2ece5365290b8d9696cb7"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "特に最後の「瞳を閉じて」は、IVでもVI<sub class=\"symbol-quality\">m</sub>でも5thシェルが使われている典型例ですね。もちろんこの2コード以外であっても薄味で使いやすいので、モチーフの流れやカーネルを重視した結果あちこちにちょこちょこと現れてくるのがこの5thシェルです。",
+      "translation": "尤其最後的〈瞳を閉じて〉，就是 IV 與 VIm 都使用 5th Shell 的典型。當然，不只這兩個和弦適用；它的色彩淡、容易搭配，因此在重視動機流動或 Kernel 的寫法中，也常自然散布在各處。",
+      "source_sha256": "0d9d0b5c136064106a5806bad9e179ac071ca02ca4e88cf72c518549d3ab072a",
+      "translation_sha256": "8ed88746037103a32df0e8c6276f1168dc77cd163efe598a9cbcb86c5c242e06"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "## 2. 5thシェルの実例",
+      "translation": "## 2. 5th Shell 的實例",
+      "source_sha256": "abfa0b21c85c7a3c5d264e3b1a0637470e05836f5a1ff98c6d3e4f1ebc61ae59",
+      "translation_sha256": "c93a67f59aa6073d9ab9d86b6bf530e8873c5b73c2d58a7c2e63e0f7f23b6d8a"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "5thは、ルートや3rdほどぶっ通しで使われることは稀なのですが、そんな中いくつか例を探してきました。",
+      "translation": "不像根音與三音，五音比較少一路連續使用。不過，仍能找到幾個例子。",
+      "source_sha256": "a767bd1293c83db7400e89ddda4877d5b63362e57a33286bb66d15fd698f2fbe",
+      "translation_sha256": "7e7a24d4786dc26a98719787e5c742f429320048c5c937315826daa298f27265"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "#### Mr. Children – himawari",
+      "translation": "#### Mr. Children – himawari",
+      "source_sha256": "b1c5e280939bb961b0d566fc2d95124fe89b66782af5b234e9943277984bb725",
+      "translation_sha256": "b1c5e280939bb961b0d566fc2d95124fe89b66782af5b234e9943277984bb725"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED008TOKEN)",
+      "source_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635",
+      "translation_sha256": "fd25ce13b4657f465fb97cba5fb36df32c571ba05c5b31c41b817391a7035635"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "こちら、I章でも紹介したMr. Childrenの「himawari」ですが、サビ冒頭の4-5-3-6の進行のところで、かなり5thシェルが頻用されています。",
+      "translation": "第一章也介紹過的〈himawari〉，副歌開頭 4–5–3–6 的進行裡，使用了很多 5th Shell。",
+      "source_sha256": "27ef4d4ac827963482642398e3833abbe5350d79a8ffc47dbbb72ab066fd5f5d",
+      "translation_sha256": "f5d068488551827cda84f2655f0cc254642810850811e085b12395a9875bae3b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "SQPROTECTED003TOKENMr.Children.「himawari」. (作曲:桜井和寿)",
+      "translation": "SQPROTECTED003TOKENMr.Children〈himawari〉，作曲：櫻井和壽。",
+      "source_sha256": "f168d54d988d32af55fcf9ac09b00e60feee8520ec88b2facef77fb6a63200ce",
+      "translation_sha256": "346019978482b61cb31f14e883eab581eebd8645ef2c948de5f6900c535bc43d"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "赤くハイライトしたところが、5thシェル。先ほど述べたように、頭は主音でガツンといきたいということでIV×5<sup>th</sup>、最後は「ファ→ミ」のおなじみの解決を行った結果VI<sub class=\"symbol-quality\">m</sub>×5<sup>th</sup>が生じているという感じ。やはりルートから5度の距離というのはそれなりに高揚感がありますね。そして長短のカラーを押し出さないので、3<sup>rd</sup>よりもストレートに力強い感じがあります。",
+      "translation": "紅色標示處就是 5th Shell。開頭希望以主音有力進入，因此選 IV 搭配五音；最後做出熟悉的 Fa→Mi 解決，結果形成 VIm 搭配五音。與根音相距五度，確實有一定的高昂感；又因為不特別凸顯和弦的大、小色彩，比三音更直接有力。",
+      "source_sha256": "c92b88525df31614e95f31156e230945ff2dcbc4db9bc73c4f4402f9d6767034",
+      "translation_sha256": "5f61367f6075dae3cf0d63b0de20310c5aa23eda4e8a704724139bbdce4ffb47"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "比較実験として、同じモチーフとコード進行を使って3<sup>rd</sup>シェル中心のメロディを組み立ててみましょう。",
+      "translation": "做個比較實驗：沿用相同動機與和弦進行，改寫成以三音為主的旋律。",
+      "source_sha256": "f33c566ba7508e1fc82f1386102fbbe4a296da411002a734cc8247f5e9876b14",
+      "translation_sha256": "6b438c19da1b794e6f87463c9a8a2e12d1cad2c1174442029996b4c48b76fe61"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        22
+      ],
+      "source": "モチーフの形を保ったまま全体的に3度下げれば、このように3<sup>rd</sup>中心のメロディに早変わりします。比べてみると、やはりカラーが強すぎるところがあります。特にVのときにメロディが強傾性音のシに行きますから、そこがどうにも弱々しく感じられます。太陽に向かってまっすぐに伸びていくヒマワリというイメージを考えると、5<sup>th</sup>の持っているパワーの方がここは適役であることが分かります。",
+      "translation": "保留動機形狀，整體往下移三度，就得到這個版本。對照之下，色彩似乎太強；尤其 V 上的旋律來到強傾向音 Si，顯得有些柔弱。想到向陽直立的向日葵形象，就能理解這裡為什麼更適合五音的力量。",
+      "source_sha256": "2845762d4005610eaaad65056249266d400100a49938af62cf1d545ebd5ce6ae",
+      "translation_sha256": "c97193971a42c0d176ec3a33d4eb9d5604cf1b8a2bdd57dc7328783a252ebec0"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        23
+      ],
+      "source": "#### Green Day – American Idiot",
+      "translation": "#### Green Day – American Idiot",
+      "source_sha256": "e08b3006dd82855cad922b88104a8066ad5500032a82953c13773c11ba83fc96",
+      "translation_sha256": "e08b3006dd82855cad922b88104a8066ad5500032a82953c13773c11ba83fc96"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        24
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED009TOKEN)",
+      "source_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927",
+      "translation_sha256": "75125895fd18e3c7632b29cb415fd626c1f42aa92d5438e6fc2b463eff018927"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        25
+      ],
+      "source": "0:31〜のサビに注目です。IVIVIというパンクらしいシンプルなコード進行で、後ろ3つの1-5-1のところでは全て5<sup>th</sup>シェルから入っていきます。この5<sup>th</sup>の多さが、サビの快活さに繋がっている部分はあるでしょう。メロパートでも5<sup>th</sup>の連打が見られ、それがバラード調とは正反対の、パンクロックの良い明るさを出していますね。",
+      "translation": "注意 0:31 起的副歌。和弦是很有龐克風格的 IV–I–V–I，後三個 1–5–1 都從五音進入。大量的 5th Shell，應該也有助於副歌的活潑感。主歌同樣有反覆使用五音的地方，呈現與抒情曲相反、屬於龐克搖滾的明快。",
+      "source_sha256": "7e2d430b6eb64fb9a9e36ec410398b54d68b5e3bd62d0578d9d69b0fd76bf817",
+      "translation_sha256": "60729d80f5ca1b79e2fe0181b7d12380ea476846772fec69a2cfa1a6ff240305"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        26
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        27
+      ],
+      "source": "このように、Rtほど単純ではないが3<sup>rd</sup>ほど色彩豊かでもないという中間的な役割を持ち、これといったクセのない中庸なサウンドを提供してくれるのが5<sup>th</sup>シェルです。意図を持って使うというよりは、カーネルやモチーフの展開など水平的作曲の中で自然と遭遇するのが主になるでしょう。",
+      "translation": "五音處在一個中間位置：沒有根音那麼單純，也沒有三音那麼多彩，能提供較不帶特殊偏向的中性聲響。它經常是在重視 Kernel、動機發展等水平創作的過程中，自然而然出現，而不一定需要刻意安排。",
+      "source_sha256": "b1f68cc4f6b71e18914e1931cca3f5143bdc83b2d1a834ee83c0b5f675a7d716",
+      "translation_sha256": "bcb1be05d48bbbe8a2119f559b8067c05680e2e7e094f70df23c64f92a7fa65a"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        28
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        29
+      ],
+      "source": "- 5<sup>th</sup>は透明でストレート。Rootシェルに似ていますが、少しキャラクターが異なり、高揚感も感じます。\n- IVやVImのようにルートが傾性音となるコード上で、特に使い勝手が良いので好まれます。\n- 情緒を強く出したくない場合には、3<sup>rd</sup>よりも5<sup>th</sup>の方が効果的に働くことがあります。",
+      "translation": "- 五音透明、直接，和 Root Shell 相似，但性格稍有不同，也可能帶來高昂感。\n- IV、VIm 等根音本身是傾向音的和弦，尤其適合使用五音。\n- 不想把情緒推得太濃時，五音有時比三音更有效。",
+      "source_sha256": "e3a00ce9f3be33c20d7860c737ad80b761e3c5a6173d2aac5e5a313725602ccc",
+      "translation_sha256": "4ff61698aa8f9cb7d3d5954b3362b125328b82c4412451494a1f573ae4133d21"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

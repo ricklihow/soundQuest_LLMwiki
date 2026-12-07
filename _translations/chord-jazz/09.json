@@ -1,0 +1,73 @@
+{
+  "title": "三全音代理的進階應用",
+  "blocks": {
+    "0": "「[三全音代理的擴展①](https://soundquest.jp/quest/chord/chord-mv6/ttj-tritone-substitution/)」介紹過，代理屬和弦（Sub.V）的原理，不只適用 V7 ⇄ ♭II7，也能用在所有副屬和弦。這次繼續延伸應用。",
+    "2": "## 1. Sub.V 與 Rel.IIm",
+    "3": "首先，如「[ii–V 的應用](https://soundquest.jp/quest/chord/chord-mv6/ttj-ii-v-application/)」所說，屬和弦可以在前面帶入 Related IIm，組成 ii–V。",
+    "5": "I7 前面放 V–7，就是典型例子。之前也說過，即使用 <sup class=\"symbol-accidental\"><img alt=\"♯\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/12211c67d1-sharp.svg\"/></sup>IV7 代理 I7，仍能把這個 Rel.IIm 帶在身邊。",
+    "7": "不過，對 V–7 而言，原本從屬的終究是 I7；即使 <sup class=\"symbol-accidental\"><img alt=\"♯\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/12211c67d1-sharp.svg\"/></sup>IV7 是它的好友，前來代理，也像「接待上司的好友」，難免尷尬（當然，聲響上是漂亮的半音下行，完全沒問題）。",
+    "8": "也就是說，我們還沒試過**請出代理屬和弦本身原來的搭檔**。列出以強進行接到各個代理屬和弦的小七和弦，如下所示。",
+    "9": {
+      "replace": {
+        "新Rel.IIm": "新的 Rel.IIm",
+        "本来のV": "原本的 V"
+      }
+    },
+    "10": "尤其 ♭III、♭VI、♭VII 上的小七和弦，都是之前沒介紹的新面孔。換句話說：「為什麼只翻轉 V7？整組 ii–V 一起翻轉，也可以吧？」",
+    "12": "《The Berklee Book of Jazz Harmony》先說明，這種方法會讓人預期轉調，因此使用不多；但也指出「並非不存在」，只要處理得宜，仍可成立<a id=\"easy-footnote-1-58209\"></a>\n[^sq-1]。",
+    "15": "這是實際範例。果然，轉調傾向很強，最後回到主和弦時，落地感有些模糊；但進入本身應該聽起來自然。這次預先強調 B、F♯ 等 ♭VI–7 的組成音，盡量減少剛進這個和弦時的異質感。另外，在 ♭II7 上用變化屬音階，奏出 G、A、D 等原調音，表達「完全沒有要轉到 G♭ 調喔～」，讓回到 IΔ 更容易。",
+    "17": "### 只翻轉 Rel.IIm",
+    "18": "所以 ii–V 可以翻轉 V，也能連 ii 一起翻轉。既然如此，自然還會想到：那麼，*只*翻轉 ii，不也可以嗎？",
+    "20": "也可以說，先把整組 ii–V 翻轉，再把 V 換回來。既然理論上認為 ♭II7 與 V7 能交換，反而說這種方式不行，才矛盾。實際試試看。",
+    "23": "雖然是外來聲響，半音下行果然還是流暢。♭6–5 的根音動作，本來就常在同主音小調借用或代理屬和弦聽到，差別只在和弦性質變成小七。因此，意外地順暢融入進行。",
+    "24": "ii 與 V 各自翻轉的組合，形成四種通往 I 的解決模式。這也是爵士理論書正式介紹的方法<a id=\"easy-footnote-2-58209\"></a>\n[^sq-2]。",
+    "26": "### 實際範例",
+    "28": "這是 Benny Golson 作曲的〈Stablemates〉，開頭立刻有事件發生。調是 D♭，開頭兩組 ii–V 相差半音；看各自的 V，對原調而言是 ♭VI7 與 V7，而且各自都帶著搭檔 II–7。因此，最初的 E–7，就是放在代理屬和弦 ♭VI7 前面的 Related IIm，也就是 ♭III–7。",
+    "30": "當然，也能用 ii–V 連鎖或側移來說明，但那些只是「可以自由移動」的技巧名稱。與其把突然出現的 ♭III–7 說成「暫時離調、自由發揮」，不如逐步拆解：「原來 ii–V 的 ii 先變 II7，再翻成 ♭VI7，最後帶入它的搭檔 ♭III–7。」這樣更能清楚理解它與主和弦的關係。",
+    "32": "這是把 Benny Golson 出版的〈Stablemates〉鋼琴獨奏改編譜，輸入成音訊的版本，加入了有趣改編。第 12 小節要解決到 D♭Δ9，原本前面只是屬和弦 A♭7；這裡卻翻成代理屬和弦 D7，前面還放了搭檔 A–7！也就是 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/></sup>II7 前置的 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/></sup>VI–7。",
+    "33": "再往前看，有相當於 II–7 的 E♭–7。也就是從正常 ii，進入翻轉後 ii–V 的流程。",
+    "35": "進行是：原 ii → 代理側 ii → 代理側 V → 原 I。ii 可以彼此相連，V 也可以；V 前面能帶 ii，帶進來又可以再翻轉。這些原形與代理側 ii–V 的連接變化，相當多。",
+    "37": "## 2. Sub.V 與三全音轉調",
+    "38": "既然如此，自然也會想到：把 ii–V–I 終點的 I 翻到三全音另一側。",
+    "41": "這就完全進入轉調了。原本的 V7，被重新看成新調的代理和弦 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/></sup>II7，再藉此轉調，可說是一種樞紐轉調<a id=\"easy-footnote-3-58209\"></a>\n[^sq-3]。",
+    "42": "爵士理論確立以前，近代古典作曲家巴爾托克就用過這個技巧，因此有位巴爾托克研究者將它命名為**巴爾托克式擬似終止<sub class=\"eng\">Bartokean Pseudo Cadence</sub>**。",
+    "43": "同樣地，III7 → VI–7 既然可以翻轉 III7，也可以考慮翻轉 VI–7。",
+    "46": "這同樣是把 III7 重新看成相距三全音之調的 <sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/></sup>VII7，再轉調。這些利用三全音代理的轉調，也完全能帶進流行音樂運用。",
+    "48": "這就是實例。B 段是 C 調，以爵士熟悉的連續強進行 2–5–1–4–7–3，在副歌前抵達 E7。原以為副歌會解決到 A–，卻出乎預期地落在 E<sup class=\"symbol-accidental\"><img alt=\"♭\" decoding=\"async\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/></sup>–，以它為新主和弦轉調，接著又繼續 6–2–5–1 的強進行。",
+    "49": "用古典觀念，相距三全音的調，在五度圈上是非常遙遠的遠系調。不過，利用屬七推進力與半音下行的流暢性，竟能如此順暢地轉調。",
+    "51": "### 2 × 2 × 2 種選擇",
+    "52": "總結來說，ii–V–I 每一站，都有*維持原樣，或翻到三全音另一側*的選擇！而 I 的落點若翻轉，就必然轉調。",
+    "54": "這是大調 ii–V–I 的網絡，形成 2 × 2 × 2 = 8 種組合。具備這種「隨時能去三全音另一側」的感覺，就能更自由地創作和弦進行。",
+    "55": "[^sq-1]: Mulholland, Joe; Hojnacki, Tom. The Berklee Book of Jazz Harmony (p.74–75). Berklee Press. Kindle 版。",
+    "56": "[^sq-2]: Nettles, Barrie; Graf, Richard. The Chord Scale Theory Jazz Harmony (p.70)：「屬和弦及其代理和弦，各自加上 Related II–7，就能形成四向關係。」",
+    "57": "[^sq-3]: \\*關於樞紐轉調與和弦的「重新詮釋」，請見第 IV 章[轉調文章](https://soundquest.jp/quest/chord/chord-mv4/modulation-in-pops-3/)。\n    \n    \\*<img alt=\"♭\" src=\"../../../_assets/chord-jazz/09/images/5265793960-flat.svg\"/>VΔ 也可讀成 ♯IV；因為其他三全音代理都用降號系名稱，這裡統一採降號。"
+  },
+  "image_labels": {
+    "I9の裏": "I9 的三全音代理",
+    "コード譜 : 1. 普通のD minor7, G7, C major7。 2. G7をD♭7に反転する。 3. D minor7も反転させて、A♭ minor7, D♭7, C major7という進行にする。": "和弦譜：1. D minor7、G7、C major7。2. G7 翻成 D♭7。3. 連 D minor7 也翻轉，成為 A♭ minor7、D♭7、C major7。",
+    "II-7の反転": "II–7 的翻轉",
+    "コード譜 : 先ほどの①②③に加えて、④A♭ minor7, G7, C major7という進行もありうる。": "和弦譜：除了①②③，也可有④ A♭ minor7、G7、C major7。",
+    "第４のパターン": "第四種模式",
+    "コード譜 : E minor7, A7, E♭ minor7, A♭7, D major7。このA7は、ダブルドミナントであるE♭7の反転である。": "和弦譜：E minor7、A7、E♭ minor7、A♭7、D major7（原圖說如此；本文主調為 D♭）。A7 是重屬和弦 E♭7 的三全音代理。",
+    "Stablemates冒頭のコード": "Stablemates 開頭的和弦",
+    "コード譜 : E♭ minor9, A minor7, D7, D♭ major7。 II minorの後に反転した♭VI minorが登場する形。": "和弦譜：E♭ minor9、A minor7、D7、D♭ major7。II minor 後接翻轉後的 ♭VI minor。",
+    "Stablematesのコード譜": "Stablemates 和弦譜"
+  },
+  "semantic_review": {
+    "status": "agent_full_text_reviewed",
+    "reviewed_utc": "2026-11-26T09:27:54.325419+00:00",
+    "source_sha256": "e09887db01ed10d5419429088b1fbcd6225f78e2b14e996131c026787f4870db",
+    "translation_sha256": "ca4fe7ec3516ac4b3984739ba0c4a7615974bd1e61dd580981e4c5ee9c221f7c",
+    "notes": [
+      "全部來源區塊已讀取並逐段對照；保留定義、對話、例證、限制條件、表格、註腳及引文。",
+      "VI-11、12、14、16 使用本輪補存的登入後 HTML 重建全文。區分調主音、和弦根音、母音階、調式、和弦音與延伸音；保留不同教材的見解。",
+      "原圖內日文未重繪；圖片替代文字已在譯稿中在地化。此紀錄為助理校訂，不是獨立人工審校。"
+    ],
+    "independent_human_reviewed": false
+  },
+  "image_annotations": {
+    "4": [
+      "> [!note] 圖內文字譯註｜ii–V–I 的局部進行\n> ii–V–I motion（key: F）：F 調的 ii–V–I 進行。全段仍以左側標示的 C 調為分析背景。\n> <!-- sq-image-note: chord-70-4 -->"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "section": "melody",
+  "unit": 13,
+  "asset": "_assets/melody/13/images/50f815ad51-M1-rap-flow-chart.svg",
+  "asset_sha256": "8e3d2db4f532848308673d4580c67bc5ed92d3b3ead701e3266962e662adeccf",
+  "published": "03-旋律篇/01-結構拆解/zh-TW/13-饒舌音高與調的關係.md",
+  "draft": "_sources/melody/13-zh-draft.md",
+  "insert_after": "這真是一張 flow 的流程圖。",
+  "annotation": "> [!note] 圖內文字譯註｜饒舌音高選擇流程\n> 從「開始」往下，依序判斷：\n>\n> | 判斷 | 是（YES） | 否（NO） |\n> | --- | --- | --- |\n> | Q1：是否把音高瞄準鍵盤十二音中的某個音？ | 前往 Q2。 | 不讓人意識到十二音框架、帶有不受拘束感的聲響。 |\n> | Q2：瞄準的音是否屬於這個調的音階？ | 前往 Q3。 | 可能與伴奏衝突、風險較高的聲響。 |\n> | Q3：它是這個調裡的穩定音嗎？ | 非常穩定的聲響。 | 前往 Q4。 |\n> | Q4：這個不穩定音最後有落地嗎？ | 帶有「緊張與放鬆」起伏、接近歌唱旋律的聲響。 | 持續維持不穩定、具有獨特性的聲響。 |\n>\n> 此段翻譯原圖的判斷與結果；「落地」沿用本篇對不穩定音獲得收束的說法。",
+  "coverage": "Q1–Q4, YES/NO branches, all five outcomes",
+  "review": "assistant_checked_against_original_svg",
+  "independent_human_reviewed": false
+}

@@ -1,0 +1,609 @@
+{
+  "section": "melody",
+  "unit": 10,
+  "review_notes": [
+    "逐段核對收束／發散、終止／跨越、最近中心音由三度至二度、三首歌曲的每個示例及全部圖說。",
+    "補回 Stride 字義、〈二人セゾン〉「現れて」位置、和弦跟隨旋律終止的先後順序；拆回〈渚〉的引介及分析，保留原文首節標題同區塊的對照關係。",
+    "2026-11-29：目視核對原圖，新增 10 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    3,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/10-body.md": "12e08179cabdb20a5f6ee1557ed3ba5c9e8852b5f9f340eb593c67f58daca06f",
+    "_sources/melody/10-translation-template.md": "4e44efe6bfeb8174bf2286bd99a096ed9cbfcd2749d5fb0687d7d27cf4e2299c",
+    "_sources/melody/10-zh-draft.md": "ba5c1f7e223f5a2767c2cee174f6b338c55f0663460b37d1b0c4e442f040bc56",
+    "03-旋律篇/01-結構拆解/zh-TW/10-調性引力論②收束與發散.md": "30c06e0cf96a5e7f5ec22a0362383ba08d481cb79e3f13402a121178912ab9db"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.560304+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/10-body.md",
+      "sha256": "12e08179cabdb20a5f6ee1557ed3ba5c9e8852b5f9f340eb593c67f58daca06f"
+    },
+    "template": {
+      "path": "_sources/melody/10-translation-template.md",
+      "sha256": "4e44efe6bfeb8174bf2286bd99a096ed9cbfcd2749d5fb0687d7d27cf4e2299c"
+    },
+    "draft": {
+      "path": "_sources/melody/10-zh-draft.md",
+      "sha256": "ba5c1f7e223f5a2767c2cee174f6b338c55f0663460b37d1b0c4e442f040bc56"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/10-調性引力論②收束與發散.md",
+      "sha256": "30c06e0cf96a5e7f5ec22a0362383ba08d481cb79e3f13402a121178912ab9db"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0,
+        1
+      ],
+      "source": "音階や調には「中心」が存在し、そこへ終止すると「着地感」を感じるという話は、準備編のときにすでにお話ししました。楽曲の中心となる音は、中心音(トーナル・センター)と呼ばれる。これは直感的に理解できる話であり、これまで詳しい説明はしてきませんでした。もう少し具体的にここを確認するのが、今回の内容となっています。  \n## 1. 中心音との相対関係",
+      "translation": "準備篇已說過：調有中心，抵達中心會有落地感，這個音叫中心音。之前主要靠直覺理解，這次再看得具體一些。\n\n## 1. 與中心音的相對關係",
+      "source_sha256": "caf3f6b91bc4da5095ea76c51ac4fc94455925dc4d20513522e441bf3616eab6",
+      "translation_sha256": "1ff103c8a412fc25ba23d602992aec3176527f4ec9e92fc36e12cc0bc9d6a106"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        2
+      ],
+      "source": "非常に大きな目線で話をすると、メロディラインのストーリーにおいては中心音への到達が一番の区切り、“句点”のようなものであって、作曲や分析における大きな指針となります。",
+      "translation": "從大處看，回到中心是旋律故事的重要句點，也是分析、創作的指引。",
+      "source_sha256": "57145eda92972274fa8c423ad1910f32e4c1a96756e0a74f5dd81f3762a5e66d",
+      "translation_sha256": "219cc1b79ba0c6b1a6a05077641d1e77e864037406760b66be34801e062c2ed9"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "そこで今回は、方向の上下とか、タイミングとかとはまた違って、*中心から見てメロディがどう動いているか*という点に着目します。たとえば「ソラシド」と「ファミレド」は、上行と下行という正反対のメロディですが、**中心音に向かってシュウッとなだらかに着地する点に関しては全く同じ**です。",
+      "translation": "這次不只看上、下或時間，而是*相對中心怎麼動*。例如 Sol–La–Si–Do 與 Fa–Mi–Re–Do，方向相反，卻**都平順地抵達中心**。",
+      "source_sha256": "1891727ad3c325ac4d82370d78bf80c44776b62f8dfc14872938da37da6aec84",
+      "translation_sha256": "095d4ba2b9510c3e7d1392df5bfdb3cd32ccb9440cafde18d427d074ed28c008"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "コード編のⅠ章を読むとわかることですが、コードにもやはり「着地」という概念が存在していて、それはコード進行を作っていくにあたっての重要な指標となります。そうであれば、メロディ理論でもそれに相当するものがあって然るべきのはずです。",
+      "translation": "和弦篇第一章也會談和弦的落地。旋律同樣需要這個觀察角度。",
+      "source_sha256": "83268464f8b376defb4531514403c0ae6f70aeb2ee6fbbabc22594c24f62dcca",
+      "translation_sha256": "9e22c4dd006cb66f3e16e62f5e3543a6d242c8957b99c74d593503fb7921b53b"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 2. 収束と発散",
+      "translation": "## 2. 收束與發散",
+      "source_sha256": "177871941d8d7dd38ab6c02b3ffe17a4e21c94bc348a70188d3063a3553ed256",
+      "translation_sha256": "71b83a35353d1bfee59ff86b6fa266784e2668f83c42c5085a9de57c0a5f9cc9"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "「上行/下行」「順次/跳躍」に続く、もう一つのメロディの音高に関する分析要素。それが中心音に対して「*近付く動き*」と「*離れる動き*」という区分です。",
+      "translation": "除了上行、下行與級進、跳進，還可以分成*靠近中心*與*離開中心*。",
+      "source_sha256": "a235402bc23f47a5b3e51d95d2bd4e02b66ef2a3265c317ea1b128d9e33c7677",
+      "translation_sha256": "f297c806f510ec154ccbb89d57db8fff6b00513c6d84653a35419a5113b2723f"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜靠近與遠離中心\n> 左側「近付く動き」＝靠近中心的動作；右側「離れる動き」＝遠離中心的動作。\n> <!-- sq-image-note: melody-10-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "41f10f328de3c870fb8a770aedae50b48337a256fd62ecae74d3ecd644748d4f"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10
+      ],
+      "source": "同じ「跳躍上行」といっても、「跳躍上行して中心音に至る」のか、「跳躍上行して中心音から離れる」のかでは、メロディの与える印象、描くストーリーは全く異なります。前者は中心への帰還を意味する動作であり、後者は中心から離れて新しいストーリーラインを作成する動作です。",
+      "translation": "同樣上跳，跳到中心與跳離中心，故事完全不同：前者回家，後者展開新發展。",
+      "source_sha256": "d082621335679c9d3c7ad43ac03672a5eed47859e36d66dfa1f583f9c4056d92",
+      "translation_sha256": "11b8d491382815c05d15fadf6d89011e602e45e8666713e01a140ecd019655ef"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        11
+      ],
+      "source": "#### 名前を設ける",
+      "translation": "#### 取個名稱",
+      "source_sha256": "b614b7837f983d01a262105e5372669238cd99c0ad7fee0dc1647227db509e57",
+      "translation_sha256": "31d0a5bf8c27b373dbb54bc2a154a9a43e35836648d46cf0964bea6a5b7d62e7"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "しかしながら、「順次/跳躍」などと違って、ココに関してはあまり普及した名称が用意されていません。ココはさすがに名称無しには成り立たないところなので、やっぱり新しく名前をつけて対応します。",
+      "translation": "這裡沒有像級進、跳進那樣普及的名稱，所以自由派另行命名。",
+      "source_sha256": "4025eb14ed58b1755a445ef641feb3b687919c99a40fb5a13f91cc2a74d1b1e0",
+      "translation_sha256": "4867509eebf10116004e8897290618de7d6bcea9871af1fd48bafc13a91bae0f"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "自由派音楽理論においては、中心音へ近付く動きを**収束<sub class=\"eng\">Converge</sub>**、離れる動きを**発散<sub class=\"eng\">Diverge</sub>**と呼び分けることにします。",
+      "translation": "靠近中心叫**收束（Converge）**，離開叫**發散（Diverge）**。",
+      "source_sha256": "1950426a778ccdcea853bbb18fc4e2f49b8b958e9348e935ab0f19221a18ce23",
+      "translation_sha256": "0f7beb7a8824266774eb4c3bba0e38c79ec729947cd25732830356c88b6c41f4"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14,
+        15,
+        16
+      ],
+      "source": "SQPROTECTED002TOKEN  \n矢印は中心音の方向、数字は中心までの度数",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜收束與發散\n> 左側「収束」＝收束；右側「発散」＝發散。數字表示到中心音的度數距離，尖角標記表示中心音所在方向。\n> <!-- sq-image-note: melody-10-002 -->\n\n箭頭指中心方向，數字是到中心的度數",
+      "source_sha256": "89fd818ad283a5c3a50f6fcf09a84bacc14f6e6bbd73f9f97ed95531bda743e5",
+      "translation_sha256": "30ed25f44e8688e673dc7b8b1c4d8e2375d61a3707b84931ec5b9d37524afbca"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        17
+      ],
+      "source": "今回は、説明を分かりやすくするために補足情報としてこんな風に「数字」と「中心音の方向」をメモしますね。この収束・発散はあくまでも中心との距離を観察するものですから、順次進行でなくとも中心音に近づきさえすれば「収束」と呼びますし、逆もまたしかり。",
+      "translation": "為了說明，圖上加了距離與方向。只要更靠近中心，即使不是級進，也算收束。",
+      "source_sha256": "51cc504072a2a4737595a697d831f54a629c0818e7989f29be110d88b6aa3df3",
+      "translation_sha256": "658e5bd0e90e97b9973e032516c75962c9b6284212d35266bde2de1c67c785e3"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜跳進也可以收束\n> 左側「跳躍上行収束」＝跳進上行收束；右側「跳躍下行発散」＝跳進下行發散。\n> <!-- sq-image-note: melody-10-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "68127e125d4c6fe54f1445c5e5d928aa144e10d3ab41f06f20c6fdbe82589d8d"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        20
+      ],
+      "source": "特に左の楽譜の場合、最近傍となる中心音はオクターブ上に移動していますが、中心への距離が「3°」から「2°」に近づいたことには変わりないので、「収束」ということになります。",
+      "translation": "左例最近的中心，已換成上一個八度，但距離從三度減為二度，所以仍算收束。",
+      "source_sha256": "dd04a61fe2c6b20fedf9a062fb368fd76e8c4fce15b26073ca9e3abfef71288b",
+      "translation_sha256": "eb86196b4b2a252bcde4a9a2f5264e44df6f0d88ac91a31f617b075bdb6ecc3b"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        21
+      ],
+      "source": "「収束」の動きはフレーズを終わりへと近づけていく動作であり、対して「発散」の動きはフレーズを展開させていく動作ということで、正反対の性質を持つ対の存在です。他要素の影響もあるため強力な法則とは言い難いですが、概して「発散」が音楽的な“緊張”を生む動きであり、「収束」が“弛緩”をもたらす動きとして機能するとは言えるでしょう。",
+      "translation": "收束讓樂句走向結束，發散則向外展開。其他因素也影響結果，不能當絕對法則，但一般可把發散理解為增加張力、收束理解為放鬆。",
+      "source_sha256": "b5ea59ab11a5ceed7a0c970c604a6889660f7c5a7f098f35bf76e772f17c2263",
+      "translation_sha256": "4588e349551f9788d7ccc0f14ce44718ca2dd09f0cc9a5e15333ddca79fa14f8"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        22
+      ],
+      "source": "## 3. 終止と跳越",
+      "translation": "## 3. 終止與跨越",
+      "source_sha256": "55c30c932f046ba503c502701bf68ff990185e7777eb74b9cd3f353715d35955",
+      "translation_sha256": "6832bad6752eedd873d5cc7148b8f020a119e1bf83e5b47bab3bdf86d7d7018a"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        23
+      ],
+      "source": "メロディを分析するにあたって重要になるモーションというのは、まだ幾つかあります。せっかくなのでもう少しだけ、名前をつけさせてください。",
+      "translation": "再替幾個重要動作命名。",
+      "source_sha256": "52b155a8aaeb714a778513b15a14de0947b6e959176096c5f810dbe404d2a0e9",
+      "translation_sha256": "e9650aa9261c05209e4ad3db47531b29d19b2e506a580d878caa3c78ebd25a9d"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        24
+      ],
+      "source": "自由派音楽理論では、メロディが中心音へ辿り着くという行為、または辿り着くまでの数音のメロディの動きを指して**終止<sub class=\"eng\">Cadence</sub>**と呼ぶことにします。これはコードの理論で使われている用語からの転用です。さらに、*中心音を飛び越えてその先まで跳躍する*ことを**跳越<sub class=\"eng\">Stride/ストライド</sub>**と呼びます。「ストライド」は、「跨いで越す,大股で歩く」という意味の言葉です。",
+      "translation": "自由派把旋律抵達中心音這件事，以及到達之前那幾個音的旋律動作，稱為**終止（Cadence）**，這是借用和弦理論的用語。另外，*跳過中心音，繼續跳到另一側*，稱為**跨越（Stride；原文作「跳越」）**。Stride 原本就有「跨過、邁大步走」的意思。",
+      "source_sha256": "6a3cf15b928906755e5c652cdad1badd40e70627af105a0f90a435ed82cee5a2",
+      "translation_sha256": "427c1363a9b50ccdf70e101bda60a02ac97d63412ed26523a9329b872fa815a6"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜終止與跨越\n> 由左至右：「跳進上行收束（加上終止）」「級進下行收束（加上終止）」「跳進下行發散（加上跨越）」。str. 為 Stride（跨越）的縮寫。\n> <!-- sq-image-note: melody-10-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "0d3ed443f3ce96da6215604053dd8a3cfbacb81735ad8e3364138d9683eab979"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        27
+      ],
+      "source": "「*ストライド*」は、最大の着地点であるはずの中心音をわざわざ跳び越えて向こう側に行くということで、表現上ひときわ重要な意味を持ちます。",
+      "translation": "特地跳過最強落點，具有特別的表現意義。",
+      "source_sha256": "99f0fd2c2dd627a02f92abddc37d9dc4db73a5f6c937ee9aa3dbff5067f174db",
+      "translation_sha256": "257f4605ea683496bfb3efef2b912e3d3d7b23152fefb2a8f236851f38dc42b3"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        28,
+        29
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜包含跨越的動作\n> 「ストライドあり」＝「有跨越」。括號涵蓋右側兩個例子；跨越指跳過中心音到另一側。\n> <!-- sq-image-note: melody-10-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "f27c3d77942b1e6a5f444af318d6e5d4a1811a6dc908f23fd390e29a469ff8c9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        30
+      ],
+      "source": "ストライドがない場合とある場合とで見比べると、まず単純に中心のボーダーを越えることによるサプライズ的な効果が期待できること、また結果として中心に対し上行と下行の両方でアプローチしていくことになるので、中心に行き着くまでに*波状のうねり*をメロディラインが描くこともまた音響的に刺激があります。同様にして表現の側面においても、中心より上の音域と下の音域の両方を(中心音という“句点”で区切りをつけることなく連続的に)利用することになるので、感情の*急激な“浮き・沈み”*の変化を表現するのにぴったりの形と言えます。",
+      "translation": "比較有無跨越，除了越界的意外，也因旋律先後從上下兩側接近中心，形成*波浪般的起伏*。不以中心句點截斷，連續使用上下音域，也很適合表達情緒快速*浮起、下沉*。",
+      "source_sha256": "67530c3e41efa2d018306bf8c97a74796e692c82dc8dd10fee26f24d837f3cdc",
+      "translation_sha256": "7ae45d869cd22c1c45e685e6662427ee7adc537d601d5a0d73095f2f26f614cf"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        31
+      ],
+      "source": "### ストライドの効果的な使用例",
+      "translation": "### 跨越的實例",
+      "source_sha256": "9a807443ad6a61cee31a799e98437ded3a503cf7f969bcd0c8f710167e435a47",
+      "translation_sha256": "e3cdee1c957614523036a4ce9d8afaaf4ccffc261db0e3a0a492e15db4e2e3b8"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        32
+      ],
+      "source": "「ストライド」は、エネルギッシュな印象をメロディに付加するのに加えて、中心に着地しないことで終止までのストーリーラインを長く構築することができるという意味でも効果的な手法です。",
+      "translation": "它既增加能量，也延後落地，讓故事拉得更長。",
+      "source_sha256": "695daee6b85af78e1923feeaa55db988b4eb36e237dab385acefb4cbc7786790",
+      "translation_sha256": "80f943752bc5ff6334fce586c976ee66213a4ab10d9b6bbcd01b8a421171c71d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        33
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED011TOKEN)",
+      "source_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f",
+      "translation_sha256": "52bc09bd42be80de3786754f8e8c63a923463b6c692a9362c8f474329562b02f"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        34
+      ],
+      "source": "例えばこちらの欅坂46の「二人セゾン」は、サビに大量のストライドが登場します。",
+      "translation": "欅坂 46〈二人セゾン〉副歌就有大量跨越。",
+      "source_sha256": "51a904e0ff5e0bac038c654ff2209d948c18d46c86f5a0d06970335b0c56c533",
+      "translation_sha256": "b15e213b9aaa6505019afe7b8bee1af26d7f07639735b18904e9e438b29ef6ae"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        35,
+        36,
+        37
+      ],
+      "source": "SQPROTECTED006TOKEN  \n「二人セゾン」のサビのメロディ (作詞:秋元康)",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜〈二人セゾン〉的跨越分析\n> 圖中歌詞「きみはセゾン」重複兩次，意為「你是季節」；「僕の前にあらわれて」意為「出現在我的面前」。str.＝跨越（Stride）；數字與尖角標記表示相對中心音的距離與方向。原圖保留歌唱音節位置。\n> <!-- sq-image-note: melody-10-006 -->\n\n副歌旋律示意；作詞：秋元康",
+      "source_sha256": "9cac87b2e52cd32771ac12ebfc2dd08bd31194d3bca46f9a57ac638e66a48f99",
+      "translation_sha256": "2e6668e5a04dde8c20e6127deb79513e6b8ce252ee43af742db811176cbee628"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        38
+      ],
+      "source": "今回は音高の遷移だけに着目したいので、リズムを無視して楽譜にしました。ストライドを伴う跳躍が何度も連続していますね。特に「現れて」の部分は、一度大きく下がっておきながらすぐにストライド上行で跳び上がり、最後は順次下行で着地という非常にドラマチックな動きをしています。",
+      "translation": "這次只看音高如何轉移，因此忽略節奏來記譜。你可以看到，帶著跨越的跳進接連出現。尤其「現れて」（出現）的地方，先大幅下降，緊接著跨越上跳，最後再級進下行落地，動作非常戲劇化。",
+      "source_sha256": "760a86c5660b48bf5d215ef56aa40984fcaab6be5bf2a15ff957569945c3c7ad",
+      "translation_sha256": "b75e3a94b41303affb40df599e78c77b577a8e44f36dc46e7befb1be14054146"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        39
+      ],
+      "source": "この曲は実はコード進行の面でも、落ち着いたコードに着地するまで時間をかける構成をしていて、メロディが中心に終止した直後にコードも安定状態に至ります。コードとメロディが足並みを揃えて長いストーリーラインを構築することで、終止する瞬間に強いカタルシスが感じられるような作りになっていますね。",
+      "translation": "這首歌的和弦進行，其實也花了很長時間才落在安定的和弦；旋律終止於中心音之後，和弦才緊接著進入安定。和弦與旋律步調一致，共同鋪出長長的故事線，讓終止的瞬間產生強烈的情緒釋放。",
+      "source_sha256": "7d7b1cad7a18e7d5f5cbc11a0e19665d019b2b56313ce7b7a1101393ad4e3a73",
+      "translation_sha256": "808c8062899dde3671bdd17ece387e4f2d117598e0f5ab34ec45b4294937ee47"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        40
+      ],
+      "source": "もちろん、作曲家はおそらく作るときにそんな細かく計画立ててはいないでしょう。以前「自ずとビジョンが描ける」という話があったとおり、経験知によって魅力的なラインが浮かんでくるのだと思います。",
+      "translation": "作曲家未必逐項計算，多半是經驗讓這種整體構想自然浮現。",
+      "source_sha256": "1df72441b89553e5f52314a42e5476d28a3d3ca70058b4af9870abacf40b2016",
+      "translation_sha256": "9b2453c2b3801dac93ff088620341ef912cfaaa8b26bda5bd31eb2341933560e"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        41
+      ],
+      "source": "#### 「道」 – 宇多田ヒカル",
+      "translation": "#### 道 – 宇多田光",
+      "source_sha256": "d098c209bb6f94963fa77f6a360527801f14511cc026f12f9ad88c9c1715ac9b",
+      "translation_sha256": "de3ad46059cd1f2a83b48352224143d6ce8db537ea10d85a2900c72aae13a74d"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)  \n宇多田ヒカルの「道」も、シンプルながら心を揺さぶるメロディラインが素晴らしいのですが、「*順次進行*」のなめらかさと「*ストライド跳躍*」がもつ「揺さぶり」の対比が魅力に繋がっています。",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)\n\n這首簡單卻動人，關鍵之一是*級進的流暢*與*跨越跳進的搖動*形成對比。",
+      "source_sha256": "9a4359148885fe10e1a8a37d5fca0e02cd37ca7bd406657b2bfad84a9f8e93bf",
+      "translation_sha256": "9685dea2c87199a6fe20fcce8b0b72492fe9afb61319759ca1b59b4ca2e5c7b4"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        44,
+        45,
+        46
+      ],
+      "source": "SQPROTECTED007TOKEN  \n「道」のサビのメロディ (作詞:宇多田ヒカル)",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜〈道〉的旋律分析\n> 日文「これはじじつ」＝「這是事實」。圖中另存有英文 Every song（每一首歌）及語助詞 uh 的音節標記；原 SVG 部分文字排版重疊，未擅自改動。str.＝跨越（Stride）；數字與尖角表示相對中心音的距離與方向。\n> <!-- sq-image-note: melody-10-007 -->\n\n副歌旋律示意；作詞：宇多田光",
+      "source_sha256": "1b1850cf1fc5c49217ea7aeb1d741740e8be64827767b049189804f0d78c20ca",
+      "translation_sha256": "83acb14bf9eb32608e9fa1f175afeca30fd4117e4432fc738bb72c2a442171f9"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        47
+      ],
+      "source": "サビはほとんどシ・ド・レ・ミの4音だけで回っていて、単調であるからこそ「ミ-レ-ド」と「ミ-シ-ド」の違いが際立ちます。  \n情緒を生み出すにあたって重要な音である「導音」をムダ撃ちせず、ここぞという場所で使うからこそ、魅力的に聞こえます。",
+      "translation": "副歌幾乎只用 Si、Do、Re、Mi 四音，所以 Mi–Re–Do 與 Mi–Si–Do 的差別特別清楚。導音不亂用，而是在關鍵位置出現，才格外有效。",
+      "source_sha256": "f1b9c5cadb191d55381a0a019fd9441d78076086be7654c770efa3b48022c466",
+      "translation_sha256": "b24cb66cc8449fe738665e3ab5716d0b951f71208638df40b70b632344d943b9"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        48
+      ],
+      "source": "#### 「渚」 – スピッツ",
+      "translation": "#### 渚 – Spitz",
+      "source_sha256": "18c735d417fe02e030cd1de94733d04f1c8bfb0291550d6390fc62ab038484d2",
+      "translation_sha256": "9f631352d4d7ec80687cec13faa14ec950af95f26c402269676bb8c5d10ba423"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        49
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        50
+      ],
+      "source": "この曲については、A・B・サビ全パート面白いので、順に辿っていきます。",
+      "translation": "主歌、B 段、副歌都很有趣，我們依序來看。",
+      "source_sha256": "767bf2aa2f7a905595667ff04049ce82cca6147c595d4cc472e4d81cc0e41aa9",
+      "translation_sha256": "7f6751913ba10d796ca9484112a3ffc010e3d1b6924be35cbf74cade48a419f9"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        51
+      ],
+      "source": "A・Bは主音を経由したり順次進行をしたりが多く、ストライドは低めの位置で2回しか起こりません。サビ頭では跳躍が起こるのですが、これは主音に「終止」する動きであるため、非常に安定感があります。",
+      "translation": "前兩段多半經過主音、採級進，只有低處兩次跨越；副歌開頭雖跳進，卻剛好落在主音，所以安定。",
+      "source_sha256": "75df6ed1ef9b0fc3a3e6be6cc800264dfbab1a2ec4d8e1d419be83a1da8c9d88",
+      "translation_sha256": "159a83ab7670060072700c33247f71caa3c6b440f035a3ac7cece6b5b6a21ad2"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        52,
+        53,
+        54
+      ],
+      "source": "SQPROTECTED008TOKEN「渚」のサビのメロディ前半 (作詞:草野マサムネ)",
+      "translation": "SQPROTECTED008TOKEN\n\n> [!note] 圖內文字譯註｜〈渚〉副歌前半\n> 圖中「やわらかい日々がなみのおとに染まる」意為「柔和的日子染上了海浪的聲音」。數字及尖角表示相對中心音的距離與方向；歌詞原音節位置保留。\n> <!-- sq-image-note: melody-10-008 -->\n\n副歌前半；作詞：草野正宗",
+      "source_sha256": "0c7aec3f51dfaf2c694eba514b539581399bdde23b4bbfae33845e863d6f41f3",
+      "translation_sha256": "a1e22ba9b3ee4584b6b353b35bc482d0c6023ae13971aca18fb53c5ac40d2442"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        55
+      ],
+      "source": "こうして見ると、ほぼ順次進行。そして、*収束する流れと発散する流れがほぼ交互で半々*というようなバランスのとれた動きになっていることが分かります。まさに、まるで渚に打ち寄せる波のようなメロディラインと言えますね。  \nしかし、サビ後半の方は、主音を大きく越えて跳躍するのが見どころ。",
+      "translation": "幾乎都級進，而且*收束、發散交替，比例接近一半一半*，像拍岸波浪。後半則大幅跳過主音。",
+      "source_sha256": "293c1c6a782b1f61b8a80350e4ecb1eef573388eca81a1f57681cb82c7940de7",
+      "translation_sha256": "98f30502ee53051adf96d58f2c3d22fae8fa2d32f2b490e6374be6e86dc6fbf4"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        56,
+        57,
+        58
+      ],
+      "source": "SQPROTECTED009TOKENサビ後半",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜〈渚〉副歌後半\n> 圖中「まぼろしよ さめないで」意為「幻影啊，別醒來」。str.＝跨越（Stride）；數字及尖角表示相對中心音的距離與方向。\n> <!-- sq-image-note: melody-10-009 -->\n\n副歌後半",
+      "source_sha256": "eca6f6b2c397c2e3234cc49f1038222b7345fc3e4a4b408b18fd406f437bd409",
+      "translation_sha256": "106f2f3136e6f1e8d6eb5fff09d02a9da51de169f6b4f8a096c6db92657c232b"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        59
+      ],
+      "source": "「ファ」の音は、下がって「ミ」へ進むと半音進行で最もなめらか。ところが今回は、1オクターブ上のミへ飛びます。一番大きなストライドの跳躍を、サビのラストまで取っておいているわけです。*恐ろしいほどのメリハリ*。それが魅力に繋がっているんですね。",
+      "translation": "Fa 本可向下半音到 Mi，卻跳到高八度的 Mi，把最大跨越留到最後，對比非常鮮明。",
+      "source_sha256": "c66e16e3f4cedd9707253d5350cbbdd2cdc9cf6d7a63fabae58604fffcef3f7b",
+      "translation_sha256": "cf33bcd668ad948fde14d91680e7823f2360d7f2572e1eea10e68f133aeefebb"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        60
+      ],
+      "source": "## 4. メロディの分析要素",
+      "translation": "## 4. 旋律的分析元素",
+      "source_sha256": "81221878f03d837ae48c2a3b4d82ed210e3918cb12e53286860ca03ff51c4bc1",
+      "translation_sha256": "0b807fecadb0e11a092e9cd3815c814d0add6244ceef554296855d8e3a222719"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        61
+      ],
+      "source": "だんだんと分析の要素が増えて、大変になってきました。コードと関係なくメロディ単体だけを切り取っても注目すべきところはたくさんあるということが、特に今回よく分かったかと思います。Ⅰ章の内容を改めて見返すと、メロディの基本的な分析要素としては、以下の項目が挙げられます。",
+      "translation": "分析面向越來越多，也更看得出，即使不談和弦，旋律自身就有很多可觀察之處。第一章目前的基本元素如下。",
+      "source_sha256": "bd83b92840d3947408f91363cccae0488bbdd2f680071af9ba6730d917b0561b",
+      "translation_sha256": "c7397d7cc71b205934bd75493a58547b2401ca756f56e2f4ed6a79496e4a4461"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        62,
+        63
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜旋律分析的面向\n> 「音高方面」：發散／收束（另看跨越／終止）×上行／下行×跳進／級進（級進再分全音／半音）。\n> 「時值與時機方面」：長／短×提前進入／同時進入／稍後進入。\n> <!-- sq-image-note: melody-10-010 -->",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "bcaa79687a0f882f987f70f19804fc1c3ed6e777a90d10c29bd97e9c648ab47f"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        64
+      ],
+      "source": "例えコードがない独唱でもこうした変化は感じ取れますから、これらはメロディそのものが持っている性質です。作曲の時はあくまで「なんとなく」意識するくらいに留めておくのがよいでしょう。気にしすぎると窮屈になってしまいます。分析の際も、全部の観点から考えるのは大変ですね。何か耳に引っかかる良いフックを感じた時に、その原因を探るためにこれらを活用するというのがよいかなと思います。",
+      "translation": "沒有和弦的獨唱，也感覺得到這些變化，因此它們是旋律本身的性質。創作時，大致留意就好，太在意反而拘束；分析也不用每次全盤檢查，可以在聽見好亮點時，用它們追查原因。",
+      "source_sha256": "d682b0e65e7d7874e51d5eeb02e61c3345d1a0da0f14f71a5b0ebf8732757345",
+      "translation_sha256": "91807ec280eb32c166423a91e02ab6ae465e67f8220aa13fd51688d4c9c0e345"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        65
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        66
+      ],
+      "source": "- 自由派では、中心音に近づく動きを「収束」、離れる動きを「発散」と呼びます。\n- 概して「収束」するメロディは音楽的な安定を、逆に「発散」するメロディは展開性を感じさせます。ただし、上行/下行のような他の要素との兼ね合いもあります。\n- 中心音への着地、またそこに至るまでの数音のメロディの進行のことを、自由派では「終止」と呼びます。\n- 中心音を跳び越える形でメロディが跳躍することを、自由派では「ストライド」と呼びます。",
+      "translation": "- 自由派稱靠近中心為收束，離開為發散。\n- 收束通常較安定，發散較有發展感，但也受上下行等因素影響。\n- 抵達中心，以及導向落點的進行，這裡稱為終止。\n- 直接跳過中心到另一側，稱為跨越／Stride。",
+      "source_sha256": "efc84123c4d8b23151cdaca41a1fb003676822e588f37883a2dc74de19abd1bd",
+      "translation_sha256": "dc1fc0c0730360cbfd33d03a7d61769620093d5ee1cf3dd42292a9fbc8f99d3c"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "unit": 1,
+  "pages": [
+    "https://soundquest.jp/quest/chord/chord-mv1/about-chord-theory/"
+  ],
+  "counts": {
+    "img": 3,
+    "audio": 3,
+    "iframe": 2,
+    "video": 0
+  },
+  "footnotes": 0,
+  "headings": 5,
+  "text_fragments_checked": 44,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://open.spotify.com/embed/track/5nhUNus9gf2orfgHOCcdX5?utm_source=generator",
+    "https://open.spotify.com/embed/track/4HwY4xYxPeI93qsT3rpnwv?utm_source=generator"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/nexus-3layer-rev2.svg": {
+      "path": "_assets/chord/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+      "relative": "../../../_assets/chord/01/images/71c91ba6d4-nexus-3layer-rev2.svg",
+      "bytes": 28499,
+      "sha256": "76834e9803258793a379517d66aea1b72a99c1507225dea542f4d2389f1b5c5b"
+    },
+    "https://soundquest.jp/files/svg/2-1_triad.svg": {
+      "path": "_assets/chord/01/images/336c802a09-2-1_triad.svg",
+      "relative": "../../../_assets/chord/01/images/336c802a09-2-1_triad.svg",
+      "bytes": 7901,
+      "sha256": "ee1f84d8dff9ee9dbb1e3584c722d11433f43e808b7814774ac6a4eb25da2f1a"
+    },
+    "https://soundquest.jp/files/svg/c1-gather-styles.svg": {
+      "path": "_assets/chord/01/images/1120ddeefd-c1-gather-styles.svg",
+      "relative": "../../../_assets/chord/01/images/1120ddeefd-c1-gather-styles.svg",
+      "bytes": 137587,
+      "sha256": "3e3749880d6b53d136ef6f2bd9b3c213b2bc12ea3d0d6999a883aac13e8a6c7f"
+    },
+    "https://soundquest.jp/files/audio2/2-1_piano.mp3": {
+      "path": "_assets/chord/01/audio/8f8f8463a5-2-1_piano.mp3",
+      "relative": "../../../_assets/chord/01/audio/8f8f8463a5-2-1_piano.mp3",
+      "bytes": 333690,
+      "sha256": "121196d61d625086356f79f6852ec8f376a4952ada56b610d16f3f82dc0a530a"
+    },
+    "https://soundquest.jp/files/audio2/c1-qchange-plus-addnotes.mp3": {
+      "path": "_assets/chord/01/audio/d6521d581d-c1-qchange-plus-addnotes.mp3",
+      "relative": "../../../_assets/chord/01/audio/d6521d581d-c1-qchange-plus-addnotes.mp3",
+      "bytes": 722023,
+      "sha256": "a555a173b137036bcf8f789a5a403e5eb73990ec39ea350b2f1408be8a799682"
+    },
+    "https://soundquest.jp/files/audio2/c1-diatonic-only.mp3": {
+      "path": "_assets/chord/01/audio/4e8c5af573-c1-diatonic-only.mp3",
+      "relative": "../../../_assets/chord/01/audio/4e8c5af573-c1-diatonic-only.mp3",
+      "bytes": 1875702,
+      "sha256": "bdd0dfeab5d8f19a353959cc0455f2b41fcf4fc601cf8f7d69368e861d9ba59a"
+    }
+  },
+  "failures": [],
+  "chord_pipeline_version": 1
+}

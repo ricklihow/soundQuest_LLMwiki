@@ -1,0 +1,456 @@
+{
+  "section": "melody",
+  "unit": 33,
+  "review_notes": [
+    "已逐段比對日文全文與台灣華語譯文，確認理論條件、音級音程、和弦、音源定位、段落推論與全部註腳。",
+    "補回省略的歌曲歌詞定位；保留作者主張、推測與限制，修訂詳見 melody-review-batch10.json 或 melody-review-batch11.json。",
+    "2026-12-03：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/33-body.md": "c948ab7eb84ff81222c2071ccccf25e71a179cd47d99e3152ade770470163c74",
+    "_sources/melody/33-translation-template.md": "1f131570822ec3129a0314fc8c5685fab3846b2840628beb7abf68a8da32ab42",
+    "_sources/melody/33-zh-draft.md": "65c5cbc972ae13629976639212655a8dc5ad9b1f01ae01b596cc8e2e0ff9aa14",
+    "03-旋律篇/04-Shell研究/zh-TW/33-斜線和弦與Shell.md": "cf20a5e9fc9261bcdacd7cd601d83e025f36e6a0d7a08071133dc4b8b3855c45"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.769848+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/33-body.md",
+      "sha256": "c948ab7eb84ff81222c2071ccccf25e71a179cd47d99e3152ade770470163c74"
+    },
+    "template": {
+      "path": "_sources/melody/33-translation-template.md",
+      "sha256": "1f131570822ec3129a0314fc8c5685fab3846b2840628beb7abf68a8da32ab42"
+    },
+    "draft": {
+      "path": "_sources/melody/33-zh-draft.md",
+      "sha256": "65c5cbc972ae13629976639212655a8dc5ad9b1f01ae01b596cc8e2e0ff9aa14"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/33-斜線和弦與Shell.md",
+      "sha256": "cf20a5e9fc9261bcdacd7cd601d83e025f36e6a0d7a08071133dc4b8b3855c45"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ここからメロディ編のⅣ章が始まりますが、メロディ編だけでなくコード編もIII章まで読み終えていることを前提に進みます。コード編III章が未完了の場合は、まずそちらを読み進めてください。",
+      "translation": "從這裡進入旋律篇第四章。接下來預設你不只讀完旋律篇，也已完成和弦篇第三章；若還沒有，建議先補上。",
+      "source_sha256": "992351ef0b03c6475103116a1fbd775c772f762a597371551c168a09b2faf768",
+      "translation_sha256": "6c440e7637546c2c15a6107efe2cef57a9fa706cc0eb1da869315eae8949d514"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "## 1. スラッシュコードとシェル",
+      "translation": "## 1. 斜線和弦與 Shell",
+      "source_sha256": "559ca7dd89dff0c62b4c17e61e4a217949c2e4627d99215414767818d1b87600",
+      "translation_sha256": "c44c9916ed3e37eb69e2c7054deb7b71efededd600c27af40da1d03f82858949"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "さてスラッシュコードは、音楽的にかなり奥深いものがあります。例えばI<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>というコードは、ベース自体はIIIの音で、そこまで安定はしていない。けども全体的な印象としては主和音としての落ち着きを持っているわけです。",
+      "translation": "斜線和弦有很深的表現空間。例如 I/III，低音在第三音，本身不算最穩，整體卻仍保有主和弦的安定。",
+      "source_sha256": "dff242d816b7c54faa0d2e25cbad8502bfa47c6dd26a2514737021ae83d84049",
+      "translation_sha256": "a21c90dd1bfef87759845de86a2c55541454cb844251420e525549870e481295"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "しかしシェル分析の際には、スラッシュコードはなかなか手強い相手になります。もしI<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>の上にメロディを乗せたとき、シェルはIを基準に見るのかIIIを基準に見るのか。メロディ編IV章は、まずそこから着手していきます。",
+      "translation": "但做 Shell 分析時，它也比較棘手：旋律放在 I/III 上，究竟要以 I 還是 III 為基準？第四章先處理這個問題。",
+      "source_sha256": "b1db10ed466d2a9c16eaf8c6c57e8f93665f1e31baf7a64fabbc76e0be6944b7",
+      "translation_sha256": "453149719406f2eb7ef33700f6bd9f1231af6f2a998abeb9df0c39922d2faf9d"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "スラッシュコードのシェルを分析する場合、以下のような方式を採ります。",
+      "translation": "本教材採用以下寫法。",
+      "source_sha256": "ee9a74960b8e32c361aa5a6303366faa15adaf61092c9035b78927f1f4ece087",
+      "translation_sha256": "ace3f5d753c23a5033fa054936438c161e1d2f34ae144a6f461950f21178e5dd"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED000TOKEN  ",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜Shell 的雙重位置標記\n> R＝根音。斜線左側表示相對於和弦本體的位置，右側表示相對於低音的位置。R/6＝根音／六度；3/R＝三度／根音；5/3＝五度／三度；2/7＝二度／七度。\n> <!-- sq-image-note: melody-33-000 -->",
+      "source_sha256": "e3e0b90e8621a2bf82882153033170a74999b09d940b041a06f73e6706547861",
+      "translation_sha256": "b4073d535926d901232810478570f24bc65313b95978e741544ddf03c473fd8c"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "「**分子に対するシェル/分母に対するシェル**」という形式で表記することにします! [^sq-1] 例えばいちばん左の例なら、ドはIにとってRoot Shell、IIIにとって6th Shellですから、「R/6」ということになります。表記こそ「R」を用いていますが、読むときは「*イチロクのシェル*」などと読んであげたら、語呂がいいのではないでしょうか。",
+      "translation": "以**相對於分子的 Shell／相對於分母的 Shell**表示[^sq-1]。例如最左邊，Do 相對於 I 是根音，相對於 III 是六度，因此記為 **R/6**。雖然寫 R，口頭也可以簡讀為「一／六 Shell」。",
+      "source_sha256": "dbc492039ed27228f65b41baecc5461d69bf0a6219e7a6920a33403e0569bc27",
+      "translation_sha256": "a1b28af81f0d97a00ff9dface5cb66f759ec2d2a15a24119c0ab48f0b3b20ce3"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "#### 分子も分母も大事",
+      "translation": "#### 分子、分母都重要",
+      "source_sha256": "5cdcaf50fa71fe1411e150c1953d972cfe53a3218817cf985e4c84fc6c58cc4b",
+      "translation_sha256": "c500c9ee4a40577e285f5ac79606d27ac80e7365d718034d47bc693f27e7b07e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "「どっちかに決めないなんてズルい!」って思うでしょうか。しかしそれを言うならば、そもそもスラッシュコード自体がズルいです。スラッシュコード自体がIかIIIかを決めかねているわけなので、じゃあシェルも2つ書くしかないという話になります。",
+      "translation": "也許會覺得，同時寫兩個有點取巧；但斜線和弦本來就同時具有兩種位置資訊，Shell 自然也需要一起表達。",
+      "source_sha256": "aa519dc585e427011ffe3494ae0bcabdaa43438b97fab8f2ae2d3ff4a3b4f217",
+      "translation_sha256": "aeecc827a529469c2c0a3687017809fe3c4c907c0fa178d14c049f936d626557"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "実際この表記はサウンドを理解するうえで不可欠です。というのも、I<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>におけるドというのは、総体が持っているIのコード感のルートをしっかりと提示する役目を担っていると同時に、ベース音のIIIとは6thという情感豊かな距離を形成しています。だから「単なるI上のド」がとことんストレートなサウンドであったのに比べて、**I/IIIのドは格段にカラフルな印象**を持っています。シェルの「R/6」という表記は、その事実をきちんと伝えてくれています。",
+      "translation": "實際上，這對理解聲響很重要。I/III 上的 Do，一方面確認整體 I 和弦的根音，另一方面又與低音 III 形成富有情緒的六度。因此，比起單純 I 上非常直接的 Do，**I/III 上的 Do 色彩豐富得多**。R/6 正好呈現這件事。",
+      "source_sha256": "cfccd64f99453c916831436c715f83f7f90085a54a93ec326c6bae85cd4d3687",
+      "translation_sha256": "0ba6c93ecd2cf2e8d8bed763c036eac03fddcc753ab446421cd4af601c86af13"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜簡稱的寫法\n> 「I の R/6」＝「I 和弦的 R/6 Shell」。R 代表根音，6 表示相對低音的六度關係。\n> <!-- sq-image-note: melody-33-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "457a329120f86ba9d5c6ab3326c817c611b3352265330e24abe02c10d653f452"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "「R」だけではこの「彩りの情報」が抜け落ちてしまうし、「6」だけでは、安定感を持って(無傾性で)しっかり音が伸ばせることが分かりにくくなってしまう。やっぱり両方書くしか選択肢はないのです[^sq-2]。",
+      "translation": "只寫 R，會漏掉色彩；只寫 6，又不容易看出它能穩穩延長、不必解決。所以兩者都要保留[^sq-2]。",
+      "source_sha256": "9c2291752bd8c6bca55b1505b3332f8ed67cceff30947e2b4d3614d494fdc680",
+      "translation_sha256": "b4a302fd35f70165422b24a8694df241b798bf715cd9c68067d4d05827c88e6f"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "### コードネームを簡略化可能",
+      "translation": "### 可以簡化和弦名稱",
+      "source_sha256": "44d368ef4f283ac634b0be91092ae7b5e2683cd872a93a3f896b563e2ae081ea",
+      "translation_sha256": "550c5f2de457704d2a8b29b66e88af55de5d61bd96b28cc3a802616cd8d48b1e"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "ちなみに、「シェルがスラッシュになる＝コードがスラッシュコードである」ということなので、なにも「I/IIIのR/6」と言わなくとも、「IのR/6」と言えばコードがI/IIIであることは暗示的に伝わります。",
+      "translation": "Shell 已寫成斜線，就暗示和弦也是斜線形式。因此，不一定得說「I/III 的 R/6」，簡稱「I 的 R/6」，也能傳達相同配置。",
+      "source_sha256": "8c1d330fdff9f0c5eb830375aa5fd829a8393310c3255670a95e3e4fe39cbb85",
+      "translation_sha256": "f12accd36ae63514864b7e77d0ef3d537d686355b71d5735a3104d3f67454f24"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜由雙重標記推知低音\n> 「I の……」＝「I 和弦的……」；「ベースが3rdと自動的に分かる」＝「便能自動知道低音是三音」。圖中 R/6 表示旋律為和弦根音，並與低音相距六度。\n> <!-- sq-image-note: melody-33-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "0a96464477fafe6f4f138880ce183e5fb35b3d48acc79c1ba01c98aea381a969"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "ですので、自分の頭の中でサウンドを整理する時なんかは、「IのR/6」という端的な言い方に省略することも考えられるでしょう。",
+      "translation": "自己整理聲響時，可以用這種較簡潔的說法。",
+      "source_sha256": "6ceb81dbf0e4d48585daa0e2dd6420855c7b9dd07e2741cf58c6459d0fb6eb9f",
+      "translation_sha256": "ae1f1ae8730a5797cf7464088d006efacb6a5baaa05022d23b56f7f4fb96220a"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21
+      ],
+      "source": "## 2. 3/Rシェルの注意",
+      "translation": "## 2. 3/R Shell 的注意事項",
+      "source_sha256": "31e289fb73632585fc9a2c2a1a3071ff4e812a15cd5e32335110693bea983ba9",
+      "translation_sha256": "b44d05e7312ec10e84e965af490f6275d4b6fdbd303166a7a8492d195f5d3035"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "I/IIIやV/VIIのように、ベースが3rdを取る形は「第一転回形」といい、「*一転(いってん)*」と略すのでした。「一転」のコードでメロも3rdを取ったときには、先ほどのとおり「3/R」、“サンイチ”というシェルになります。",
+      "translation": "I/III、V/VII 這種以三音為低音的配置，是第一轉位，原文也簡稱為「一転（いってん）」。如果旋律也唱三音，便形成 **3/R**，可讀作「三／一」。",
+      "source_sha256": "c0927bea0a20b2d4e6b15ca758225a728b1a590527344ff0b40ba2fe60619dd8",
+      "translation_sha256": "536c1070a5c4d8e04a46cea6ce3d8d3fc29e2bb0cb2fea36fc0f45bc8e97243e"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23,
+        24
+      ],
+      "source": "SQPROTECTED004TOKEN\nSQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜3/R Shell 的例子\n> 3/R 表示旋律是和弦的三音，同時也是斜線低音的根音位置。四個例子都以相同方式標記。\n> <!-- sq-image-note: melody-33-004 -->\nSQPROTECTED005TOKEN",
+      "source_sha256": "f70472f728f7be6ddf4dfe28e68bd127eeaa7541ba941a6bf23b211aa3101f4f",
+      "translation_sha256": "674c2d4d3982452497b4f3b1bdae4645f4a6113da7615d881a0f7b6154355b7d"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "しかしこの「3/R」、実はなかなかのクセ者であることが分かります。まずベースが3rdを取っている時点で、3rdの質感は十分に強調されています。  \nそのうえで、メロも3rd。そうすると、「*ベース(分母)との関係はRoot Shellなので彩りが乏しい*」それでいて「*コード(分子)に対しては、ふたりとも3rdを押している*」という状態で、実は**あまりバランスが良くない状態**です。",
+      "translation": "這個配置其實有點難用。低音已經強調三音，旋律又唱三音；相對於低音，兩者同音，色彩較少；相對於上方和弦，卻又同時強調三音。因此，**聲響的比重不太平衡**。",
+      "source_sha256": "29537f901662997def904daddcb918076640474e642d7383367244a18d5ff3ad",
+      "translation_sha256": "c9a563a2811a304fe3e033ec97c2572543c6b6aaeff96dca36fc0536fedff2be"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "特に「V/VII」はカーネル的に言っても、メロもベースも「シ」の音ですから、「そんなに不安にさせる?」というくらいサウンドが傾きますし、「III7/<sup class=\"symbol-accidental\">♯</sup>V」は3rdが臨時記号で変位した音ですので、やっぱり「そんなに変位音プッシュする?」というくらい強烈な不安定さがあるので、これが活きる場面というのは限られてきます。",
+      "translation": "尤其 V/VII，旋律與低音都是 Kernel 上的 Si，不安定感可能過強。III7/♯V 的三音又是臨時升高的音，同時重複它，也會強烈凸顯變化音。因此，能有效使用的情境較受限。",
+      "source_sha256": "b6beba7e4fafdf005bcb220df9a1db2425cd038d88a35bfd4d2b40cc24c132c9",
+      "translation_sha256": "89aac0345320b2ca4ed95a9dbcf9cce5d4708a7a8c1420bc80fee0d534036d8e"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "### Iの3/R Shellを聴いてみる",
+      "translation": "### 聽聽 I 的 3/R Shell",
+      "source_sha256": "496be387e7d22d3c1614f4e85a650ba38ba10bf492307ba955e0e52cd2fe4161",
+      "translation_sha256": "1d4391529f8d0c8e56f2ff2c8799a58c12c9e96022da5c0ce7df603f468a615c"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "一方でI/IIIくらいならまだメロディラインの流れ、カーネルを優先した結果3/Rになることも普通にありますね。",
+      "translation": "不過，像 I/III，也可能因為需要優先顧到旋律流動與 Kernel，而自然形成 3/R。",
+      "source_sha256": "892fd191ec7ad8c7f5a702cce3091bb018872148169e6189054b975956a214ba",
+      "translation_sha256": "f0ff402e4e893ba7a51dd363ec3cc956691c8ac7f9d58b762ff79c34d29db4a8"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED007TOKEN)",
+      "source_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d",
+      "translation_sha256": "723f6fa6e10202d16f3971cb90b527bef436671a6811ccb6d0fc8a5ef8ae469d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30,
+        31,
+        32
+      ],
+      "source": "こちらはそんな一例。サビ冒頭がIV<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>→I<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">III</sub>という進行で、そこに乗る「行こう 向**こう**」のところが3/Rです。  \nメロディを見ると、韻を踏みながら同形のメロディを二度リピートしていて、もう変えようがない形で完成されています。一方でベースも、IVからのなめらかな半音下行でIIIに行くというのが曲想と完璧にマッチしています。もし単なるIにしてしまったら、そのあとに来る2-5-1の解決の魅力が死んでしまいます。  \n「これはもう3/Rで行くしかない」。メロディの重要性が極めて高いポピュラー音楽においては、そういう場面に遭遇する時はどうしてもありますので、こういう場合は自信を持って3/Rで行くのがよいです。",
+      "translation": "這就是一例。副歌開頭 IVΔ7→I/III，其中「行こう 向**こう**」（走吧，前往那一邊）標出的「こう」，是 3/R。\n\n旋律在押韻的同時，把同形樂句重複兩次，已經很完整；低音則從 IV 平順下降半音到 III，與表情十分合拍。若直接改成 I，後面 2–5–1 的解決魅力也會減弱。\n\n在以旋律為優先的流行音樂裡，難免遇到這種「這裡就該用 3/R」的情況，這時可以有把握地採用。",
+      "source_sha256": "ddb7ed1ce7c32fb95e8c1db84d478b6023fbc4aa122281f5598f8c92fd6fd6b5",
+      "translation_sha256": "4ac13ced82c23389849367ef4f335ceffe2e2fc3ddd0972c58251182416b6e74"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        33
+      ],
+      "source": "これは純粋に音響的な観点から見ればバランスが悪いですが、しかし*メロ・コード・ベースラインのいずれについても表現したいテーマに対する説得力があるため、結果としては十分に魅力的なものとして心に響いてきます*。バランスの悪さで1点減点されたとしても、魅力で10点加点されれば勝ち。そういうイメージですね。",
+      "translation": "只看聲響比重，它不夠均衡；但*旋律、和弦、低音線都對表達主題有說服力，整體仍然很好聽*。像是平衡扣一分，魅力加十分，總體仍然成功。",
+      "source_sha256": "e1d25c67c1ca2a35f95e8add8809bb8f9579133989fa5d9ce711b2a1cd851aea",
+      "translation_sha256": "5b3daba154c17ea7cec625350cfcd78691a816025a5967e693f522f2cea62f98"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        34
+      ],
+      "source": "### クラシック和声理論と3/R Shell",
+      "translation": "### 古典和聲與 3/R Shell",
+      "source_sha256": "588afb7408bdaef921b38e76de9360d1a28f2b6ca385b7d767034dffda6aa40f",
+      "translation_sha256": "edb525f13fb568e6a91d129efd30471bd0714bf683edb079bd55519e43924b94"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35
+      ],
+      "source": "サウンドバランスに厳しいクラシックの和声理論においては、I・IVのコードでの3/R Shell配置は「*しない方がよい*」とされ、特にVやIII7での3/Rに至っては「*禁則*」として有名です。",
+      "translation": "重視聲部平衡的古典和聲，通常不建議在 I、IV 第一轉位時如此重複三音；到了 V、III7 這類含導音的配置，更常以禁則處理。",
+      "source_sha256": "07f52c902b89f27d7bc4f1cd20e11c7261fa29038acee5fa98f5e02c4b59d3ea",
+      "translation_sha256": "d4d1affcb0e1d5484a183108f7403a15e63613ebcffeedc3ef9df6bdaa815655"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜古典派理論的禁則\n> 「古典派理論での禁則」＝「古典派理論中的禁則」。括號涵蓋兩個 3/R 例子；這是原圖所呈現的流派規則。\n> <!-- sq-image-note: melody-33-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "bcae4dc66fb23264400cc3141081a7086bb564966b292349b27097e4c2fb7db3"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        38
+      ],
+      "source": "これは確かに厳しく言うのも一理ありかなというところで、あまり良い響きになりません。もちろん「ココはあえてベースとメロ、両方でシを鳴らして思いっきり不安定にしよう！ココはそういう場面だ！」と思ったら、やっても構わないですけどね。",
+      "translation": "實際聽聽，也能理解限制的理由，聲響確實容易失衡。當然，若你正希望讓旋律與低音一起唱 Si，刻意把不穩定推高，也可以有意識地這麼做。",
+      "source_sha256": "28a43ceedc9167bf289f786fd2bacd64665523889f110eddaa5fd7b8a89165c2",
+      "translation_sha256": "5c3f5f44a78f433d8b9553b80c0fa655884200d60072f31db883e92b97cb11ef"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        39
+      ],
+      "source": "シェルが2段構成ということで、スラッシュコードのシェル分析は大変になります(カーネルも忘れちゃダメだし)。ただ、それは*それだけスラッシュコードが奥深い音楽表現だ*ということですので、大切にひとつひとつ扱ってあげてください。",
+      "translation": "斜線和弦的 Shell 需要雙重分析，還不能忘記 Kernel，確實比較複雜；但也正因它有更深的表達空間，才值得逐一細心處理。",
+      "source_sha256": "1d9e1e6dd007968172cdf07f3c0e951fd8865de34681bae3765f8564fcc235ce",
+      "translation_sha256": "9f5a7973b5b454886c78e575d5eaae430fa3eebcfe674c95b6fa320edabdb759"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        40
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        41
+      ],
+      "source": "- スラッシュコードのシェルを分析する場合には、分子・分母それぞれ別個にシェルを記します。\n- 第一転回形でウワモノも3rdをとる「3/R」の形は、サウンドが偏るため、あまり推奨されません。",
+      "translation": "- 分析斜線和弦時，要分別記錄相對於分子、分母的 Shell。\n- 第一轉位中，旋律也唱和弦三音的 3/R，容易讓聲響偏重，通常不作為優先選擇。",
+      "source_sha256": "80d85e258e46d866d3ba0a106d717c37a3e0be483ba155fad6cc640099bf878a",
+      "translation_sha256": "801d5a43374629519768ed05b2d17536bd297c6c394c22f5a63289164bc6ca6b"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        42
+      ],
+      "source": "[^sq-1]: これは「転回形」に限らず、その後の記事で紹介される「ペダルポイント」「ハイブリッドコード」でも同様の方式を取ります。",
+      "translation": "[^sq-1]: 這不只適用轉位，也適用後面會介紹的持續低音與混合和弦。",
+      "source_sha256": "ddd617340b35ccc43e3eea1cc3dbc5f81c33c6fa76db326cc8ee8a96b35653cf",
+      "translation_sha256": "0965d533b8bedab9f9a0903e31a8a583e7df3b65182e29f338c203b0b82990a7"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        43
+      ],
+      "source": "[^sq-2]: それぞれ詳細度数(Quality+Quantity)で書くか、簡易度数(Quantityのみ)で書くかは、必要に応じて使い分けてもらえればと思います。",
+      "translation": "[^sq-2]: 依需要，可以用包含音程品質與度數的完整記法，或只用度數的簡略記法。",
+      "source_sha256": "e5361693f0982f70fe9032759b93c22ef8ff17cb36e153a5342b0cfc6f90c21a",
+      "translation_sha256": "705b70ab567433a5aa1dcf3dd8f022de949f47f0a02f8d7ddd047268d861d012"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

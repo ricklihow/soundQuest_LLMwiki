@@ -1,0 +1,1272 @@
+{
+  "section": "prerequisite",
+  "unit": 11,
+  "review_notes": [
+    "兩分頁全文逐段確認：包絡與飲食比喻、全部 ADSR 例子與表格、真實樂器模型限制、時頻譜四組圖音、Aphex Twin 4:04、前衛電子音樂的五類包絡及三要素論述。",
+    "vibraphone 明確譯為顫音琴；承接上篇的 Harmonics 統一為諧波；恢復時頻譜不可或缺及樂譜之外蘊藏本質的原主張。",
+    "2026-11-29：目視核對原圖，新增 16 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/11-body.md": "56303ab18e724c5ca4c3eaf81da3611cd43500d8d67f1dbe9066c03f6a5e1939",
+    "_sources/prerequisite/11-translation-template.md": "2b0f4319b75b2a2671c0ba439c385af5dfe325d9acbc577218827f62e2f1735e",
+    "_sources/prerequisite/11-zh-draft.md": "5409a526b9aa7b12e10712a209a0e8db24f584179f24dda98d315aa9e8de63f5",
+    "02-準備篇/zh-TW/11-音色②振幅包絡.md": "d1de0a14fd5f32f8c5c3ded7864cacb377c6c123313936ff10771246ad4078b6"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.457256+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/11-body.md",
+      "sha256": "56303ab18e724c5ca4c3eaf81da3611cd43500d8d67f1dbe9066c03f6a5e1939"
+    },
+    "template": {
+      "path": "_sources/prerequisite/11-translation-template.md",
+      "sha256": "2b0f4319b75b2a2671c0ba439c385af5dfe325d9acbc577218827f62e2f1735e"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/11-zh-draft.md",
+      "sha256": "5409a526b9aa7b12e10712a209a0e8db24f584179f24dda98d315aa9e8de63f5"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/11-音色②振幅包絡.md",
+      "sha256": "d1de0a14fd5f32f8c5c3ded7864cacb377c6c123313936ff10771246ad4078b6"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. エンヴェロープ",
+      "translation": "## 1. 包絡",
+      "source_sha256": "4e28744ce73740febeaccf7ed93d9893605e9488b6606fb45afbb9b80a6a4cd2",
+      "translation_sha256": "ef43fab8f3e27630ebb60d0a2fd1d9086eda26dd34cacc2b8151ae59bda2142b"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "[前回](SQPROTECTED039TOKEN)は周波数成分や倍音について学びましたが、音色を構成するもう一つの大切な要素として、**音量の時間的変化**があります。例えばスネアドラムの音ひとつとっても、「ﾀｯ!」のように短く素早く消えていくものもあれば「ｻﾞｰｰﾝ!」とけっこう長めに持続するモノだってあります。",
+      "translation": "[上一單元](SQPROTECTED039TOKEN)介紹頻率成分與諧波，但音色還有另一個重要因素：**音量隨時間的變化**。光是小鼓，就有短促消失的「答！」，也有拖得較長的「鏘——」。",
+      "source_sha256": "bb149256ab78c2836db2bb2df8fb508d23b7c7f595eee36f4fd0203e00a8b08a",
+      "translation_sha256": "fcadf6151bcc3159be0769e280f639de39f76edb8c876b8179f480140afc23be"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "一打の中で、いつ音量が最大を迎えて、そしてそこからどんなふうに減衰していくか。これは音色に大きく影響する要素であり、またリズムの感じられ方やグルーヴ感にも大きな影響を及ぼします。",
+      "translation": "同樣一下敲擊，何時達到最大音量、之後如何衰減，會大幅影響音色，也會改變節奏與律動感。",
+      "source_sha256": "8aefb57d7331ff6b212831c92b81244d01623fb24d497e5efb071bf421242820",
+      "translation_sha256": "0c0c29d1e3796488695c89ae7805ab6c4f7d1fdf301ec7f3dda2e6aba4c59218"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "音量が描く曲線というのは、波形を眺めれば一目瞭然です。このような音量の時間的変化を辿ったカーブのことを、**アンプリチュード・エンヴェロープ<sub class=\"eng\">Amplitude Envelope</sub>**といいます。もしくは省略されて単に「エンヴェロープ」と呼ばれることも。",
+      "translation": "看波形就能發現音量的外形。描繪這種變化的曲線，叫作**振幅包絡（Amplitude envelope）**，也常簡稱「包絡」。",
+      "source_sha256": "3c4116bb2fc9e073b000f9288912a4b9f0f13b811ab63ab096e0dbc74d3711a2",
+      "translation_sha256": "4b9859190d74486e820fcfb8c4ab6e9e45ff8287a400158d846382093e33f0ba"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN\nSQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜小鼓的包絡線\n> 「Envelopes」＝「包絡線」，指圖中沿著各次聲音外緣描出的黃色曲線。\nSQPROTECTED002TOKEN",
+      "source_sha256": "acb6902de85f65e96bbf18bec25c37e06f1ae2b54d0d58884e5edee95518b5d4",
+      "translation_sha256": "5cf9f9e27bd7498205958d7217d233d4d9696a627fe9550bfbbfe9467746d2e2"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "エンヴェロープという用語はシンセサイザーの世界ではよく知られた言葉で、というのもシンセの音作りにおいて音量変化を設計することは一番根幹的なプロセスだからです。",
+      "translation": "合成器領域很常用這個詞，因為設計音量變化，本來就是聲音設計最根本的過程之一。",
+      "source_sha256": "21b47964593c42b0f41da11f88ddb2e87f450473d05ee7b9a9f37f2d38c207a1",
+      "translation_sha256": "fcde38968aad63a004b805971a3f1d4a7b4a73c5bb9c360a64e9cd911575e43f"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "source_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca",
+      "translation_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "クリーン・バンディットの『シンフォニー』の冒頭の優しい音色は、サイン波で出来ています。サイン波は上音の全くない音でした。周波数成分が音色を作ることをふまえると、サイン波は味気ない音になりそうなものですが……しかしマレットのようなエンヴェロープ設計によって、オーガニックさを感じる非常に魅力的な音色に仕上がっています。これが意味するところは、たとえ周波数成分が同じであろうと、**エンヴェロープによって音色の印象が大きく左右される**ということです。",
+      "translation": "Clean Bandit〈Symphony〉開頭柔和的音色，是由正弦波構成。正弦波沒有上音，照上一單元的說法，好像應該很平淡；但透過類似槌擊樂器的包絡設計，它卻非常自然、迷人。這表示，即使頻率成分相同，**包絡也會大幅改變音色印象**。",
+      "source_sha256": "c7a8189735975ae370f5f1c46fb476938a522a87a4724131033af9677783957d",
+      "translation_sha256": "cf6d63f19e047826177ebc8eb4c2d5343b48c24050568cc07d90d0c740b622f1"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "こちらはみなサイン波でできた音色たちで、違うのはエンヴェロープのみです。それぞれがそれぞれの個性を持っていますね! 前回は、上音をカットしてしまうとどんな音もみんなお水のように味気なくなってしまうなんて実験をしましたけども、ごめんなさい。*あれは半分うそでした*。全く上音のないサイン波でも、エンヴェロープ次第でキャラクターをつけてあげることができる。",
+      "translation": "這些聲音都來自正弦波，只有包絡不同，卻各有個性！上一單元說，拿掉上音後，各樂器像只剩水一樣沒味道，抱歉，*那其實只說對了一半*。沒有上音的正弦波，也能靠包絡獲得性格。",
+      "source_sha256": "fa2c77f7e7d0782ce98974eb40ac8b84d34b0d3de4fa4dcb97f4cc7390e4a816",
+      "translation_sha256": "f5a6091af1b4bb7326ea7cea1023aab0e66b397112793b4b13dcb7272536b74d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "特にファミコンのような初期のゲーム音楽では、使える波形の種類が非常に限られていました。そうした環境でも作曲家は、エンヴェロープ設計を活用して音色にバリエーションを生み出していたのです。",
+      "translation": "早期遊戲機音樂，例如紅白機，可用波形很有限，作曲家就利用包絡設計，做出不同音色。",
+      "source_sha256": "7a0cbb762962db1573d7f2718804b2750925456bb0a0de6cc180cd2814d3ac5b",
+      "translation_sha256": "cdbe0040303d669135c82911794c91d2e979f6d3607ac8492d25d2bab2aa16f8"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "同じ波形から異なる音色を作る",
+      "translation": "從相同波形做出不同音色",
+      "source_sha256": "109781bfc1a7f46d5d1e217ef24d1b61cde97f03b840f880ebee08d9f36210fd",
+      "translation_sha256": "3372a089a6d82f5e42eb5741f0d41678241093b73c4f87ee2d9061b641db9536"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "前回は周波数成分を「味」に喩えましたね。それで言うならエンヴェロープは「*食感*」のようなものです。お水と氷。お米とおもち。スパゲッティとマカロニ。味は同じでも、食感が違えばその味わいはまるで別物です。それと同じようなことが、音色でも言えるのです。",
+      "translation": "如果頻率成分像「味道」，包絡就像*口感*。水與冰、米飯與麻糬、義大利直麵與通心麵，味道相近，口感不同，感受就完全不同。音色也有類似情況。",
+      "source_sha256": "989d5953cd07519769f62ad9c4b3ec46ee2020a2d1d64557761caf852ae6b3b8",
+      "translation_sha256": "b5ddeaf17cffe4d5477779a8673c217b4c6077ba5f752a7ee053a2bd91360d58"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "## 2. ADSR",
+      "translation": "## 2. ADSR",
+      "source_sha256": "4ec688196eba535bfea070fcde34771f302949155b2552b0677aafbe03e55446",
+      "translation_sha256": "4ec688196eba535bfea070fcde34771f302949155b2552b0677aafbe03e55446"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "エンヴェロープが描く曲線というのは本当にさまざまで、それこそ歌や笛だったら息の量次第で強くしたり弱くしたりを延々とコントロールできますね。ただ古典的なシンセサイザーでは、音量変化を*4つのパラメータ*に分解して調節します。なのでここでは、その4つを解説させてください。",
+      "translation": "包絡形狀非常多，例如歌唱、吹笛，可以隨氣息不斷控制強弱。不過，傳統合成器常把音量變化拆成*四個參數*，這裡就來介紹。",
+      "source_sha256": "be438b4f63d14b4ae8bb0b5dffb98d239a05d60658a5b4aee8ac978c44987dfb",
+      "translation_sha256": "79a0ca5a124d084492d0cf5296bcd55a7d3e7fb7e08448c8f69a16d9947f518b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18
+      ],
+      "source": "### アタック<sub>(Attack)</sub>",
+      "translation": "### 起音（Attack）",
+      "source_sha256": "9ce474091cee97fd7babf2ad8b4615930d91443b411abc42cf02f66627453ed3",
+      "translation_sha256": "64038d2b4c4935a298bc1543df3316eba57525ea20d232c88029f81c9239db59"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        19
+      ],
+      "source": "多くの楽器は、鳴らした瞬間に音量のピークが来ます。でもモノによっては大なり小なり遅れてから音量のピークを迎えるものも存在します。この“演奏を始めてから音量がマックスに至るまでの時間”のことを、**アタック<sub class=\"eng\">Attack</sub>**といいます。",
+      "translation": "許多樂器發聲瞬間就達到最大音量，但也有些會稍晚才到峰值。從*開始發聲到最大音量的時間*，叫作**起音時間（Attack）**。",
+      "source_sha256": "4f0cd81332db71abc5c70a6ba76c9ed8d2ef612b371fe05fb713b8e9befe4b19",
+      "translation_sha256": "7fc0df2d00be4a3fe5aba4fa2286fce5a43562760f0941f3bfd78ed36c406dcc"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        20
+      ],
+      "source": "特に効果音なんかは、ｼｭﾜｰｰｰｯとだんだん音量が大きくなってくるものもありますよね。",
+      "translation": "音效常有這種慢慢湧上來、逐漸變大的聲音。",
+      "source_sha256": "598428163b610385c5e25044cd7eaa5eb058ec402f68f1965784bc1ef021282e",
+      "translation_sha256": "a932110b8f933ee3ab616c1559a4f7ec77027c31b442391617e38c928c32870b"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜起音時間\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始。Attack＝起音時間，箭頭標示從開始到音量達到峰值的時間。\nSQPROTECTED006TOKEN",
+      "source_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b",
+      "translation_sha256": "08b15ecd96b34e2b5b0ab3b9134ac08663c086bd105c0336e8cd790e86fb5dfb"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        23
+      ],
+      "source": "このような場合、この音はアタックが“遅い”といいます。あるいはキックのように即時で音量マックスになっているように見えるキック(バスドラム)の音でも、その鋭さには差があります。",
+      "translation": "這就叫起音慢。就算是看似立刻達到最大音量的大鼓，銳利程度也有差別。",
+      "source_sha256": "2c1f92f0884fcc588187168d9e55b6cb83dfddb97b5a6f19075d79d74bf1681f",
+      "translation_sha256": "e08e2999c73eda01e651e7fc6679eef66b02952c6637e177a53dd3b6373ae2d8"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        24
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        25
+      ],
+      "source": "こちらのふたつのキックの音色を比較すると、2個目の方は少しだけ音の立ち上がりに鈍さがあります。そこでその波形を拡大してよ〜〜〜〜く見てみると…",
+      "translation": "比較兩個大鼓，第二個起頭稍鈍。把波形放大，仔細看看……",
+      "source_sha256": "a00ec75e946314d547b88884b08df8f57043e2d2effd1fbf1578f639c8525a34",
+      "translation_sha256": "d6b44706277c630bead19253f1325cbaf988107098a76962fc1910f9dd5a9fba"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        26
+      ],
+      "source": "##### 1個目のキック",
+      "translation": "##### 第一個大鼓",
+      "source_sha256": "b4fc39907ed3cf8bd6f9516de953f7ec5d01f298ef79723432251565b107558a",
+      "translation_sha256": "d4bfe730207cc3e2e1a06c303ca73de04ffeb0884d8d25319a4412bb22b9dfa8"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        28
+      ],
+      "source": "##### 2個目のキック",
+      "translation": "##### 第二個大鼓",
+      "source_sha256": "c21330b46213010d85717c8ae30abe5ed6bc71371201dabc4c867cc144d2611d",
+      "translation_sha256": "a5d0e53866acb90c95c740a129558cc8e5c284807d53c60f83475018dce66ff6"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        30
+      ],
+      "source": "1個目が出だしの瞬間も瞬間に即座にピークを迎えているのに比べ、2個目の方はほんのわずかながら曲線を描いて、ピークまで時間をかけて到達していることが分かります。  \nこのような場合、2個目のキックのことをアタックが“鈍い”とか“弱い”とか形容します。キックの他にはボーカルもこの辺りがシビアで、発声の瞬間にピークを迎えないとアタックが鈍く感じられます。",
+      "translation": "第一個幾乎瞬間到峰值，第二個則有一點弧線，花很短的時間才到頂。  \n所以，第二個會被形容為起音較鈍、較弱。人聲也很敏感，如果發聲瞬間沒有明確起來，就會覺得起音不夠俐落。",
+      "source_sha256": "d511da3343b4207c945c9b9fda3ad0aedfa2507f72a6793a97cbb56355d0cf59",
+      "translation_sha256": "c3500e30c5bcb2403951e55caf8e191ed1ecdc626fdd4516473f8881b9f3e7b3"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        31
+      ],
+      "source": "ただもちろんアタックが鈍いのがダメなわけではなくて、それはその場面で求められるサウンド次第です。キックで言うと、ヒップホップなんかは「ﾎﾞｽｯ」って感じの鈍い音がダーティーでカッコよく聞こえる場面も多々ありますね。",
+      "translation": "當然，鈍不代表不好，要看場合。嘻哈裡「噗」一聲的大鼓，常有粗獷、很帥的味道。",
+      "source_sha256": "718bb625c6711c592d22e4dbbb63423243317158b9ae0f598f5b9b37a9a53c8d",
+      "translation_sha256": "7603dfa8a260bae058ad5f1fa34084124723ebc8b7ccb299f2c5fa1c577dd638"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        32
+      ],
+      "source": "### リリース<sub>(Release)</sub>",
+      "translation": "### 釋音（Release）",
+      "source_sha256": "e9cacb93758258d6a01b0f44c09587c5c0ebf0633300155ccf2acf94db95b298",
+      "translation_sha256": "23066dc48b39432ae51bcf74298ba30462bf99b087cbcf3984c8d141a4c8d172"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        33
+      ],
+      "source": "音がマックスを迎えた後は、音量はだんだんとしぼんでいきます。すぐ消えるものもあれば、長く残るものもある。この*演奏を終えてから音が消えるまでの時間*のことを、**リリース<sub class=\"eng\">Release</sub>**といいます。",
+      "translation": "聲音到達峰值後，可能很快消失，也可能留很久。從*停止演奏到聲音消失的時間*，稱為**釋音時間（Release）**。",
+      "source_sha256": "6bf428093dcf924c70d6a6193f910acab042785c75410cf5543d4045f83489b6",
+      "translation_sha256": "2b33ecdc9c88455e97c5880512ab23be137581b9d098dc052ee706228eb673c9"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        34,
+        35
+      ],
+      "source": "SQPROTECTED010TOKEN  \nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜釋放時間\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始。Release＝釋放時間；箭頭由釋放階段的起點延伸到音量消退。\nSQPROTECTED011TOKEN",
+      "source_sha256": "676eca82ba4c6f7ca012163d6b465bd3396f88414bd88ce73c1dbcf6ffba1719",
+      "translation_sha256": "b51976e93fcacd4e9f9d7d97fa576e90bdd511a6570099f0540c4903e622e324"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "例えばこちらは鐘の音。叩いた瞬間が音量のマックスなので、アタック時間はゼロです。そしてその後しばらくゴーンという鳴りが減衰しながら続くので、こういうすべり台みたいな形になる。その“すべり台”のところがリリース時間です。",
+      "translation": "例如鐘聲，敲擊瞬間到最大音量，可把起音視為接近零，之後「咚——」地慢慢衰減，形成像溜滑梯的形狀。這段尾巴，就是這裡所說的釋音。",
+      "source_sha256": "97020c2b12b7e36f5674826f122ee5c8b434e7f3eb26e313c378f453b6705610",
+      "translation_sha256": "e34aaf110c3b50b4ac88a7d78e3ee9de5e743ac1b92d2a1e3eedd77bcd0e3b50"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "鐘は極めてリリースが長い楽器の例ですね。リリースの長さは楽器によって様々で、それが音色の個性のひとつになります。",
+      "translation": "鐘是釋音很長的例子。不同樂器的長短不同，也是音色個性之一。",
+      "source_sha256": "52f196f709b67c18ca09591bdb1b322c6c253212208cffdcea872d4bc0a86ae6",
+      "translation_sha256": "d2600b4b57868b258a0c3c2130e9897448f376515379074efff37168b79e8bcb"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "順にマリンバ、シロフォン、ビブラフォンの演奏ですが、マリンバとシロフォンはリリースが短めで、対するビブラフォンはかなり長めです。",
+      "translation": "依序是馬林巴木琴（marimba）、木琴（xylophone）、顫音琴（vibraphone）。前兩者的釋音較短，顫音琴則長很多。",
+      "source_sha256": "462bdd9de0c8877db5d94c82680c64cae268c4048615aa4b84f7c35c91725c82",
+      "translation_sha256": "31f3108f07be727100ecbf650dc33e6596a86ef67a7e521df8db786c523a621d"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "### サステイン<sub>(Sustain)</sub>",
+      "translation": "### 持續音量（Sustain）",
+      "source_sha256": "a9bf448cfb2226fdb65616b66aca8d954fa808464f67be357614edce8136c5ba",
+      "translation_sha256": "18b889b578b91aaba69b87552d9821e4d9fb05b2dafb2051fdda6990d304571e"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "鐘のような打楽器は一度叩いたらそれで演奏行為は終わりですが、オルガンのような鍵盤楽器では、「鍵盤を押さえる→鍵盤を離す」という2段階の動作で演奏が完了します。管楽器も、「吹く→止める」の2段階がありますね。息が続く限りは、音をずっと持続していられる。この「*音を伸ばしている間の音量*」のことを、「**サステイン**」といいます。",
+      "translation": "鐘等打擊樂器，敲一下，發聲動作就完成；但管風琴是按鍵、放鍵兩階段，管樂器則是吹氣、停止。只要有氣，就能繼續發聲。*持續發聲時的音量*，稱為**持續音量（Sustain）**。",
+      "source_sha256": "7b6a1af17dbbfc0716c3eb2bc0603612c5edb35f704bf7fa70149ac6769c3b89",
+      "translation_sha256": "9de217ef5281a907640330302881525d2c1fc0cf8658948f7c8f5912c1d38d87"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42,
+        43
+      ],
+      "source": "SQPROTECTED013TOKEN  \nSQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED013TOKEN\n\n> [!note] 圖內文字譯註｜持續音量\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始；End.＝結束。Sustain＝持續音量，垂直箭頭表示維持的音量高低。\nSQPROTECTED014TOKEN",
+      "source_sha256": "73614bc4d49a4b5f33bca76f4419f1c5e086f0014949856418a34fc86166b8b3",
+      "translation_sha256": "dfe4b1a6f52b0b050bbe5e00136263a28ceeb079cbfe9327d20207fe206747e5"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        44
+      ],
+      "source": "オルガンは、最初の「アタック」の時からずっと音量が変わりませんから、オルガンのサステインはマックス、100%ということになります。これは割と珍しいタイプで、管楽器なんかであればやっぱり、息を吹き込むアタックの瞬間と比べると、*伸ばしている間は音量が落ちるのが基本*です。ずっと全力で吹いてたら、息切れしちゃいますからね。",
+      "translation": "管風琴從起音開始，音量就幾乎不變，因此持續音量可說是最大、100%。這種情況比較特別；管樂器相較起頭那一下，*持續時通常會稍微降低音量*，畢竟一直全力吹會喘不過氣。",
+      "source_sha256": "8eb4b70154e9d4475bea908c581295b5d20da99cca9969798644a893c7626fae",
+      "translation_sha256": "9aa420bb6965bcc169f90275d5c0bd6eb943acbc093094e9ce975580305b5f80"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        45,
+        46
+      ],
+      "source": "SQPROTECTED015TOKEN  \nSQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜銅管音色的持續音量\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始；End.＝結束。Sustain＝持續音量，垂直箭頭表示維持的音量高低。\nSQPROTECTED016TOKEN",
+      "source_sha256": "0a7aae601b8f2ac960f8dad6a34f09a16e7617ffcd97d91719174934062600e3",
+      "translation_sha256": "1979453cb529bd9d89b25c5058f03708fe34a274979c249a98efd4be5ce5b469"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "こちらは勢いよく吹いてから少し音量が小さくなるトランペットの例。この場合、サステインがやや小さくなっているということです。ピアノも、サステインペダルを踏めば音を持続させられるので、その際には似たようなエンヴェロープを描きます。",
+      "translation": "這是先強力吹出、再稍微收小的小號。這時持續音量就比較低。鋼琴踩延音踏板，也能讓音延續，形成相近的包絡。",
+      "source_sha256": "edcc8dda7d868e6001c781f02d75f1bef4004d778188e86b3a87311dad1a2b0b",
+      "translation_sha256": "16a00b20ee67c61451e0e6c14642bd8533e9a112495f3ad01b2a7ff120850836"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "やはり叩いた瞬間の音量と比べるとサステイン音量は若干落ちますね。100%のサステインを容易に保てる楽器は、オルガンの他にはヴァイオリンなどの擦弦楽器か、シンセサイザーといったところでしょう。そして打楽器では、「吹き続ける」「押さえ続ける」というような動作が不可能なので、サステインは基本的に存在しません。",
+      "translation": "和敲下的瞬間比，音量還是會下降。能輕易維持 100% 持續音量的，除管風琴外，還有小提琴等拉弦樂器，以及合成器。打擊樂器無法像持續吹、持續按那樣補充能量，因此基本上沒有同類的持續階段。",
+      "source_sha256": "2f8c4914f7acae4014ebb1c249c599b00f02c827479cb7b712295600ad7b205d",
+      "translation_sha256": "557a7b69b2d96baf6ec697729e006a2047b96fd5341ae47d8b8377a7861d68fb"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "### ディケイ<sub>(Decay)</sub>",
+      "translation": "### 衰減（Decay）",
+      "source_sha256": "27cb679c7f5d201ab74d3368927974c1c2404c502074dd060ed9b1514d70481b",
+      "translation_sha256": "093b51077da36978654e76464d8eb4e9d1dc8ed34324789f24f734ea1a7a5014"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "そうすると、サステインを持つ楽器においては、もうひとつ重要な要素が出てきます。それが、「アタック」でピークを迎えてから「サステイン」で安定した音量になるまでの時間です。",
+      "translation": "有持續階段的聲音，還有另一個因素：起音峰值到穩定持續音量之間，需要多久。",
+      "source_sha256": "74738a9c573cf439f018d16c7763bc3b42b0336d595d0f43a80dceee8df88647",
+      "translation_sha256": "65e4560245e80ce3fd939419abab4a075b2467758035ff207e88c942f7620a77"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        52
+      ],
+      "source": "同じブラス隊の演奏でも、音量MAXからすぐに減衰するものもあれば……",
+      "translation": "同樣是銅管，有些很快收小……",
+      "source_sha256": "cc410213fd955c0e07e08873b78f9a28ed495185869a460faf648645a876df3b",
+      "translation_sha256": "70c31d95c15e62ea495e1c76e9d8ddc631f844fb44b300bc632ed28764438aba"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "SQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED018TOKEN",
+      "source_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40",
+      "translation_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "逆に長い時間をかけてちょっとずつ音量が落ちていく場合もある。",
+      "translation": "有些則慢慢減弱。",
+      "source_sha256": "7744a346d35252bf31cfb40ec62b004e26c7f36aca1aa7aeddd55379c0a94b9c",
+      "translation_sha256": "01f5505fcd51a389ce9c1e219b4cd695528163994b9d6d390998f13227fb99f7"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56
+      ],
+      "source": "この「音量マックスの瞬間から、サステイン状態に至るまでの減衰時間」のことを、**ディケイ<sub class=\"eng\">Decay</sub>**といいます。すぐに減衰する音は「ディケイが短い」、ゆっくりと時間をかけて減衰する音は「ディケイが長い」と説明されます。",
+      "translation": "從*最大音量下降到持續狀態的時間*，叫作**衰減時間（Decay）**。快就是短，慢就是長。",
+      "source_sha256": "ca3dd2e7a115c1d0514a5e61e688139c12bb242b5acfa3096c4c938fdaaace23",
+      "translation_sha256": "5d86ef242536d0af19db655268896f9c1242ebd9c0cdd5c255e38622a04b18c5"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        57,
+        58
+      ],
+      "source": "SQPROTECTED020TOKEN  \nSQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED020TOKEN\n\n> [!note] 圖內文字譯註｜較短的衰減時間\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始；End.＝結束。Decay＝衰減時間，箭頭標示從音量峰值降到持續音量所需的時間。\nSQPROTECTED021TOKEN",
+      "source_sha256": "24e5db55f2b1654ac6496a8e2f08605c659136600f913ea813fa3dcd02449865",
+      "translation_sha256": "589ccf5811406946dc2bc27f11e661d439be96e07cdbc3995868a750496877ca"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59,
+        60
+      ],
+      "source": "SQPROTECTED022TOKEN  \nSQPROTECTED023TOKEN",
+      "translation": "SQPROTECTED022TOKEN\n\n> [!note] 圖內文字譯註｜較長的衰減時間\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始；End.＝結束。Decay＝衰減時間，箭頭標示從音量峰值降到持續音量所需的時間。\nSQPROTECTED023TOKEN",
+      "source_sha256": "67a1434614852965002b19dd5370d23a0cef908d4335bcd7bb79c78515f9ee55",
+      "translation_sha256": "6d3cdc1ef5c250d8dfd0a82c42f4df8cd528b30cb0dc932942ccc977db14fb74"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        61
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        62
+      ],
+      "source": "「ディケイ」は「リリース」と同じく音の減衰スピードに関する言葉ですが、ディケイが「演奏行為をしている間の音の減衰」であるのに対しリリースは「演奏行為を終えた後の音の減衰」であるという点が異なります。",
+      "translation": "Decay、Release 都涉及音量下降，但前者是在仍持續演奏時下降，後者則是停止演奏後的尾音。",
+      "source_sha256": "566d7370ba3483cb772586380dfd336bb189e4e95b6cad27ae5abe2f9441bfea",
+      "translation_sha256": "1921f8a2a5eb27e9a93ec3e707cc9aa0a2fc6d3d745018bc1ef6f1c81455a131"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        63
+      ],
+      "source": "#### 理論モデルと現実",
+      "translation": "#### 理論模型與實際樂器",
+      "source_sha256": "8ed42c9f1bf320dbf28cf99b87e06c920c2a62ef1eccadf19f3901a4df5bc281",
+      "translation_sha256": "18b71164921ce13e1d9d5b99fdf6d201b958d9b3669f6b9c885f3e197af09cc0"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        64
+      ],
+      "source": "ADSRは元来シンセの音作りという目的のために、音量変化を4つのパラメータに落とし込んだものです。現実の楽器演奏においては、この単純な言葉だけでは割りきれない部分もあります。",
+      "translation": "ADSR 原本是為了合成器聲音設計，把音量變化化約成四個參數。真實樂器有些情況，不能只靠這幾個詞劃分。",
+      "source_sha256": "94a5187781f495e2de8d48b04af2b7ea76973347add6c0f79c4978fdd63f4936",
+      "translation_sha256": "9c4ffede33056d9d1de0fdc1e168a01c78bad9712ce7a691df031f0eb9ce37b7"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        65
+      ],
+      "source": "例えば撥弦楽器や打弦楽器は、一生懸命音を伸ばそうとしても、ちょっとずつ減衰はしていきます。",
+      "translation": "例如撥弦、擊弦樂器，即使努力延長，音量仍會慢慢下降。",
+      "source_sha256": "d196c4fcfccac0278e164a445b02b66fa814788aad90f27b55d54501dd049902",
+      "translation_sha256": "afd04ae7b7956393bc408714d7626d6e23aa044f9f0b0563b31298ea4b9879a7"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "SQPROTECTED024TOKEN\nSQPROTECTED025TOKEN",
+      "translation": "SQPROTECTED024TOKEN\n\n> [!note] 圖內文字譯註｜鋼琴的持續階段疑問\n> 縱軸 Volume＝音量；橫軸 Time＝時間。Start!＝開始；End.＝結束。「Sustain…?」＝「這算是持續階段……嗎？」箭頭指向音量仍逐漸下降的中段。\nSQPROTECTED025TOKEN",
+      "source_sha256": "f696787f27a91f7bdf1679bf65275e1a366edaef953a6db311727f75afc79547",
+      "translation_sha256": "15305eb368f473af959afcd004623b81a9aa7c7cdf776acda913bf0b60b10c7b"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "ピアノには「サステイン・ペダル」という名前の、踏んでいれば鍵盤を離しても音を伸ばしてくれるペダルがありますが、たとえそのペダルを踏んでいても、楽器の構造原理的に必ず音は減衰します。でも感覚論で言えば、コレくらい長く伸ばせているのならちょっと音量が下り坂になっていたとしても「サステイン」のフェーズに入っていると捉えるのが普通でしょう。「サステイン・ペダル」という名前も嘘になってしまいますね。",
+      "translation": "鋼琴的延音踏板，讓放鍵後的聲音繼續，但因樂器本身的機制，仍會衰減。依聽感，能延續這麼久，即使音量稍降，通常也會把它視為持續階段；不然「延音踏板」的名稱都好像不成立了。",
+      "source_sha256": "4da57fa5b2cf8e883a19f6b67e2f2f058d0b65901d965b58509befc6c4823a3a",
+      "translation_sha256": "ef52188582699b29360659e692b1138347d57d19a5d5b32298e56287d38e0900"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69
+      ],
+      "source": "他にも例えばシンバルの場合、叩いた後の「シャーン」という鳴りは、叩き終わった後なので「*リリース*」の時間と言ってよさそうですが・・・",
+      "translation": "再例如鈸，敲完之後的「鏘——」，照定義好像是*釋音*……",
+      "source_sha256": "0e61f83a3d3e31721fb46b8014de544a930198aa3ba0c7988e95944df3ddb5c7",
+      "translation_sha256": "b34ec8e3d12870f85969e4b687e9df9340b5dbf6f071af130531c6115ca59e45"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        70
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED041TOKEN)",
+      "source_sha256": "1a214459ab33d6bc0e1fc228e705f98f855964bd76658e05cf02fe4034e80025",
+      "translation_sha256": "1a214459ab33d6bc0e1fc228e705f98f855964bd76658e05cf02fe4034e80025"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        71
+      ],
+      "source": "でもこうして演奏者の説明を聞くと、叩いた後の動かし方も立派な「演奏」の一部だし、身体にシンバルをあてて鳴動を止めた瞬間が「演奏の終わり」とも言えます。そうなると、「シャーン」部分は「ディケイ」という感じもします。これらの言葉はあくまでもシンセ向けに用意された言葉なので、こうして他楽器に当てはめる場合には、あまり細かくは考えすぎないのがよいでしょう。",
+      "translation": "但從演奏者的說明可看出，敲完後移動鈸，也是演奏的一部分；把鈸靠身體止音，才算結束。這樣又像是衰減階段。這些詞原本為合成器設計，拿來分析其他樂器時，不必太鑽牛角尖。",
+      "source_sha256": "db09a128c25a64278a07adc5e1d7cf75a4123464363bcafc165445b350a876ff",
+      "translation_sha256": "83101e9a81802aba964a448b97beb3f90f1ff5e1469a6e117cf3af49255f3552"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        72
+      ],
+      "source": "### ADSR",
+      "translation": "### ADSR",
+      "source_sha256": "b632d46e517b5502e2165a6f1491230c83687d733b9e1d248b086fa405dffa21",
+      "translation_sha256": "b632d46e517b5502e2165a6f1491230c83687d733b9e1d248b086fa405dffa21"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        73
+      ],
+      "source": "さて、大事な言葉はここでひととおり説明を終えました。改めて時間軸順に言葉をまとめると、以下のようになります。",
+      "translation": "重要術語都介紹過了，按時間順序整理如下。",
+      "source_sha256": "4de92811ed137b0cc12cda8a99c39744c1c70110f75406ec9ab7f5892cd532cf",
+      "translation_sha256": "83bbabe871f1ab0dd59a6aaf4aeb431558a44cfdab4e3e1bf96b827fd2d4a504"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        74
+      ],
+      "source": "| 段階 | 説明 |\n| --- | --- |\n| アタック | 演奏行為を始めてから、音量が最大に至るまでの時間 |\n| ディケイ | 音量のピークに到達してから、サステイン状態に移行するまでの時間 |\n| サステイン | 一定で音量が保持されるときの、その音量。ピーク音量に対する割合で示すのが一般的 |\n| リリース | サステイン状態を終えて音が減衰していき、消えるまでの時間 |",
+      "translation": "| 階段 | 說明 |\n| --- | --- |\n| 起音 Attack | 開始發聲到最大音量所需時間 |\n| 衰減 Decay | 峰值下降到持續音量所需時間 |\n| 持續 Sustain | 持續階段的音量，通常以相對峰值的比例表示 |\n| 釋音 Release | 結束持續發聲後，逐漸消失所需時間 |",
+      "source_sha256": "4a3cd37fad9698ec71892f876cf597de489c57ba94f5276928934e7e45e365c5",
+      "translation_sha256": "8f3e5c3ca9eee08687fb4b4890e3fe7264c43dbb776274de9c9b02234820977e"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75
+      ],
+      "source": "そしてこの4つは、よくそれぞれの頭文字を並べて**ADSR**という略称で呼ばれています。またこの各段階は**ステージ<sub class=\"eng\">Stage</sub>**と呼ばれ、「アタック・ステージ」「サステイン・ステージ」などと表現します。",
+      "translation": "四個字的字首合起來，就是 **ADSR**。各段稱為**階段（Stage）**，例如起音階段、持續階段。",
+      "source_sha256": "cb22a561aca4b3d327d911463966d5bd53bc1bef53288902baf04eb576060c9f",
+      "translation_sha256": "339081ae2218f988dcbd6842d9eb16c4b1d63cca845b2698898e79aced573da5"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        76,
+        77
+      ],
+      "source": "SQPROTECTED026TOKEN",
+      "translation": "SQPROTECTED026TOKEN\n\n> [!note] 圖內文字譯註｜ADSR 四個參數\n> 縱軸 Volume＝音量；橫軸 Time＝時間。\n> - Attack：起音時間。\n> - Decay：衰減時間。\n> - Sustain：持續音量；綠色箭頭畫在縱向，表示音量高低。\n> - Release：釋放時間。",
+      "source_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab",
+      "translation_sha256": "31525c8e9b650fdec313a3c103e8e67d784c234528930b2c6043ee9151cd25cf"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        78
+      ],
+      "source": "サステインだけは「時間」ではなく「音量」を指すという点に要注意。場合によってはこのあたりをより厳密に論じるために、サステイン時の音量のことを「*サステイン・レベル*」、サステイン・ステージを続ける長さを「*サステイン・タイム*」と呼び分けることもあります。",
+      "translation": "特別注意，只有 Sustain 指音量，不是時間。需要更精確時，會分成*持續音量（Sustain level）*與*持續時間（Sustain time）*。",
+      "source_sha256": "309d5f6953f709223a3055acd9526163976be43e3354e4a0ca84098165c999dc",
+      "translation_sha256": "fbcd06046322c76361bc147fd8f8af85426c15238f6454474b6eb03e9a083ef8"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        79,
+        80
+      ],
+      "source": "SQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED027TOKEN\n\n> [!note] 圖內文字譯註｜區分持續音量與持續時間\n> 縱軸 Volume＝音量；橫軸 Time＝時間。\n> Attack＝起音時間；Decay＝衰減時間；Release＝釋放時間。\n> Sustain Level＝持續音量，是圖中綠色的垂直箭頭；Sustain Time＝持續時間，是圖中綠色的水平箭頭。",
+      "source_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8",
+      "translation_sha256": "f4d4ab6d0dd592d1e6cbdfc61cc15ff29220d7be1bcfe450ac816464c0a5e707"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        81
+      ],
+      "source": "この4つが、アンプリチュード・エンヴェロープを分析する基本のモノサシとなります。そしてエンヴェロープはシンセサイザーに限らず全ての音色にとって重要なパラメータなのです。",
+      "translation": "這四個參數，是分析振幅包絡的基本工具。包絡不只對合成器，也對所有音色很重要。",
+      "source_sha256": "64466dc44052f06523ad007eabcb718d78ff8961293d13b7ebf165f918111825",
+      "translation_sha256": "7c49fd4e2080c1e87a3b4a4572cc646bcb56e91f61d7a3e5052c0c9189770d71"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        82
+      ],
+      "source": "## 3.スペクトログラム",
+      "translation": "## 3. 時頻譜",
+      "source_sha256": "ad870668591b919ef7cef19574f3fa064419342f1b3ae1ab1a6be9722ea91fd1",
+      "translation_sha256": "9dbf39594c9fa897a46bcb94b8c2d867fc8a3571738e140296974a90cfe9e88e"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        83
+      ],
+      "source": "そんなわけで、前回お話しした「周波数成分」と、今回話した「アンプリチュード・エンヴェロープ」が音色の主たる構成要素です。",
+      "translation": "上一單元的頻率成分，與這次的振幅包絡，都是音色的主要構成因素。",
+      "source_sha256": "1f44fcaab53f251af2639963ad36b98f2c0132cb3bc35d1de196f351e6222901",
+      "translation_sha256": "a3858f5914b128ac8ddd755df06109713b26e0bb0a1f7b7db4e08618ce5ba4a8"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        84
+      ],
+      "source": "しかももっと厳密に言えば、この音量の変化というのはトーン全体の総音量に限った話ではなく、「最初にノイズがザッと鳴って、その後は高次の倍音が減っていく」といったように、**各周波数帯ごとにバラバラに変化していく**のが普通です。周波数成分を一定に保てるのは、決まった波形を出し続けるシンセサイザーくらいのものです。",
+      "translation": "更精確地說，音量變化不只是整個聲音一起變大、變小，而是**各頻帶分別變化**。例如開頭先有噪音，接著高次諧波逐漸減少。能把頻率成分長時間維持不變的，主要是持續生成固定波形的合成器。",
+      "source_sha256": "5a8ef0d3006fb53e01730005e96ca277d56b3bd5bbebf4094e2a910f21257d31",
+      "translation_sha256": "23cf0e8de27ee3fef29f5f40e577f75b3724d0d2c5dded049855fc8d635100fd"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        85
+      ],
+      "source": "そうなると、各周波数帯の成分が時間とともにどう変化していくかをビシッと一覧できるグラフみたいなものが欲しくなりますよね。それを実現してくれるのが、**スペクトログラム<sub class=\"eng\">Spectrogram</sub>**という表示方法です。百聞は一見にしかず、モノを実際に見てもらいましょう。",
+      "translation": "於是，我們會想要一張圖，同時看清各頻率隨時間的變化。這就是**時頻譜（Spectrogram，也稱聲譜圖）**。直接看最清楚。",
+      "source_sha256": "5bf0ff075f732c16747e5ee96279166563838450ebc3ac9c48cb78c06954cc0b",
+      "translation_sha256": "f7934c3be5b4082f0986739e41c3e48304b7abb131c7922460a21de95a51a13b"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        86,
+        87,
+        88
+      ],
+      "source": "ピッチが上がって下がるサイン波SQPROTECTED028TOKEN\nSQPROTECTED029TOKEN",
+      "translation": "音高先上升、再下降的正弦波\n\nSQPROTECTED028TOKEN\n\n> [!note] 圖內文字譯註｜正弦波的聲譜圖\n> Frequency（Hz）＝頻率（赫茲）；Time＝時間；Spectrogram＝聲譜圖；Select a source＝選擇音源。\nSQPROTECTED029TOKEN",
+      "source_sha256": "42bd19fc42d5ee2d2548fabae03e1c14cbb96a67ce30c77f9f6f8abbbc328b12",
+      "translation_sha256": "299e5db1839f0939ba3900c37cd5eb7db7b0bd98bc48e2b175f3584b65475eba"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        89,
+        90,
+        91
+      ],
+      "source": "ゆっくり減衰していくノコギリ波SQPROTECTED030TOKEN\nSQPROTECTED031TOKEN",
+      "translation": "慢慢衰減的鋸齒波\n\nSQPROTECTED030TOKEN\n\n> [!note] 圖內文字譯註｜鋸齒波的聲譜圖\n> Frequency（Hz）＝頻率（赫茲）；Time＝時間；Spectrogram＝聲譜圖；Select a source＝選擇音源。\nSQPROTECTED031TOKEN",
+      "source_sha256": "b4663738d517fdd5db96545feacdf68a484322e226d1d900b154242eb529201e",
+      "translation_sha256": "007eb4305aa3be580d1a4a10f5a495d4747007e602ca592c336060ff72242c35"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        92
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        93
+      ],
+      "source": "スペクトログラムは以下の方法で音の周波数成分の変化を可視化したものです。",
+      "translation": "這種圖的讀法是：",
+      "source_sha256": "0b0150be96064fd4d46d4179c4fa6ea36f3d0571b7aa4f822b40f8eccd069aa0",
+      "translation_sha256": "9b3dfc66be1411e12c3c44ec9f4820e967c2cd7b95e1cca71fcf170c05e23529"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        94
+      ],
+      "source": "- 横軸は時間の軸。左から右へ流れる時間を表す。\n- 縦軸は周波数の軸。上へ行くほど高周波数帯域を表す。\n- 色はその周波数成分の強さ。黄色に近づくほど強く、紫は弱い。",
+      "translation": "- 橫軸是時間，由左往右。\n- 縱軸是頻率，往上越高。\n- 顏色代表各頻率成分的強弱；這些範例中，越黃越強，紫色較弱。",
+      "source_sha256": "b0eaa46991072fce339e0558afaee433298010fca719251cf893fa312baa83e1",
+      "translation_sha256": "f62e9e6bf6f7d9de37941767ab161adf90874b7c930c880b389f4584f38915a3"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        95
+      ],
+      "source": "だから基音しか周波数成分を持たないサイン波は、ほとんど真っ黒です。鳴っているメインの周波数のところだけが光って、ピッチが上がったらその線も上がるし、ピッチが下がったら線も下がっていく。そんなグラフになります。  \n一方でノコギリ波は単音の中にたくさんの倍音が含まれているので、ひとつ鳴らしただけでグラフがバアっと色づきます。そしてよく見ると、高周波域へ進むにつれて色が暗くなって、倍音成分が少なくなっていっていることが分かります。",
+      "translation": "正弦波只有單一頻率，所以畫面大多很暗，只有發聲的頻率位置亮起。音高上升，亮線就往上；下降，線也往下。  \n鋸齒波有許多諧波，單獨一個音就會讓圖上出現多條亮線。仔細看，越高頻越暗，表示高次成分較少。",
+      "source_sha256": "1fbc19253ab07a7c63f2df7b94db52c12351de5b6af19b9fcaa110057c0359e4",
+      "translation_sha256": "afd290ce3ecf3c0040d285f2ebdb92dbcb2842db3efa65913a08a18fa0f015c1"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        96
+      ],
+      "source": "より変化の複雑な音色を調べると、スペクトログラムも複雑な動きを示します。",
+      "translation": "分析更複雜的音色，圖形也更豐富。",
+      "source_sha256": "180b22a461e10a5c41e1adf0f88780545bd2546ec4cc1a865affce4548a8becf",
+      "translation_sha256": "e2524f163026f89c418b4691bcd1cff35a9b0aa81e6a5dedad45f1d77c67b55f"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        97,
+        98,
+        99
+      ],
+      "source": "ピアノの音SQPROTECTED032TOKEN\nSQPROTECTED033TOKEN",
+      "translation": "鋼琴聲\n\nSQPROTECTED032TOKEN\n\n> [!note] 圖內文字譯註｜鋼琴的聲譜圖\n> Frequency（Hz）＝頻率（赫茲）；Time＝時間；Spectrogram＝聲譜圖；Select a source＝選擇音源。\nSQPROTECTED033TOKEN",
+      "source_sha256": "0a4a22836bb383f5d2784f51e77731f43299094da5135991deb56324041232f9",
+      "translation_sha256": "73637bb32b86d2f98ade9159707d01e7a965379d0633f25e67e98c440c1e7cb7"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        100,
+        101,
+        102
+      ],
+      "source": "波形が変化するシンセサイザーの音SQPROTECTED034TOKEN\nSQPROTECTED035TOKEN",
+      "translation": "波形持續變化的合成器\n\nSQPROTECTED034TOKEN\n\n> [!note] 圖內文字譯註｜合成器音色的聲譜圖\n> Frequency（Hz）＝頻率（赫茲）；Time＝時間；Spectrogram＝聲譜圖；Select a source＝選擇音源。\nSQPROTECTED035TOKEN",
+      "source_sha256": "19af444af6552f6b89051e8f0fed643937834f00ae764406f8fc9261aa44fbed",
+      "translation_sha256": "9c58e5a8388574f6bef1e5b7c1a4e958cfbc2e0bf95ddffea0632f8c78c4368d"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        103
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        104
+      ],
+      "source": "ピアノの音は、ノコギリ波と比べて様々なムラや揺れのようなものがあり、減衰の仕方も一様でなく、こうした繊細な周波数成分の変化が有機的なあの音色に繋がっていることが分かります。一方でシンセもシンセで、波形をウネウネと変化させることで、周波数成分にも面白い変化を作ることができます。偶然にもそのスペクトログラムは、ニワトリのオバケの顔みたいになりました……🐓  \nスペクトログラムは、音の時間的な変化を目に見える形にしてくれる、いわば“音の肖像画”のような存在なのです。",
+      "translation": "鋼琴比鋸齒波有更多不均勻、波動，衰減也不是一致的。細微的頻率變化，形成它自然的音色。合成器則可透過持續改變波形，製造有趣的頻譜變化；這次的圖，剛好像一隻幽靈雞的臉……🐓  \n時頻譜把聲音的時間變化畫出來，就像聲音的肖像。",
+      "source_sha256": "50f8c2063610b13a865ee6f61686d45a2f41d398a2915227f22ffd47f2a89808",
+      "translation_sha256": "705dfed2d947df8b21c64c913740617ede4e3cd4b8794380ba40d0c9fbae8ead"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        105
+      ],
+      "source": "もちろん単音だけでなく楽曲全体をスペクトログラムにかけることもできて、特に五線譜で表せない電子音楽なんかを可視化するのには欠かせない存在となっています。",
+      "translation": "除了單音，也能分析整首音樂，尤其在把無法用五線譜表示的電子音樂化為圖像時，更是不可或缺。",
+      "source_sha256": "90723b004157b8c84fe4ad421b3ef90f22de105e44e197d5f768d9dd475fd2ba",
+      "translation_sha256": "702ba7dbe8c7cb9bf1a9728f40ec1b35a201c71f6679f55110c6a0a75be39491"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        106
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "source_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8",
+      "translation_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        107
+      ],
+      "source": "こちらは前衛的な電子音楽アーティスト、Aphex Twinの通称『Equation』という楽曲を丸ごとスペクトログラムで分析表示しているようすです。とても五線譜には書けないような音楽の姿を、スペクトログラムが形にしてくれています。ドラムの低音が入るとグラフの下の方が明るくなり、静かなパートでは全体的に暗くなるなど、曲の周波数成分の構成が絵になっている様子がよく分かると思います(特に4:04以降が視覚的に分かりやすいです)。",
+      "translation": "這是把前衛電子音樂人 Aphex Twin 通稱〈Equation〉的作品，整首轉成時頻譜。難以寫成樂譜的聲音，在這裡成了形。鼓的低頻出現，下方就變亮；安靜段落，整體變暗。特別是 4:04 之後，很容易看出圖像與聲音的對應。",
+      "source_sha256": "8dd0ccf2cf7d3af7293f3590b48a2529975c25cfebe3fe398136c9fb7a58b839",
+      "translation_sha256": "37383a8e17526a98f833c42b3763b36f059f17e41a7cf23316d360567d54802c"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        108
+      ],
+      "source": "近年ではEDMを分析する学術論文で楽譜の代わりにスペクトログラムが使われたりもしていて、ある意味これは“電子音楽にとっての楽譜”だとも言えるかもしれません。",
+      "translation": "近年也有分析 EDM 的論文，以這種圖代替樂譜。某種意義上，它也像電子音樂的樂譜。",
+      "source_sha256": "d2dbc2426c17332afbbe00d9a85909362cbfaca25056ebecb3b46b2388bc31b6",
+      "translation_sha256": "30b0c1f791df4c305563492ba91bccad1ce3d057df8c7aa4314b02bc1b331777"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        109
+      ],
+      "source": "## 4. 音楽の三要素、そして…",
+      "translation": "## 4. 音樂的三要素，以及……",
+      "source_sha256": "26f25fd4a539672cd53ebd067f98964f8f24a17ba31ec6b6ed059eaa0c579263",
+      "translation_sha256": "c17dadb2540afe129180386c44666df106421efd8d4ca3f1c6bb087a131d3730"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        110
+      ],
+      "source": "#### 耳をアップデートしよう",
+      "translation": "#### 更新你的耳朵",
+      "source_sha256": "7b5553fc5fb440a8b780ee22ac4889ca986aaaa45514212a41b70bae99f57f3d",
+      "translation_sha256": "9a11711f390044198a376118193a067a592a9265ba2eb94ff86315967bfae6d8"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        111
+      ],
+      "source": "さて、「序論」で“音に関する言葉を知らなければ、音楽はよく視えないし、記憶できない”という話がありました。今回のアンプリチュード・エンヴェロープはまさにそうです。この概念を知るだけで、音楽を聴いたときに入ってくる情報量が大きく変わります。",
+      "translation": "序論說過，不懂描述聲音的語言，就不容易看清、記住音樂。振幅包絡正是好例子：只要認識這個概念，聽音樂時接收到的資訊就會不同。",
+      "source_sha256": "5e8bc0eced2de6aa2766308f086726ba415094da6e0d7977119d90e87f2e4057",
+      "translation_sha256": "fd1882acd82f17b1fd2b9b7a7eea0f3338558660ba8315f33396ab841fa8ede6"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        112
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED043TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED043TOKEN)",
+      "source_sha256": "b27d623d7a76d22d27a26de111bb91af4d1bcad7a6ac673e4f004e0006bfa471",
+      "translation_sha256": "b27d623d7a76d22d27a26de111bb91af4d1bcad7a6ac673e4f004e0006bfa471"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        113
+      ],
+      "source": "こちらは一般人には「何が良いのかわかんない」などと言われてしまいそうな、先鋭的な電子音楽です。しかし今一度耳を傾けると、それぞれのエンヴェロープがどれほど繊細に構築されているか、その丹念さに驚かされるはずです。ディケイが短くアタックを際立たせている音、単調にサステインしている音、アタックが遅い音、リリース・ゼロで瞬時に消える音、一度減衰してからまた大きくなる音……。多彩なコードが曲に彩りをもたらすのと同じように、多彩なエンヴェロープもまた曲に彩りをもたらします。エンヴェロープは単なる音色作りの問題ではなく、音楽のグルーヴ感や心地よさにも大きく影響してくるのものでもあるのです。",
+      "translation": "這種前衛電子音樂，一般人可能覺得「不知道哪裡好聽」。但再聽一次，就會發現各包絡設計得多細緻：衰減很短、凸顯起音的聲音；平穩持續的聲音；起音很慢的聲音；釋音為零、立刻消失的聲音；先小再大的聲音……就像不同和弦帶來色彩，不同包絡也能豐富歌曲。它不只是音色製作，更會影響律動與舒服程度。",
+      "source_sha256": "05dcdc792d12f2bd6783bd223a509bd18589354c1b33797073e82a8cf2e5a28e",
+      "translation_sha256": "b04d13317c08a5e5c81ffc276d9086d48814a9d88dc61695d0afb2392e6da671"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        114
+      ],
+      "source": "エンヴェロープは音楽にとって超・超・超重要な概念です。ある意味で音楽の核と言ってもいいかもしれません。なぜなら、ハーモニーやメロディがない音楽や明確なリズムのない音楽は存在しえても、*エンヴェロープがない音楽なんて想像しがたい*からです。エンヴェロープとはつまるところ音波の振幅の大きさの変化。そして音楽が空気の振動から生まれるものである以上、エンヴェロープは音楽の最も根源的なところにあるパラメータと言えます。",
+      "translation": "包絡非常、非常重要，某種意義上甚至可說是音樂核心。因為可以有沒有和聲、旋律或明確節奏的音樂，卻很難想像*完全沒有包絡的音樂*。它說到底，就是聲波振幅的變化；既然音樂由空氣振動傳來，包絡便是很根本的參數。",
+      "source_sha256": "a37e25a540375f2500f9795799246946ac788058edb6723f315400bf70b6fbe0",
+      "translation_sha256": "5c47e4fc43212afab19bd3261e7a37f491f162e97b9aa664c8e55fcf17101bc9"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        115
+      ],
+      "source": "#### 理論という光が、ときに目をくらませる",
+      "translation": "#### 理論的光，有時也會讓人看不清",
+      "source_sha256": "0e6a87a5b329854e7b8ea84db22ca18f8e2c973324e7a9f195fcb582cd141ca6",
+      "translation_sha256": "de0c1e531cd108943e925aac80971e35341bccba5b4a2ad0a9789aa09e53c388"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        116
+      ],
+      "source": "一般的な音楽理論のコンテンツでは、音色に関するトピックは限られています。それはこのサイトでも同じこと。しかし、それは音色が音楽にとって重要ではないという意味では全くありません。実際にはむしろ逆で、音色の領域があまりにも奥深すぎるがゆえに、理論構築のうえでは無視せざるを得ないのです。  \nたとえば単に和音を鳴らすだけでも、ギターと人間の声とでは条件が大きく異なります。ある楽器では許容できない濁りに聴こえるハーモニーが、別の楽器では神秘的な美を伴って聴こえるなんてことが、実践の場ではあります。でもそこまで考慮して話をしだすとキリがないから、そういう情報は削ぎ落として理論化しています。",
+      "translation": "一般樂理對音色談得不多，本站也一樣。但這絕不表示音色不重要，反而是它太深，建立理論時，只能先省略許多細節。  \n例如同一個和弦，吉他與人聲的條件差很多；某件樂器奏得混濁難接受，另一件卻可能神祕又美麗。若全部納入，就談不完，所以理論會先抽掉這些條件。",
+      "source_sha256": "794893615018b5858267968c2034aff36a792070a56581d5180ce6a4342ece11",
+      "translation_sha256": "1d469d9152ef905c8d26b8cc9873e9c338281a3f55a98879d975b4d97d536e2d"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        117
+      ],
+      "source": "メロディ・ハーモニー・リズムはよく「音楽の三要素」と言われますが、ここでいう三要素というのは、例えばおにぎりの三要素——ごはん・具・のり——のように、独立分離した3つを足し合わせたら100%になるような、そういう類のものとは全く違います。メロディ自身もリズムやハーモニーの要素を有しているなど互いに重なりがあるし、この3つが音楽の全てではないので、3つを足しても100%にはなりません。",
+      "translation": "旋律、和聲、節奏常被叫作「音樂三要素」，但不像飯糰的米飯、餡料、海苔，三個互不重疊、加起來就百分之百。旋律本身也有節奏、和聲的面向，三者相互重疊，而且它們不是音樂的全部。",
+      "source_sha256": "4f6e8c77a8fc2ae57462a7e2ae07f521f86f6ad425b23aa1be46bbbc42b546f1",
+      "translation_sha256": "412d10acadd91515f348a4a357a498923cf457cd449795530fc8b1c9d5054c1a"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        118
+      ],
+      "source": "つまり音楽の三要素というのは、音楽の構成要素というよりは、*抽出要素*に近いのです。音楽というふしぎな存在から、かろうじて理論化できそうなところを選んで抽出してきたもの、それがメロディ・ハーモニー・リズムです。",
+      "translation": "所以，與其說構成要素，更像是*抽取出來的觀察面向*。從音樂這個奇妙存在裡，挑出較能系統化的部分，就形成旋律、和聲、節奏理論。",
+      "source_sha256": "1b900297d5d028aee2049a280b3eeae2e0e1873c23be4adb5f1090db703a87e0",
+      "translation_sha256": "f6bce079f48af588ec495f2cc5d06b46f7befede0d0e6e016e90753311914479"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        119,
+        120
+      ],
+      "source": "SQPROTECTED036TOKEN",
+      "translation": "SQPROTECTED036TOKEN\n\n> [!note] 圖內文字譯註｜把音樂看成三層積木的圖\n> 外框「音楽」＝音樂；三層由上到下為「旋律」「和聲」「節奏」。人物說：「與其說是這樣……」，意思會接續到下一張圖。",
+      "source_sha256": "b19758f4a92a066f45b0250c229bfc5ba2af1a20aadefad0afb8ed7094e20f84",
+      "translation_sha256": "02e6f528a713cd896b418225b90622fae86dbdc94b27fde4d4cff32ff76cc627"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        121,
+        122
+      ],
+      "source": "SQPROTECTED037TOKEN",
+      "translation": "SQPROTECTED037TOKEN\n\n> [!note] 圖內文字譯註｜從不同角度理解音樂\n> 中央「音楽」＝音樂；周圍標籤為「旋律」「和聲」「節奏」。人物說：「應該是這樣。」箭頭表示從音樂的不同側面擷取這些面向。",
+      "source_sha256": "76a4edaf8a06085978ff53131ebd2c3ce43dc0c39e08fc95e5d63f2eb7091a4d",
+      "translation_sha256": "00549f7dc2cbed4749b5ba12e38dd2bc414cd7842570f32305d5e8952c933e23"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        123
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        124
+      ],
+      "source": "この三要素は、音楽を見つめる「着眼点」だとか、音楽を切り取る「側面」の一種だとか言ってもいいと思います。このサイトもこの先メロディ編・コード編・リズム編に分かれていますが、それは*決してこの3つだけで音楽が成り立っていることを意味しません*。",
+      "translation": "也可以說，它們是觀察角度，或切取音樂的側面。本站接下來分成三篇，*絕不代表音樂只由這三者組成*。",
+      "source_sha256": "32391b374dbcb726e5e4073ad439b1c50983c3065a2d3f2beb701ce244eaedec",
+      "translation_sha256": "add22602a0f64295b19f5720e1fa16dd8dfe4015fe161eddf98b031b91018a06"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        125
+      ],
+      "source": "音楽理論に精通してくると、どうしても理論で体系化された範囲ばかりに無意識的に注目してしまうことが起こりがちです。しかし、**楽譜に表れない情報のなかにも音楽の本質が宿っている**ということを忘れないでいてほしい。そのような意味もこめて、準備編の最後にこの音色のトピックを扱いました。",
+      "translation": "熟悉樂理後，容易不自覺只注意理論整理過的範圍。但請記住：**樂譜未呈現的資訊裡，也蘊藏著音樂的本質。** 準備篇最後安排音色，就是希望傳達這一點。",
+      "source_sha256": "730f3c813ab4aab770217af45d5cf4ce451494ba1cbd4585a2c78f886add1f83",
+      "translation_sha256": "2a26077c5a2051c0b5f377bc6361984f6e9954c4d6957da9f30c246d267ab59e"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        126
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        127
+      ],
+      "source": "- アンプリチュード・エンヴェロープとは、音量の時間的変化を曲線で表現したものです。\n- シンセサイザーにおいてエンヴェロープは一般的にアタック・ディケイ・サステイン・リリース（ADSR）の4段階に分けられ、他の楽器においても分析の目安として有用です。",
+      "translation": "- 振幅包絡，是用曲線呈現音量隨時間的變化。\n- 合成器通常以起音、衰減、持續、釋音四階段，也就是 ADSR 描述；分析其他樂器時，也可作為參考。",
+      "source_sha256": "4fe759debe14c406b5741fc4778f2ccb9235338133bc7e4239fc576ff40e08be",
+      "translation_sha256": "e2fa998bac3a5118c883df30aec0f92b90dea163650161632af31362c08d3d75"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        128
+      ],
+      "source": "SQPROTECTED038TOKEN",
+      "translation": "SQPROTECTED038TOKEN",
+      "source_sha256": "3989df4d985ecf0e5cfc8eb40c95d48534b76a640263882efd0d331c98b61196",
+      "translation_sha256": "3989df4d985ecf0e5cfc8eb40c95d48534b76a640263882efd0d331c98b61196"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        129
+      ],
+      "source": "さて、準備編はこれで完了です！ ここからコード編、メロディ編、リズム編。どこへ進むのも自由です。実践を交えながら、生きた音楽理論を身につけていってください。",
+      "translation": "準備篇到此完成！接下來要進和弦、旋律、節奏哪一篇，都由你決定。搭配實作，讓樂理真正活起來吧。",
+      "source_sha256": "cc5a22cab397515e3e1431ec4ba2b1166d738283d969bb03334bb64584674ae8",
+      "translation_sha256": "168cdf2ef3dfe68e6552e8b54e808c44cded64dc8b5196cf93ba048b69b0e55a"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

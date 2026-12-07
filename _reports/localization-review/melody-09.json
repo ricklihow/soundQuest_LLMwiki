@@ -1,0 +1,984 @@
+{
+  "section": "melody",
+  "unit": 9,
+  "review_notes": [
+    "逐段核對安定／不安定、Re／La 中傾向、第一／第二解決、延遲解決、三組聆聽例子、調性引力、慣性、小調、當下和弦與八則註腳。",
+    "完整重譯 Solomon 與 Larson 引文；恢復 La 直接解決的論述、兔子比喻、〈茎〉禁則與魔性魅力，以及 Fa→Sol／Si 長音的具體表現例子。",
+    "2026-11-29：目視核對原圖，新增 6 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/09-body.md": "fa7d7043c013bf5c1f0e39a58b4909bb7238212e9b7034af7d7d6b01b5a237fe",
+    "_sources/melody/09-translation-template.md": "38a0f6ca11ce2faddd7f1be408c5df35e9f1b1ee14a9344ca42c8762d55a346c",
+    "_sources/melody/09-zh-draft.md": "047380cae3a9a6a9018d9340e854f2294149d9c74c46f5f1f9960364e325aecf",
+    "03-旋律篇/01-結構拆解/zh-TW/09-調性引力論①傾向性與解決.md": "2bbb89e2fec343543a19304e595793052b646152beeffbac82927f7f004d7696"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.546666+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/09-body.md",
+      "sha256": "fa7d7043c013bf5c1f0e39a58b4909bb7238212e9b7034af7d7d6b01b5a237fe"
+    },
+    "template": {
+      "path": "_sources/melody/09-translation-template.md",
+      "sha256": "38a0f6ca11ce2faddd7f1be408c5df35e9f1b1ee14a9344ca42c8762d55a346c"
+    },
+    "draft": {
+      "path": "_sources/melody/09-zh-draft.md",
+      "sha256": "047380cae3a9a6a9018d9340e854f2294149d9c74c46f5f1f9960364e325aecf"
+    },
+    "published": {
+      "path": "03-旋律篇/01-結構拆解/zh-TW/09-調性引力論①傾向性與解決.md",
+      "sha256": "2bbb89e2fec343543a19304e595793052b646152beeffbac82927f7f004d7696"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "ちょっと前に音の「傾性」について説明しました。半音での進行先が存在するファとシは、その方向へ進んで解決しやすい傾向、すなわち「傾性」を持っているという話です。",
+      "translation": "前面介紹過傾向性：Fa、Si 有鄰近半音可解決，常朝那個方向走。",
+      "source_sha256": "1ba9534e1b877b55d28040fc9d4e9be55e3461001f610352daa280b951b8d471",
+      "translation_sha256": "3e2da963d3d4bab8a72fd1599ae193a33155e42ccda53d14c76f45988fb014a3"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "ではファとシ以外の音はどうなっているのか?そこを詳しく確認していくのが、今回の内容となります。",
+      "translation": "其他音如何？這次仔細看。",
+      "source_sha256": "09f7220d6205e74a8d48ae8ce0c4c596c8d35cc18a01203642a4dbc1313d2b86",
+      "translation_sha256": "3e86fbe25a0d7acd7e97d4d53b7608e0304abce276faa2699d6f7011a5ac64c4"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 1. 安定音・不安定音",
+      "translation": "## 1. 安定音與不安定音",
+      "source_sha256": "fd8a3b40f4a241b1af5b2d4d92b192263ff7175775dc12bcb64964be20ccc875",
+      "translation_sha256": "3a7f6993188a31519de9630776d1504b7521324e14ef3243fe9daf8e702863be"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "まずドレミファソラシの7つの音は、**安定音<sub class=\"eng\">Stable Tone, st</sub>**と**不安定音<sub class=\"eng\">Unstable Tone, ust</sub>**という2つのグループに分かれます[^sq-1]。",
+      "translation": "七個音先分為**安定音（Stable tone，st）**與**不安定音（Unstable tone，ust）**[^sq-1]。",
+      "source_sha256": "75719e8a04885c2581169afe0348a95e92c00225abcf644984fcefd6d2014b28",
+      "translation_sha256": "bec7e8a855c00364f5145b6108049ea2d604c3ad3412cf1b20584cc0d4d3cf50"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜穩定音與不穩定音（第 1 處）\n> 左側「安定音／Stable Tones（st）」＝穩定音；右側「不安定音／Unstable Tones（ust）」＝不穩定音。\n> <!-- sq-image-note: melody-09-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "2d4e9c89cd2939d3e7e5b3c551cd6ec637bebf2f04c6b93485eaeee3b015f01c"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "ファとシが不安定なのはもうおなじみですが、他の音の分類をきちんと紹介するのは、はじめてですね。改めてドレミの音階順に並べると、こうです。",
+      "translation": "Fa、Si 的不安定已熟悉，其他位置重新排如下。",
+      "source_sha256": "32957384a9b13971b9a9c4b93585aa8ba30faf38edb95a534ef5e5fd377a3185",
+      "translation_sha256": "7f460e4c0925c7001c9a8309774b49fc5e751ce491550b24cef51460ab1bda73"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "ミとソは、「ミ→ド」「ソ→ド」という主音への進行によってさらに安定できるという点から傾性が“ある”と説明される場合もあります。ただファ・シに代表される不安定音との比較で言えばずっと安定していて、不安定音の解決先として機能しています。なのでここではミ・ソに関しては傾性がないものとみなして扱っていきます。",
+      "translation": "Mi、Sol 往 Do 還能更安定，所以有些教材也說它們有傾向。但比起 Fa、Si，它們安定得多，也常是解決目標，因此這裡先把它們當成沒有明顯傾向。",
+      "source_sha256": "917b82a379c73bc2bc8375cdd56326d7e0aa722b45c503bb1be5c9f7ce714674",
+      "translation_sha256": "80d5bcd704049632938e433ac51c83712a4a2367f66343f9be5c729ba073c7c6"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "## 2. 傾性とその解決",
+      "translation": "## 2. 傾向性與解決",
+      "source_sha256": "5af859b7eb2e0a2301463918fb14909126c5acb4644766e75bfaca10d40f3303",
+      "translation_sha256": "cac5e5c7bc72815d68c1ffbcf2e788c01eaed151f68aa08702fd9d0e61600875"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "一方で不安定音たちは「緊張と弛緩」の“緊張”の方の役割を担っていて、解決して音楽を“弛緩”させるのがベタ、基本形となります。そしてその際の移動量が少なければ少ないほど自然で流麗なモーションになるため、ファはミ、シはドへと進むのが最もスムーズに感じられる。",
+      "translation": "不安定音負責張力，再解決、放鬆，是基本做法。移動越小越流暢，所以 Fa→Mi、Si→Do 最平滑。",
+      "source_sha256": "6f0d59d49dd5b6589863e3f6b70322cd2dfcf8f76620bef1cc850470367dc524",
+      "translation_sha256": "d2e37284148fb6f9ebd429b8b126876a9253a24d19d5c91c78f1a593a92f3c94"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12,
+        13
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜半音移動的解決\n> 「半音移動による解決」＝「透過半音移動解決」。橘色箭頭標示 Fa→Mi、Si→Do。\n> <!-- sq-image-note: melody-09-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "a05dd6c55b3347a8885a16e497f6af3361bc6d9ce2bdf426d843279c509e9228"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "残ったレ・ラは「不安定だけども、半音で寄りかかる相手がいない」ということで、ファ・シほどではない“やや不安定”な状態、つまり**中程度の傾性を有する**と言えます[^sq-2]。",
+      "translation": "Re、La 則是不安定，卻沒有半音鄰居可依靠，因此屬於**中等傾向性**[^sq-2]。",
+      "source_sha256": "0f48aa4aa756e128e6f5ed8c9b6de304cdab6ea9b0614b8890cd788e7f064ac4",
+      "translation_sha256": "b8191c102d73c32f9cf0cefd5d413c38e8fbadcfc01f7e17aa35e07827225e6c"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜全音移動的解決\n> 「全音移動による解決」＝「透過全音移動解決」。黃色箭頭標示 Re→Do、Re→Mi，以及 La→Sol。\n> <!-- sq-image-note: melody-09-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "9fb0420b890c13ddf479dc50b6fc0df676d4a6fb62f3f5adf6b474bffcad72ea"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "ラは上に待っているのが不安定なシなので、解決するには*下行*しかありません。もし上に行くとすれば、「ラ-シ-ド」と2段進む解決が基本型と言えますね。",
+      "translation": "La 上方等著的是不安定的 Si，所以若要直接解決，就只能*下行*。若往上走，基本形式則是先 La–Si–Do，走兩步才解決。",
+      "source_sha256": "ed46cf7cea1cd900fb04c6b0d1e365b8269310e7d8277828707f2414261bf9b2",
+      "translation_sha256": "45702f58b6bed154b4767f314da0b3db9c5d3eecd3024c8c41008b2ec9718522"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "レは、全音上下にミ・ドがいて、安定音までの距離が等しい環境にあります。このような場合、どちらへも十分自然に解決が可能ですが、どちらかというと*上よりも下へ行く方が自然*という見解がしばしばなされます[^sq-3]。  \nそのように唱える理由としては、まず下にいるのが中心音たるドの音なのでそちらへ進む方が安定的な動きだという考え。それから、大原則としてメロディは上行より下行が緊張を緩和する自然的な動きだという考えがあります。これについては以前も「音重力」という言葉で紹介しました。",
+      "translation": "Re 上下都是全音距離的 Mi、Do，兩方向都自然。不過有些教材認為*下行稍優先*[^sq-3]，因為下方是中心 Do，而且一般也把下行視為放鬆。這和先前的音重力比喻相連。  ",
+      "source_sha256": "a73edbf5bddda1fa386470d6194bb4d497cc3a3cd22b2a028a04c916523ab948",
+      "translation_sha256": "d773c23a00dc4f503269d6bf5d30c0987282e83ccd1167b6256148ee07017225"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19,
+        20
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜音重力\n> 標題「音重力」。右側：「上行增加緊張。」左側：「下行減少緊張。」圖上署名：島岡譲。\n> <!-- sq-image-note: melody-09-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "924b18965a4021ac2114863ecd754dfc8dbb31bccc1f08368a802f731e759300"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        21
+      ],
+      "source": "とはいえ「半音か、全音か」という目に見えて分かる違いと比べると、やや観念的なところは否めません。実践においては、レの解決方向に関してそこまで力の差はないと考えていいと思います。",
+      "translation": "但比起半音、全音的明確差異，這比較概念化。實作時，不必把 Re 的兩個方向差別看得太大。",
+      "source_sha256": "db65f67f7530f26ecc187b6614dd4f8da84109baad9929825d9c44f15d647c82",
+      "translation_sha256": "4a4ab8f32f6ddc3830a1f5d8bd40c8c91c16002c072bb54f08642a7fbaf4171b"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "簡単にまとめると、レ・ファ・ラは*下行解決が第一候補*。シだけは*上行*の方がスムーズです。逆方向への解決は、第二候補ということになります。",
+      "translation": "簡單說，Re、Fa、La 優先考慮*下行解決*，Si 則是*上行*；另一方向可視為次選。",
+      "source_sha256": "ac42bf198bbd522b4ff2c6c99ba329d1f5eebf6dc32dc9c8d2434830a03a3952",
+      "translation_sha256": "21195258d3baca660d9e94abb8d093728eef516a9aaf6cd75c84466806b23f4b"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "### 第一・第二の解決",
+      "translation": "### 第一、第二解決",
+      "source_sha256": "cb0492c162b3c0959ec754d421d9f4108926ed6e114aaa8a8787273928b0b1df",
+      "translation_sha256": "177ce6dd609e88c118ad260b93d5ce676022ac346a05ff6f6c487dcbff1099ca"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "本格的な書籍では、それぞれを**第一の解決<sub class=\"eng\">Primary Resolution</sub>**・**第二の解決<sub class=\"eng\">Secondary Resolution</sub>**と名付けているものもあります[^sq-4]。 それも踏まえて、ここまでの話をひとつの図に集約してみましょう。",
+      "translation": "有些專書稱為**第一解決（Primary resolution）**與**第二解決（Secondary resolution）**[^sq-4]。整理成圖如下。",
+      "source_sha256": "ee6b5d97e43501def6efdba9e9cb980c67090918c068e467a644bb4de43bcebd",
+      "translation_sha256": "40a14b6aa504ebc84fb3c64d98b7bdef65c51492ad57db529b5d2d546ce16919"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜傾向性與解決方向\n> 「傾性」＝傾向性：綠色「無／微」＝沒有或很弱；黃色「中」＝中等；橘色「強」＝強。實線箭頭「第一の解決」＝第一解決方向；虛線箭頭「第二の解決」＝第二解決方向。\n> <!-- sq-image-note: melody-09-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "66cd71a389dd56eefec77a46486c21fa2ac803cfe53162425941816ba4499f57"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "実践においては、第一・第二なんて堅苦しい分類を考えなくても、感覚的にそれぞれの動きを体得するのがよいでしょう。ただ一応これが、メジャースケールにおける傾性構造の“完成図”と言えますので、もし印刷して貼るならコレというやつです。",
+      "translation": "實作不一定要想這些分類，先透過耳朵內化各動作就好。這張可算大音階傾向關係的完整整理，適合列印參考。",
+      "source_sha256": "68b6fc752ca0c51c829dfd9c94f73d16b0127d2fc6b124d00b78bb8357147103",
+      "translation_sha256": "38251927ee2ceaf5917a8814ee510290dfd7a494fd946a395ce1a114904a382c"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "### 遅れて解決",
+      "translation": "### 延後解決",
+      "source_sha256": "b175403227853f3a0fe98b23e6c0b887d6efb1231fa32a5366d955c0569a70cb",
+      "translation_sha256": "29e705a21112dfc50f33a56d7ff3cb118d507e88578a0c78a1fde92816e951d9"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "そんなわけで、解決するのが一番のベタ、一番のベーシックです。しかし他にもやり方は当然あって、代表的なものが、他の音を少し“回り道”をしてから解決する、**ディレイド・レゾリューション<sub class=\"eng\">Delayed Resolution</sub>**です[^sq-5]。 これも定着した和訳がないのですが、強いていうなら「*遅延解決*」でしょうかね。いくつか例を見てみます。",
+      "translation": "直接解決最基本，也能先繞路，再到安定音，叫作**延遲解決（Delayed resolution）**[^sq-5]。",
+      "source_sha256": "721027fc3176d67eca61d93a11aae2bdfd11d356d2619469dee7a2f774db8bc4",
+      "translation_sha256": "476e6696335412d30fc241a051b8fbc93842c5b8db8f085deb1f7e78c4d2b214"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "SQPROTECTED007TOKEN  ",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "1b7f833a9617feb7ecdaa254187dd519b4eb897582cba06aa4af77a73f65bcba",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "(3)のように、ファから始まったものの最終的に行き着くのはミじゃなくドなんていうパターンも考えられます。こうして見ると、**たった3音の連なりでも実に様々な表現が出来る**ことが分かります。これがメロディ作りの奥深さであり、面白さです。もちろん実際には「あえて解決しないでフレーズが終わる」というテクニックもありますから、その組み合わせはまさに無限です。",
+      "translation": "例如第三例從 Fa 出發，最後卻不是 Mi，而是 Do。只要三個音，就有許多表現方式；再加上刻意不解決，組合更豐富。",
+      "source_sha256": "e589898470620473c111eb1f15c76d0bf73aa90328bcb2fd77a7856ad11187f9",
+      "translation_sha256": "18e60250e2af05af84c64d525ec37273d59932ebc070d04c6f88f2f1ef28d664"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "##### Check Point",
+      "translation": "##### 重點確認",
+      "source_sha256": "c522b78f57328b572ecc0b1673d28be6bf4c60607db2fd0900402005336cfd41",
+      "translation_sha256": "c5535292d2ac723332695e19abc7a2516c9c9988252f04e882e490fe6fe4dc34"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "安定しているド・ミ・ソに対し、レ・ファ・ラ・シは“傾性”を持ち、解決しやすい方向がそれぞれにある。それに従って解決するか、他の音を迂回してから「遅延解決」するか、予想外の場所に着地するか、解決せずに伸ばしっぱなしにするかといった観点から、メロディの自然さをある程度評価することができる。",
+      "translation": "Do、Mi、Sol 較安定，Re、Fa、La、Si 有不同方向、強度的傾向。直接解決、繞路解決、意外落點、不解決而拉長，都能成為理解旋律的角度。",
+      "source_sha256": "8ec9fa5beec937e404509c7a65a003212cc79edb800b10a99328e0c6a90d3644",
+      "translation_sha256": "928c492de836d8da723a0e1f55f864ca9460e91d30075e20abea38c2469e2990"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "それをうまく利用することで、自然に聴かせたいところでは自然なラインを、フックを利かせたいところでは意外なラインを、意図的に構築できるようになる。",
+      "translation": "掌握後，就能在需要自然時寫自然，在需要亮點時寫出意外。",
+      "source_sha256": "ac118252d7d495cc1dab00c35f38c2a5aee521fdc1c3cc313c889618ad924f41",
+      "translation_sha256": "bfc84296b21d5e77b100b756691d297c19538cb4969e70deb86632367178cfd8"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36
+      ],
+      "source": "さて、流れに乗って多くの内容を説明したので、ちょっとお腹いっぱいかもしれませんね。ひとまずは、*安定・不安定*。この二分法でザックリと把握することがスタート地点です。",
+      "translation": "一次講了很多，先以*安定、不安定*兩類作起點即可。",
+      "source_sha256": "54817a13f0b4305a8e2c95923e6190bd14657fe1865aaf874ae47a62f5f36963",
+      "translation_sha256": "366f8fd8adca8d19fe9c07c5303678de9649b857e131a18d3ca25c0e3bdea72b"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37,
+        38
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜穩定音與不穩定音（第 2 處）\n> 左側「安定音／Stable Tones（st）」＝穩定音；右側「不安定音／Unstable Tones（ust）」＝不穩定音。\n> <!-- sq-image-note: melody-09-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "9cd50cd86ffad9924d8ea652c0e172082adf13f07b3c742b0ac5072415995e75"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "そして**ファ・シだけでなくレ・ラにも解決の面白さがある**ということが分かれば、今回の内容の理解としては十分です。",
+      "translation": "再理解**不只 Fa、Si，Re、La 的解決也有趣**，就已抓到本次重點。",
+      "source_sha256": "c66af613c4272587e8d10de3161e8dec980b0d2208a45c894ed6936f6abb650b",
+      "translation_sha256": "c2e508cd6ef3f3d3ffd75e015e6c6c13d10bc01f304b1976980d1472ff78e5aa"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "## 3. 実例をみる",
+      "translation": "## 3. 聽聽實例",
+      "source_sha256": "dc3261e12128870d3c920bd9b97f8ec1d52d3c669cfbf1f392964f97d7c73bfb",
+      "translation_sha256": "6bfb1107dac5035d83126f271fed1fc303ff5156afc967a43ad88646580efc4f"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "ずっと理論の細かい話だけが続いてしまったので、ここからは実例を聴いて、ここまでの内容を確認します。",
+      "translation": "理論講得夠多，現在用歌曲確認。",
+      "source_sha256": "644af094df4e7bd101f444a1bd066a0c79a308114b4837407f5d9cb99b43d5a9",
+      "translation_sha256": "aa9d8b58a453951f8120fd35f7b5e6f795fdd72b0658706490b3958d0ff20818"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "### ソの安定感を聴く",
+      "translation": "### Sol 的安定",
+      "source_sha256": "0741e4f688751d21059431679d7ba87919fb10e9f969d06023b8530b11ab8d27",
+      "translation_sha256": "68474a0ec7d519a65f3773ec6afbd8fe1dffc8a53af58878399b001cb615441c"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "ソの音は本当によく安定していて、どこまでも伸ばすことができます。",
+      "translation": "Sol 很安定，可以拉很長。",
+      "source_sha256": "80f8844c208e41d89ffbca90f417c02a0994d4a8bc94e9bdf947b78d0ca1bbaf",
+      "translation_sha256": "0dc0bd5ed1379b1b21962e33856789b5aaf1d459d21118c479e55b6989aa0f94"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED014TOKEN)",
+      "source_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db",
+      "translation_sha256": "68da3cff2cad7b7644d08c280fdaca20c78072b3039912f8988d0558e06098db"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45
+      ],
+      "source": "映画の主題歌になった、スピッツの「歌ウサギ」という曲。メロは0:45〜。一本調子のメロディが特徴ですが、それが「ソ」の音です。傾性が無いに等しいので、これくらいずっと連打していても全く問題なく成立しています。でもやっぱり主音で伸ばすのと違って、浮き足立っている感じがありますね。何となくウサギっぽいとい言えばウサギっぽい。安定音たるド・ミ・ソは、聞き手に何ら緊張感を与えずに伸ばし続けることができます。",
+      "translation": "這是電影主題曲、Spitz 的〈歌ウサギ〉，主歌從 0:45 起。單一音調反覆的旋律，就是 Sol。它幾乎沒有傾向性，因此一直連打也完全成立；但和延長主音不同，仍有一點輕飄飄的感覺，說它有點像兔子，也確實像兔子。安定音 Do、Mi、Sol，都可以不讓聽眾感到緊張地持續延長。",
+      "source_sha256": "202780433df4f34b88f69d84cafc5f7e7ef2114bfe86fdfafa3bea6dcd076832",
+      "translation_sha256": "9fbb57db2aa4abd0ae1183be0387d9b61f376f4d952f6e9910853761fd204cd4"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46
+      ],
+      "source": "### レの中傾性を聴く",
+      "translation": "### Re 的中度傾向",
+      "source_sha256": "fdcb7640d54b030eea4269d0f76289fe551a0cddc2bbf919d4a029a09c95f3df",
+      "translation_sha256": "ae5c5b524ea7caa020b9d3acfa8a576694469db745bbc7726ba583903eb85e26"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        47
+      ],
+      "source": "一方で、中傾性音のレになると、伸ばし続けることは出来るものの、その浮遊感が独特の印象を与えます。",
+      "translation": "Re 也能拉長，但有較特別的懸浮感。",
+      "source_sha256": "33511aa89fbeed96abc5bd992621e4695f55fad2d9cce81bd2a52913e5b28f37",
+      "translation_sha256": "8a37a97a651073461a59030d56f516608573679ed3eddcc1f903c7991a8967ef"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED015TOKEN)",
+      "source_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de",
+      "translation_sha256": "3dc4466ade3b26f6da90f455a893e1377d29f882ea97009bb3f34101e5aba0de"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        49
+      ],
+      "source": "「I’m a scatman!」の後の、歌い出しのフレーズがレの連打です。あえて解決をしないことで緊張を生み、「これから何かが起こるぞ・・・」という期待を高めている。イントロにぴったりの素晴らしいチョイスといえます。",
+      "translation": "〈Scatman〉宣告歌名之後的開唱樂句，便連續用 Re。不解決讓人期待接下來有事發生，很適合開場。",
+      "source_sha256": "589003d7daa9109bb5ac7ec63a4f0bbe8aa88c24d62b973e27c3c0182420b6cd",
+      "translation_sha256": "37f79a38c38376f759b94c8df98bb456db5db230d221c370ba8b6746fc119a2e"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED016TOKEN)",
+      "source_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c",
+      "translation_sha256": "66aec2a2987a7a09b35ee5fab328e8501b6d4d39b8bfe75cac5b9e2f32e99c5c"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "もう少し最近の例から。こちらはサビ後半の印象的な”Likey”というフレーズの連呼が、ちょうどレの音になっています。これは安定音だったら落ち着きすぎてワクワク感が足りないし、かといって強傾性音では、ここまで連打するとストレスになって来るでしょう。中傾性のレだからこそ、絶妙にクセになるメロディとして成立しています。",
+      "translation": "TWICE〈Likey〉副歌後半反覆的關鍵詞，也在 Re。用安定音可能太平，強傾向音又可能太緊，Re 的中等程度剛好形成吸引力。",
+      "source_sha256": "301976d74eab4596a494dfc2f6ccf0f3f98e186d59996a1fe21609c31ec5e63b",
+      "translation_sha256": "144078eb1b3801916b1698beb7af574d6e66b984d71aefef121f99feb536bdc3"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "### シの高傾性を聴く",
+      "translation": "### Si 的強傾向",
+      "source_sha256": "506840582909534dd8eb28e62da28c5f75144bcf1a931936003c65476b5fced8",
+      "translation_sha256": "eef1abc1c4c6dd34649fcadd19a2fbf52453792d06856ed582184c2b9c7943b3"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "シ・ファの解決についてはすでに「[半音進行と傾性](SQPROTECTED017TOKEN)」で述べていますから、ここはあえて、解決しない例を聴くことで、「もし伸ばしたらどれほどの緊張感を生むか?」を学ぶことにしましょう。",
+      "translation": "Si、Fa 的解決在[半音單元](SQPROTECTED017TOKEN)談過，這次故意聽不解決，看它帶來多少張力。",
+      "source_sha256": "9b80e3a302bfc2bc43e5bcdc6e7e39fe94d91552f5eb5b480dabc391b9951602",
+      "translation_sha256": "096f630397bc2e6cc32283eaff73a633b96856252d15a809f174fccc41afb82c"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED018TOKEN)",
+      "source_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e",
+      "translation_sha256": "3728d208bffda2b95fccea727da31c72a88f4df0e39b9b56fd7373094bfc6b1e"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55
+      ],
+      "source": "椎名林檎の「茎」は、サビの終わり方が特徴的で、シの音で伸ばし続けています。この緊張感、不安感は、不気味な曲想にぴったり。完璧なチョイスと言えます。もしドに解決してしまったら、含みや色気のようなものが無くなって、一気に曲がつまらなくなってしまうでしょう。  \nこのあたりはまさに「禁則破りは音楽の進化の歴史」という象徴的な部分で、古典派理論の哲学では音楽が緊張したままで終わるのは禁物です。でもそういう“禁断の領域”に足を踏み入れることで、悪魔的な魅力と刺激を求めてきたのが、音楽の歴史なのです。",
+      "translation": "椎名林檎〈茎〉的副歌結尾很有特色，一直延長 Si。這種緊張、不安，與詭異的曲風很合拍，可說是很精準的選擇。如果解決到 Do，含蓄與魅惑便會消失，歌曲可能瞬間變得無趣。  \n這正象徵著「打破禁則，是音樂演進的歷史」：古典樂派哲學禁止音樂在仍有張力的狀態下結束，但音樂史正是不斷踏入這些禁地，追求魔性魅力與刺激的歷史。",
+      "source_sha256": "d13f17ef5b1882d9d19940ba7494bd24de2fbe9fdce19589cec61ed1cc6fdcae",
+      "translation_sha256": "d9f4d826147ffeba07109ca1b9863c5e2d46813806c67a92b579e4da33c87abe"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        56
+      ],
+      "source": "## 4. 調性引力",
+      "translation": "## 4. 調性引力",
+      "source_sha256": "277141a9945cf162fe45f949a86ebdb879c2b6d4798de42f3c9165fdf6a01893",
+      "translation_sha256": "277141a9945cf162fe45f949a86ebdb879c2b6d4798de42f3c9165fdf6a01893"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        57
+      ],
+      "source": "傾性の[初回解説](SQPROTECTED019TOKEN)でも述べましたが、音楽理論においては音の関係性を重力・引力・磁力のような力学になぞらえて論じる観念があり、本格的な理論書であっても「引っ張られる(pulled toward)」「引きつけられる(drawn)」といった表現だったり、「gravitation(引力)」や「磁力(magnetism)」といった単語にしばしば遭遇します。",
+      "translation": "[第一次說明](SQPROTECTED019TOKEN)就提過，樂理常以重力、磁力等比喻音的關係。專書也會說被拉向、被吸引，使用 gravitation、magnetism 等詞。",
+      "source_sha256": "89623e9c5290cb837ee898d431844956e4a28f13015cd4abf47218e70e5eb05e",
+      "translation_sha256": "c2ff50c916215bed4f2d6ac3a16f310ecb00da6fd48cf52a5ed6a193bd8852ad"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        58
+      ],
+      "source": "> Some scale degrees have melodic tendencies—they tend to move in a certain direction to a specific scale degree. All scale degrees are drawn to 1 ˆ, which explains why melodies frequently end on 1ˆ. We might imagine that 1ˆ exerts a strong gravitational pull or magnetic attraction on the other scale degrees.\n>\n> 音階内の特定の度数はメロディ上の傾性を持つ—それらはある方向へ、特定の音度に移動する傾向がある。すべての音度は1度（主音）に引き寄せられ、だからこそメロディは頻繁に1度で終わる。1度が他の音度に強力な引力や磁力の影響を働かせていると想像してもいいだろう。\n>\n> Solomon, Jason W.. Music Theory Essentials (p.25). Taylor and Francis.",
+      "translation": "> 有些音級具有旋律上的傾向性：它們傾向朝某個方向，走到某個特定音級。所有音級都被第一級吸引，這就解釋了為什麼旋律經常在第一級結束。我們可以想像，第一級對其他音級施加了強大的重力或磁力吸引。  \n> Jason W. Solomon，《Music Theory Essentials》，第 25 頁，Taylor and Francis。〔原文同列英日文，此處合併譯為中文。〕",
+      "source_sha256": "1866d53735a0a44b0d7b579a74d66e103630252a8e0f13908ca1cfd2851968ed",
+      "translation_sha256": "da2c7d35bd404c6668180cc11f5cdf352141e1b920b36d284771ac9622e4ac09"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        59
+      ],
+      "source": "こちらは2019年刊行のちゃんとしたクラシック理論の書籍ですが、ご覧のとおり、磁力・引力という言葉が登場します。つい先ほど「音重力」というワードもありました。確かに他の音と違ってシが上へと進行しやすいさまは、まるでドという磁石に引っ張られるかのようです。",
+      "translation": "這是 2019 年出版、正式的古典樂理教材，但如你所見，仍出現磁力、引力這些詞。剛才也提到了「音的重力」。Si 與其他音不同，容易向上走，確實像是被 Do 這塊磁鐵拉住。",
+      "source_sha256": "c8eb4771e340735ca34069c9aa022981a1ddc646b69042e2d2fffacd80419085",
+      "translation_sha256": "a10eff15d607419625df98cd72755af8490eca0a45f17fd1f33e97ca031d9d1b"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        61
+      ],
+      "source": "もちろん本当に音が磁石になっているわけはなくて、これはあくまでも*比喩*であり、だからこそ上の引用文でも“想像”と言っています。とはいえこういった表現は説明においても実践においてもイメージがしやすく便利なものです。そこで自由派音楽理論でもこの考え方を取り入れ、音の安定/不安定や進行傾向など調性音楽におけるメロディの様々な性質をひっくるめて**調性引力<sub class=\"eng\">Tonal Gravitation</sub>**と呼ぶことにします[^sq-6]。そして、それにまつわる諸論を「調性引力論」と呼びます。",
+      "translation": "當然只是*比喻*，不是音真的變磁鐵，原引文也說「想像」。但這個形象很方便，因此自由派把安定、不安定、方向偏好等性質，統稱為**調性引力（Tonal gravitation）**[^sq-6]，相關討論稱為調性引力論。",
+      "source_sha256": "70495dbbf1b88bf31e0d21c5d742e3b3f473e9738ff42075880eb8ae0bfd0085",
+      "translation_sha256": "35fbfb44393549e58ef79d819ca7c02d93c4a8e394740e03b8f03a572e57ae24"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        62
+      ],
+      "source": "例えばこれまでだと、「四七抜き音階」の音楽的性質について、傾性の概念を取り入れることでそのメカニズムはとても理解しやすくなりました。これは今後さまざまな音階を学ぶときにも同じです。“引力”というコンセプトで音階やメロディへの理解を深めていくのが、調性引力論です。",
+      "translation": "例如五聲音階的特性，用傾向性就更容易理解。之後認識其他音階，也會繼續使用這個概念。",
+      "source_sha256": "82809f0fcc6b128a199c979cd1649875797ef6fc800e75673e0f6959a04ea08e",
+      "translation_sha256": "715da1c7f36cb1aae09388de8f1e326801d305ab21dd0f88b5e2516f7ad44244"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        63
+      ],
+      "source": "### 例外と未習領域",
+      "translation": "### 例外與尚未學到的部分",
+      "source_sha256": "50f87819b2dada3eeeb7c37a32e3e4732f020287c4f40d6d7d5f9bc7f830035d",
+      "translation_sha256": "c1e0f4eb808f25ae5f6b697b48ba036ca01013061d56b0ba996b69da9b2922e7"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        64
+      ],
+      "source": "さて、基本原則はドミソの3音に他の音が引きつけられるという構図でシンプルですが、しかし現実はもう少し複雑です。今回解説した内容では説明しきれていない部分について、少し補足をさせてください。",
+      "translation": "基本圖像是其他音受 Do、Mi、Sol 吸引，但現實更複雜，還需補充。",
+      "source_sha256": "093d88a7a1bde19f89cb4f9107e6fb2a650f61a94cd011c8b85c83f0600b4e05",
+      "translation_sha256": "65393bfb38fbc80850826025774ab43b08559bd3cec214805dcb2bad849dabee"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        65
+      ],
+      "source": "#### 慣性の法則",
+      "translation": "#### 慣性",
+      "source_sha256": "2f5a4e0571db5db5691301cc2cc5a4c818039bdb74b4304c57d11418f7edb603",
+      "translation_sha256": "3e522585417a7eec4fd7b2f197141cd5d45aede67835f25a9b7bad6337b6fe20"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        66
+      ],
+      "source": "ある音の進行傾向というのは、実際にはその手前のメロディの流れというのも行き先に当然影響してきます。典型的なところでは、例えば「ド-レ-ミ-ファ」と順に音の階段を登ってきていたら、そこから「ソ」へ進むことは十分自然な流れとして受け取れます。",
+      "translation": "前面的流向也會影響下一步。例如 Do–Re–Mi–Fa 一路上行，接 Sol 很自然。",
+      "source_sha256": "78dc63424c057000fa7f9ca4f2cdedcd400680355dba8a9da15787beaf86a2de",
+      "translation_sha256": "e2c42dfd656996da1364c1242a138f3b379869de7ba5084977a63a9e8eb5eeb0"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        67
+      ],
+      "source": "SQPROTECTED011TOKEN  ",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "3d25c5a63667e67e639245c1b36317a081c78fb5d9684fb11f9c7c806dbd1b8b",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        68
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        69
+      ],
+      "source": "このメロディを聴いて、「おお、ファが傾性に逆らってソへ上行する、なんて力強いメロディなんだ・・・」とは、思わないですよね。むしろ自然な成り行きでトントンと上がっていったように感じる。喩え話を続けるなら、いくら磁石で引っ張るにしても、勢いよく進んでいるものを逆向きに引き止めるのは大変です。一度投げられたボールは、その方向へ飛び続けようとする性質がある。",
+      "translation": "這時通常不會覺得 Fa 特別奮力違抗傾向，而只是順勢。像已往前飛的球，要用反向力量立刻拉回，不容易。",
+      "source_sha256": "50816ea28547a02c0c43451b2f27ef20aaa59d6703611057cfbacf61cb8bdc6b",
+      "translation_sha256": "d70525ae75114f811980b514288d047b304e64575b299d2487e0dfc59b528b0b"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        70
+      ],
+      "source": "音響心理学の世界では、この「メロディが同じ方向に進み続けることを期待する心理」をまたも物理学になぞらえた比喩で”*慣性*“と呼び、これまた研究対象のひとつとなっています[^sq-7]。 ただこうした長めの前後関係まで考慮に入れようとすると、いよいよ複雑すぎで運用が非現実的になってくるので、このような側面の影響は切り捨てて理論を展開していきます。",
+      "translation": "音樂心理學也把「期待旋律繼續朝同一方向走的心理」，再次借用物理學比喻，稱為*慣性*，也是研究對象之一[^sq-7]。不過，若連這種較長的前後文也全納入考量，就會複雜到不切實際，因此這套教學在展開理論時，會先捨去這方面的影響。",
+      "source_sha256": "beb1da108444384dcd2e077d570fdbaa5a56c409dadeb94306607e99af49477d",
+      "translation_sha256": "5b8ce8754d528d27435ef43a2a9f0dfcab0461c788bf3731c6201e4b9851bd99"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        71
+      ],
+      "source": "#### 短調の場合",
+      "translation": "#### 小調",
+      "source_sha256": "23f0dc4ebe79f137c80b99c145c94b2648af8962d641242100c634ea4e30065c",
+      "translation_sha256": "5abc0781111ca33d7dc23caaa11f4202a014ca858ad27b21259a41684ac26c0f"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        72
+      ],
+      "source": "もうひとつ。ここまでドが中心音という前提に沿って進んできましたが、短調においてはラがリーダーです。そのため**短調の環境においてはラが最大の安定音**となり、一方でソはラへと解決する傾性音という風に、立場が逆転します。",
+      "translation": "目前假設 Do 為中心，但小調的中心是 La。此時 **La 最安定，Sol 反而有走向 La 的傾向**。",
+      "source_sha256": "2a3b7d7e5cbae1840be4c87a94bf67f26db28e83c7d4b2d3e60ebf0130f3ae38",
+      "translation_sha256": "6a1c9ae17c7fa1ed7106ed58930fcab02b5127d5edac7e3b1e87a99149ebc554"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        73,
+        74
+      ],
+      "source": "SQPROTECTED013TOKENラドミの3音が安定音となる",
+      "translation": "SQPROTECTED013TOKEN\n\nLa、Do、Mi 成為安定音",
+      "source_sha256": "b43eed55e1707f2f851522fa7c73818a7f03894b22a968c6a3e3d874dfad0184",
+      "translation_sha256": "7b7ea3a510f2bd24d4fa18c7be200d50582e8d0f9d20f0bbe93dc70d60ff411b"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        75
+      ],
+      "source": "これについてはコードの理論もかなり絡んでくるので、後の章になってから改めて解説します[^sq-8]。",
+      "translation": "這還涉及和弦，後面再專門介紹[^sq-8]。",
+      "source_sha256": "317b99a34e9674f0c11569cd8da4b70c9d0d0cad1c7deef6fd7e4409dff0e3ad",
+      "translation_sha256": "f00fe9527171018cc51efc455b61e107d068099b06693a983a24eebf44bd1bb6"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        76
+      ],
+      "source": "#### その瞬間のコードとの関係",
+      "translation": "#### 當下和弦",
+      "source_sha256": "8374070f578d425b596fc98dd5387731ab624c601341dd1c87996d8dd203e6f5",
+      "translation_sha256": "7c2873e4b6ad8e5a1fd5434f5610021b834644b4dbb6c4b561f6c7ad3d8d5d1b"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        77
+      ],
+      "source": "それから、たいへん重要なのにもかかわらずまだ説明できていないのが、*コード進行との関連性*です。メロディの不安定さはその場のコードにもかなり影響されるため、強傾性音であってもコードに支えられていればそのまま長く伸ばしたり、遠くの音へ跳んだりといった様々な選択肢をとりやすくなります。  \nただその解説に行くにはまずコード理論の基礎を把握する必要があるので、これも解説するのはII章以降となります。けっきょくのところまだI章の半ばなので、メロディのことを深く理解する道はまだまだ先まで続いているということですね。",
+      "translation": "另一個重要因素是*和弦*。若強傾向音受到和弦支持，就可能安心拉長，或跳往遠處。  \n但要先理解和弦基礎，所以留到第二章以後。第一章才走到一半，深入理解還有很長的路。",
+      "source_sha256": "04d7c52498e6d96dc097ba3c9e5c62432005d1fa0af5cfc6ef2573a2119a6e55",
+      "translation_sha256": "217b3ba9a3aa5ee355e07e3f4a0e933c70b72dd21bac57eedeba01b92b2d87a1"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        78
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        79
+      ],
+      "source": "さて、傾性を詳細に扱って分かったことはふたつ。まず音楽はやっぱり自由であるということ。たとえ定石の逆を行ったとしても、それがその曲にはピッタリということがあります。そして第二に、そうだからこそ*メロディのひとつひとつの動きにいかにメッセージやストーリーを込められるかが大事*であるということです。",
+      "translation": "這次更清楚看見：音樂自由，違背慣例也可能最適合；正因自由，*更要思考如何讓每個動作承載訊息與故事*。",
+      "source_sha256": "bfef6954c234e2309df655aa16aa0794f926107e372bb01e5ade4152f2d85062",
+      "translation_sha256": "009ec4f45a02afe30fef48a3e414fe5b233942ca39e08e672cdce15e19187810"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        80
+      ],
+      "source": "例えば「流れるような穏やかさ」を表現したい時には、「ファ→ソ」のような引力に強く逆らうラインはあまり好ましくない。「割り切れない気持ち」を表現したいのであれば、あえてシのような不安定な音で伸ばしてみたらハマるかもしれない。そのような感覚を養う中で、表現したい物事をリスナーに伝わる形で具体化する、その精度が高まります。そしてその能力を、人は“表現力”と呼ぶのです。",
+      "translation": "例如，要表現「流動般的平穩」，Fa→Sol 這種強烈反抗引力的旋律，就不太理想；想表現「無法釋懷的心情」，刻意在 Si 這種不安定音上拉長，或許就很合適。培養這些感覺時，你也會更精準地把想表達的事物，化為聽眾能理解的具體形式。人們把這種能力，稱為「表現力」。",
+      "source_sha256": "598580f0086b00c2054cd95fff80f138149c1e901b79607653e4d7bb7d5c136a",
+      "translation_sha256": "20ed17ce977178dc7abb240af2ce7112174c3a253e7184762b8b2b8686f036f4"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        81
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        82
+      ],
+      "source": "- メロディの各音は異なる「傾性」を持ち、安定性や解決の方向が異なります。\n- レ・ラは中傾性で使い勝手がよく、あえて解決しないという方法も、比較的容易に曲想として活かすことができます。\n- シ・ファは強傾性で、「シ」の伸ばしが効果的である一方で、「ファ」を解決なしで効果的に聴かせるにはコードも交えた技術が要求されます。\n- 「傾性」は、実際にはコードや前後関係の影響を受けて変化します、後々はコードとの関係性をもとにより深く理解することが望ましいです。",
+      "translation": "- 各音的傾向、安定程度與解決方向不同。\n- Re、La 傾向中等，也較容易把不解決當成表現。\n- Si、Fa 傾向強。Si 的長音能帶特殊效果，Fa 若不解決，常需要和弦支援。\n- 傾向受和弦、前後文影響，之後需綜合理解。",
+      "source_sha256": "f220d5e047258bfc8ffdc5e8a9cbb6e2b88d7d7532a18d48ffc442171f115315",
+      "translation_sha256": "3c6b3c8247d59eb991cbaddbeff5ffaf69db7d1da5997cac3ab5ee6c7dbb82ce"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        83
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        84
+      ],
+      "source": "[^sq-1]: Perricone, Jack. Melody in Songwriting (Berklee Guide) (p.20).\n    \n    \\*ほか、ド・ミ・ソの3つをInactive ToneないしRest Tone、その他をActive Toneと呼び分ける書籍も、英米系のものではいくつかあります。呼称は違えど、このグルーピングは多くの理論書で共通している認識です。 Percy Goetschius “The theory and practice of Tone Relations” / Brian Dunbar “Practical Music Theory” / H. Owen Reed, Greg A. Steinke “Basic Contrapuntal Techniques” / 清水響 “コード理論大全” など\n    \n    \\*ほか日本では、門馬直美『音楽の理論』にて、おそらくinactive/activeの訳として「動度・不動度」という言葉でこれが説明されます(p.244)。また島岡譲は『総合和声』にて安定音・不安定音を指して「静止音・ゆれ音」と呼んでいます(p.486)。",
+      "translation": "[^sq-1]: Jack Perricone，《Melody in Songwriting》，第 20 頁。另有教材稱 Do、Mi、Sol 為 inactive／rest tones，其他為 active tones；名稱雖異，分組相近。例如 Percy Goetschius《The Theory and Practice of Tone Relations》、Brian Dunbar《Practical Music Theory》、H. Owen Reed 與 Greg A. Steinke《Basic Contrapuntal Techniques》、清水響《コード理論大全》。日本門馬直美《音楽の理論》第 244 頁用動度、不動度；島岡讓《総合和声》第 486 頁用靜止音、搖動音。",
+      "source_sha256": "ace49f8b712892ae32632e97bba7322c873a0cb68f8afd5e8121695045bd7bce",
+      "translation_sha256": "9b78102a195fc87f44ac5f214ac5bbe179055eb1339d0db2c8e27188f1634b5f"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        85
+      ],
+      "source": "[^sq-2]: Perricone, Jack. Great Songwriting Techniques (p.53) / 清水響 “コード理論大全” (p.47)",
+      "translation": "[^sq-2]: Jack Perricone，《Great Songwriting Techniques》，第 53 頁；清水響《コード理論大全》，第 47 頁。",
+      "source_sha256": "0a26fca0eadec11a123449724be6fb22c98c686d85772d54fcdfcb9240b210fe",
+      "translation_sha256": "f1c57c918493d7ece16c4b1f1bd2e9fec86d8fe12411518800aebce9c713b959"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        86
+      ],
+      "source": "[^sq-3]: Perricone, Jack. Great Songwriting Techniques (p.64) /  \n    Mulholland, Joe. The Berklee Book of Jazz Harmony (p.15) / Prout, Ebenezer. Harmony – Its Theory And Pracice (p.68)\n    \n    \\*ただし書籍によっては、「上行・下行どちらとも言えない」という見解もあります。 Percy Goetschius “Material Used in Musical Compositions” (p.7)",
+      "translation": "[^sq-3]: Perricone，同書第 64 頁；Joe Mulholland，《The Berklee Book of Jazz Harmony》，第 15 頁；Ebenezer Prout，《Harmony: Its Theory and Practice》，第 68 頁。也有教材認為兩方向難分高下，如 Percy Goetschius《Material Used in Musical Compositions》，第 7 頁。",
+      "source_sha256": "9f7bdc6f1681367c2cf100ca845ace3c1e41764e4a660ff855afc7f4b890d63e",
+      "translation_sha256": "e82e93c1408c311b10edd4e1de3c35b1c9345a5fd55e527591f4862fbcd337a0"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        87
+      ],
+      "source": "[^sq-4]: Perricone, Jack. Great Songwriting Techniques (p.53)",
+      "translation": "[^sq-4]: Perricone，《Great Songwriting Techniques》，第 53 頁。",
+      "source_sha256": "db57f5b955f97ba452fe6aabecb1116f07dcacb9957b5927221f179d4d71bec8",
+      "translation_sha256": "a525be651d09692cde0d2b28b30e91ef0d62e62d5e6183477e666ce07364a19f"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        88
+      ],
+      "source": "[^sq-5]: Perricone, Jack. Great Songwriting Techniques (p.56).",
+      "translation": "[^sq-5]: 同書，第 56 頁。",
+      "source_sha256": "49f42f2dfe4bea78a6e45462605aa3d90059538c555f00c0f30b4a7372685f3e",
+      "translation_sha256": "12530865162a12b4a96d7ddb8bdde5a6b2998e1ff66f563a27b5a185b9810be8"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        89
+      ],
+      "source": "[^sq-6]: 一般的な音楽理論ではgravitationという言葉が正式な用語になっているのを見ることはほとんどなく、どちらかというと音楽研究の論文などで比喩的なキーワードとして登場することの方が多いです。したがってこれをきちんとした“用語”の扱いで採用するのは、自由派音楽理論独自の考え方と言えます。",
+      "translation": "[^sq-6]: 一般樂理較少把 gravitation 當正式術語，多在研究文獻中作比喻關鍵詞。自由派把它立為專門概念，是這套教材自身的選擇。",
+      "source_sha256": "ab4a364958de6547dd18a65e553fab1b99b8e0902e8e72c1af603ab4806b239a",
+      "translation_sha256": "3b37e2caa5a7f11349d04f1f61a30a8e470c16c02004529736628984d91548d3"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        90
+      ],
+      "source": "[^sq-7]: Larson, Steve. Musical Forces: Motion, Metaphor, and Meaning in Music (Musical Meaning and Interpretation) (p. 96). Kindle Edition. “Musical inertia is the tendency of a pattern of motion to continue in the same fashion, where the meaning of “same” depends on how that pattern is represented in musical memory. All “sequences” can be heard as giving in to inertia.”  \n    ほかDavid Huron, Sweet Anticipation: Music and the Psychology of Expectation (p.77) / R Hepworth-Sawyer, Innovation in Music II (p118)",
+      "translation": "[^sq-7]: Steve Larson，《Musical Forces: Motion, Metaphor, and Meaning in Music》，Kindle 版第 96 頁：「音樂慣性是動作模式傾向以同樣方式繼續的性質，其中『同樣』的意思，取決於這個模式在音樂記憶中如何被表徵。所有模進，都可以被聽成順應慣性。」另參考 David Huron，《Sweet Anticipation: Music and the Psychology of Expectation》，第 77 頁；R. Hepworth-Sawyer，《Innovation in Music II》，第 118 頁。",
+      "source_sha256": "7542abb7cd96867aa4082fc3a177d4190214fb8ffb73f99b2d1e54e34cea9dd0",
+      "translation_sha256": "3b354f966c855d6859777bf9b9e036658210e1be67b9bb0785d58b25acfcee3e"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        91
+      ],
+      "source": "[^sq-8]: この件については、III章の「[短音階の傾性](SQPROTECTED020TOKEN)」という記事で独立して扱います。",
+      "translation": "[^sq-8]: 第三章[〈小音階的傾向性〉](SQPROTECTED020TOKEN)會單獨討論。",
+      "source_sha256": "c6354d37d9c6a5b7676f8fa052dc27467e7352308c1dac3d0928c8f9f914dc68",
+      "translation_sha256": "434e1bbd2d35a3506b3b4bbc287e1d97eb9a89c8e73f4478d260b0b388b21eb3"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T04:02:51.328624+00:00"
+}

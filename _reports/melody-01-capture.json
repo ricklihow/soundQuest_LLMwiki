@@ -1,0 +1,95 @@
+{
+  "schema_version": 3,
+  "unit": 1,
+  "pages": [
+    "https://soundquest.jp/quest/melody/melody-mv1/about-melody-theory/"
+  ],
+  "counts": {
+    "img": 7,
+    "audio": 7,
+    "iframe": 1,
+    "video": 0
+  },
+  "footnotes": 2,
+  "headings": 13,
+  "text_fragments_checked": 95,
+  "missing_text_fragments": [],
+  "external_media": [
+    "https://www.youtube.com/embed/ZNFKZI7L9xE?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=ja&autohide=2&wmode=transparent"
+  ],
+  "assets": {
+    "https://soundquest.jp/files/svg/c1-kaeru.svg": {
+      "path": "_assets/melody/01/images/cd46783bd2-c1-kaeru.svg",
+      "relative": "../../../_assets/melody/01/images/cd46783bd2-c1-kaeru.svg",
+      "bytes": 35904,
+      "sha256": "32c6ece2b8d2baa752637f1868b3eec90d4182430ab73889beed77f99e6837d8"
+    },
+    "https://soundquest.jp/files/svg/m1-melody-and-background.svg": {
+      "path": "_assets/melody/01/images/321e1c11d3-m1-melody-and-background.svg",
+      "relative": "../../../_assets/melody/01/images/321e1c11d3-m1-melody-and-background.svg",
+      "bytes": 37924,
+      "sha256": "671938ae2f0b2a120afb4abc25008c7ef410ea23e1b05244a4540618c23dd23b"
+    },
+    "https://soundquest.jp/files/svg/m1-kaeru-extract.svg": {
+      "path": "_assets/melody/01/images/612c44a503-m1-kaeru-extract.svg",
+      "relative": "../../../_assets/melody/01/images/612c44a503-m1-kaeru-extract.svg",
+      "bytes": 53478,
+      "sha256": "6c43a0b173a6a7988a1d84dd91ff09e8aea82d6737fd61a45f0c066b25661086"
+    },
+    "https://soundquest.jp/files/svg/1-0_4layers.svg": {
+      "path": "_assets/melody/01/images/172a9527fd-1-0_4layers.svg",
+      "relative": "../../../_assets/melody/01/images/172a9527fd-1-0_4layers.svg",
+      "bytes": 24026,
+      "sha256": "ab380b793b63a78f81483d5692f623b36deaea6282d84b43ad460a59c5e36348"
+    },
+    "https://soundquest.jp/files/svg/M5-from-shell-to-chord.svg": {
+      "path": "_assets/melody/01/images/14ae8e085b-M5-from-shell-to-chord.svg",
+      "relative": "../../../_assets/melody/01/images/14ae8e085b-M5-from-shell-to-chord.svg",
+      "bytes": 99622,
+      "sha256": "145cefa5681fe1274d21e7aac8dd244c4138c2939808f32dfe379975f0b3f300"
+    },
+    "https://soundquest.jp/files/audio2/c1-kaeru.mp3": {
+      "path": "_assets/melody/01/audio/d6512f4196-c1-kaeru.mp3",
+      "relative": "../../../_assets/melody/01/audio/d6512f4196-c1-kaeru.mp3",
+      "bytes": 159868,
+      "sha256": "9ce7fe8f4c2aff260d7f6996ce2ec5ff576acff5adf51d15a036d646d2c0760e"
+    },
+    "https://soundquest.jp/files/audio3/m1-melody-in-chords.mp3": {
+      "path": "_assets/melody/01/audio/88f306b8f3-m1-melody-in-chords.mp3",
+      "relative": "../../../_assets/melody/01/audio/88f306b8f3-m1-melody-in-chords.mp3",
+      "bytes": 367803,
+      "sha256": "67638f75b7f877b2c8c75af480827085603b1d5cf9214fd443d0f5092bea4838"
+    },
+    "https://soundquest.jp/files/audio3/m1-kaeru-guitar.mp3": {
+      "path": "_assets/melody/01/audio/b883f9748c-m1-kaeru-guitar.mp3",
+      "relative": "../../../_assets/melody/01/audio/b883f9748c-m1-kaeru-guitar.mp3",
+      "bytes": 322687,
+      "sha256": "98c0c5c0be1b72ec92b3afe293706e57f75a819dc393142cfda1a26631ddc390"
+    },
+    "https://soundquest.jp/files/audio3/3-minor_piano_melodic.mp3": {
+      "path": "_assets/melody/01/audio/dd44624bd8-3-minor_piano_melodic.mp3",
+      "relative": "../../../_assets/melody/01/audio/dd44624bd8-3-minor_piano_melodic.mp3",
+      "bytes": 555516,
+      "sha256": "9335a5b4c37046ba3d2d93154885a2e31019a8fcd630d4ecf66b4339438c6166"
+    },
+    "https://soundquest.jp/files/audio3/3-III_dorian_short.mp3": {
+      "path": "_assets/melody/01/audio/bfd725f4fb-3-III_dorian_short.mp3",
+      "relative": "../../../_assets/melody/01/audio/bfd725f4fb-3-III_dorian_short.mp3",
+      "bytes": 697991,
+      "sha256": "8e81ce041f2453819d918db941954511c2d401eebc7babd55ede09ad7bf723a1"
+    },
+    "https://soundquest.jp/files/audio3/M2-bluenote-jazz.mp3": {
+      "path": "_assets/melody/01/audio/f5592312bb-M2-bluenote-jazz.mp3",
+      "relative": "../../../_assets/melody/01/audio/f5592312bb-M2-bluenote-jazz.mp3",
+      "bytes": 362880,
+      "sha256": "ecdde15f1eb1d9f4e73bd58137869864cbade81bf0c91db70b8d082e25d04097"
+    },
+    "https://soundquest.jp/files/audio3/M3-wholetone_jazz.mp3": {
+      "path": "_assets/melody/01/audio/48f0ac7100-M3-wholetone_jazz.mp3",
+      "relative": "../../../_assets/melody/01/audio/48f0ac7100-M3-wholetone_jazz.mp3",
+      "bytes": 207393,
+      "sha256": "61a74df4af741907886b58233947d4f5e500b065b4c0c8a7559e7ea4cc5eba21"
+    }
+  },
+  "failures": []
+}

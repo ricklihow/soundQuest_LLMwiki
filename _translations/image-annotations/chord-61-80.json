@@ -1,0 +1,3148 @@
+{
+  "section": "chord",
+  "units": [
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "updated_utc": "2026-12-04T02:33:01.918355+00:00",
+  "status": "completed",
+  "asset_files_inspected": 298,
+  "annotations_added": 145,
+  "units_detail": [
+    {
+      "unit": 61,
+      "published": "04-和弦篇/06-近代技法/zh-TW/61-如何決定和弦名稱.md",
+      "plan": "_translations/chord/61.json",
+      "previous_published_sha256": "36609706950bac4ffca19ec57d45dfe318274d19345b1739316c6b9fc078f157",
+      "annotations": [
+        {
+          "source_block": 3,
+          "asset": "_assets/chord/61/images/a1bf20f0ef-c1-music-to-chordname.svg",
+          "asset_sha256": "383b96494c1f563cdd5118cd49423553239cf328db4ee7d4b393123c021aa9b6",
+          "annotation": "> [!note] 圖內文字譯註｜音樂轉成和弦名稱時的資訊量\n> 左：音樂。『正在發聲的音樂本身；時間與聲音的資料；資訊量非常龐大。』\n> 中間箭頭：語言化。\n> 右：和弦名稱。『簡單寫下來的描述；文字資料；資訊量較少。』\n> <!-- sq-image-note: chord-61-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 178,
+          "asset": "_assets/chord/61/images/03fa4fac9e-c4-B-dim7-umeru.svg",
+          "asset_sha256": "0fb322149c4eb483f18700f6ec81cfe14e23e22a0890f3d895ee494aaa416914",
+          "annotation": "> [!note] 圖內文字譯註｜未指定的音與演奏者的選擇\n> 未指定的座位＝演奏者可能會自行決定，把音填進去。\n> <!-- sq-image-note: chord-61-178 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 81,
+          "asset": "_assets/chord/61/images/8677f39e85-c4-III5-empty.svg",
+          "asset_sha256": "3e9cd845e96476ae3d865e5ec398c992a742a89e558827777dd5d4be6057378e",
+          "annotation": "> [!note] 圖內文字譯註｜省略三音留下的空位\n> 「空位」。箭頭指向未由和弦名稱指定的三音位置。\n> <!-- sq-image-note: chord-61-81 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 83,
+          "asset": "_assets/chord/61/images/f178362021-c4-III5-forbidden.svg",
+          "asset_sha256": "9f79b376f01ce17933d4fce18046ff6b1b1bfdc13e8f753665f4be3bad879153",
+          "annotation": "> [!note] 圖內文字譯註｜把未指定改成禁止\n> 「禁止入座」。叉號表示這個音的位置被明確排除；與前圖的「空位」不同。\n> <!-- sq-image-note: chord-61-83 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 186,
+          "asset": "_assets/chord/61/images/8b2a1ae475-c4-c-flat13-omit5.svg",
+          "asset_sha256": "3d1332835a58b28aa7bc3ac34795a0a73316be5079957f179da5cf7ec00540a4",
+          "annotation": "> [!note] 圖內文字譯註｜複雜和弦名稱的讀法\n> 「C 降十三，省略五音……？」人物把 C(♭13, omit5) 的名稱念出來。\n> <!-- sq-image-note: chord-61-186 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord/61/images/5ae7627432-c4-chord-encode-decode.svg",
+          "asset_sha256": "7a651fa06f68bc08f2f75b1abdb0b721c9aada34b7fa22407c785a8eb6951e29",
+          "annotation": "> [!note] 圖內文字譯註｜從分析到演奏\n> 由左至右：音樂→「分析」→和弦名稱→「演奏」→音樂。\n> <!-- sq-image-note: chord-61-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/chord/61/images/72f85a7dcf-c4-chordname-include-melody.svg",
+          "asset_sha256": "1b43b97ec1dbed555a5951942970212f5464aebb327ef0a8990e8cd5e0af3f69",
+          "annotation": "> [!note] 圖內文字譯註｜是否把旋律算進和弦名稱\n> 上方聲部：旋律；下方聲部：吉他。下方比較列：音樂整體／只有伴奏。兩列分別把旋律納入或排除後標記和弦。\n> <!-- sq-image-note: chord-61-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 27,
+          "asset": "_assets/chord/61/images/4f65db029c-c4-chordname-purpose.svg",
+          "asset_sha256": "64b5b819eff065db3f208affd8f3c1fb91c6e14584e6b3fd51eb25bf9c310842",
+          "annotation": "> [!note] 圖內文字譯註｜和弦名稱的不同用途\n> 左：彈奏和弦。『希望容易搜尋，也容易按。』\n> 右：即興獨奏。『希望能從名稱看出，應該怎麼演奏。』\n> <!-- sq-image-note: chord-61-27 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 197,
+          "asset": "_assets/chord/61/images/883d57f5d2-c4-chordnames-precise-or-simple.svg",
+          "asset_sha256": "dd201e314e02a29784e738f414d7fb9fa7d446e8c34d76911af842c7044cb192",
+          "annotation": "> [!note] 圖內文字譯註｜和弦名稱的精確與簡潔\n> 上列：更精確；下列：更簡潔。各欄比較同一組聲響的兩種標記方式。\n> <!-- sq-image-note: chord-61-197 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 135,
+          "asset": "_assets/chord/61/images/e2440db299-key-f-or-e-sharp.svg",
+          "asset_sha256": "8753e6166c2af3273bbab129513b73739568a0c58ced35199146e3d32dd7231d",
+          "annotation": "> [!note] 圖內文字譯註｜同一琴鍵的不同音名\n> F，或 E♯。\n> <!-- sq-image-note: chord-61-135 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 62,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/01-爵士樂理入門.md",
+      "plan": "_translations/chord-jazz/01.json",
+      "previous_published_sha256": "28319c42932559404097cb3462f8a1dc0a2859248bb748c3100a9826c67b8118",
+      "annotations": [
+        {
+          "source_block": 18,
+          "asset": "_assets/chord-jazz/01/images/ba57035fc1-chord-daizen.jpg",
+          "asset_sha256": "9211e55d0f3ea21f6c2ae6aea19d8a6708ae3889103d78f53f637e1197b599fe",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：和弦理論大全\n> 日文書名與英文副標均為「和弦理論大全」之意。作者：清水響。出版社：Rittor Music。\n> <!-- sq-image-note: chord-62-18 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord-jazz/01/images/d446f5b2ec-chord-scale-theory.jpg",
+          "asset_sha256": "f62af883bd754366c1184a55fe159e73c3c8caf8583301d626b1c9d3c3924695",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Chord Scale Theory & Jazz Harmony\n> 書名意譯：和弦音階理論與爵士和聲。作者：Barrie Nettles、Richard Graf。出版社標誌：Advance Music。\n> <!-- sq-image-note: chord-62-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 11,
+          "asset": "_assets/chord-jazz/01/images/6246247f81-jazzology.jpg",
+          "asset_sha256": "78cc267881b4a1dec91899123998493612693aa0a1075161b8e56f89991e848c",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：Jazzology\n> Jazzology：爵士樂學。副標：供所有音樂人使用的爵士樂理百科全書。作者：Robert Rawlins、Nor Eddine Bahha。出版社：Hal Leonard。此處書名為中文意譯。\n> <!-- sq-image-note: chord-62-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 14,
+          "asset": "_assets/chord-jazz/01/images/e23028cbb6-the-berklee-book.jpg",
+          "asset_sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Berklee Book of Jazz Harmony\n> 書名意譯：伯克利爵士和聲教本。作者：Joe Mulholland、Tom Hojnacki。上方分類：和聲／爵士；附音訊資源。出版社：Berklee Press。\n> <!-- sq-image-note: chord-62-14 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/chord-jazz/01/images/aed7c4a5d5-the-jazz-theory.jpg",
+          "asset_sha256": "9651422a7f9d1e1a81ea7dad919437d9ea6fa8c4ec1254e30a2ae6787248e2df",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Jazz Theory Book\n> The Jazz Theory Book：爵士樂理教本。作者：Mark Levine。下方文字：〈The Jazz Piano Book〉（爵士鋼琴教本）的作者。出版社：Sher Music Co.。書名為中文意譯。\n> <!-- sq-image-note: chord-62-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 41,
+          "asset": "_assets/chord-jazz/01/images/3ddaffb342-ttj-scale_choices.svg",
+          "asset_sha256": "b5e05088522889254fcac77ebfb31a8d6a4e14eb3ff69f4406ba8fd3a9006186",
+          "annotation": "> [!note] 圖內文字譯註｜即興時的音階選擇\n> 由左順時針：Melodic（旋律小音階系）、Harmonic（和聲小音階系）、Wholetone（全音音階）、Altered（變化音階）。CT：和弦音；NCT：非和弦音。\n> <!-- sq-image-note: chord-62-41 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 54,
+          "asset": "_assets/chord-jazz/01/images/ab1666199d-ttj-scale_choices_compose.svg",
+          "asset_sha256": "166dffe10083a9bcee5196058a9360bf807515f960d3c61195a759eef4393692",
+          "annotation": "> [!note] 圖內文字譯註｜作曲時對不同用音的稱呼\n> 左：最常用的那一種。上：旋律要用 Si 時的那一種。右：小調色彩較強的那一種。CT：和弦音；NCT：非和弦音。\n> <!-- sq-image-note: chord-62-54 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 63,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/02-爵士和弦理論的基礎.md",
+      "plan": "_translations/chord-jazz/02.json",
+      "previous_published_sha256": "95ba2131efa376366ed5f85354fbff8c7724c8439e04bb3c3d4e5d27ffa67441",
+      "annotations": [
+        {
+          "source_block": 5,
+          "asset": "_assets/chord-jazz/02/images/dc22683d4b-ttj-chordsymbol.svg",
+          "asset_sha256": "c1a38464635da6d7c06f6e69cc730c9056849b0e5ac769080953138e6f5b1e35",
+          "annotation": "> [!note] 圖內文字譯註｜爵士和弦符號對照\n> 由上而下：無附加符號＝大三和弦；−＝小三和弦；Δ＝大七和弦；−7＝小七和弦；7＝屬七和弦；−Δ＝小大七和弦；ø＝半減七和弦；o＝減七和弦。\n> <!-- sq-image-note: chord-63-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 24,
+          "asset": "_assets/chord-jazz/02/images/dc9ab8d5e7-ttj-jazz_concept.svg",
+          "asset_sha256": "a2ffe621d3c4d76a91132fede7170182e0b49b776c81eb6d994eeaa56b2a8791",
+          "annotation": "> [!note] 圖內文字譯註｜一般理論與爵士理論的觀點\n> 左：一般理論的認知。三音是決定和弦性質的要素，七音視為附加物。\n> 右：爵士理論的認知。三音與七音都是決定和弦性質的要素。原圖以藍色括線標示決定要素，以橘色括線標示附加物。\n> <!-- sq-image-note: chord-63-24 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 35,
+          "asset": "_assets/chord-jazz/02/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+          "asset_sha256": "3edbd4ace76081703ef776034b957e49d2f3d70b8a8dd58b2eed385e66e0d014",
+          "annotation": "> [!note] 圖內文字譯註｜同主音小調的功能縮寫\n> TM：小調主功能；SDM：小調下屬功能。依圖由左至右：I−7＝TM、IIø＝SDM、♭IIIΔ＝TM、IV−7＝SDM、V−7＝？、♭VIΔ＝SDM、♭VII7＝SDM。問號保留原圖對 V−7 的標記。\n> <!-- sq-image-note: chord-63-35 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 64,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/03-ii–V 的應用.md",
+      "plan": "_translations/chord-jazz/03.json",
+      "previous_published_sha256": "3db4bc9d2e85b92ace37a53f7cbbf1da1ab7ba5a1c8021466d63e6a69589f41b",
+      "annotations": [
+        {
+          "source_block": 8,
+          "asset": "_assets/chord-jazz/03/images/dd1bcdddf8-ttj-V-I-motion.svg",
+          "asset_sha256": "b84a27778642453d03366aef67d833956e5c5dbff86a1f8dad0744178ac9d400",
+          "annotation": "> [!note] 圖內文字譯註｜V–I 的局部進行\n> V–I motion（key: F）：F 調的 V–I 進行。\n> <!-- sq-image-note: chord-64-8 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/chord-jazz/03/images/78d149201e-ttj-VI7-itabasami.svg",
+          "asset_sha256": "e3af73b565eb071c5a404d91479c059f799b4b07d8a89ab4fdb4ef6efe47224f",
+          "annotation": "> [!note] 圖內文字譯註｜被夾在大小調之間的 VI7\n> 左上：『大哥！讓小弟我跟著你吧！讓他們看看 D 大調的骨氣！』\n> 中上：『喔、喔……』\n> 右下心聲：『今天本來是打算以 D 小調的身分來的啊……不過既然小弟都這麼說了，也只好走 D 大調了吧。』\n> ii–V motion（key: D）：D 調的 ii–V 進行。\n> <!-- sq-image-note: chord-64-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/chord-jazz/03/images/00bb1d6172-ttj-ii-V-I-motion.svg",
+          "asset_sha256": "7bf337dcd8ebe517a7ba429adf411e108e67f3505636f1ad29460614ac2d477b",
+          "annotation": "> [!note] 圖內文字譯註｜ii–V–I 的局部進行\n> ii–V–I motion（key: F）：F 調的 ii–V–I 進行。全段仍以左側標示的 C 調為分析背景。\n> <!-- sq-image-note: chord-64-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 65,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/04-代理副屬和弦.md",
+      "plan": "_translations/chord-jazz/04.json",
+      "previous_published_sha256": "e6b635895c5e58eaea4e0707a5544ae3f0d8675d6a750516a123a9cbf9af14a0",
+      "annotations": []
+    },
+    {
+      "unit": 66,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/05-調式互換.md",
+      "plan": "_translations/chord-jazz/05.json",
+      "previous_published_sha256": "e618a7bfece3370b9ad5697c41cab6f73e1af3e3a8929b3719bf7b90b5702f90",
+      "annotations": [
+        {
+          "source_block": 14,
+          "asset": "_assets/chord-jazz/05/images/18a3a99ee4-C2-rental-from-where.svg",
+          "asset_sha256": "76d26a59dc001118d62f68abc809305c2b987bb8af1eb45279515b916afe7448",
+          "annotation": "> [!note] 圖內文字譯註｜借用來源的音階名稱\n> 依圖中由上而下：Natural Minor：自然小音階（降音 3 個）；Harmonic Minor：和聲小音階、Dorian：多利安調式、Mixolydian ♭6：降六級混合利底亞調式（各降音 2 個）；Melodic Minor：旋律小音階、Harmonic Major：和聲大音階、Mixolydian：混合利底亞調式（各降音 1 個）。\n> <!-- sq-image-note: chord-66-14 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 50,
+          "asset": "_assets/chord-jazz/05/images/19e40217b7-M3-major-gypsy.svg",
+          "asset_sha256": "ec58c37df5aa8c30970cfae3785f9b74a3ecf72093b66c2c734a0ba5575f0699",
+          "annotation": "> [!note] 圖內文字譯註｜改變音階成員後的名稱\n> 上：C Major，C 大音階。下：C ?????，C 的某種尚未命名音階；問號為原圖刻意留待辨識的名稱。\n> <!-- sq-image-note: chord-66-50 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 120,
+          "asset": "_assets/chord-jazz/05/images/606e518481-math_evolve.svg",
+          "asset_sha256": "efc3522d9f592912b1fc29ca46502d610d6fa07d949f816bf0941a5ab7acdc5f",
+          "annotation": "> [!note] 圖內文字譯註｜數學符號的擴充\n> 圖中由簡單運算逐步擴充至較複雜的數學記號。km/h：公里／小時；其餘公式與運算符號保留原樣。\n> <!-- sq-image-note: chord-66-120 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/chord-jazz/05/images/785770fa4d-ttj-mi-2flats.svg",
+          "asset_sha256": "829bec91103b89e4f2028ccc263d93986f60f6165764a38ea6764ef16f72d8ed",
+          "annotation": "> [!note] 圖內文字譯註｜兩個音降低的和弦\n> 上方三組標題由左至右：Mi、Si 加降記號；Mi、La 加降記號；Si、La 加降記號。實心音符＝和弦音；空心音符＝延伸音。\n> <!-- sq-image-note: chord-66-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 58,
+          "asset": "_assets/chord-jazz/05/images/ace684d26a-ttj-mi-Fis.svg",
+          "asset_sha256": "781f88f43c5b6051227062a5a7e2541791d12176fab71cbf8b847e58e8bebaac",
+          "annotation": "> [!note] 圖內文字譯註｜和弦進行中的音階變換\n> 由左至右：C ????（尚未揭示名稱的 C 音階）→C major（C 大音階）→C Melodic Minor（C 旋律小音階）。\n> <!-- sq-image-note: chord-66-58 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 66,
+          "asset": "_assets/chord-jazz/05/images/54fb33722b-ttj-mi-IIb.svg",
+          "asset_sha256": "434b32b0eae56dba154ecf457e0195806593d57c6cc50f87b3830ae1aee171d7",
+          "annotation": "> [!note] 圖內文字譯註｜借用和弦前後的音階\n> 前後的 C Major Scale：C 大音階。中間 C ???：名稱暫時留白的 C 音階，問號保留原圖。\n> <!-- sq-image-note: chord-66-66 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-jazz/05/images/0b1d63edd8-ttj-mi-Lydian.svg",
+          "asset_sha256": "3986114c702a93490794d2c2ca3034da87e721afd027aec0808c85d139208d94",
+          "annotation": "> [!note] 圖內文字譯註｜C 利底亞調式\n> C Lydian Scale：C 利底亞調式音階。\n> <!-- sq-image-note: chord-66-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 26,
+          "asset": "_assets/chord-jazz/05/images/f6abaa13f6-ttj-mi-le.svg",
+          "asset_sha256": "e919fc3f427d36123b37e7da0516855a42c164dca445d19a7ca0882b482b5d8b",
+          "annotation": "> [!note] 圖內文字譯註｜La 降低的和弦\n> 標題：La 加上降記號的和弦。圖例：實心音符＝和弦音；空心音符＝延伸音。\n> <!-- sq-image-note: chord-66-26 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 34,
+          "asset": "_assets/chord-jazz/05/images/01deb3ab43-ttj-mi-me.svg",
+          "asset_sha256": "2a38003a86434b8710fd0dfb5628b9388ad1ab3483fdf7c20db6bb73aa0508e0",
+          "annotation": "> [!note] 圖內文字譯註｜Mi 降低的和弦\n> 標題：Mi 加上降記號的和弦。圖例：實心音符＝和弦音；空心音符＝延伸音。\n> <!-- sq-image-note: chord-66-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 73,
+          "asset": "_assets/chord-jazz/05/images/9aac8378ee-ttj-mi-mirasi-flat.svg",
+          "asset_sha256": "6a75a569378aeb15505a053ed6997d6cfcd6ef60bc1af546ee97d6d7d3849ee8",
+          "annotation": "> [!note] 圖內文字譯註｜名稱尚未揭示的音階\n> C ??? Scale：名稱尚未揭示的 C 音階；問號保留原圖。\n> <!-- sq-image-note: chord-66-73 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 75,
+          "asset": "_assets/chord-jazz/05/images/576d31151a-ttj-mi-neapolitan-minor.svg",
+          "asset_sha256": "5bc8fab6483178472a737b8cba525a8ce7a8b25f68c745590e19e114debf2b4f",
+          "annotation": "> [!note] 圖內文字譯註｜C 拿坡里小音階\n> C Neapolitan Minor Scale：C 拿坡里小音階。\n> <!-- sq-image-note: chord-66-75 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 69,
+          "asset": "_assets/chord-jazz/05/images/17ae6bafb3-ttj-mi-phrygian.svg",
+          "asset_sha256": "7d1b681c0a63d90a703b794bd0a06f76f355eed95deceb0b641793fa6799c1bd",
+          "annotation": "> [!note] 圖內文字譯註｜C 弗里吉安調式\n> C Phrygian Scale：C 弗里吉安調式音階。\n> <!-- sq-image-note: chord-66-69 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/chord-jazz/05/images/0dedeb5700-ttj-mi-te.svg",
+          "asset_sha256": "f45f2ba44c93c552c0a5375f145823a92268271339903fa526641dbefe060ef3",
+          "annotation": "> [!note] 圖內文字譯註｜Si 降低的和弦\n> 標題：Si 加上降記號的和弦。圖例：實心音符＝和弦音；空心音符＝延伸音。\n> <!-- sq-image-note: chord-66-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 12,
+          "asset": "_assets/chord-jazz/05/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+          "asset_sha256": "3edbd4ace76081703ef776034b957e49d2f3d70b8a8dd58b2eed385e66e0d014",
+          "annotation": "> [!note] 圖內文字譯註｜同主音小調的功能縮寫\n> TM：小調主功能；SDM：小調下屬功能。依圖由左至右：I−7＝TM、IIø＝SDM、♭IIIΔ＝TM、IV−7＝SDM、V−7＝？、♭VIΔ＝SDM、♭VII7＝SDM。問號保留原圖對 V−7 的標記。\n> <!-- sq-image-note: chord-66-12 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 123,
+          "asset": "_assets/chord-jazz/05/images/5adcece22c-ttj-taikei-upgrade.svg",
+          "asset_sha256": "aa2da93872d8ff84edd5cff0cd6d2fcdcde8b87bcbe1de702733b5826a9e3b59",
+          "annotation": "> [!note] 圖內文字譯註｜逐步擴充理論體系\n> 由左至右：較狹窄的體系→較廣的體系→更廣的體系……\n> 三個人物的對話由左至右：『看不懂。』『稍微懂了。』『懂得更多了。』\n> <!-- sq-image-note: chord-66-123 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 67,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/06-爵士樂的延伸音.md",
+      "plan": "_translations/chord-jazz/06.json",
+      "previous_published_sha256": "9f44ac3e94bc6230157dd6efa532563b393a9845f5e245127311607f0e9b755f",
+      "annotations": [
+        {
+          "source_block": 3,
+          "asset": "_assets/chord-jazz/06/images/d308ee7cfe-C4-tension-avoid-flowchart.svg",
+          "asset_sha256": "b7e16591535d0da4c75d37fd1c49ddaeec5b69fdbd176769201ba8055fd74ccc",
+          "annotation": "> [!note] 圖內文字譯註｜避用音判定流程\n> 開始：三音與七音上方半音的非和弦音，列為避用音。\n> 是否為屬七和弦？是→結束；否→所有和弦音上方半音的非和弦音，都列為避用音。\n> 接著判斷是否為 IIm7？否→結束；是→額外把 13 音列為避用音（保守觀點），再結束。\n> <!-- sq-image-note: chord-67-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 31,
+          "asset": "_assets/chord-jazz/06/images/7d0fd6d433-ttj-tension-2nd-dominants-major-minor.svg",
+          "asset_sha256": "01a1ccdbbf364d4c1b613dd17fac505b25d5035eb3203adbbdb8dc1022db9604",
+          "annotation": "> [!note] 圖內文字譯註｜副屬和弦的大小調傾向\n> 左：大調系（V7、I7、II7）；右：小調系（III7、VI7、VII7）。\n> <!-- sq-image-note: chord-67-31 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord-jazz/06/images/0fa1d8b03e-ttj-tension-2nd-dominants.svg",
+          "asset_sha256": "f3305aeccbb76911571bb98c3332d7bbb0bcd03ac834cf97892bfee797a5686e",
+          "annotation": "> [!note] 圖內文字譯註｜副屬和弦的延伸音圖例\n> 黑色實心音符：和弦音；黑色空心音符：延伸音；橘色空心音符：九度延伸音（約等於抵銷變位）。\n> <!-- sq-image-note: chord-67-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 38,
+          "asset": "_assets/chord-jazz/06/images/cecebbaa22-ttj-tension-VI7-choice-13th.svg",
+          "asset_sha256": "3b30f89bb166b24d89208a588084965ef14a44edf144739dae758c04b31553a7",
+          "annotation": "> [!note] 圖內文字譯註｜VI7 的十三度音選擇\n> 左：忠於原調，也忠於 II−7。右：讓人聯想到以 II 為主音的大調。原圖的 II？保留不確定標記。\n> <!-- sq-image-note: chord-67-38 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 36,
+          "asset": "_assets/chord-jazz/06/images/0eb29d82d3-ttj-tension-VI7-choice-9th.svg",
+          "asset_sha256": "5860403eddc9f0299e639ce2578144c1ff8115ad6304245d7c574386649c3e98",
+          "annotation": "> [!note] 圖內文字譯註｜VI7 的九度音選擇\n> 左：忠於原調。右：暫時轉調的感覺較強。\n> <!-- sq-image-note: chord-67-36 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 46,
+          "asset": "_assets/chord-jazz/06/images/ae9615b8c0-ttj-tension-subV.svg",
+          "asset_sha256": "b833f78ff978e5191c930b3d0f6b6df73638eb396bfd7de6292fe9c01d2b44b4",
+          "annotation": "> [!note] 圖內文字譯註｜替代屬和弦的延伸音圖例\n> 實心音符：和弦音；空心音符：延伸音。\n> <!-- sq-image-note: chord-67-46 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 68,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/07-爵士樂的和弦配置.md",
+      "plan": "_translations/chord-jazz/07.json",
+      "previous_published_sha256": "b478be4196ceaa8f95a6414a06e7f912b75daa0d2a55c44dd34f5f74450de7bc",
+      "annotations": [
+        {
+          "source_block": 96,
+          "asset": "_assets/chord-jazz/07/images/d8e28a1be8-M3-approach-note.svg",
+          "asset_sha256": "2cfbed5f80434a9bdbddd73c453e3dc47660df087297218b59d7276a2526d118",
+          "annotation": "> [!note] 圖內文字譯註｜趨近音的標記\n> 星號標示趨近音；箭頭指向它所趨近的目標音。\n> <!-- sq-image-note: chord-68-96 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 69,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/08-側移.md",
+      "plan": "_translations/chord-jazz/08.json",
+      "previous_published_sha256": "b876a0906c1faf5818c2fb83d7be900b6c0e4f404360020d12114ce40bfa8f8d",
+      "annotations": [
+        {
+          "source_block": 44,
+          "asset": "_assets/chord-jazz/08/images/b9662a9832-ttj-momentsnotice.svg",
+          "asset_sha256": "44a41a1d027a4974e3a194d9ae772b92aec25b0548351a828a48a631eab5ce3c",
+          "annotation": "> [!note] 圖內文字譯註｜和弦進行中的側移\n> Side Stepping!：側移！橘色括線標出的 E 調 ii–V，接到 E♭ 調的 ii–V–I。\n> <!-- sq-image-note: chord-69-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/chord-jazz/08/images/3aadab6317-ttj-no-side-stepping.png",
+          "asset_sha256": "8416002458161a538c71ab77513f871314eaac0e0b805b6bd290951685c35ea1",
+          "annotation": "> [!note] 圖內文字譯註｜沒有側移的旋律\n> No Stepping：沒有側移。虛線框指出比較的旋律範圍。\n> <!-- sq-image-note: chord-69-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/chord-jazz/08/images/f07bbaf0c0-ttj-yes-side-stepping.png",
+          "asset_sha256": "0927e387d83f76b557580087a42d95e38d152811a53cf07ecf98f557f1164efc",
+          "annotation": "> [!note] 圖內文字譯註｜加入側移的旋律\n> Side Stepping!：加入側移！黃色虛線框指出側移的旋律範圍。\n> <!-- sq-image-note: chord-69-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 70,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/09-三全音代理的進階應用.md",
+      "plan": "_translations/chord-jazz/09.json",
+      "previous_published_sha256": "93035695d2bbbf6190d1b1cc6767546638326e155b3293b80ac265c3b5270a4f",
+      "annotations": [
+        {
+          "source_block": 4,
+          "asset": "_assets/chord-jazz/09/images/00bb1d6172-ttj-ii-V-I-motion.svg",
+          "asset_sha256": "7bf337dcd8ebe517a7ba429adf411e108e67f3505636f1ad29460614ac2d477b",
+          "annotation": "> [!note] 圖內文字譯註｜ii–V–I 的局部進行\n> ii–V–I motion（key: F）：F 調的 ii–V–I 進行。全段仍以左側標示的 C 調為分析背景。\n> <!-- sq-image-note: chord-70-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 71,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/10-Coltrane Changes 與多主音系統.md",
+      "plan": "_translations/chord-jazz/10.json",
+      "previous_published_sha256": "8ced8a0e8b546531cd42a2dc0ae01c9abd448351f9538f9b030579ea99822592",
+      "annotations": []
+    },
+    {
+      "unit": 72,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/11-和弦音階理論.md",
+      "plan": "_translations/chord-jazz/11.json",
+      "previous_published_sha256": "adcd98c0e1018c9c47454495350c39e0d616cf9cec305fa88af0fdc0af86631a",
+      "annotations": [
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-jazz/11/images/fd8689a99f-ttj-2-5-1-pms.svg",
+          "asset_sha256": "c60d1c23a2ca2e65ccd470369c5de16bb5836db12b41559b8b48b329774bbbff",
+          "annotation": "> [!note] 圖內文字譯註｜共用的母音階\n> C Major Scale：C 大音階。下方長箭頭涵蓋整個 ii–V–I 進行。\n> <!-- sq-image-note: chord-72-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 6,
+          "asset": "_assets/chord-jazz/11/images/e7dfd014ea-ttj-chord-scale-unity.svg",
+          "asset_sha256": "f73cf3bd68d9987ef2a6260eb070ac8be8911ff29464107096a02df3e695faad",
+          "annotation": "> [!note] 圖內文字譯註｜和弦與音階的互相轉換\n> 左 Chord：和弦；右 Scale：音階。A dorian scale：A 多利安調式音階。雙向箭頭表示把同一組音垂直堆疊或水平排列。\n> <!-- sq-image-note: chord-72-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 50,
+          "asset": "_assets/chord-jazz/11/images/55f91517e6-ttj-chordscale-ionian.svg",
+          "asset_sha256": "8c3e7d0102e2e9847ddd6a443dea0f87891bd8258139a768b5972f7a4c6ddb56",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 伊奧尼安調式\n> C 伊奧尼安調式。副標：C 大音階，第 I 調式。\n> <!-- sq-image-note: chord-72-50 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/chord-jazz/11/images/2cb50099b2-ttj-churchmodes1.svg",
+          "asset_sha256": "3553917ab91af588b5c7f50bc3593d9b874bb5f86bb6577d869771314257bc24",
+          "annotation": "> [!note] 圖內文字譯註｜教會調式一至四\n> 由上至下：C Ionian Scale，C 伊奧尼安調式；D Dorian Scale，D 多利安調式；E Phrygian Scale，E 弗里吉安調式；F Lydian Scale，F 利底亞調式。\n> <!-- sq-image-note: chord-72-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 31,
+          "asset": "_assets/chord-jazz/11/images/6078fa1eef-ttj-churchmodes2.svg",
+          "asset_sha256": "61533c7ba0f97783537dcf51ea8cf6fbbf9ef1468d7a08c91a8f54a7797e4fff",
+          "annotation": "> [!note] 圖內文字譯註｜教會調式五至七\n> 由上至下：G Mixolydian Scale，G 混合利底亞調式；A Aeolian Scale，A 愛奧利安調式；B Locrian Scale，B 洛克里安調式。\n> <!-- sq-image-note: chord-72-31 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 131,
+          "asset": "_assets/chord-jazz/11/images/1407b6c30a-ttj-genus-to-mode.svg",
+          "asset_sha256": "12edcd87585dee37c5e27df4a769acd97a6641f1c3a252dd4d4a490a2f1a1e70",
+          "annotation": "> [!note] 圖內文字譯註｜從音列到調式\n> 左：沒有中心、模糊的一串音。右：具有中心、有組織的一串音＝調式。W：全音；H：半音。右圖以 Re 為第一音級 i，其餘依序標示 ii～vii。\n> <!-- sq-image-note: chord-72-131 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 149,
+          "asset": "_assets/chord-jazz/11/images/53c49fa575-ttj-mi-Fis-answer.svg",
+          "asset_sha256": "156529948312e35f6d43a05715c5039679507587f3edbfe31436985774bf4e0c",
+          "annotation": "> [!note] 圖內文字譯註｜音階名稱揭曉\n> 由左至右：C Lydian：C 利底亞調式；C major：C 大音階；C Melodic Minor：C 旋律小音階。\n> <!-- sq-image-note: chord-72-149 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 113,
+          "asset": "_assets/chord-jazz/11/images/18cc7a95f1-ttj-mode-in-use.svg",
+          "asset_sha256": "0352a478bc5b57c92a336ddbba180926bab3e828c8e200b922aa57dd2e4b7a4a",
+          "annotation": "> [!note] 圖內文字譯註｜使用調式概念的音樂體系\n> 左上：古希臘音樂；右上：非西方的民族音樂；左下：中世紀的葛利果聖歌；右下：和弦音階理論。\n> <!-- sq-image-note: chord-72-113 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/chord-jazz/11/images/6339195338-ttj-scale_choices_compose_jazzed.svg",
+          "asset_sha256": "4679c0d6e3bbc38455db716482cc5ee5c8b04bcfaa042eff1b3944376eb2386f",
+          "annotation": "> [!note] 圖內文字譯註｜把用音選擇換成調式名稱\n> 左：E♭ Lydian，E♭ 利底亞調式，取代畫線的「最常用的那一種」。\n> 上：E♭ Lydian Augmented，E♭ 增五度利底亞調式，取代「旋律要用 Si 時的那一種」。\n> 右：E♭ Ionian，E♭ 伊奧尼安調式，取代「小調色彩較強的那一種」。CT＝和弦音；NCT＝非和弦音。\n> <!-- sq-image-note: chord-72-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 39,
+          "asset": "_assets/chord-jazz/11/images/4dc537a6f3-ttj_parent_child.svg",
+          "asset_sha256": "248f1c3a3e5f7c55e2b9c10e3d2220c509b67cbf514139cbc027e82a8ea645b9",
+          "annotation": "> [!note] 圖內文字譯註｜母音階與七個調式\n> 上：C 大調「母音階」。下方由左至右：C 伊奧尼安、D 多利安、E 弗里吉安、F 利底亞、G 混合利底亞、A 愛奧利安、B 洛克里安調式。\n> 圖例：黑色＝和弦音；綠色＝延伸音；紅色三角標記的音＝避用音。\n> <!-- sq-image-note: chord-72-39 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 73,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/12-大調的和弦音階.md",
+      "plan": "_translations/chord-jazz/12.json",
+      "previous_published_sha256": "309b9b142296b3f57522b058978becc42022d28f516c03724b9c6464aae1211f",
+      "annotations": [
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-jazz/12/images/83777b4a14-2-6_three.svg",
+          "asset_sha256": "b7201ef46566dd472822d38e4365c5fd6fd7ea6c381e921a28c8fc753a9d4f5e",
+          "annotation": "> [!note] 圖內文字譯註｜三個主要和弦與代理和弦\n> 左：三個主要和弦（I、IV、V）；右：代理和弦（VIm、IIm、IIIm）。\n> <!-- sq-image-note: chord-73-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 65,
+          "asset": "_assets/chord-jazz/12/images/b3abe700d9-melo_4thshell_interval.svg",
+          "asset_sha256": "5e73d0fc294db402098689496793f07b7364060a04cfa825171c432934c9336d",
+          "annotation": "> [!note] 圖內文字譯註｜四度音殼的音程\n> P4：完全四度；+4：增四度。橘色標示 IV 和弦的增四度。\n> <!-- sq-image-note: chord-73-65 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/chord-jazz/12/images/e7dfd014ea-ttj-chord-scale-unity.svg",
+          "asset_sha256": "f73cf3bd68d9987ef2a6260eb070ac8be8911ff29464107096a02df3e695faad",
+          "annotation": "> [!note] 圖內文字譯註｜和弦與音階的互相轉換\n> 左 Chord：和弦；右 Scale：音階。A dorian scale：A 多利安調式音階。雙向箭頭表示把同一組音垂直堆疊或水平排列。\n> <!-- sq-image-note: chord-73-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 44,
+          "asset": "_assets/chord-jazz/12/images/566c78a24f-ttj-chordscale-aeolian.svg",
+          "asset_sha256": "3bb47ef61fe932184a3466534a2f34f123f54550667f6401275571b13f7a9fd4",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：A 愛奧利安調式\n> A 愛奧利安調式。副標：C 大音階，第 VI 調式。\n> <!-- sq-image-note: chord-73-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 27,
+          "asset": "_assets/chord-jazz/12/images/74563e2195-ttj-chordscale-dorian.svg",
+          "asset_sha256": "906f83c8aac672f2671bb55c53952fd798f7fc1b2a8d6c62750e769d88c0e579",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：D 多利安調式\n> D 多利安調式。副標：C 大音階，第 II 調式。\n> <!-- sq-image-note: chord-73-27 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/chord-jazz/12/images/e744ff63b1-ttj-chordscale-input.svg",
+          "asset_sha256": "4ac423c1c39a9871b99073bc7738d36b9b9b470260c8f9789ed7276a85234036",
+          "annotation": "> [!note] 圖內文字譯註｜把調式記進腦中\n> 左上 Ionian：伊奧尼安；中央 Dorian：多利安；右上 Phrygian：弗里吉安。Input!：記進腦中！\n> <!-- sq-image-note: chord-73-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 9,
+          "asset": "_assets/chord-jazz/12/images/55f91517e6-ttj-chordscale-ionian.svg",
+          "asset_sha256": "8c3e7d0102e2e9847ddd6a443dea0f87891bd8258139a768b5972f7a4c6ddb56",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 伊奧尼安調式（第 1 處）\n> C 伊奧尼安調式。副標：C 大音階，第 I 調式。\n> <!-- sq-image-note: chord-73-9 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 23,
+          "asset": "_assets/chord-jazz/12/images/55f91517e6-ttj-chordscale-ionian.svg",
+          "asset_sha256": "8c3e7d0102e2e9847ddd6a443dea0f87891bd8258139a768b5972f7a4c6ddb56",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 伊奧尼安調式（第 2 處）\n> C 伊奧尼安調式。副標：C 大音階，第 I 調式。\n> <!-- sq-image-note: chord-73-23 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 48,
+          "asset": "_assets/chord-jazz/12/images/8ad0541c01-ttj-chordscale-locrian.svg",
+          "asset_sha256": "84b961cc631514a0f4abfca0306cbdac215a15aaf81a07f796c4763e486d99d6",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：B 洛克里安調式\n> B 洛克里安調式。副標：C 大音階，第 VII 調式。\n> <!-- sq-image-note: chord-73-48 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 36,
+          "asset": "_assets/chord-jazz/12/images/b0752a4ebc-ttj-chordscale-lydian.svg",
+          "asset_sha256": "ff7079a41ad28d00828883113ed3704826381b7be86734af8193e678318e8e2e",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：F 利底亞調式\n> F 利底亞調式。副標：C 大音階，第 IV 調式。\n> <!-- sq-image-note: chord-73-36 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 55,
+          "asset": "_assets/chord-jazz/12/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+          "asset_sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+          "annotation": "> [!note] 圖內文字譯註｜大音階衍生的調式總表\n> 標題：由大音階衍生的調式。由上而下：IV 利底亞、I 伊奧尼安、V 混合利底亞、II 多利安、VI 愛奧利安、III 弗里吉安、VII 洛克里安。\n> 右側和弦分類由上而下：大七、屬七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-73-55 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 40,
+          "asset": "_assets/chord-jazz/12/images/52c6ef97c8-ttj-chordscale-mixolydian.svg",
+          "asset_sha256": "c425dfe3dd1344992b5b9c03995543605516d83990f0623ba2f0442be2cce904",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：G 混合利底亞調式\n> G 混合利底亞調式。副標：C 大音階，第 V 調式。\n> <!-- sq-image-note: chord-73-40 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/chord-jazz/12/images/6b22e17481-ttj-chordscale-phrygian.svg",
+          "asset_sha256": "91baffa12dea576c6fab0587c08e290f6f7dec965b19b7bf7b4de9376b53f82a",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：E 弗里吉安調式\n> E 弗里吉安調式。副標：C 大音階，第 III 調式。\n> <!-- sq-image-note: chord-73-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 7,
+          "asset": "_assets/chord-jazz/12/images/4dc537a6f3-ttj_parent_child.svg",
+          "asset_sha256": "248f1c3a3e5f7c55e2b9c10e3d2220c509b67cbf514139cbc027e82a8ea645b9",
+          "annotation": "> [!note] 圖內文字譯註｜母音階與七個調式\n> 上：C 大調「母音階」。下方由左至右：C 伊奧尼安、D 多利安、E 弗里吉安、F 利底亞、G 混合利底亞、A 愛奧利安、B 洛克里安調式。\n> 圖例：黑色＝和弦音；綠色＝延伸音；紅色三角標記的音＝避用音。\n> <!-- sq-image-note: chord-73-7 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 74,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/13-練習運用七種和弦音階.md",
+      "plan": "_translations/chord-jazz/13.json",
+      "previous_published_sha256": "df7bbde20961e24b1e98244852add04ab67e5bd52dc2a4b2ad1a7a38f5eb224f",
+      "annotations": [
+        {
+          "source_block": 34,
+          "asset": "_assets/chord-jazz/13/images/5ca59b8453-cst-BbLyd.svg",
+          "asset_sha256": "8ff68ef306cce5f92283f9b541f6b1b1a0f4aa78d5ee90efbb776f665019e664",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：B♭ 利底亞調式\n> B♭ 利底亞調式。副標：F 大音階，第 IV 調式。\n> <!-- sq-image-note: chord-74-34 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 10,
+          "asset": "_assets/chord-jazz/13/images/882f646f2b-cst-Cmixo.svg",
+          "asset_sha256": "a0e75e62da56ae65a5fccb693c1afeac9355f3621492ba9e708d06bf5774304a",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 混合利底亞調式\n> C 混合利底亞調式。副標：F 大音階，第 V 調式。\n> <!-- sq-image-note: chord-74-10 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 6,
+          "asset": "_assets/chord-jazz/13/images/a879a7312a-cst-D7-prog.svg",
+          "asset_sha256": "162abf250ee60629bce7fa79d02fe7a1fd92c92da3d7691ab0d1a00dead7125c",
+          "annotation": "> [!note] 圖內文字譯註｜進行中的調式縮寫\n> Ion＝伊奧尼安；Aeo＝愛奧利安；Mixo＝混合利底亞。D7 下方的問號為待辨識的調式。\n> <!-- sq-image-note: chord-74-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 8,
+          "asset": "_assets/chord-jazz/13/images/3f0ec68dc4-cst-Dmixo.svg",
+          "asset_sha256": "f2bc65e24e3a7d0e22b08eb0e42c5d82cb825f94d82cbe3fc5c009ded638c85c",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：D 混合利底亞調式\n> D 混合利底亞調式。副標：G 大音階，第 V 調式。\n> <!-- sq-image-note: chord-74-8 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 61,
+          "asset": "_assets/chord-jazz/13/images/4ec5657be0-cst-Eaeolian.svg",
+          "asset_sha256": "b838bca8029e4aeed158b57e7944f32abf8a32262d919e0dfe9ff486fde5533c",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：E 愛奧利安調式\n> E 愛奧利安調式。副標：G 大音階，第 VI 調式。\n> <!-- sq-image-note: chord-74-61 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 15,
+          "asset": "_assets/chord-jazz/13/images/5bfec4397b-cst-Emixo.svg",
+          "asset_sha256": "80a181292178bf6957b2450341da7a77fd07ae86878f40356302f8eab9c90264",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：E 混合利底亞調式\n> E 混合利底亞調式。副標：A 大音階，第 V 調式。\n> <!-- sq-image-note: chord-74-15 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 57,
+          "asset": "_assets/chord-jazz/13/images/cc39c9b2d4-cst-Ewhat.svg",
+          "asset_sha256": "300f26d18bc65eab295ee61e974955da2d7bbe211564c8cdc43f3bd35a80cfea",
+          "annotation": "> [!note] 圖內文字譯註｜待辨識的 E 音階\n> 上方 E ?????：名稱暫未揭示的 E 音階。副標「?? 大音階－第 ?? 調式」中的問號保留原圖。\n> <!-- sq-image-note: chord-74-57 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 74,
+          "asset": "_assets/chord-jazz/13/images/43e1925c8d-cst-ionian-s5.svg",
+          "asset_sha256": "d839f394a10406e0554fc71a69c423040a3b418868a2ac51165f8b0903282df6",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 升五級伊奧尼安調式\n> C 升五級伊奧尼安調式。\n> <!-- sq-image-note: chord-74-74 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord-jazz/13/images/b32c14153f-ttj-chordscale-ionian-6th.svg",
+          "asset_sha256": "1f09bc6c19ae9745ec6127c014aab3a18c87a82d2e8979105325b3ef34bd0a3d",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 伊奧尼安調式（六和弦）\n> C 伊奧尼安調式（六和弦）。副標：C 大音階，第 I 調式。\n> <!-- sq-image-note: chord-74-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 49,
+          "asset": "_assets/chord-jazz/13/images/c150dd54db-ttj-chordscale-ionian-sus4.svg",
+          "asset_sha256": "282b9f0be820ea41f4f496ab42d2bdc05db8c2b154171528a9089790f9fe5525",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 混合利底亞調式（掛留四音）\n> C 混合利底亞調式（掛留四音）。副標：F 大音階，第 V 調式。\n> <!-- sq-image-note: chord-74-49 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 1,
+          "asset": "_assets/chord-jazz/13/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+          "asset_sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+          "annotation": "> [!note] 圖內文字譯註｜大音階衍生的調式總表\n> 標題：由大音階衍生的調式。由上而下：IV 利底亞、I 伊奧尼安、V 混合利底亞、II 多利安、VI 愛奧利安、III 弗里吉安、VII 洛克里安。\n> 右側和弦分類由上而下：大七、屬七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-74-1 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 44,
+          "asset": "_assets/chord-jazz/13/images/6331c2e9e6-ttj_two-five-with-scale.svg",
+          "asset_sha256": "7fd6cc7df0c962f969afc6f9de0c4012c502764e05e7969d0d684837ea258fe1",
+          "annotation": "> [!note] 圖內文字譯註｜各和弦採用的調式\n> 八個和弦上方由左至右交替標示：多利安、混合利底亞、多利安、混合利底亞、多利安、混合利底亞、多利安、混合利底亞。\n> <!-- sq-image-note: chord-74-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 75,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/14-旋律小音階的和弦音階.md",
+      "plan": "_translations/chord-jazz/14.json",
+      "previous_published_sha256": "1c211e3af9afe7db76d347d250aaf0478f7895a02f4365d0b5be1b081c8fe339",
+      "annotations": [
+        {
+          "source_block": 64,
+          "asset": "_assets/chord-jazz/14/images/2bab0ca35e-cst-layer-a-p-a-l.svg",
+          "asset_sha256": "eb8f54ee4221d862503d1a15c9630d3471e524fd37a85f7ab943e7a870afcd18",
+          "annotation": "> [!note] 圖內文字譯註｜愛奧利安與相鄰調式\n> 上方 Aeolian：愛奧利安；中間左側 Phrygian：弗里吉安；右側 Aeolian ♭5 / Locrian ♮2：降五級愛奧利安／本位二級洛克里安；下方 Locrian：洛克里安。\n> <!-- sq-image-note: chord-75-64 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 62,
+          "asset": "_assets/chord-jazz/14/images/e39666b652-cst-layer-a-p-l.svg",
+          "asset_sha256": "e7897c6d1fdf32157d1fa8b554a644b60f1038e49bcd96c0f78907c467b4cae5",
+          "annotation": "> [!note] 圖內文字譯註｜降低音級後的調式關係\n> 由上而下：Aeolian＝愛奧利安；Phrygian＝弗里吉安；Locrian＝洛克里安。\n> <!-- sq-image-note: chord-75-62 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 68,
+          "asset": "_assets/chord-jazz/14/images/af1c104edd-cst-lydaug-suploc.svg",
+          "asset_sha256": "0717bff8116267c39700c3f4b0f2bfebe68da4db233d80410f54a3da5e3f1445",
+          "annotation": "> [!note] 圖內文字譯註｜升降一個音後的調式\n> 左上 Lydian Augmented：增五度利底亞；左下 Lydian：利底亞。右上 Locrian：洛克里安；右下 Super Locrian：超洛克里安。\n> <!-- sq-image-note: chord-75-68 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 12,
+          "asset": "_assets/chord-jazz/14/images/9d24ea6252-cst-major-minor-relationship.svg",
+          "asset_sha256": "96b84f2fa178e7ed5f18ff7d435d579b90da4abd7d3b4949e84ed47b3a8e3835",
+          "annotation": "> [!note] 圖內文字譯註｜大、小音階的關係\n> 由上而下：大音階；第二層由左至右為混合利底亞、和聲大音階、旋律小音階；第三層為降六級混合利底亞、多利安、和聲小音階；最下方為自然小音階。\n> <!-- sq-image-note: chord-75-12 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 56,
+          "asset": "_assets/chord-jazz/14/images/c5e84da9ec-cst-melodicminor-modes.svg",
+          "asset_sha256": "6db09387cb46b864bd2ba2ef7fbbc7df6cf7a928480d9ba32e41dfe90318a96c",
+          "annotation": "> [!note] 圖內文字譯註｜旋律小音階的七調式總表\n> 標題：由旋律小音階（上行型）衍生的調式。由上而下：III 增五度利底亞；IV 利底亞屬音階；V 降六級混合利底亞；I 旋律小音階；II 降二級多利安；VI 降五級愛奧利安；VII 超洛克里安。\n> 右側分類由上而下：增大七、屬七、小大七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-75-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/chord-jazz/14/images/27382eaf9a-cst-mm-parent.svg",
+          "asset_sha256": "28645e8d7c36868ae7522c051fc61dfd38d194bd5884a9c8c6592aeb86790437",
+          "annotation": "> [!note] 圖內文字譯註｜旋律小音階的母體與子代\n> C Melodic Minor \"Parent\" Scale：C 旋律小「母音階」。下方七個音名後的問號為待辨識的調式名稱，保留原圖。\n> <!-- sq-image-note: chord-75-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 25,
+          "asset": "_assets/chord-jazz/14/images/40e5cbf560-cst-mm1.svg",
+          "asset_sha256": "54f5aa84a83f802507fe5a89cef88d76ffad62955569e1acfb389fdc6a928ba6",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 旋律小音階\n> C 旋律小音階。副標：C 旋律小音階，第 I 調式。\n> <!-- sq-image-note: chord-75-25 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 29,
+          "asset": "_assets/chord-jazz/14/images/befcba07f7-cst-mm2.svg",
+          "asset_sha256": "de4e4b8269bb1d93fbfda82e84e1564c5b9f49e57955ac30f8093e8e842ad154",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：D 降二級多利安調式\n> D 降二級多利安調式。副標：C 旋律小音階，第 II 調式。\n> <!-- sq-image-note: chord-75-29 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 33,
+          "asset": "_assets/chord-jazz/14/images/8ad0c11b36-cst-mm3.svg",
+          "asset_sha256": "09bde312e02118b4747a82c9cb8a76bd34b8f2435f49ecee3c45298411893adb",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：E♭ 升五級利底亞調式\n> E♭ 升五級利底亞調式。副標：C 旋律小音階，第 III 調式。\n> <!-- sq-image-note: chord-75-33 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/chord-jazz/14/images/2bbb7d29ff-cst-mm4.svg",
+          "asset_sha256": "517e4efdefd0c13083c97a0d17fb10475fe0911a507c7d9ec93dedbffb6fd1b8",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：F 降七級利底亞調式\n> F 降七級利底亞調式。副標：C 旋律小音階，第 IV 調式。\n> <!-- sq-image-note: chord-75-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 41,
+          "asset": "_assets/chord-jazz/14/images/35cf74e056-cst-mm5.svg",
+          "asset_sha256": "b64b11ae8fb8516d810e407699e4949115153b85fb763891f7880807a4dfc03f",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：G 降六級混合利底亞調式\n> G 降六級混合利底亞調式。副標：C 旋律小音階，第 V 調式。\n> <!-- sq-image-note: chord-75-41 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 46,
+          "asset": "_assets/chord-jazz/14/images/1430606566-cst-mm6.svg",
+          "asset_sha256": "aef956bf0ab35d4a2ada85ea9320805b400ae03793d013c3a76468d72699fd7e",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：A 降五級愛奧利安調式\n> A 降五級愛奧利安調式。副標：C 旋律小音階，第 VI 調式。\n> <!-- sq-image-note: chord-75-46 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord-jazz/14/images/f8228ffcde-cst-mm7.svg",
+          "asset_sha256": "d7e666a78c8e1f08c41a6a91a774ff8ab742730b527fd389a177232afddb0a45",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：B 超洛克里安調式\n> B 超洛克里安調式。副標：C 旋律小音階，第 VII 調式。\n> <!-- sq-image-note: chord-75-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 6,
+          "asset": "_assets/chord-jazz/14/images/f5e618a5e0-cst-natural-minor.svg",
+          "asset_sha256": "7e3b6998c5c6c02cd98b8bc170e3cb89950a391f889b4fe0fa56792a9b24898d",
+          "annotation": "> [!note] 圖內文字譯註｜自然小音階的母體與子代\n> 上方：A 自然小「母音階」。下方由左至右：A 愛奧利安、B 洛克里安、C 伊奧尼安、D 多利安、E 弗里吉安、F 利底亞、G 混合利底亞。\n> 圖例：黑色＝和弦音；綠色＝延伸音；紅色三角標記的音＝避用音。\n> <!-- sq-image-note: chord-75-6 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 76,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/15-和聲小音階的和弦音階.md",
+      "plan": "_translations/chord-jazz/15.json",
+      "previous_published_sha256": "277a473f91356fa6429b1fd6ed3751b71285ac7f01ed911969657448fa9603d5",
+      "annotations": [
+        {
+          "source_block": 51,
+          "asset": "_assets/chord-jazz/15/images/fdd162ea2a-cst-harmonic-minor-modes.svg",
+          "asset_sha256": "5689f06ae0e658ba514f8b96e642ca2917c9984b0e2e664bbf5468edd966a63d",
+          "annotation": "> [!note] 圖內文字譯註｜和聲小音階的七調式總表\n> 標題：由和聲小音階衍生的調式。由上而下：III 增五度伊奧尼安；VI 升二級利底亞；V 弗里吉安屬音階；I 和聲小音階；IV 升四級多利安；II 本位六級洛克里安；VII 變化超洛克里安。\n> 右側分類由上而下：增大七、大七、屬七、小大七、小七、半減七、減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-76-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/chord-jazz/15/images/ae1c491695-cst-hm-parent.svg",
+          "asset_sha256": "e121ac8fb867a5253044eb12f7e1799af6dca448bcf6d36918d5cc24f6278377",
+          "annotation": "> [!note] 圖內文字譯註｜和聲小音階的母體與子代\n> C Harmonic Minor \"Parent\" Scale：C 和聲小「母音階」。下方七個音名後的問號為待辨識的調式名稱，保留原圖。\n> <!-- sq-image-note: chord-76-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 9,
+          "asset": "_assets/chord-jazz/15/images/70a2146a5d-cst-hm1.svg",
+          "asset_sha256": "85f88de490d8bf14179d29f1f03aea99ee64b8c13adb4c813e026bdc2fc0d83d",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 和聲小音階\n> C 和聲小音階。副標：C 和聲小音階，第 I 調式。\n> <!-- sq-image-note: chord-76-9 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 13,
+          "asset": "_assets/chord-jazz/15/images/c4fefeaeac-cst-hm2.svg",
+          "asset_sha256": "9d239a36175a0ca07fe5020f428b6a183b3af732aead67f8f2078f297f510dd6",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：D 本位六級洛克里安調式\n> D 本位六級洛克里安調式。副標：C 和聲小音階，第 II 調式。\n> <!-- sq-image-note: chord-76-13 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/chord-jazz/15/images/c6ace90f8d-cst-hm3.svg",
+          "asset_sha256": "ca7a933a77d16de646d6301835887674ab8a98fc3965655fc707ac5bdec21d05",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：E♭ 升五級伊奧尼安調式\n> E♭ 升五級伊奧尼安調式。副標：C 和聲小音階，第 III 調式。\n> <!-- sq-image-note: chord-76-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 21,
+          "asset": "_assets/chord-jazz/15/images/81bbdd3a51-cst-hm4.svg",
+          "asset_sha256": "f7ed273d588d987eba12e966a91024bf21856da317610017ef1e71ac1240000e",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：F 升四級多利安調式\n> F 升四級多利安調式。副標：C 和聲小音階，第 IV 調式。\n> <!-- sq-image-note: chord-76-21 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 26,
+          "asset": "_assets/chord-jazz/15/images/e42c0c9a86-cst-hm5.svg",
+          "asset_sha256": "0b5415ac59ac14b0c0a401f31a3c5f7733d31a1bd9b5be0035d15576641451b4",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：G 弗里吉安屬音階\n> G 弗里吉安屬音階。副標：C 和聲小音階，第 V 調式。\n> <!-- sq-image-note: chord-76-26 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 40,
+          "asset": "_assets/chord-jazz/15/images/a36d63a68c-cst-hm6.svg",
+          "asset_sha256": "1cd9ab1f60d9b73d4a5c3ece4d6f4b87937845b40cfc258ccc565370aada2080",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：A♭ 升二級利底亞調式\n> A♭ 升二級利底亞調式。副標：C 和聲小音階，第 VI 調式。\n> <!-- sq-image-note: chord-76-40 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 44,
+          "asset": "_assets/chord-jazz/15/images/e393f06ee4-cst-hm7.svg",
+          "asset_sha256": "42ec0f2cd1cda31fbab61ffb96b65c9d97fe70490aba3d705c9223246b4dc779",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：B 變化超洛克里安調式\n> B 變化超洛克里安調式。副標：C 和聲小音階，第 VII 調式。\n> <!-- sq-image-note: chord-76-44 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 46,
+          "asset": "_assets/chord-jazz/15/images/faa1585903-cst-loc-loc-loc.svg",
+          "asset_sha256": "49a860beba8f9b36496b7e24df28a7df7a937f651a110404ccf27b02a59d2e28",
+          "annotation": "> [!note] 圖內文字譯註｜洛克里安系列的變化\n> 由上至下：B 洛克里安→B 超洛克里安→B 變化超洛克里安。\n> <!-- sq-image-note: chord-76-46 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 28,
+          "asset": "_assets/chord-jazz/15/images/3f137bf607-cst-phrygian-dominant.svg",
+          "asset_sha256": "9fd1e47b71a288078431532bc3b3fa271b6cb8d96d083aa3107195bc4304cd3b",
+          "annotation": "> [!note] 圖內文字譯註｜弗里吉安與弗里吉安屬音階\n> 上：E Phrygian，E 弗里吉安調式；下：E Phrygian Dominant，E 弗里吉安屬音階。\n> <!-- sq-image-note: chord-76-28 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 77,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/16-減和弦的和弦音階.md",
+      "plan": "_translations/chord-jazz/16.json",
+      "previous_published_sha256": "8d5f53a93679bda5f4ae9b9db9ee2ad3d341b28f1b47ad72fd9972b9956a6468",
+      "annotations": [
+        {
+          "source_block": 56,
+          "asset": "_assets/chord-jazz/16/images/6a40376156-cst-A7-forCisDim.svg",
+          "asset_sha256": "0b585a594148fbfba30bb1eaf23639942e0079de2a5eeaa9468898100f384910",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：A 弗里吉安屬音階（±9）\n> A 弗里吉安屬音階（±9）。\n> <!-- sq-image-note: chord-77-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 52,
+          "asset": "_assets/chord-jazz/16/images/4597a90a7d-cst-Cis-diatonic-dim.svg",
+          "asset_sha256": "ae6ac421f975a58dc1a04e02e4d2d0a8733f4e1848df4e034d0e298f0e7b4a34",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C♯ 調內減音階\n> C♯ 調內減音階。\n> <!-- sq-image-note: chord-77-52 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 35,
+          "asset": "_assets/chord-jazz/16/images/141c78304d-cst-dim.svg",
+          "asset_sha256": "f5b14b535bff9aa7453ea4143164e818fcc30f4cc2f4178bcecb0fdcada8927e",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 減音階\n> C 減音階。\n> <!-- sq-image-note: chord-77-35 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 30,
+          "asset": "_assets/chord-jazz/16/images/ca686e96bc-cst-domi-dim-7.svg",
+          "asset_sha256": "e6401a5767dadffc18cd918a7fda80b6438ea10890c41860808dbb148248ca38",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 屬減音階（用於屬七和弦）\n> C 屬減音階（用於屬七和弦）。\n> <!-- sq-image-note: chord-77-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 25,
+          "asset": "_assets/chord-jazz/16/images/ca2552a7c7-cst-domi-dim.svg",
+          "asset_sha256": "68f87b24efe934967f3e1ecccf8999b0c8305918da0b2616abc7eed3078a187d",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 屬減音階\n> C 屬減音階。\n> <!-- sq-image-note: chord-77-25 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 5,
+          "asset": "_assets/chord-jazz/16/images/fdd162ea2a-cst-harmonic-minor-modes.svg",
+          "asset_sha256": "5689f06ae0e658ba514f8b96e642ca2917c9984b0e2e664bbf5468edd966a63d",
+          "annotation": "> [!note] 圖內文字譯註｜和聲小音階的七調式總表\n> 標題：由和聲小音階衍生的調式。由上而下：III 增五度伊奧尼安；VI 升二級利底亞；V 弗里吉安屬音階；I 和聲小音階；IV 升四級多利安；II 本位六級洛克里安；VII 變化超洛克里安。\n> 右側分類由上而下：增大七、大七、屬七、小大七、小七、半減七、減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-5 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 13,
+          "asset": "_assets/chord-jazz/16/images/7ede4aafb5-cst-keys-dim0.svg",
+          "asset_sha256": "463b11d55f787f3fb349c80ccdab1403302083ad2a70e28693a428642d9408fe",
+          "annotation": "> [!note] 圖內文字譯註｜減七和弦的琴鍵圖\n> Diminished Seventh：減七和弦。\n> <!-- sq-image-note: chord-77-13 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 4,
+          "asset": "_assets/chord-jazz/16/images/c5e84da9ec-cst-melodicminor-modes.svg",
+          "asset_sha256": "6db09387cb46b864bd2ba2ef7fbbc7df6cf7a928480d9ba32e41dfe90318a96c",
+          "annotation": "> [!note] 圖內文字譯註｜旋律小音階的七調式總表\n> 標題：由旋律小音階（上行型）衍生的調式。由上而下：III 增五度利底亞；IV 利底亞屬音階；V 降六級混合利底亞；I 旋律小音階；II 降二級多利安；VI 降五級愛奧利安；VII 超洛克里安。\n> 右側分類由上而下：增大七、屬七、小大七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 3,
+          "asset": "_assets/chord-jazz/16/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+          "asset_sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+          "annotation": "> [!note] 圖內文字譯註｜大音階衍生的調式總表\n> 標題：由大音階衍生的調式。由上而下：IV 利底亞、I 伊奧尼安、V 混合利底亞、II 多利安、VI 愛奧利安、III 弗里吉安、VII 洛克里安。\n> 右側和弦分類由上而下：大七、屬七、小七、半減七和弦。Light：明亮；Dark：陰暗。\n> <!-- sq-image-note: chord-77-3 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 78,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/17-其他重要的和弦音階.md",
+      "plan": "_translations/chord-jazz/17.json",
+      "previous_published_sha256": "d3ff691eb86ab5ad67fb06c55a246dac1c468c489aeb3b3ce12e46e6a2cf4029",
+      "annotations": [
+        {
+          "source_block": 13,
+          "asset": "_assets/chord-jazz/17/images/b8f1481045-cst-altereddominant.svg",
+          "asset_sha256": "11b4bc1be5d53a8b17cbf70bd92a57079cc4ffab5ed14ea75e2892325332def2",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 變化屬音階\n> C 變化屬音階。\n> <!-- sq-image-note: chord-78-13 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 56,
+          "asset": "_assets/chord-jazz/17/images/1988f01ed0-cst-gypsymaj.svg",
+          "asset_sha256": "af61a5af6898635120237bc23ca71a773e1fa53fce19fec99a0a0a20507e69d2",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 阿拉伯音階\n> C 阿拉伯音階。副標：C 阿拉伯音階，第 I 調式。\n> <!-- sq-image-note: chord-78-56 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 51,
+          "asset": "_assets/chord-jazz/17/images/5499125225-cst-hmaj1.svg",
+          "asset_sha256": "affd1acddcccd21772a26fd4dcb50bce04aa0933613a1a0a844e62b4b48c6a41",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 和聲大音階\n> C 和聲大音階。副標：C 和聲大音階，第 I 調式。\n> <!-- sq-image-note: chord-78-51 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 18,
+          "asset": "_assets/chord-jazz/17/images/ae57b724f5-cst-keys-altered.svg",
+          "asset_sha256": "c51cb93d77aea25b154837b535af154efa62cf4fc56b32ab1032272ef5285e7a",
+          "annotation": "> [!note] 圖內文字譯註｜變化屬音階的琴鍵圖\n> E Altered Dominant：E 變化屬音階。\n> <!-- sq-image-note: chord-78-18 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 19,
+          "asset": "_assets/chord-jazz/17/images/456b5e8593-cst-keys-superloc.svg",
+          "asset_sha256": "74c5f5514d706855aaaeafe5b93e8d78c7b69ed2d7cef00818734a39c63c58bd",
+          "annotation": "> [!note] 圖內文字譯註｜超洛克里安的琴鍵圖\n> E Super Locrian：E 超洛克里安調式。\n> <!-- sq-image-note: chord-78-19 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 8,
+          "asset": "_assets/chord-jazz/17/images/8ec4ec7615-cst-wholetone.svg",
+          "asset_sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+          "annotation": "> [!note] 圖內文字譯註｜音階標題：C 全音音階\n> C 全音音階。\n> <!-- sq-image-note: chord-78-8 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 79,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/18-和弦音階總整理.md",
+      "plan": "_translations/chord-jazz/18.json",
+      "previous_published_sha256": "3607d93dea0bb9971d9295bc43774e8feb6ce34cee6cfbbb762ea7f6cbd6e585",
+      "annotations": [
+        {
+          "source_block": 30,
+          "asset": "_assets/chord-jazz/18/images/28e819bbfc-cst-A7-phrydomi-direct.svg",
+          "asset_sha256": "2a1231750b147a05549ec9280537b94a794b8f2b491b921c447a9f379cf6806b",
+          "annotation": "> [!note] 圖內文字譯註｜直接比較兩個調式\n> 上：降六級混合利底亞，旋律小音階第 V 調式。下：弗里吉安屬音階（HMP5b），和聲小音階第 V 調式。箭頭直接把九度延伸音 9 改為 −9。\n> <!-- sq-image-note: chord-79-30 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 28,
+          "asset": "_assets/chord-jazz/18/images/cb7c670ab5-cst-A7-phrydomi.svg",
+          "asset_sha256": "ed0e4e99d244799c7052444419f5c6159f54fdc70c7057ba5f5fb2291a828834",
+          "annotation": "> [!note] 圖內文字譯註｜沿調式樹改變九度音\n> 上：Mixolydian ♭6，降六級混合利底亞（MM-V，旋律小音階第 V 調式）。\n> 下：Phrygian Dominant（HMP5b），弗里吉安屬音階（HM-V，和聲小音階第 V 調式）。\n> 右側 Mixo＝混合利底亞；Phry.＝弗里吉安。圖中路徑把 9 改為 −9，保留 −13。\n> <!-- sq-image-note: chord-79-28 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 17,
+          "asset": "_assets/chord-jazz/18/images/10cd85ef22-cst-A7-what.svg",
+          "asset_sha256": "09cebfeaa4fd6c3ec714151a245197161aaf5e362b6d5b219d76e624c7609576",
+          "annotation": "> [!note] 圖內文字譯註｜A7 對應音階的待答名稱\n> A ??????：名稱暫時留白的 A 音階。問號為原圖的提問；和弦標示含 9、−13。\n> <!-- sq-image-note: chord-79-17 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 26,
+          "asset": "_assets/chord-jazz/18/images/7e7cf1676c-cst-A7-what2.svg",
+          "asset_sha256": "cb17f6b495508c4de5e8c3c435a72b679cb2c0e78564fa46cf4ea91d004459f0",
+          "annotation": "> [!note] 圖內文字譯註｜改用降九度後的待答名稱\n> A ??????：名稱暫時留白的 A 音階。問號保留原圖；和弦標示改為 −9、−13。\n> <!-- sq-image-note: chord-79-26 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 37,
+          "asset": "_assets/chord-jazz/18/images/588f33a825-modemap.svg",
+          "asset_sha256": "28f0ec2ed2062cf597cad50d37b3d03e8db1e0909d1e7813cb6f1084cdd6ae50",
+          "annotation": "> [!note] 圖內文字譯註｜調式地圖：全部名稱與圖例\n> Mode Map：調式地圖。副標：二十七種主要調式之間的關係。\n> Lydian ♯2＝升二級利底亞；Lydian Augmented／Lydian ♯5＝增五度利底亞／升五級利底亞；Ionian Augmented／Ionian ♯5＝增五度伊奧尼安／升五級伊奧尼安；Lydian＝利底亞；Ionian＝伊奧尼安；Harmonic Major＝和聲大音階；Arabic＝阿拉伯音階；Lydian Dominant＝利底亞屬音階；Mixolydian＝混合利底亞；Mixolydian ♭6＝降六級混合利底亞；Phrygian Dominant（HMP5b）＝弗里吉安屬音階；Altered Dominant＝變化屬音階；Dominant Diminished＝屬減音階；Wholetone＝全音音階；Melodic Minor＝旋律小音階；Harmonic Minor＝和聲小音階；Dorian ♯4＝升四級多利安；Dorian＝多利安；Dorian ♭2＝降二級多利安；Aeolian＝愛奧利安；Phrygian＝弗里吉安；Aeolian ♭5 / Locrian ♮2＝降五級愛奧利安／本位二級洛克里安；Locrian ♮6＝本位六級洛克里安；Locrian＝洛克里安；Super Locrian＝超洛克里安；Diminished＝減音階；Altered Super Locrian＝變化超洛克里安。\n> Qualities：音程性質。Perfect＝完全；Major＝大；Minor＝小；Augmented＝增；Diminished＝減。符號與音程數字保留原圖。\n> 來源縮寫：MJ（樹圖作 M）＝大音階；MM＝旋律小音階；HM＝和聲小音階；HMJ＝和聲大音階；AR＝阿拉伯音階；WT＝全音音階；AL／ALT＝變化屬音階；DD＝屬減音階；DM＝減音階。後方羅馬數字或數字為母音階中的調式序號。\n> Dominant Diminished (as dim)：把屬減音階用於減和弦。右上羅盤上方 ♯、下方 ♭ 表示升、降方向。頁尾：第 1 修訂版，Yuta Yoshimatsu 製作。\n> <!-- sq-image-note: chord-79-37 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 22,
+          "asset": "_assets/chord-jazz/18/images/986d66fd1c-modetree-A7-found.svg",
+          "asset_sha256": "0a1a272f78674d55ac48dec65dd144a0f6cd47b27718823032595fa737b8ff55",
+          "annotation": "> [!note] 圖內文字譯註｜找到降六級混合利底亞\n> Mixolydian：混合利底亞；Mixolydian ♭6：降六級混合利底亞。右側縮寫 Mixo＝混合利底亞，Phry.＝弗里吉安。MM-V：旋律小音階第 V 調式。\n> <!-- sq-image-note: chord-79-22 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 20,
+          "asset": "_assets/chord-jazz/18/images/f8cff0773e-modetree-A7what-1.svg",
+          "asset_sha256": "493b56f992bca8c0b8318ec1db83b4ae45958b5b458b2fca68626b0367b236c7",
+          "annotation": "> [!note] 圖內文字譯註｜沿著和弦性質尋找音階\n> maj＝大三和弦；min＝小三和弦；dim＝減三和弦；−M7＝小大七和弦；M7＝大七和弦。箭頭沿大三和弦方向，再走向小七音。\n> <!-- sq-image-note: chord-79-20 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 4,
+          "asset": "_assets/chord-jazz/18/images/f2a21ee3ce-modetree.svg",
+          "asset_sha256": "dec1f09c41ad95d98dfe1ec1890fac085765a4424262742ff046c1351b74e509",
+          "annotation": "> [!note] 圖內文字譯註｜調式樹：全部名稱與圖例\n> Mode Tree：調式樹。副標：二十七種主要調式的分支圖。\n> 和弦家族（Family）：Augmented M7＝增大七；Major Seventh＝大七；Dominant Seventh＝屬七；Augmented Seventh＝增七；Minor M7＝小大七；Minor Seventh＝小七；Half Diminished＝半減七；Diminished Seventh＝減七。\n> Lydian ♯2＝升二級利底亞；Lydian Augmented／Lydian ♯5＝增五度利底亞／升五級利底亞；Ionian Augmented／Ionian ♯5＝增五度伊奧尼安／升五級伊奧尼安；Lydian＝利底亞；Ionian＝伊奧尼安；Harmonic Major＝和聲大音階；Arabic＝阿拉伯音階；Lydian Dominant＝利底亞屬音階；Mixolydian＝混合利底亞；Mixolydian ♭6＝降六級混合利底亞；Phrygian Dominant（HMP5b）＝弗里吉安屬音階；Altered Dominant＝變化屬音階；Dominant Diminished＝屬減音階；Wholetone＝全音音階；Melodic Minor＝旋律小音階；Harmonic Minor＝和聲小音階；Dorian ♯4＝升四級多利安；Dorian＝多利安；Dorian ♭2＝降二級多利安；Aeolian＝愛奧利安；Phrygian＝弗里吉安；Aeolian ♭5 / Locrian ♮2＝降五級愛奧利安／本位二級洛克里安；Locrian ♮6＝本位六級洛克里安；Locrian＝洛克里安；Super Locrian＝超洛克里安；Diminished＝減音階；Altered Super Locrian＝變化超洛克里安。\n> Qualities：音程性質。Perfect＝完全；Major＝大；Minor＝小；Augmented＝增；Diminished＝減。符號與音程數字保留原圖。\n> 來源縮寫：MJ（樹圖作 M）＝大音階；MM＝旋律小音階；HM＝和聲小音階；HMJ＝和聲大音階；AR＝阿拉伯音階；WT＝全音音階；AL／ALT＝變化屬音階；DD＝屬減音階；DM＝減音階。後方羅馬數字或數字為母音階中的調式序號。\n> 樹根及枝幹縮寫：maj＝大三和弦；min＝小三和弦；dim＝減三和弦；Ion＝伊奧尼安；Lyd＝利底亞；Mixo＝混合利底亞；Phry＝弗里吉安；Loc＝洛克里安；Alt＝變化屬音階。Dominant Diminished (as dim)：把屬減音階用於減和弦。頁尾：第 1 修訂版，Yuta Yoshimatsu 製作。\n> <!-- sq-image-note: chord-79-4 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    },
+    {
+      "unit": 80,
+      "published": "04-和弦篇/07-爵士樂的世界/zh-TW/19-實踐調式替換.md",
+      "plan": "_translations/chord-jazz/19.json",
+      "previous_published_sha256": "8e97d395726775247ebcc8770e33dadd5a349fe5e766644ae1f18040a45a20fa",
+      "annotations": [
+        {
+          "source_block": 90,
+          "asset": "_assets/chord-jazz/19/images/ba57035fc1-chord-daizen.jpg",
+          "asset_sha256": "9211e55d0f3ea21f6c2ae6aea19d8a6708ae3889103d78f53f637e1197b599fe",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：和弦理論大全\n> 日文書名與英文副標均為「和弦理論大全」之意。作者：清水響。出版社：Rittor Music。\n> <!-- sq-image-note: chord-80-90 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 82,
+          "asset": "_assets/chord-jazz/19/images/d446f5b2ec-chord-scale-theory.jpg",
+          "asset_sha256": "f62af883bd754366c1184a55fe159e73c3c8caf8583301d626b1c9d3c3924695",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Chord Scale Theory & Jazz Harmony\n> 書名意譯：和弦音階理論與爵士和聲。作者：Barrie Nettles、Richard Graf。出版社標誌：Advance Music。\n> <!-- sq-image-note: chord-80-82 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 66,
+          "asset": "_assets/chord-jazz/19/images/0729ac8736-cst-funk-kouho.svg",
+          "asset_sha256": "5310fcb7270606ce5c06caa726ea88cd29e0af8db5c0272f32fafde82247056a",
+          "annotation": "> [!note] 圖內文字譯註｜屬七音階候選的取捨\n> 上方 Lydian Dominant：利底亞屬音階（MM-4，旋律小音階第 IV 調式）。被劃掉的兩個選項旁分別寫著：「太普通了」與「13 音互相衝突」。\n> <!-- sq-image-note: chord-80-66 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 45,
+          "asset": "_assets/chord-jazz/19/images/974e0cccbd-cst-mi-aeolian-to-flat5.svg",
+          "asset_sha256": "40e4ce33ffaf44aee3530b06865d4eead2f60a24781fa627caa2177967dbd78f",
+          "annotation": "> [!note] 圖內文字譯註｜愛奧利安轉至降五級愛奧利安\n> 上：Aeolian，愛奧利安（MJ-6，大音階第 VI 調式）。下：Aeolian ♭5 / Locrian ♮2，降五級愛奧利安／本位二級洛克里安（MM-6，旋律小音階第 VI 調式）。\n> <!-- sq-image-note: chord-80-45 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 47,
+          "asset": "_assets/chord-jazz/19/images/0d3d15a37a-cst-mi-aeolian-to-hmin.svg",
+          "asset_sha256": "6670f347880feb6c0c1dee09385323c0792748f23cec643948dce4422e99096d",
+          "annotation": "> [!note] 圖內文字譯註｜從半減區域轉到小大七區域\n> 由上而下：Harmonic Minor，和聲小音階（HM-1）；Aeolian，愛奧利安（MJ-6）；Aeolian ♭5 / Locrian ♮2，降五級愛奧利安／本位二級洛克里安（MM-6）。箭頭先由愛奧利安往降五級愛奧利安，再往和聲小音階。\n> <!-- sq-image-note: chord-80-47 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 11,
+          "asset": "_assets/chord-jazz/19/images/b30bf924d5-cst-mi-modaltonic.svg",
+          "asset_sha256": "20a6eb15f7d61a17e90dd94c437c9acb1ea9099f4c34d78cd52b6d999d1d1696",
+          "annotation": "> [!note] 圖內文字譯註｜以各和弦根音命名的調式\n> 由左至右：F♯ Locrian，F♯ 洛克里安；F Lydian，F 利底亞；E Phrygian，E 弗里吉安；E♭ Lydian Aug.，E♭ 增五度利底亞。\n> <!-- sq-image-note: chord-80-11 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 86,
+          "asset": "_assets/chord-jazz/19/images/6246247f81-jazzology.jpg",
+          "asset_sha256": "78cc267881b4a1dec91899123998493612693aa0a1075161b8e56f89991e848c",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：Jazzology\n> Jazzology：爵士樂學。副標：供所有音樂人使用的爵士樂理百科全書。作者：Robert Rawlins、Nor Eddine Bahha。出版社：Hal Leonard。此處書名為中文意譯。\n> <!-- sq-image-note: chord-80-86 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 74,
+          "asset": "_assets/chord-jazz/19/images/588f33a825-modemap.svg",
+          "asset_sha256": "28f0ec2ed2062cf597cad50d37b3d03e8db1e0909d1e7813cb6f1084cdd6ae50",
+          "annotation": "> [!note] 圖內文字譯註｜調式地圖：全部名稱與圖例\n> Mode Map：調式地圖。副標：二十七種主要調式之間的關係。\n> Lydian ♯2＝升二級利底亞；Lydian Augmented／Lydian ♯5＝增五度利底亞／升五級利底亞；Ionian Augmented／Ionian ♯5＝增五度伊奧尼安／升五級伊奧尼安；Lydian＝利底亞；Ionian＝伊奧尼安；Harmonic Major＝和聲大音階；Arabic＝阿拉伯音階；Lydian Dominant＝利底亞屬音階；Mixolydian＝混合利底亞；Mixolydian ♭6＝降六級混合利底亞；Phrygian Dominant（HMP5b）＝弗里吉安屬音階；Altered Dominant＝變化屬音階；Dominant Diminished＝屬減音階；Wholetone＝全音音階；Melodic Minor＝旋律小音階；Harmonic Minor＝和聲小音階；Dorian ♯4＝升四級多利安；Dorian＝多利安；Dorian ♭2＝降二級多利安；Aeolian＝愛奧利安；Phrygian＝弗里吉安；Aeolian ♭5 / Locrian ♮2＝降五級愛奧利安／本位二級洛克里安；Locrian ♮6＝本位六級洛克里安；Locrian＝洛克里安；Super Locrian＝超洛克里安；Diminished＝減音階；Altered Super Locrian＝變化超洛克里安。\n> Qualities：音程性質。Perfect＝完全；Major＝大；Minor＝小；Augmented＝增；Diminished＝減。符號與音程數字保留原圖。\n> 來源縮寫：MJ（樹圖作 M）＝大音階；MM＝旋律小音階；HM＝和聲小音階；HMJ＝和聲大音階；AR＝阿拉伯音階；WT＝全音音階；AL／ALT＝變化屬音階；DD＝屬減音階；DM＝減音階。後方羅馬數字或數字為母音階中的調式序號。\n> Dominant Diminished (as dim)：把屬減音階用於減和弦。右上羅盤上方 ♯、下方 ♭ 表示升、降方向。頁尾：第 1 修訂版，Yuta Yoshimatsu 製作。\n> <!-- sq-image-note: chord-80-74 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 32,
+          "asset": "_assets/chord-jazz/19/images/7317910d99-modmap-minor7th.svg",
+          "asset_sha256": "d0f8adc18e9598c731428c097ecfa444a12a0ed0b2f0d1f8e439a3bcd9a9908c",
+          "annotation": "> [!note] 圖內文字譯註｜小七和弦區域的調式名稱\n> 由左上至右上：Dorian ♯4，升四級多利安；Dorian，多利安。中左：Dorian ♭2，降二級多利安；中右：Aeolian，愛奧利安；左下：Phrygian，弗里吉安。\n> 來源標記 HM＝和聲小音階、MJ＝大音階、MM＝旋律小音階；後方數字是該母音階的調式序號。\n> <!-- sq-image-note: chord-80-32 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 81,
+          "asset": "_assets/chord-jazz/19/images/e23028cbb6-the-berklee-book.jpg",
+          "asset_sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Berklee Book of Jazz Harmony\n> 書名意譯：伯克利爵士和聲教本。作者：Joe Mulholland、Tom Hojnacki。上方分類：和聲／爵士；附音訊資源。出版社：Berklee Press。\n> <!-- sq-image-note: chord-80-81 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 85,
+          "asset": "_assets/chord-jazz/19/images/aed7c4a5d5-the-jazz-theory.jpg",
+          "asset_sha256": "9651422a7f9d1e1a81ea7dad919437d9ea6fa8c4ec1254e30a2ae6787248e2df",
+          "annotation": "> [!note] 圖內文字譯註｜書封文字：The Jazz Theory Book\n> The Jazz Theory Book：爵士樂理教本。作者：Mark Levine。下方文字：〈The Jazz Piano Book〉（爵士鋼琴教本）的作者。出版社：Sher Music Co.。書名為中文意譯。\n> <!-- sq-image-note: chord-80-85 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        },
+        {
+          "source_block": 8,
+          "asset": "_assets/chord-jazz/19/images/2db1244222-ttj-modalinterchange-lydian.svg",
+          "asset_sha256": "86c939b4ca20667a18ee01affd8eb915881f53b1e5a1f66a39b7edc05a87c4cf",
+          "annotation": "> [!note] 圖內文字譯註｜這次替換的音階\n> 由左至右：C Lydian Scale，C 利底亞調式；C Major Scale，C 大音階；C Melodic Minor Scale，C 旋律小音階。\n> <!-- sq-image-note: chord-80-8 -->",
+          "review": "assistant_visually_checked_against_original",
+          "independent_human_reviewed": false
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "asset": "_assets/chord/61/images/00584ae428-momo.png",
+      "sha256": "af3a57ecae9ce7f3ce2dc5280ac0dca156eced70980c7b95a4adcd742882238d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/006aa847c6-c4-chordname-deeper.svg",
+      "sha256": "39e6bb4e4322746e4a2c46d9a3d4864e6c52441032cc8bf64bcb843c042a2047",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/02095550c3-c4-Gis-dim7.svg",
+      "sha256": "daef13aec4e4acc223da3f8dda0ad705343f376045747da15914f88be7e835a9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/03fa4fac9e-c4-B-dim7-umeru.svg",
+      "sha256": "0fb322149c4eb483f18700f6ec81cfe14e23e22a0890f3d895ee494aaa416914",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/10b251cec6-c4-key-9th-differences.svg",
+      "sha256": "600e3cdd9b7db4bd62da078db9a275395324faa71b2b5f3570bd005d9b4e7e54",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/18928bdf1e-c4-chordname-Am-pedalpoint.svg",
+      "sha256": "c54315b3858c4389c8f3b9e7f299559aab6f168434ace60375378b4d84e6ecdc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/1c5b894bc6-c4-key-Gis-dim7.svg",
+      "sha256": "4c7a3c823935341e1d298556d4178e9137424c93162ebce498c458a685fee3e6",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/1fa68aa079-c4-Caug-enharmonic.jpg",
+      "sha256": "76c4f7770830fad87dce219cdda8a60e23728ea1ea9758ee2d8c595ddb5baf53",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/22c5a1ece9-c4-chordname-slash-or-tension.svg",
+      "sha256": "b3b5df48ed3d906c9447e3f20d9f618aa82a6e84ca3895866c975f0a55d5b084",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/330b903f4f-c4-key-enharmonic-spelling.svg",
+      "sha256": "b43446e6224de5b653f53c9612ad60798ccba6ec4a15366e8bb0c88b15dc29da",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/3532565fb1-c4-Gis-dim7-1stinv.svg",
+      "sha256": "bd47b9c15548f1a8d9e0e7e1aa0c799d6c3f8823ebe77f82d4f6213789c11cb4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/42c25b76b5-c4-isu-kyouzon.svg",
+      "sha256": "4efc46b186b91a3e809fc8c7f2a1f5dc24d58bc6763505002fbad093136d3056",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/4a072fbcdb-c4-member-Cis7.svg",
+      "sha256": "52c81d7b6382eba33aec2a428d3c7613f0aa5a7a6ae2d258b0d47f04d8178a07",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/4f65db029c-c4-chordname-purpose.svg",
+      "sha256": "64b5b819eff065db3f208affd8f3c1fb91c6e14584e6b3fd51eb25bf9c310842",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/5700cac493-c4-Caug-members.svg",
+      "sha256": "a42ccbe3aa9c4285d5ffa4885481f5c4a0469825f0cbb76f8ffb846efd0d896b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/5ae7627432-c4-chord-encode-decode.svg",
+      "sha256": "7a651fa06f68bc08f2f75b1abdb0b721c9aada34b7fa22407c785a8eb6951e29",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/66f9daa061-c4-Cis7-E-sharp-1stinv.svg",
+      "sha256": "15092e88de6f5ae7f3ebf8a1871343222ae81e67fd51e75febc7bee21c234d41",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/690a504296-c4-Fm-key-conflict.svg",
+      "sha256": "15d2fa2967c8b50d46875a6a3ea22125a3555bcb5e985eef572c17145638d4c9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/72f85a7dcf-c4-chordname-include-melody.svg",
+      "sha256": "1b43b97ec1dbed555a5951942970212f5464aebb327ef0a8990e8cd5e0af3f69",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/8677f39e85-c4-III5-empty.svg",
+      "sha256": "3e9cd845e96476ae3d865e5ec398c992a742a89e558827777dd5d4be6057378e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/883d57f5d2-c4-chordnames-precise-or-simple.svg",
+      "sha256": "dd201e314e02a29784e738f414d7fb9fa7d446e8c34d76911af842c7044cb192",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/8971ccbb4d-c4-IIIm9-senbatsu.svg",
+      "sha256": "3262ececcbe5eaac2f65ba0fbb8c6bc9630f365bc2d9e0b40b1a6e47cddc9b91",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/8b2a1ae475-c4-c-flat13-omit5.svg",
+      "sha256": "3d1332835a58b28aa7bc3ac34795a0a73316be5079957f179da5cf7ec00540a4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/96191ef8eb-c4-key-enharmonic-spelling-aug.svg",
+      "sha256": "425f809f40e88c604291c4adecd16ec4ee149f99def00b1566d554298db1a692",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/9a236230c6-c4-pianoroll-dim7-enharmonic.jpg",
+      "sha256": "eb30aa7b8571a768c9c505b80ddfc4dcbc9a3d58775aeb639d339adb026a16dc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/a1bf20f0ef-c1-music-to-chordname.svg",
+      "sha256": "383b96494c1f563cdd5118cd49423553239cf328db4ee7d4b393123c021aa9b6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/b9eb26a830-c4-IIIm9-senbatsu-scale.svg",
+      "sha256": "904de217c63846c9d1290690a29e200aa0b196deaa7a4aa26c729e918227f1b7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/bda6adeb0f-c4-C-flat13th.svg",
+      "sha256": "16f07cb01b6bf76c04da10a48e310b35148b249c3633ea7a98fcde912cb07c9e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/c3ccd320bd-c4-chordname-Am-cliche.svg",
+      "sha256": "2f504184d978ecd50e8958f07a3faa43bee902410af54de6186f3a894f015dac",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/c56c574289-c4-B-dim7.svg",
+      "sha256": "3bb3910dbdd7ab0a771603a99ae310aace7e5dc6684b19c83a3f11c103bcb65d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/c8f218aaa9-c4-Cis7-E-sharp.svg",
+      "sha256": "8ff9cea437152e72bfc8ebab8f8ebd86723b90623d4da9c214b7a8838165c0ce",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/d67ea059a7-c4-Caug-enharmonic-truth.jpg",
+      "sha256": "1ef5ae175ca0d7b944f9ff9d2cada102508a6dfdb366807ecc4c44db242e7863",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/dba81b71a0-c4-Fm-key-progression.svg",
+      "sha256": "9118c2a0ecb01d8574d630702e033a23a9b5676cb54c28470713f2d7e8ce9ff4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/e16686c66e-ttj-bracket-arrow.svg",
+      "sha256": "c915703e4104ba3722d2140c3a9e093068154ef98a201332f0ee4022cbc8c3bb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/e2440db299-key-f-or-e-sharp.svg",
+      "sha256": "8753e6166c2af3273bbab129513b73739568a0c58ced35199146e3d32dd7231d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/f178362021-c4-III5-forbidden.svg",
+      "sha256": "9f79b376f01ce17933d4fce18046ff6b1b1bfdc13e8f753665f4be3bad879153",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord/61/images/fffbf3b619-c4-chordname-Am-cliche-or-pedalpoint.svg",
+      "sha256": "17ff6fcc57aef0e2d28dfa973188c72ae7bcb92098161e7a3c0eea9efa228253",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/1985b1c96e-ttj_two-five.svg",
+      "sha256": "878b6e5af9580b7d6dc83600f6138e2043c8202d0f12c464f51ece0e01d03e7a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/3ddaffb342-ttj-scale_choices.svg",
+      "sha256": "b5e05088522889254fcac77ebfb31a8d6a4e14eb3ff69f4406ba8fd3a9006186",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/3e89149e85-ttj-difficult-chords.svg",
+      "sha256": "c56cd5690dfa2c349cbf57aa1278d1db89c8f5649ababd122367efd392c2bf7b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/6246247f81-jazzology.jpg",
+      "sha256": "78cc267881b4a1dec91899123998493612693aa0a1075161b8e56f89991e848c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/ab1666199d-ttj-scale_choices_compose.svg",
+      "sha256": "166dffe10083a9bcee5196058a9360bf807515f960d3c61195a759eef4393692",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/aed7c4a5d5-the-jazz-theory.jpg",
+      "sha256": "9651422a7f9d1e1a81ea7dad919437d9ea6fa8c4ec1254e30a2ae6787248e2df",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/b4ac3bb122-ttj-topdown.svg",
+      "sha256": "0c7d1436115f3f0975ed2634800e024c464e3b963139055577ca2067689b02d4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/ba57035fc1-chord-daizen.jpg",
+      "sha256": "9211e55d0f3ea21f6c2ae6aea19d8a6708ae3889103d78f53f637e1197b599fe",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/d446f5b2ec-chord-scale-theory.jpg",
+      "sha256": "f62af883bd754366c1184a55fe159e73c3c8caf8583301d626b1c9d3c3924695",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/e23028cbb6-the-berklee-book.jpg",
+      "sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/eaedf0908a-ttj-IIIb-confusion.svg",
+      "sha256": "a3d6d6e00c40e2a6738cdad783ac8715c32a37d3f499719703dbba7970d816c8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/01/images/f40a29079b-2-14_4365.svg",
+      "sha256": "433f8501105671d6d85cd2270bf106695eda0bb62bcef5a2d4e77b19ca22c928",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+      "sha256": "3edbd4ace76081703ef776034b957e49d2f3d70b8a8dd58b2eed385e66e0d014",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/a8231e3dad-ttj_7ths.svg",
+      "sha256": "c5903a409d7e66ce7a550d15129fb874cc9fdea68ba31c28f217f475261bba07",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/b0014847d6-ttj-diatonic7th.svg",
+      "sha256": "05a366195b86e0736739edd16d1ee4ffc8cb1c9a59fef47b9ddbf15c0a916868",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/b8a4f91fa1-nexus-jazz6.svg",
+      "sha256": "bf0951dac1adc34fc757761072af8b3d5d199d3144638a5eba6ff8162fdafa3c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/dc22683d4b-ttj-chordsymbol.svg",
+      "sha256": "c1a38464635da6d7c06f6e69cc730c9056849b0e5ac769080953138e6f5b1e35",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/dc9ab8d5e7-ttj-jazz_concept.svg",
+      "sha256": "a2ffe621d3c4d76a91132fede7170182e0b49b776c81eb6d994eeaa56b2a8791",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/02/images/e16686c66e-ttj-bracket-arrow.svg",
+      "sha256": "c915703e4104ba3722d2140c3a9e093068154ef98a201332f0ee4022cbc8c3bb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/00bb1d6172-ttj-ii-V-I-motion.svg",
+      "sha256": "7bf337dcd8ebe517a7ba429adf411e108e67f3505636f1ad29460614ac2d477b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/07b9e4cfdf-ttj-analysis-satin-doll.svg",
+      "sha256": "e6d4dffdf437a7621842a8f496e68ed9752cdd0246d33af5303ae20746fe181d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/1985b1c96e-ttj_two-five.svg",
+      "sha256": "878b6e5af9580b7d6dc83600f6138e2043c8202d0f12c464f51ece0e01d03e7a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/45f5a94300-ttj-analysis-airegin.svg",
+      "sha256": "6ff119db9ddd99452e963bf92efd83ef9964e5bb1a58e1efef4a8abaea6d2e12",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/78d149201e-ttj-VI7-itabasami.svg",
+      "sha256": "e3af73b565eb071c5a404d91479c059f799b4b07d8a89ab4fdb4ef6efe47224f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/9a02628256-ttj-rel2m_1.svg",
+      "sha256": "ddad7b70f4251659985ab2312e7685a942838aae58826088bca0ba5abc86322c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/d20197221c-ttj-rel2m_0.svg",
+      "sha256": "bd20447773e9d202b4a06229118351de1fb25b3dca0545b2a6bfa43ba682787b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/dd1bcdddf8-ttj-V-I-motion.svg",
+      "sha256": "b84a27778642453d03366aef67d833956e5c5dbff86a1f8dad0744178ac9d400",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/e0a6c05476-ttj-rel2m2.svg",
+      "sha256": "d1cab3b447f5fab545bd3ce1ff7e7cc3826819d0576bb1da67e401fd6ee551d0",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/03/images/ff8c62e7cd-ttj-chain_min2down.svg",
+      "sha256": "797765b7f051ccab707d04113d76af4df959f86e5d66fe372b945a9480a616ac",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/39c96c2b4a-ttj-V7-bII7.svg",
+      "sha256": "50d06215d4d5202def30812237f0a71ca24d0b5a0862bba4afecfa70aee6e657",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/563ec765d2-ttj-2ndV-and-subV.svg",
+      "sha256": "1c6f934a34c91129c4736a50ce59bf4f188fc541f93e380798011757ad59a585",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/5fe4eec29a-ttj-subV-III7.svg",
+      "sha256": "25cd49fff14a616f38dc7627f2f14f95ecd2f18cfc3d404628400c5a7117cce3",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/6a1e279914-ttj-subV-bVI7.svg",
+      "sha256": "3e04c1c20b7fce00c4d64cc0a7a109371b6ccc7e28a36e9eb65f62285cc614a9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/6f2c600aa1-ttj-subV-VI7.svg",
+      "sha256": "be86c0532f00fa386c6ae10cd3fb3da30a957e40736c4cb5721367bdb259ae70",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/7bf18b95c8-ttj-subV-bIII7.svg",
+      "sha256": "4d09bbc8d5f346fa6065016561fc3f7cc4fc8b45e7c03ddb62497bdf3deca640",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/96295b5eca-ttj-subV-II7.svg",
+      "sha256": "14f7381cfc067589e9851d4bffbab937000c4b670d8070bafb533c1078cdac37",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/a666b23564-ttj-subV-VII7.svg",
+      "sha256": "5a27180d22f5b7c74902c032d48e9cbff229d575f6caa7f12a76178afc35e4f4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/cfa69de233-ttj-subV-IV7.svg",
+      "sha256": "e0ae8d2e325b936fa1646ae123efb824d58d94b65a8123cc9c2e41b7923f1491",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/d15fe04b69-ttj-subV-bVII7.svg",
+      "sha256": "0737058603f25159cbcadc48269fe7706defd2dfa8abd0b51356919e44ac2b8c",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/f00d2c86c0-ttj-subV-bV7.svg",
+      "sha256": "af84d8d3b78349a704e8e295231caf0e4e3888ab870f7630579b4d3d58e9cfa5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/04/images/f6110ed5e1-ttj-subV-I7.svg",
+      "sha256": "51690db884db56a63be75ff92ac9fe8efe910480e9b1636dfdf3144effca6f9b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/01deb3ab43-ttj-mi-me.svg",
+      "sha256": "2a38003a86434b8710fd0dfb5628b9388ad1ab3483fdf7c20db6bb73aa0508e0",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/0b1d63edd8-ttj-mi-Lydian.svg",
+      "sha256": "3986114c702a93490794d2c2ca3034da87e721afd027aec0808c85d139208d94",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/0dedeb5700-ttj-mi-te.svg",
+      "sha256": "f45f2ba44c93c552c0a5375f145823a92268271339903fa526641dbefe060ef3",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/0e9f1f2d4a-ttj-parallelminor-function.svg",
+      "sha256": "3edbd4ace76081703ef776034b957e49d2f3d70b8a8dd58b2eed385e66e0d014",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/1676a29622-M4-make-scales-in-pops.svg",
+      "sha256": "cdcaae0606011946773c2202d66d453b165beff379642c368a699c9186b6444e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/17ae6bafb3-ttj-mi-phrygian.svg",
+      "sha256": "7d1b681c0a63d90a703b794bd0a06f76f355eed95deceb0b641793fa6799c1bd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/18a3a99ee4-C2-rental-from-where.svg",
+      "sha256": "76d26a59dc001118d62f68abc809305c2b987bb8af1eb45279515b916afe7448",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/19e40217b7-M3-major-gypsy.svg",
+      "sha256": "ec58c37df5aa8c30970cfae3785f9b74a3ecf72093b66c2c734a0ba5575f0699",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/54fb33722b-ttj-mi-IIb.svg",
+      "sha256": "434b32b0eae56dba154ecf457e0195806593d57c6cc50f87b3830ae1aee171d7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/576d31151a-ttj-mi-neapolitan-minor.svg",
+      "sha256": "5bc8fab6483178472a737b8cba525a8ce7a8b25f68c745590e19e114debf2b4f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/5adcece22c-ttj-taikei-upgrade.svg",
+      "sha256": "aa2da93872d8ff84edd5cff0cd6d2fcdcde8b87bcbe1de702733b5826a9e3b59",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/606e518481-math_evolve.svg",
+      "sha256": "efc3522d9f592912b1fc29ca46502d610d6fa07d949f816bf0941a5ab7acdc5f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/785770fa4d-ttj-mi-2flats.svg",
+      "sha256": "829bec91103b89e4f2028ccc263d93986f60f6165764a38ea6764ef16f72d8ed",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/823a03ab9d-shiromaL.png",
+      "sha256": "152d642603ce7e5803e41c1a0046e40ef24e1ff8707bbc55be726bfeab1c1dd8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/9aac8378ee-ttj-mi-mirasi-flat.svg",
+      "sha256": "6a75a569378aeb15505a053ed6997d6cfcd6ef60bc1af546ee97d6d7d3849ee8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/ace684d26a-ttj-mi-Fis.svg",
+      "sha256": "781f88f43c5b6051227062a5a7e2541791d12176fab71cbf8b847e58e8bebaac",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/f19fd89238-green.png",
+      "sha256": "5066ea5cf2f185fc8423b67cb84ee7f191c22c3119c0b24e687b977b6ca93d2e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/05/images/f6abaa13f6-ttj-mi-le.svg",
+      "sha256": "e919fc3f427d36123b37e7da0516855a42c164dca445d19a7ca0882b482b5d8b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/0c52198a9f-ttj_hmp5b.svg",
+      "sha256": "57acdb0d0fbb29ad081c4158af531b94ba1950a65811445121e4f7d1c7b6876f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/0eb29d82d3-ttj-tension-VI7-choice-9th.svg",
+      "sha256": "5860403eddc9f0299e639ce2578144c1ff8115ad6304245d7c574386649c3e98",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/0fa1d8b03e-ttj-tension-2nd-dominants.svg",
+      "sha256": "f3305aeccbb76911571bb98c3332d7bbb0bcd03ac834cf97892bfee797a5686e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/1e6a9bb948-ttj_wholetone.svg",
+      "sha256": "00a3cfa20e11cc91ce7f7c214fed383c36b0f8249bfcd0ec3e67b2d872b89840",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/38c5357333-ttj-tension-subV-bVII7.svg",
+      "sha256": "537e3e1ac42a8f356ec76538db9e557c90d7953fba741ebfe7f45ac32d04ce89",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/3a9cfaa373-ttj_altered.svg",
+      "sha256": "db7501959f0e511cc72e675458b198ed2c92cab9f4fa1f7cd90eb9842ed1a158",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/5b5f6d08a6-ttj-scale-pinned.svg",
+      "sha256": "53770b1f305990cb3e0cd753637d1d27c8bb175283a1227a5781ffa0207dbd14",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/7d0fd6d433-ttj-tension-2nd-dominants-major-minor.svg",
+      "sha256": "01a1ccdbbf364d4c1b613dd17fac505b25d5035eb3203adbbdb8dc1022db9604",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/8137144aef-ttj_condimi-split.svg",
+      "sha256": "22c1aa2758bac033851e67a325956730c298aefeceeab63ea919dfc626edc529",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/ae9615b8c0-ttj-tension-subV.svg",
+      "sha256": "b833f78ff978e5191c930b3d0f6b6df73638eb396bfd7de6292fe9c01d2b44b4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/c38402e234-ttj-scale-pinned-interval.svg",
+      "sha256": "05e86cdee51bd3057a45506c34d575ff851e397aca267e4c10f490c51fbbce46",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/cea2271b27-ttj_condimi.svg",
+      "sha256": "26da0b3c470d762c1528e0e2cb0d78abd11ec2bf25506f0fcb9f4a4148b0c631",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/cecebbaa22-ttj-tension-VI7-choice-13th.svg",
+      "sha256": "3b30f89bb166b24d89208a588084965ef14a44edf144739dae758c04b31553a7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/06/images/d308ee7cfe-C4-tension-avoid-flowchart.svg",
+      "sha256": "b7e16591535d0da4c75d37fd1c49ddaeec5b69fdbd176769201ba8055fd74ccc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/0cf5fdebd6-ttj-voicing-37-73.svg",
+      "sha256": "441d33747f71d0d0f4a397cb084978b9ab8452a5409668c906c49bc2e17146c5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/0f55969384-ttj-voicing-nexus-5th.svg",
+      "sha256": "77da500362f4784658cd1101056654a28bafe3aba418ab61c4f871b6e8a07475",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/1a52465059-ttj-voicing-star-approach-diatonic.svg",
+      "sha256": "9ee7704c0a4f20f7baf88976c272ec3047da036ebf266063d6968fbcfa302f55",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/20ea50fb10-ttj-voicing-variation_dominant.svg",
+      "sha256": "5db1d2c654bee648146bc924d02f50e05fa60c85db099d84cb731400947e962e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/2e80c0d909-ttj-voicing-star-plain.svg",
+      "sha256": "e03d164b3d15a1291b00a4c824a2266a47ca8746982ec4aaf49f82b04cafa7e5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/3054906cc5-ttj-voicing-star-drop2.svg",
+      "sha256": "ca7aa7e827f147ce0288fb0a23b571a8510eafcbd908fac73986940ea932d6a3",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/3d9aa83f3c-ttj-voicing-nexus-3rd.svg",
+      "sha256": "f1a14f216be58427fec125c442a004763ec04047acd78234c89a6163c05c62aa",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/4634395ce4-ttj-voicing-stacking.svg",
+      "sha256": "059427ad96d58572a5e9f246cb4b2265352cd2c21e909430f49d3a5de249c6fc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/4baebedf47-ttj-voicing-nexus-2nd.svg",
+      "sha256": "8442b6cef02a79dea8225ae7aba19dd142d4c6f3f3a0396c1518fd1df6d589a5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/52bb96baea-ttj-ii-V-I-qualities.svg",
+      "sha256": "0bebac561f5b5964c69da953b5632ad7fe40e86ada5e7affd07833afaeff87c4",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/5fcd188a08-ttj-voicing-star-approach-chromatic.svg",
+      "sha256": "886022fa1d6c466a0a6ab6f7f7c68c06446f279cb6251cddef7ad2293b60dfbd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/624e535a79-ttj-voicing-star-basic.svg",
+      "sha256": "10b9ee6112c977c526bb46ffff8bfc856d48f0cd34691a33f551f217d7c8694f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/643077a731-ttj-voicing-star-approach-dominant.svg",
+      "sha256": "5cc8a80d1b34547d20aff04ca6d914267349dc6a12704847f47df434316fd1ff",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/73dcd76c7f-ttj-voicing-2514-stack42.svg",
+      "sha256": "2ed5a7a025ecf210e0c4bcfe55a3a75aad01216d458c308298b7d30986632ae9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/99beb16acc-ttj-voicing-nexus-5th-domidomi.svg",
+      "sha256": "41e1a2a1b88f9fc8221ae0d525a07876c0ce72e791ef47d8c3129ea641bf0f87",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/ae4a2133d6-ttj-voicing-2514-stack12.svg",
+      "sha256": "16b4e5c86494591d99363496c07618e2d238bb8754cf51c4eeae7a0645a3d111",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/c108dd387d-ttj-voicing-star-approach-diminish.svg",
+      "sha256": "9984f5d6f3cbb030627b46cce02544f9fe3a0ed750638d9353e295dd5ed53490",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/d044918630-ttj-voicing-7th-LH.svg",
+      "sha256": "1fa0873e6624076bbe9be83ab7aa3b923f2d5f23bc991b2167a2adb8be5953cb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/d8e28a1be8-M3-approach-note.svg",
+      "sha256": "2cfbed5f80434a9bdbddd73c453e3dc47660df087297218b59d7276a2526d118",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/dc9f8fcfb9-ttj-voicing-tensionabove.svg",
+      "sha256": "42ecdfc1563a8ef2fc42bd3f2084c2c67a36324237cafacff0cbc8d56629cc37",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/de047bcb9b-ttj-voicing-star-block.svg",
+      "sha256": "d76df1dd27377f0ddb88c5e157afdfbf36ae736ec650496649c00362d663ce67",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/dfa861b4af-ttj-voicing-stacking9.svg",
+      "sha256": "0fe42d8db6b85b05bdd67dd329464a365eecf6d5f47b2d7cb8514179ea240190",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/f619db93ab-ttj-voicing-variation.svg",
+      "sha256": "2c1538c7f788f32e2e0af2cea1098098f12d1b74d201ffa0308ed32c89b20501",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/07/images/ffe36dd61a-ttj-voicing-variation2.svg",
+      "sha256": "e61d29eece361052f7ee20add01aa481651569150c9750cde371f78dc605af9a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/08/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/08/images/3aadab6317-ttj-no-side-stepping.png",
+      "sha256": "8416002458161a538c71ab77513f871314eaac0e0b805b6bd290951685c35ea1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/08/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/08/images/b9662a9832-ttj-momentsnotice.svg",
+      "sha256": "44a41a1d027a4974e3a194d9ae772b92aec25b0548351a828a48a631eab5ce3c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/08/images/f07bbaf0c0-ttj-yes-side-stepping.png",
+      "sha256": "0927e387d83f76b557580087a42d95e38d152811a53cf07ecf98f557f1164efc",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/00bb1d6172-ttj-ii-V-I-motion.svg",
+      "sha256": "7bf337dcd8ebe517a7ba429adf411e108e67f3505636f1ad29460614ac2d477b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/12cd26e5dc-ttj-tritone-exchange.svg",
+      "sha256": "dd0c7acf2af458330a2216aecab87e27a0a61f6c9bf43d7eccb29a9e562519af",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/1c970618fa-ttj-subV-stablemates2.svg",
+      "sha256": "108ee8265bfd2ceee9754d93027c60c9d5c39a56a821174380191caffa33d16e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/7f90b01166-ttj-subV-and-RelIIm-plus.svg",
+      "sha256": "e923575913a43e8555c7f7de66e374df0cbb07c3e4c5814cfc6996a60dc8d9cf",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/9d699d2533-ttj-subV-stablemates.svg",
+      "sha256": "fb5bb6370bd926b6b76f42f6cf0b5033e08ecfd693ef818a865ecb0db18b9cfd",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/e54da1593f-2-24_I9ura.svg",
+      "sha256": "5173d9002952d7fee33c465b1cae828d4509f03beee6ecf517cee005f9dfc83d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/09/images/e775da306a-ttj-subV-and-RelIIm.svg",
+      "sha256": "eb3db59247fb535472580b99fec0bf2d45f1773790df2f6b387dd0dedcb44857",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/152a952781-ttj-giant-steps-step3.svg",
+      "sha256": "79d9579d50d868fdd964271fb257b7509c72ef7c848d27398c6512e8a5b6457b",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/2ce348d9cc-ttj-giant-steps-beginning.svg",
+      "sha256": "94e890dc1dfb48f2e77d0571032672d1ea2716a1b110812398c21296fc2425ce",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/31fee89e6f-ttj-giant-steps-step1.svg",
+      "sha256": "c88863dbdfd79613944eaa7453846a475d37722717575abf9b488ec895103c19",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/5caab0bab6-ttj-countdown-2nd4bars.svg",
+      "sha256": "1f53255bee26863bb5d84e20d62a9fc074418a1a64175c8b57ab479c90254484",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/6a407b92d8-ttj-4tonics-motions.svg",
+      "sha256": "b81597dbcb7d019a76d28f0ad12a4eae078a2b530d3f6580bb3868b33fda4edc",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/843047d46d-ttj-Bmaj-diatonic.svg",
+      "sha256": "0d6d3aabdaaa89affbd4a45ef0b3fa612724d01e823f80496a49a7c120d20e1a",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/8e80eabaf1-ttj-giantsteps-analysis.svg",
+      "sha256": "77163befcaf1960940b8ab73e446841e97d90f95f934b04a8d598cd809a8bf2d",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/c942c565fd-ttj-4tonics-analysis.svg",
+      "sha256": "146a017d892d7eb288ceab84d59a745ad64d4ea79686fdd5561986743f56d2a8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/d7a10649c2-ttj-giantsteps-chart.svg",
+      "sha256": "05727ee8b9373f1f55ef2845e92150b1a73a78358f8090fc8d8a0fec394a101f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/e2f998fef9-ttj-countdown-1st4bars.svg",
+      "sha256": "f90d6574842f08b795df13e7dacd41b5988f7a93d6f2219ae6cf0e7190bc8bdf",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/f19ab971e6-ttj-giant-steps-step2.svg",
+      "sha256": "916666e4bc03623cf6a69d528b90aceac7c24ad4da3cad3a76ba31b848bb6c5f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/f75b117372-ttj-giantsteps-motions.svg",
+      "sha256": "ad518cd8f39adad4f766d6bb7c7c6b5c6b850590087e5186b382b989fa9ad1f7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/10/images/fb3826a37b-co4th_giantsteps.svg",
+      "sha256": "9f032ee569c18b8a8d00cc0b4d5301d6d58a352c38b5c26134c019b1a4cd3df5",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/1407b6c30a-ttj-genus-to-mode.svg",
+      "sha256": "12edcd87585dee37c5e27df4a769acd97a6641f1c3a252dd4d4a490a2f1a1e70",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/18cc7a95f1-ttj-mode-in-use.svg",
+      "sha256": "0352a478bc5b57c92a336ddbba180926bab3e828c8e200b922aa57dd2e4b7a4a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/2cb50099b2-ttj-churchmodes1.svg",
+      "sha256": "3553917ab91af588b5c7f50bc3593d9b874bb5f86bb6577d869771314257bc24",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/2eec1cb60d-claman.png",
+      "sha256": "bfbcd8459a23386678eedb1f1145af9048308f5f96509ff6562dd468866ac073",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/4dc537a6f3-ttj_parent_child.svg",
+      "sha256": "248f1c3a3e5f7c55e2b9c10e3d2220c509b67cbf514139cbc027e82a8ea645b9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/5265793960-flat.svg",
+      "sha256": "837f88dacb5950f382a67f9c455d87ac56bbdcefc744664fe905e6a30d2085eb",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/53c49fa575-ttj-mi-Fis-answer.svg",
+      "sha256": "156529948312e35f6d43a05715c5039679507587f3edbfe31436985774bf4e0c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/55f91517e6-ttj-chordscale-ionian.svg",
+      "sha256": "8c3e7d0102e2e9847ddd6a443dea0f87891bd8258139a768b5972f7a4c6ddb56",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/6078fa1eef-ttj-churchmodes2.svg",
+      "sha256": "61533c7ba0f97783537dcf51ea8cf6fbbf9ef1468d7a08c91a8f54a7797e4fff",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/6339195338-ttj-scale_choices_compose_jazzed.svg",
+      "sha256": "4679c0d6e3bbc38455db716482cc5ee5c8b04bcfaa042eff1b3944376eb2386f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/823a03ab9d-shiromaL.png",
+      "sha256": "152d642603ce7e5803e41c1a0046e40ef24e1ff8707bbc55be726bfeab1c1dd8",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/e7dfd014ea-ttj-chord-scale-unity.svg",
+      "sha256": "f73cf3bd68d9987ef2a6260eb070ac8be8911ff29464107096a02df3e695faad",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/11/images/fd8689a99f-ttj-2-5-1-pms.svg",
+      "sha256": "c60d1c23a2ca2e65ccd470369c5de16bb5836db12b41559b8b48b329774bbbff",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/2452f35c11-2-17_9th_base6.svg",
+      "sha256": "706e612a7232b053e5f48962dd497620761b21d6e626206dde80528b5b879fc9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+      "sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/4dc537a6f3-ttj_parent_child.svg",
+      "sha256": "248f1c3a3e5f7c55e2b9c10e3d2220c509b67cbf514139cbc027e82a8ea645b9",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/52c6ef97c8-ttj-chordscale-mixolydian.svg",
+      "sha256": "c425dfe3dd1344992b5b9c03995543605516d83990f0623ba2f0442be2cce904",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/55f91517e6-ttj-chordscale-ionian.svg",
+      "sha256": "8c3e7d0102e2e9847ddd6a443dea0f87891bd8258139a768b5972f7a4c6ddb56",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/566c78a24f-ttj-chordscale-aeolian.svg",
+      "sha256": "3bb47ef61fe932184a3466534a2f34f123f54550667f6401275571b13f7a9fd4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/6b22e17481-ttj-chordscale-phrygian.svg",
+      "sha256": "91baffa12dea576c6fab0587c08e290f6f7dec965b19b7bf7b4de9376b53f82a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/74563e2195-ttj-chordscale-dorian.svg",
+      "sha256": "906f83c8aac672f2671bb55c53952fd798f7fc1b2a8d6c62750e769d88c0e579",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/83777b4a14-2-6_three.svg",
+      "sha256": "b7201ef46566dd472822d38e4365c5fd6fd7ea6c381e921a28c8fc753a9d4f5e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/8ad0541c01-ttj-chordscale-locrian.svg",
+      "sha256": "84b961cc631514a0f4abfca0306cbdac215a15aaf81a07f796c4763e486d99d6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/b0014847d6-ttj-diatonic7th.svg",
+      "sha256": "05a366195b86e0736739edd16d1ee4ffc8cb1c9a59fef47b9ddbf15c0a916868",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/b0752a4ebc-ttj-chordscale-lydian.svg",
+      "sha256": "ff7079a41ad28d00828883113ed3704826381b7be86734af8193e678318e8e2e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/b3abe700d9-melo_4thshell_interval.svg",
+      "sha256": "5e73d0fc294db402098689496793f07b7364060a04cfa825171c432934c9336d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/e744ff63b1-ttj-chordscale-input.svg",
+      "sha256": "4ac423c1c39a9871b99073bc7738d36b9b9b470260c8f9789ed7276a85234036",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/12/images/e7dfd014ea-ttj-chord-scale-unity.svg",
+      "sha256": "f73cf3bd68d9987ef2a6260eb070ac8be8911ff29464107096a02df3e695faad",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+      "sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/3f0ec68dc4-cst-Dmixo.svg",
+      "sha256": "f2bc65e24e3a7d0e22b08eb0e42c5d82cb825f94d82cbe3fc5c009ded638c85c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/43e1925c8d-cst-ionian-s5.svg",
+      "sha256": "d839f394a10406e0554fc71a69c423040a3b418868a2ac51165f8b0903282df6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/4ec5657be0-cst-Eaeolian.svg",
+      "sha256": "b838bca8029e4aeed158b57e7944f32abf8a32262d919e0dfe9ff486fde5533c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/5bfec4397b-cst-Emixo.svg",
+      "sha256": "80a181292178bf6957b2450341da7a77fd07ae86878f40356302f8eab9c90264",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/5ca59b8453-cst-BbLyd.svg",
+      "sha256": "8ff68ef306cce5f92283f9b541f6b1b1a0f4aa78d5ee90efbb776f665019e664",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/6331c2e9e6-ttj_two-five-with-scale.svg",
+      "sha256": "7fd6cc7df0c962f969afc6f9de0c4012c502764e05e7969d0d684837ea258fe1",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/7fceebc6d4-cst-FmM7.svg",
+      "sha256": "74bf4096fc5d78411478942414d35550147bed5ace6e21d44f1120363e4fbcf9",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/882f646f2b-cst-Cmixo.svg",
+      "sha256": "a0e75e62da56ae65a5fccb693c1afeac9355f3621492ba9e708d06bf5774304a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/a879a7312a-cst-D7-prog.svg",
+      "sha256": "162abf250ee60629bce7fa79d02fe7a1fd92c92da3d7691ab0d1a00dead7125c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/b32c14153f-ttj-chordscale-ionian-6th.svg",
+      "sha256": "1f09bc6c19ae9745ec6127c014aab3a18c87a82d2e8979105325b3ef34bd0a3d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/c150dd54db-ttj-chordscale-ionian-sus4.svg",
+      "sha256": "282b9f0be820ea41f4f496ab42d2bdc05db8c2b154171528a9089790f9fe5525",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/cc39c9b2d4-cst-Ewhat.svg",
+      "sha256": "300f26d18bc65eab295ee61e974955da2d7bbe211564c8cdc43f3bd35a80cfea",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/e0a6c05476-ttj-rel2m2.svg",
+      "sha256": "d1cab3b447f5fab545bd3ce1ff7e7cc3826819d0576bb1da67e401fd6ee551d0",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/13/images/f576c69d8f-cst-BbM7.svg",
+      "sha256": "04c8bc7ba443d0ab960d78c0a68c6e1d9c710602a6e9ca194471a663497b1188",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/1430606566-cst-mm6.svg",
+      "sha256": "aef956bf0ab35d4a2ada85ea9320805b400ae03793d013c3a76468d72699fd7e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/27382eaf9a-cst-mm-parent.svg",
+      "sha256": "28645e8d7c36868ae7522c051fc61dfd38d194bd5884a9c8c6592aeb86790437",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/2bab0ca35e-cst-layer-a-p-a-l.svg",
+      "sha256": "eb8f54ee4221d862503d1a15c9630d3471e524fd37a85f7ab943e7a870afcd18",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/2bbb7d29ff-cst-mm4.svg",
+      "sha256": "517e4efdefd0c13083c97a0d17fb10475fe0911a507c7d9ec93dedbffb6fd1b8",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/35cf74e056-cst-mm5.svg",
+      "sha256": "b64b11ae8fb8516d810e407699e4949115153b85fb763891f7880807a4dfc03f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/40e5cbf560-cst-mm1.svg",
+      "sha256": "54f5aa84a83f802507fe5a89cef88d76ffad62955569e1acfb389fdc6a928ba6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/8ad0c11b36-cst-mm3.svg",
+      "sha256": "09bde312e02118b4747a82c9cb8a76bd34b8f2435f49ecee3c45298411893adb",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/9d24ea6252-cst-major-minor-relationship.svg",
+      "sha256": "96b84f2fa178e7ed5f18ff7d435d579b90da4abd7d3b4949e84ed47b3a8e3835",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/af1c104edd-cst-lydaug-suploc.svg",
+      "sha256": "0717bff8116267c39700c3f4b0f2bfebe68da4db233d80410f54a3da5e3f1445",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/befcba07f7-cst-mm2.svg",
+      "sha256": "de4e4b8269bb1d93fbfda82e84e1564c5b9f49e57955ac30f8093e8e842ad154",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/c5e84da9ec-cst-melodicminor-modes.svg",
+      "sha256": "6db09387cb46b864bd2ba2ef7fbbc7df6cf7a928480d9ba32e41dfe90318a96c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/e39666b652-cst-layer-a-p-l.svg",
+      "sha256": "e7897c6d1fdf32157d1fa8b554a644b60f1038e49bcd96c0f78907c467b4cae5",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/f5e618a5e0-cst-natural-minor.svg",
+      "sha256": "7e3b6998c5c6c02cd98b8bc170e3cb89950a391f889b4fe0fa56792a9b24898d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/14/images/f8228ffcde-cst-mm7.svg",
+      "sha256": "d7e666a78c8e1f08c41a6a91a774ff8ab742730b527fd389a177232afddb0a45",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/3f137bf607-cst-phrygian-dominant.svg",
+      "sha256": "9fd1e47b71a288078431532bc3b3fa271b6cb8d96d083aa3107195bc4304cd3b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/70a2146a5d-cst-hm1.svg",
+      "sha256": "85f88de490d8bf14179d29f1f03aea99ee64b8c13adb4c813e026bdc2fc0d83d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/81bbdd3a51-cst-hm4.svg",
+      "sha256": "f7ed273d588d987eba12e966a91024bf21856da317610017ef1e71ac1240000e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/a36d63a68c-cst-hm6.svg",
+      "sha256": "1cd9ab1f60d9b73d4a5c3ece4d6f4b87937845b40cfc258ccc565370aada2080",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/ae1c491695-cst-hm-parent.svg",
+      "sha256": "e121ac8fb867a5253044eb12f7e1799af6dca448bcf6d36918d5cc24f6278377",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/c4fefeaeac-cst-hm2.svg",
+      "sha256": "9d239a36175a0ca07fe5020f428b6a183b3af732aead67f8f2078f297f510dd6",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/c6ace90f8d-cst-hm3.svg",
+      "sha256": "ca7a933a77d16de646d6301835887674ab8a98fc3965655fc707ac5bdec21d05",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/e393f06ee4-cst-hm7.svg",
+      "sha256": "42ec0f2cd1cda31fbab61ffb96b65c9d97fe70490aba3d705c9223246b4dc779",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/e42c0c9a86-cst-hm5.svg",
+      "sha256": "0b5415ac59ac14b0c0a401f31a3c5f7733d31a1bd9b5be0035d15576641451b4",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/faa1585903-cst-loc-loc-loc.svg",
+      "sha256": "49a860beba8f9b36496b7e24df28a7df7a937f651a110404ccf27b02a59d2e28",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/15/images/fdd162ea2a-cst-harmonic-minor-modes.svg",
+      "sha256": "5689f06ae0e658ba514f8b96e642ca2917c9984b0e2e664bbf5468edd966a63d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/12211c67d1-sharp.svg",
+      "sha256": "c0d7d873eac7ca678db1ed9d9f50c53cba9d617b553440d412ac18c5d114cd68",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/141c78304d-cst-dim.svg",
+      "sha256": "f5b14b535bff9aa7453ea4143164e818fcc30f4cc2f4178bcecb0fdcada8927e",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/36262ac2cf-ttj-chordscale-majorkey.svg",
+      "sha256": "1fa2bb2ebafb9b553407e24a6f382d2a3c724ff6c72ba2a3dc631c465d540c35",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/4597a90a7d-cst-Cis-diatonic-dim.svg",
+      "sha256": "ae6ac421f975a58dc1a04e02e4d2d0a8733f4e1848df4e034d0e298f0e7b4a34",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/47a24754b7-cst-keys-dim1.svg",
+      "sha256": "e8b4e8047ed0f82062c8da3c025d40b31e319f2541aa0eb6a0b47dc4e06fd6c3",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/6a40376156-cst-A7-forCisDim.svg",
+      "sha256": "0b585a594148fbfba30bb1eaf23639942e0079de2a5eeaa9468898100f384910",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/7ede4aafb5-cst-keys-dim0.svg",
+      "sha256": "463b11d55f787f3fb349c80ccdab1403302083ad2a70e28693a428642d9408fe",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/c1fd23c3fa-cst-keys-dim2.svg",
+      "sha256": "ccf6333ada8fe52fb58f5414bb8a88f8adeb8afe177858cfeaeca710370b10ff",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/c5e84da9ec-cst-melodicminor-modes.svg",
+      "sha256": "6db09387cb46b864bd2ba2ef7fbbc7df6cf7a928480d9ba32e41dfe90318a96c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/ca2552a7c7-cst-domi-dim.svg",
+      "sha256": "68f87b24efe934967f3e1ecccf8999b0c8305918da0b2616abc7eed3078a187d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/ca686e96bc-cst-domi-dim-7.svg",
+      "sha256": "e6401a5767dadffc18cd918a7fda80b6438ea10890c41860808dbb148248ca38",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/16/images/fdd162ea2a-cst-harmonic-minor-modes.svg",
+      "sha256": "5689f06ae0e658ba514f8b96e642ca2917c9984b0e2e664bbf5468edd966a63d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/1988f01ed0-cst-gypsymaj.svg",
+      "sha256": "af61a5af6898635120237bc23ca71a773e1fa53fce19fec99a0a0a20507e69d2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/2b459c9b77-phai.svg",
+      "sha256": "9a1e5603a59b6034aa1e7fef267be98123d3c2af1d9204b9cdf09f615f7c6741",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/456b5e8593-cst-keys-superloc.svg",
+      "sha256": "74c5f5514d706855aaaeafe5b93e8d78c7b69ed2d7cef00818734a39c63c58bd",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/5499125225-cst-hmaj1.svg",
+      "sha256": "affd1acddcccd21772a26fd4dcb50bce04aa0933613a1a0a844e62b4b48c6a41",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/8749370cf0-cst-F-mm.svg",
+      "sha256": "74f435446ea33765d3bcd7226c082d95cda0f89179be88d3136b80ccb87f46d7",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/8b81efc19b-cst-Bb-lydian-dominant.svg",
+      "sha256": "22828be03d95fcc136e482ca6adcec7b1fd82ef90faf10c5e22f5b33cc516e03",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/8ec4ec7615-cst-wholetone.svg",
+      "sha256": "3a6b6ea70c1c03c7038d366e0b7c680e648cea163c18c1b82fd4b873ad672b5f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/97bcd4ad9d-ttj-sharp-9th-real.png",
+      "sha256": "1559aafa84e791ba2b6c8d448a088bbe0c62d0982f24ce0fa47d49388849a35f",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/ae57b724f5-cst-keys-altered.svg",
+      "sha256": "c51cb93d77aea25b154837b535af154efa62cf4fc56b32ab1032272ef5285e7a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/b8f1481045-cst-altereddominant.svg",
+      "sha256": "11b4bc1be5d53a8b17cbf70bd92a57079cc4ffab5ed14ea75e2892325332def2",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/17/images/e30743f563-cst-E-altered-detail.svg",
+      "sha256": "807eb042739ab85cb1a625a8ad49c41cec3ff32a71762788359d3ec72c06a2b2",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/10cd85ef22-cst-A7-what.svg",
+      "sha256": "09cebfeaa4fd6c3ec714151a245197161aaf5e362b6d5b219d76e624c7609576",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/28e819bbfc-cst-A7-phrydomi-direct.svg",
+      "sha256": "2a1231750b147a05549ec9280537b94a794b8f2b491b921c447a9f379cf6806b",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/588f33a825-modemap.svg",
+      "sha256": "28f0ec2ed2062cf597cad50d37b3d03e8db1e0909d1e7813cb6f1084cdd6ae50",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/7e7cf1676c-cst-A7-what2.svg",
+      "sha256": "cb17f6b495508c4de5e8c3c435a72b679cb2c0e78564fa46cf4ea91d004459f0",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/84121bfd13-modetree-root.svg",
+      "sha256": "9344688cc24f620b367264f988d9e8b28118839d4258b87c4933c7a56497f37e",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/986d66fd1c-modetree-A7-found.svg",
+      "sha256": "0a1a272f78674d55ac48dec65dd144a0f6cd47b27718823032595fa737b8ff55",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/c220246372-modetree-dim-square.svg",
+      "sha256": "af2f4470a62349106bbb188b72d1227be7a8100bcb7179ba8c5fd884c4b5f214",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/cb7c670ab5-cst-A7-phrydomi.svg",
+      "sha256": "ed0e4e99d244799c7052444419f5c6159f54fdc70c7057ba5f5fb2291a828834",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/f0ec75809f-modetree-tension-rule.svg",
+      "sha256": "041eb335672bd610d295ad3b51ef06572f9ce0a97f8d1f23c0040267005c5a36",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/f2a21ee3ce-modetree.svg",
+      "sha256": "dec1f09c41ad95d98dfe1ec1890fac085765a4424262742ff046c1351b74e509",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/18/images/f8cff0773e-modetree-A7what-1.svg",
+      "sha256": "493b56f992bca8c0b8318ec1db83b4ae45958b5b458b2fca68626b0367b236c7",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/0729ac8736-cst-funk-kouho.svg",
+      "sha256": "5310fcb7270606ce5c06caa726ea88cd29e0af8db5c0272f32fafde82247056a",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/0c3bc7a033-coltrane.png",
+      "sha256": "1d453d93ab2b4d47bf3bb8cc3137b7a6277bc3f74c6f2e73894651cc39a52fe1",
+      "status": "no_translatable_explanatory_text",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/0d3d15a37a-cst-mi-aeolian-to-hmin.svg",
+      "sha256": "6670f347880feb6c0c1dee09385323c0792748f23cec643948dce4422e99096d",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/2db1244222-ttj-modalinterchange-lydian.svg",
+      "sha256": "86c939b4ca20667a18ee01affd8eb915881f53b1e5a1f66a39b7edc05a87c4cf",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/588f33a825-modemap.svg",
+      "sha256": "28f0ec2ed2062cf597cad50d37b3d03e8db1e0909d1e7813cb6f1084cdd6ae50",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/6246247f81-jazzology.jpg",
+      "sha256": "78cc267881b4a1dec91899123998493612693aa0a1075161b8e56f89991e848c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/7317910d99-modmap-minor7th.svg",
+      "sha256": "d0f8adc18e9598c731428c097ecfa444a12a0ed0b2f0d1f8e439a3bcd9a9908c",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/974e0cccbd-cst-mi-aeolian-to-flat5.svg",
+      "sha256": "40e4ce33ffaf44aee3530b06865d4eead2f60a24781fa627caa2177967dbd78f",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/aed7c4a5d5-the-jazz-theory.jpg",
+      "sha256": "9651422a7f9d1e1a81ea7dad919437d9ea6fa8c4ec1254e30a2ae6787248e2df",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/b30bf924d5-cst-mi-modaltonic.svg",
+      "sha256": "20a6eb15f7d61a17e90dd94c437c9acb1ea9099f4c34d78cd52b6d999d1d1696",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/ba57035fc1-chord-daizen.jpg",
+      "sha256": "9211e55d0f3ea21f6c2ae6aea19d8a6708ae3889103d78f53f637e1197b599fe",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/d446f5b2ec-chord-scale-theory.jpg",
+      "sha256": "f62af883bd754366c1184a55fe159e73c3c8caf8583301d626b1c9d3c3924695",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    },
+    {
+      "asset": "_assets/chord-jazz/19/images/e23028cbb6-the-berklee-book.jpg",
+      "sha256": "537a0dbd7850177129d4b50cc63ecc2c864f158575b49ec65b621ae5548de712",
+      "status": "annotated",
+      "inspection": "visual_review; SVG text also inspected where available"
+    }
+  ],
+  "verification": {
+    "prior_prose_recovered_exactly": true,
+    "unrelated_published_units_unchanged": true,
+    "duplicate_annotations": 0
+  },
+  "limits": [
+    "助理目視核對，非獨立人工審校。",
+    "未在 Obsidian 實際逐頁檢視。"
+  ]
+}

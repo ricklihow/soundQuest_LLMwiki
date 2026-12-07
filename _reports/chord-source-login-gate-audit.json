@@ -1,0 +1,90 @@
+{
+  "scope": 109,
+  "login_gate_sources": [],
+  "limits": "Literal login-gate scan only; absence does not prove source completeness.",
+  "repaired_sources": [
+    {
+      "unit": 72,
+      "source_id": "VI-11",
+      "source_body": "_sources/chord-jazz/11-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/chord-scale-theory/"
+    },
+    {
+      "unit": 73,
+      "source_id": "VI-12",
+      "source_body": "_sources/chord-jazz/12-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/cst-major-chordscales/"
+    },
+    {
+      "unit": 75,
+      "source_id": "VI-14",
+      "source_body": "_sources/chord-jazz/14-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/cst-melodic-minor-chordscales/"
+    },
+    {
+      "unit": 77,
+      "source_id": "VI-16",
+      "source_body": "_sources/chord-jazz/16-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/cst-diminished-chordscales/"
+    },
+    {
+      "unit": 79,
+      "source_id": "VI-18",
+      "source_body": "_sources/chord-jazz/18-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/cst-ordering-chordscales/"
+    },
+    {
+      "unit": 80,
+      "source_id": "VI-19",
+      "source_body": "_sources/chord-jazz/19-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv6/cst-mode-change/"
+    },
+    {
+      "unit": 86,
+      "source_id": "VII-06",
+      "source_body": "_sources/chord-classical/06-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv7/harmony-dominant7th/"
+    },
+    {
+      "unit": 91,
+      "source_id": "VII-11",
+      "source_body": "_sources/chord-classical/11-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv7/harmony-1st-inversion/"
+    },
+    {
+      "unit": 94,
+      "source_id": "VII-14",
+      "source_body": "_sources/chord-classical/14-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv7/neapolitan-sixth/"
+    },
+    {
+      "unit": 97,
+      "source_id": "VIII-62",
+      "source_body": "_sources/chord-cross-school/62-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv8/meta-music-theory-1/"
+    },
+    {
+      "unit": 98,
+      "source_id": "VIII-63",
+      "source_body": "_sources/chord-cross-school/63-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv8/axis-system/"
+    },
+    {
+      "unit": 99,
+      "source_id": "VIII-64",
+      "source_body": "_sources/chord-cross-school/64-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv8/lydian-chromatic-concept/"
+    },
+    {
+      "unit": 106,
+      "source_id": "VIII-71",
+      "source_body": "_sources/chord-cross-school/71-body.md",
+      "url": "https://soundquest.jp/quest/chord/chord-mv8/nx-indefinite-tonality/"
+    }
+  ],
+  "repair_report": "_reports/chord-login-source-repair.json",
+  "post_repair_scan": {
+    "sources": 109,
+    "login_gates_remaining": []
+  }
+}

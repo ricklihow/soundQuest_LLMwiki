@@ -1,0 +1,511 @@
+{
+  "section": "intro",
+  "unit": 6,
+  "review_notes": [
+    "學習／實作／研究三軸、音感訓練、自由路線先備條件、曲風目標、Gateway、建議順序及四項周邊技能逐段確認。",
+    "保留四年估計的條件與解釋，未改成單純閱讀時間。",
+    "2026-11-29：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/06-body.md": "4bbaf298ae6bda9dc68fcb53783b73fe9513a5abd2c1320223b5786ee751e1fa",
+    "_sources/intro/06-translation-template.md": "93f0f639c02f85f734c51156ccaf3862dd7d1078983ea971cd74c6c65ec5a161",
+    "_sources/intro/06-zh-draft.md": "d642a2932912c3848dc51dde83f0de13078bafdff8a668f6548003c5e967ebfa",
+    "01-序論/zh-TW/06-規劃學習目標與進度.md": "fd76c9a4c8d0b8ab53daa6918781b972b0c81ed3ae4e01660f400a5f87f59590"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.381473+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/06-body.md",
+      "sha256": "4bbaf298ae6bda9dc68fcb53783b73fe9513a5abd2c1320223b5786ee751e1fa"
+    },
+    "template": {
+      "path": "_sources/intro/06-translation-template.md",
+      "sha256": "93f0f639c02f85f734c51156ccaf3862dd7d1078983ea971cd74c6c65ec5a161"
+    },
+    "draft": {
+      "path": "_sources/intro/06-zh-draft.md",
+      "sha256": "d642a2932912c3848dc51dde83f0de13078bafdff8a668f6548003c5e967ebfa"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/06-規劃學習目標與進度.md",
+      "sha256": "fd76c9a4c8d0b8ab53daa6918781b972b0c81ed3ae4e01660f400a5f87f59590"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. プランを練ろう",
+      "translation": "## 1. 來規劃一下吧",
+      "source_sha256": "d6839e72c6898b71f0cbab5191904489bd2adbf71d9fa39e0c2364ff0a58345c",
+      "translation_sha256": "e50319aea4cc7428d766bf6f4814677d82209ad2a8151a26be4f33e1086077f8"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "音楽理論を習得していく順序やプロセスはかなり重要で、これ次第で理論が面白くもつまらなくも感じられます。このページは「理論の勉強と実際の作曲をどんなバランスでやったらいいか」といったペース配分などに関して、参考になる情報をお届けするものです。",
+      "translation": "學樂理的順序與過程非常重要，會影響你覺得它有趣還是無聊。本頁提供一些進度安排的參考，例如：理論學習與實際作曲，應該怎麼取得平衡？",
+      "source_sha256": "7e98ea62f35a22160faca001e1fd432453f704206b4c36a029d577762dc18757",
+      "translation_sha256": "35f9efd43354fc8aafa611399a61350d4805f9fc5d1e0a12d2c2da6fa323d2ae"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "### 基本となる３つの軸",
+      "translation": "### 三條基本主軸",
+      "source_sha256": "5bc6d524e74012aaf1b313dd99c49a3bd88a5d929f5b4a2aa6c6585a94fd5eb9",
+      "translation_sha256": "e59d28bcb9227ca0408227b9889ab48af95a2f745bf020a036562d4d78f3639d"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "音楽理論を交えての創作活動の、軸となるものは３つです。",
+      "translation": "把樂理融入創作時，有三條重要主軸。",
+      "source_sha256": "1c84dfe9f3b43f1429f0de34a1802a8c96d9baa85b55f043ea3cb4c957a4c545",
+      "translation_sha256": "f100a66a10112e2bcb031f7cfcf7d0f3e31cd32b87714bdc259b7b0ea68e8d3c"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜創作\n> 「制作」＝「創作」：實際創作新的歌曲。",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "c5c84053c55e132892e15f37d312fde8923dabbf4f049a22b4c27273578fe9f2"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6,
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜學習\n> 「学習」＝「學習」：學習音樂理論。",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "66d106eb79e01f132411e3759d3127fa6334114f8b05de62dba98f4722471b88"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜研究\n> 「研究」＝「研究」：用理論分析喜歡的歌曲。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "9c38319db6dcb510ea57d4aa3b306355f5ea9ce2f7ab33efdd3fd33dc8d9b9b3"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        10
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        11
+      ],
+      "source": "３つめの「研究」というのが地味に大きなポイントですね。理論を学んだあと耳コピやコードの分析などをしてみると、新しい発見があったりします。制作の合間のリフレッシュにもなりますし、この３つをバランスよく行えるのが、創作活動の理想形です。",
+      "translation": "其中第三項「研究」，是個容易忽略卻很重要的部分。學完理論後，試著聽寫或分析和弦，常能有新發現，也能在創作之間換換心情。把學習、實作、研究這三者安排得均衡，就是理想的創作狀態。",
+      "source_sha256": "ee71526915b9efd6c5e2d2466111f753e058f1734171a5949b10804f457387bc",
+      "translation_sha256": "e44e91e8c2988450109233fc6daa9df5ba50dafa4e67e4b9068eef6519f76267"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        12
+      ],
+      "source": "#### 1ナレッジ、1プラクティス",
+      "translation": "#### 一個知識，一次實作",
+      "source_sha256": "1c95b25f13f7917717f23278d3bd3fa9f9b70dab32f3c7bded609d315ae6d6ad",
+      "translation_sha256": "f03e36af13807007d1f57ec70d449a3bf2f8d243cfe35f23ddc840bf69e473cc"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        13
+      ],
+      "source": "基本的な目安として、*一つ作曲に生きる知識を覚えたら、それで実際に一曲作る*というペースがあって然るべきです。というのも、文章を読んで「頭」で理解したとしても、「耳」が理解するまでには実践経験が必要だからです。",
+      "translation": "基本上，可以採取*每學到一個能用於作曲的知識，就實際拿它寫一首曲子*的節奏。因為看文章、用「腦袋」理解，不代表「耳朵」也理解了；後者需要實作經驗。",
+      "source_sha256": "77f28069c23156b1328fdb5640e6a285463d77924e8091a9406cf193a08464f2",
+      "translation_sha256": "bd3a73e1d08483670248f699f4bb3a11b309b585ba3849e4b101b729d565c92d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        14
+      ],
+      "source": "本編を進める中で、説明として言っている日本語の意味は分かる。でもサンプル音源を聴いても音が「濁っている」だとか「落ち着いている」だとかいう感じが耳ではピンと来ない…というギャップは生じえます。それは音を識別する能力、すなわち*音感*がすぐには成長しないからです。音感というのは身体能力ですから、筋トレと同じで**地道に積み重ねるしかありません**。",
+      "translation": "讀正文時，可能出現這種落差：知道文字在說什麼，但聽範例卻感受不到所謂「混濁」「安定」。這是因為辨別聲音的能力，也就是*音感*，不會立刻成長。音感屬於身體能力，和肌力訓練一樣，**只能踏實累積**。",
+      "source_sha256": "b24e7185e5b23f8f1e9783d684f2e9e3901a1e7b5c4b76bbb007eab7bcf46841",
+      "translation_sha256": "540ddfe530a5064a481302c31091baab0a9a421192df168ba594315a64374f04"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        15
+      ],
+      "source": "だからこのサイトで知識を得たとして、それは*学習のゴールではなくスタートだ*と考えてください。その知識をもって実践をして、それでようやく学習のワンサイクルが完結するのだというイメージです。",
+      "translation": "因此，從網站取得知識，應該視為*學習的起點，而不是終點*。帶著知識去實踐，才算完成一輪學習。",
+      "source_sha256": "4d859aba86a9dec9ac30d99873773bfb787cab68c4da6f5b90036d03a4ef88bf",
+      "translation_sha256": "745226bba7ee61ed664ea749ac329d550b5484b49d4c7758bbb15d8f4b883ad0"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜掌握理論的循環\n> 中心：「掌握理論的循環」。三個環節相互連結：\n> - 學習：學習音樂理論；理論的輸入、音樂的輸入。\n> - 研究：用理論分析喜歡的歌曲；理論的輸出、音樂的輸入。\n> - 創作：實際創作新的歌曲；理論的輸出、音樂的輸出。",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "c93dbba5ff21a935273cfa0eacb4b2690030c92311bd9e8a34a1e964b53e4bb6"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        18
+      ],
+      "source": "特に序盤はそのような頭と耳とのギャップが大きくなりがちなので、曲を作っても分析しても結局理論の言うことが耳ではなんだかピンと来ないという場合は、「まあとにかく理論ではそういうふうに言うらしい」くらいの認識にとどめて先へ進んでしまうのもよいでしょう。",
+      "translation": "尤其初期，腦袋與耳朵的落差容易很大。如果創作、分析之後，耳朵仍無法明確感受理論所說的效果，也可以先抱著「總之，理論上是這樣描述的」的理解，繼續往下走。",
+      "source_sha256": "5cf4dc9baa96b840786bcb36569822e7a5dca5f1666f9c97ca779713c4f8a3da",
+      "translation_sha256": "ec448b3b19bbdecc9263d9f3efd5ceefca1fea8427057e5a3816b09d273ceeb4"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        19
+      ],
+      "source": "## 2. 進め方",
+      "translation": "## 2. 如何推進",
+      "source_sha256": "00fd0dcc37c119f9c9cc9f2e944c29f1f549e5f6d7530a97fc6c653ffe5faeb9",
+      "translation_sha256": "5bfe6447fa48d810d11c4ad048683d6423d9fd3d908f3244beb927911db367b2"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        20
+      ],
+      "source": "メインゾーンであるコード編・メロディ編・リズム編は、「章」と称する区切りで分割されています。章ごとに大まかなテーマが分かれており、また基本的には後ろの章へ進むほど内容は難しくなります。各章ごとのアーカイブ(目次)では、詳細に各章・各節の説明を読むことができます。アーカイブへは、ヘッダーのメニューからアクセスできます。",
+      "translation": "主要內容分成和弦篇、旋律篇、節奏篇，各篇再分「章」。每章有大致的主題，基本上越後面越難。在各章的彙整目錄，可以閱讀章節的詳細說明；原網站可由頁首選單進入。",
+      "source_sha256": "bb567c25d0d1150c561e4b227f0906e001137516286edf1fd6bd5369acb244a9",
+      "translation_sha256": "78be861ee3f14c7748179431712b4e96026fcb9b46634e4aa59c5fe79b5c7754"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        21
+      ],
+      "source": "### フリーシナリオ",
+      "translation": "### 自由選擇路線",
+      "source_sha256": "4c7a4b0fec7a036cea469524aa167c3fa9a74601e9d1cad6f2e75ef83b63ba07",
+      "translation_sha256": "00305c2c86246a9e0f97edb007cc2eea191274493f63d3d43107b225c9ccfac3"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "SoundQuestは、**フリーシナリオシステム**の学習方式を提案しています。すなわち、メロディ編・コード編・リズム編のそれぞれをどのように攻略していくかは、自由です。",
+      "translation": "SoundQuest 提出**自由路線式學習**：旋律、和弦、節奏三篇，要怎麼推進，由你決定。",
+      "source_sha256": "699af15ccd8ec5433b74d83e73673a20a4ca50c475945ea952f51b7b76c05a19",
+      "translation_sha256": "dae1ac89db2c705780c3653bbce90946840e115ab0b5793d5961db8b6fa68f19"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "ただし、メロディ編II章を進むにはコード編I章の知識が要るなど、順序に幾らかの制約はあります。それについては、各章ないし各記事冒頭に注意書きがあります。",
+      "translation": "不過，順序仍有少數限制，例如讀旋律篇第二章，需要先有和弦篇第一章的知識。各章或文章開頭會註明先備條件。",
+      "source_sha256": "5ffad3f0c772f67785b7d7f2b2cc9db9ecd8ecbb651d827afc8a6a21f07db28b",
+      "translation_sha256": "69637e5eaeb3389497a41bfaa1eb8ae160b25368aec4a5b6e7057ed47be8fb54"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25,
+        26
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜有先後依賴的學習順序\n> 「旋律篇第 I 章：旋律的基本結構」與「和弦篇第 I 章：和弦的基礎知識」的箭頭，都指向「旋律篇第 II 章：旋律與和弦的關聯性」。也就是先具備前兩項基礎，再進入後者。",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "5f1741296a45bf9c25cc075400f1b0d3829c8d8f26959607bddafc3847564594"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "### ゴール設定",
+      "translation": "### 設定目標",
+      "source_sha256": "4a5bbcf399563f6b902d8719207938a28ec6e72431d9af9c8ae97812ee2c20d2",
+      "translation_sha256": "20dc7ffe4933d395cafaff16aa27745561fc3d5e30d0af3bf563389b26261904"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "目次には膨大な数の記事が並んでいますが、**この全てを学ぶ必要は全くありません**。むしろ自分に必要な範囲まででスパッとやめる方が賢い。ここで幾つかのメジャーなジャンルを例にとり、どこをゴールにするべきかの目安を紹介します。",
+      "translation": "目錄裡雖然有大量文章，**完全沒有必要全部學完**。學到自己需要的範圍就停，反而明智。下面用幾種常見類型，提供終點設定的參考。",
+      "source_sha256": "17b9544d7982fd36d525bca811bf35c12e91ae182e6a0ce30477834c639a7356",
+      "translation_sha256": "c17fd8679ba8b7328b2c7290cd9cbc577eda51cacc4dbd21b642259cc1c1c92c"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29,
+        30
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜各種目標的學習範圍\n> 上方羅馬數字 I～VIII 為章別；以下依圖面由上到下翻譯。箭頭終點是圖示的學習範圍參考。\n> | 音樂類型／目標 | 圖示章別 |\n> | --- | --- |\n> | 電子音樂各類型、簡單的搖滾、西洋風格流行音樂、嘻哈 | I |\n> | 搖滾、簡單的流行音樂 | II |\n> | 風格較時髦的搖滾 | III |\n> | J-Pop、吉他自彈自唱、鋼琴自彈自唱 | IV |\n> | 遊戲音樂、電影配樂、各種技巧性較高的音樂 | V |\n> | 爵士 | VI |\n> | 古典時期古典音樂 | IV，另以點線延伸至 VII |\n> | 近代古典音樂、合唱曲 | V，另以點線延伸至 VII |\n> | 理解多個流派 | VII |\n> | 音樂理論愛好者 | VIII |",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "356dece3f6a6f24c9c64c45a8c75d314a28a92f6087c613378f37a7d7d12e333"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        31
+      ],
+      "source": "シンプルな音楽性なら、I章までの知識でも十分です。また**自由派音楽理論には禁則がないので、「○○までは進めないとルールに縛られたまま終わる」ということがありません**。気軽にはじめて、好きなところで切り上げるということができます。",
+      "translation": "如果音樂風格較簡單，只學到第一章也可能足夠。**自由派沒有禁則，所以不會出現「非得讀到某一章，才能擺脫規則束縛」的情況**。可以輕鬆開始，在喜歡的地方收尾。",
+      "source_sha256": "a7aefed2713e29f571b3906e6933304a20a0d7967674b41f11b17403c6d085b9",
+      "translation_sha256": "050638dfbcb6d74f510d1b6886f630dc094b76ce2a28d3ea7ab884c5a2f8c7bb"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        32
+      ],
+      "source": "ただもちろんこれはザックリな目安にすぎません。電子音楽と言ってもエレクトロスウィングを作りたいですとか、ヒップホップと言ってもジャジーなトラックをMIDI打ち込みで作りたいとなればそれは当然VI章ジャズ編の知識は大いに役立ちますし、逆にギター弾き語りと言っても方向性によってはシンプルなコードで十分ということもあるし。常に「自分の音楽にこれは役立つんだろうか」と考えながら進めるのがよいと思います。あるいは、楽曲分析をしていて知らない技法と出くわすことがほとんどなくなったら、それが止め時というジャッジもアリですね。",
+      "translation": "當然，這只是粗略參考。同樣叫電子音樂，如果想做 electro swing；同樣叫嘻哈，如果想用 MIDI 寫出爵士味的伴奏，那和弦篇第六章爵士內容當然很有幫助。反過來說，即使是吉他自彈自唱，也可能依創作方向，只需要簡單和弦。建議一直問自己：「這對我的音樂有幫助嗎？」或者，當你分析歌曲時，幾乎不再碰到陌生技法，也可以把這視為暫停學習的時機。",
+      "source_sha256": "79497c6b3f67e934cb270e2b24fc4c9950621e93478aee0bb39335a8c518f1ac",
+      "translation_sha256": "0bbcbc173179de8fa28865c87a94ba4483439ddcf2000dcfd3c75ffacde856d1"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        33
+      ],
+      "source": "### ゲートウェイ",
+      "translation": "### 關卡測驗（Gateway）",
+      "source_sha256": "83b75ec731c5c33477b03ef29678eef9e00ff5f0f8b90c8f25f2e092dd2d840e",
+      "translation_sha256": "06c455cf9208b1495e16d85fb46762a161d679916ed445450fcd2f0c398bc920"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        34
+      ],
+      "source": "一部の章では、章のはじめに「ゲートウェイ」というページが用意されています。",
+      "translation": "有些章的開頭，會提供稱為 Gateway 的頁面。",
+      "source_sha256": "fa4c317418fa7e2c741786e802c1a59002472508993876c62a00296f58fe108f",
+      "translation_sha256": "b7f046f6686ef67544cd48bffb456475cc4958eaa47dc3060ab57ac5286270e3"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜章末關卡頁面\n> 標題：「關卡：和弦篇第 II 章」（Gateway）。\n> 「這裡可以測試自己是否掌握和弦篇第 II 章以前的內容。」\n> 「測驗內容：所有題目都出自和弦篇第 II 章以前的內容，共 15 題；各題分數依難度而異，較難的題目配分較高。」",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "3a2a441364dcc1e2c97572f0b605ba3c932a9e80bf8516b2a2649e78a4f58dc0"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        37
+      ],
+      "source": "ゲートウェイは、その章よりも前の内容の定着度を*テスト形式で確認できるコーナー*です。択一、並べ替え、リスニングなど様々な形式で、音楽理論の問題が出題されます。",
+      "translation": "這是*透過測驗確認前面內容是否熟悉*的區域，題型包括選擇、排序、聽辨等。",
+      "source_sha256": "73f26e80d639dbdda68172fdc0db4275e00e82642d7ae261d09ab77ad245e92a",
+      "translation_sha256": "48e98edf83e5b337459208998be9a8a6613b89d52b95782c2424b3ed3570d09c"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        38
+      ],
+      "source": "これは「ないよりはあった方がよかろう」という気持ちで設置されたものであり、**読み進めていくためにこのテストで高得点を取ることが必須ではありません**。前の章の復習なわけですから、その章には直接関与しない範囲の内容も問題に含まれます。  \nそれから先ほども述べたとおり、知識はすぐ身につけられても、音感はすぐには身につきません。なので「*楽譜問題はできるけど聴き取りは全然ムリ*」というパターンは普通にありえます。そういう場合、音感はまあ今後の長期課題として隅に置き、先の章へと進んでいく選択もあるでしょう。もちろん、そもそもゲートウェイを利用しないという選択肢も考えられます。",
+      "translation": "它的設置，主要是覺得「有總比沒有好」，**並不是必須拿高分，才能繼續閱讀**。既然是複習，題目也可能包含與下一章沒有直接關係的內容。  \n而且，就像前面說的，知識能很快學會，音感卻不能。所以「看譜題會做，但聽辨完全不行」很正常。遇到時，可以把音感放在長期練習清單，先往下讀；當然，也可以選擇完全不用 Gateway。",
+      "source_sha256": "e9500e265218d27f31f6a80a79abc7a741636810d2d5da2305479da6c38969a9",
+      "translation_sha256": "da228aa9b9760700aa2ae31e39c3591ebd89f3c92a705318ec5db5bbebabd532"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        39
+      ],
+      "source": "## 3. 編選び",
+      "translation": "## 3. 先讀哪一篇？",
+      "source_sha256": "21101ae0c74a9c4d4adfb9ba46692d0615bd8c391f9db3c3cd385bb47534a081",
+      "translation_sha256": "88d1d0a685d7e394af540f4bb9e56a2291ee56f35828e21f8d34366d3d783780"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        40
+      ],
+      "source": "基本的にはまずメロディ・コード・リズム各編のⅠ章、その次は各編のⅡ章・・・とローテーションで進んでいくことを想定していますが、どの編から読んでいくかは自由で、コード編だけを突き進むことも可能です。",
+      "translation": "基本規劃是先讀旋律、和弦、節奏各篇第一章，再輪到各篇第二章，依此交替。但先讀哪一篇是自由的，只專攻和弦篇也可以。",
+      "source_sha256": "318fa07ed8f0871eaa42ab81e9dddd76b56ade39c179afe7a1a7490d9cff2f60",
+      "translation_sha256": "3279c35090ab3670244c1181f9ed3e14cf41fe426dc2bd7437eb01a23abbff84"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        41
+      ],
+      "source": "しかし自由と言われると、逆に迷ってしまいますね。Ⅰ章に関していえば推奨される順序があり、それが「*リズム編→メロディ編→コード編*」という順です。  \nこれはもうシンプルに、*簡単な順*で並べるとこうなります。コード編は、和音の知識。やっぱりちょっと難しいんです。まずは親しみやすいメロディ・リズムの話から始めて、理論の世界に慣れた頃にコード編に進むと、より心的負担を少なく進められるはずです。特にリズム編には五線譜が全く登場しませんから、そういう意味でもハードルが低くなっています。",
+      "translation": "不過，太自由也可能讓人猶豫。就第一章而言，建議順序是「*節奏篇 → 旋律篇 → 和弦篇*」。  \n理由很簡單：由易到難。和弦涉及同時發聲的知識，確實比較難。先從容易親近的旋律、節奏開始，熟悉理論世界後再進和弦，心理負擔會小一些。尤其節奏篇完全不出現五線譜，門檻更低。",
+      "source_sha256": "aa131d346e65c9a389e46bb7b1ef4997e2ea7e39a97d3547616b50bfcc38cf93",
+      "translation_sha256": "b3f2ad531dc984f8bc0290c528fe50a183b35bdeb6a903edbc20a00096c0dc01"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        42
+      ],
+      "source": "## 4. 音楽理論の外側",
+      "translation": "## 4. 樂理之外",
+      "source_sha256": "c1e02d137a26b03e8e50a54c0722b048769f8af029bfad3fe900526376400d0e",
+      "translation_sha256": "bb1532ad560238ab131caf3edbfcbacf3e3f5d19aaa9c007393a94316c58a124"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        43
+      ],
+      "source": "より根本的な話として、音楽制作に必要なスキルは音楽理論に限りません。",
+      "translation": "更根本地說，音樂製作需要的能力，不只樂理。",
+      "source_sha256": "b169626e9da1a558226c6ab028af73dd638c70ded1befbea132e1a53b7ce9337",
+      "translation_sha256": "8f30bd0be24ba3ead08afd734c73b6eab962286770a91d1e2ada0596e5a729f1"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        44
+      ],
+      "source": "- *楽式論*  \n  「メロ/サビ」「フック/バース」「テーマ/アドリブ/テーマ」「提示部/展開部/再現部」といった、曲の“パート”の構成法。ジャンルによって異なる定番の形式がある。\n- *編曲技法*  \n  どんな楽器編成にして、それぞれの楽器にどんな演奏をさせるか。\n- *ミキシング論*  \n  各楽器を左右のどこに配置するか、音量をどうするか。リバーブやエコーの調整、周波数バランスの調整などなど。これもジャンルごとの傾向差が激しい。\n- *機材の技術*  \n  ドラムやシンセなど楽器の使い方、エフェクターの使い方、作曲ソフトの使い方といった知識全般。",
+      "translation": "- *曲式*  \n  如何安排「主歌／副歌」「hook／verse」「主題／即興／主題」「呈示部／發展部／再現部」等段落。各類型有不同的慣常形式。\n- *編曲技巧*  \n  採用什麼樂器編制，各樂器又分別演奏什麼。\n- *混音*  \n  樂器放在左右哪個位置、音量怎麼安排，以及殘響、回聲、頻率平衡等調整。各類型的傾向差異也很大。\n- *器材與軟體操作*  \n  包括鼓、合成器等樂器，以及效果器、作曲軟體的使用知識。",
+      "source_sha256": "b6db7429322220a5820a0a832625257927a828564f4d1f13d6b5e4df090341f3",
+      "translation_sha256": "4fba85dcf3624e8ca6ba57c8d1bcdd5161a5bd83ab5a300decee7a3c6d8c3a8b"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "こういった知識は基本的に、「音楽理論」と名を打つコンテンツではほとんど紹介されません。人によって必要な知識に違いがありすぎるため、これはもう各人が別口で勉強してねという話になります。",
+      "translation": "這些內容，在以「音樂理論」為名的教材裡，通常很少介紹。因為每個人需要的差別太大，得另外自行學習。",
+      "source_sha256": "bbb6d4dc1cc526780b87e6345e241deebd09325963bbb06e940d52f377416187",
+      "translation_sha256": "591ff5f1fc0acc3eb0ad4f53d90c2377f0130d4d574369befbb8ad51f3e097db"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "例えば自分で一から十まで曲を完成させる人の場合、いくら理論の知識があっても編曲やミキシングの技術がないと、「なんか難しいことやってるのは分かったけど、普通に音がショボいよね」という悲しい評価を受けてしまう可能性は十分あります。ですからぜひ音楽理論だけに傾倒せず、必要な知識をバランスよく仕入れていってもらえればと思います。",
+      "translation": "例如，一個人從頭到尾完成作品，就算樂理很強，如果不懂編曲、混音，也可能得到「知道你做了很複雜的東西，但聲音實在很弱」這種令人難過的評價。因此，希望大家不要只偏重樂理，也要均衡補足自己需要的技能。",
+      "source_sha256": "56462ef137c4f2b5a90fc5b573b061b6d0ae932e74327a35e4324042042fe5f3",
+      "translation_sha256": "1ecd4d3e8327fb19cbc70cbab914907ac73041c416cc8a08155380634aa63427"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "進め方がどうであれ、最も重要なのは**学習を急がないこと**です。実践があって初めて知識は身になります。もしこのサイトの本編を完全に制覇するなら、普通に4年はかかっても全くおかしくありません。それは、純粋に本編の文章量を読み切るのに4年分くらいあるという意味ではなく、学習・分析・実践をバランスよく行いながら読み進めていったら、終わる頃には4年くらい経っていて当たり前ということです。急がず着実に進みさえすれば、音楽理論を習得することは難しくありません。一歩一歩着実に進んでいきましょう。",
+      "translation": "不論怎麼安排，最重要的是**不要急著學完**。知識要透過實作，才會真正成為自己的能力。如果想完整掌握本站正文，花四年也不奇怪；不是說文字多到要讀四年，而是均衡安排學習、分析、實作，全部走完時，過了四年很正常。只要不急、穩穩前進，學會樂理並不困難。一步一步來吧。",
+      "source_sha256": "c3e63493f2379cf12b1917c8ed41e42c86ff8e305d0b40106ceb8e470fcc68f3",
+      "translation_sha256": "60b94748bb3c8dbd8356a453d7733765f7b83397bb8e86f4c0284aee000d9f7f"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

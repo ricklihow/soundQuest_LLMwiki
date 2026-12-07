@@ -1,0 +1,618 @@
+{
+  "section": "intro",
+  "unit": 3,
+  "review_notes": [
+    "各流派差異、古典／爵士改編實驗、三項風險、1910–2019 發行數影片解讀及作者推測逐段確認。",
+    "2026-11-29：目視核對原圖，新增 5 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/intro/03-body.md": "c24f7f3cb2cb72449e037cce59c0acf0f651704c87f88f922133fffd82b8f9e1",
+    "_sources/intro/03-translation-template.md": "a2a408244ff633f4019c75e3f8f409236c79675f5d9d1628b5c64f871a1e9f3a",
+    "_sources/intro/03-zh-draft.md": "36841b009843287f1b48c3780714dcb673c17dfdcc94a8bdc13bd2635bcfded1",
+    "01-序論/zh-TW/03-流行音樂理論的流派.md": "1742b93e1f1ee8424dfaa72c635dae2af7d6c7c0a104b1cf3c0a41813f75ace7"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.350359+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/intro/03-body.md",
+      "sha256": "c24f7f3cb2cb72449e037cce59c0acf0f651704c87f88f922133fffd82b8f9e1"
+    },
+    "template": {
+      "path": "_sources/intro/03-translation-template.md",
+      "sha256": "a2a408244ff633f4019c75e3f8f409236c79675f5d9d1628b5c64f871a1e9f3a"
+    },
+    "draft": {
+      "path": "_sources/intro/03-zh-draft.md",
+      "sha256": "36841b009843287f1b48c3780714dcb673c17dfdcc94a8bdc13bd2635bcfded1"
+    },
+    "published": {
+      "path": "01-序論/zh-TW/03-流行音樂理論的流派.md",
+      "sha256": "1742b93e1f1ee8424dfaa72c635dae2af7d6c7c0a104b1cf3c0a41813f75ace7"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "さて、[前回](SQPROTECTED011TOKEN)確認したおおまかな西洋音楽理論史を、もう一度おさらいしますね。",
+      "translation": "先複習一下[上一單元](SQPROTECTED011TOKEN)看過的西方樂理史。",
+      "source_sha256": "c7f670585ea2f1b9f1c95e9af16642a5a89b46a21eb09eb610d28591cf938969",
+      "translation_sha256": "51c0bcd26755208f87e47ba6fff0816bc8c95be5143da25365bb4de07c1a9290"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1,
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜最精簡的音樂理論史\n> 沿圖中的時間軸依序閱讀：\n> - 約 900 年：「開始出現和聲。」接著：「把和聲整理成理論。」\n> - 約 1600 年：「和弦理論逐步發展。」\n> - 約 1800 年：「古典派理論普及。」\n> - 約 1900 年：「創作現代音樂的理論。」\n> - 約 1960 年：「爵士理論普及，流行音樂興起。」",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "905e10813642cb0d932a1231edb981307af34f4df4dd7178a65783e8e7cde435"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "ザックリですけども、こうなります。「古典派理論」と「モダンジャズ理論」が、理論界における二大流派である。その傾向と特色は、端的に言い表すならば以下のようなイメージでした。",
+      "translation": "大致就是這樣：古典樂派理論與現代爵士理論，是樂理界的兩大流派。如果簡單概括它們的傾向與特色，大概可以想成下面這樣。",
+      "source_sha256": "5101916274658ba2eae3323b1be67568fda0bbaedaf12d477a3490d4f72fa192",
+      "translation_sha256": "b9ed3c8f1fbda61693fe57b4633e0f12375cbe69701b37be6fbf3d4762584aa2"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4,
+        5
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜兩個理論支柱\n> 「古典派理論」：追求清澈、精密作曲、安穩的發展。\n> 「現代爵士理論」：追求混濁、變化洶湧的發展、即興演奏。圖中的縮寫字樣「古」「モ」分別指兩者。",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "cec1a7b88215472b7672a983df02b2620827c1e298655428169f66a34bb2e1cc"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        6
+      ],
+      "source": "そして、どちらも現行のポップス・ロック・EDMといった「現代のポピュラー音楽」のために作られたものでは当然ない。それでは、いわゆる普通の“*ポピュラー音楽理論*”はどちらの流派から来ているのかという話になりますね。",
+      "translation": "而且，兩者當然都不是為了今天的流行歌曲、搖滾、EDM 等「現代流行音樂」而建立的。那麼，一般所謂的*流行音樂理論*，到底來自哪個流派？",
+      "source_sha256": "aaf62e21ec5b943cddfb5e602f2ead90b22a711f7305cac8aa13956a42306a18",
+      "translation_sha256": "a7920864ccf1a0c55fe3fc50fce410b4bc85c282f0772de1fe019ea7ed489cf0"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        7
+      ],
+      "source": "## 6. “普通”の音楽理論とは?",
+      "translation": "## 6. 什麼是「一般」的樂理？",
+      "source_sha256": "2b735edb2047ab5b4442574cbd93d37236cbcaf744300845d21cf6717670723d",
+      "translation_sha256": "8ec3d9f875a9b4e89b73d57cb647de2bc922cba0f198311d39d8cb20c944b634"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        8
+      ],
+      "source": "しかし実のところ──クラシックやジャズの理論もそうだったように──日本の一般的な音楽理論というのも**その内容が決して統一されてはいない**のです。「古典派理論」と「モダンジャズ理論」が入り混じったような形で各コンテンツが形成されていて、そこには著者のバックグラウンドが反映されます。",
+      "translation": "其實，就像古典、爵士理論內部也有差異，日本常見的樂理教材，**內容同樣沒有統一**。各種教材以不同方式混合古典樂派與現代爵士理論，也反映作者自身的背景。",
+      "source_sha256": "cd0dcf9cdaebba49014f2fbbaf155df4c6bd5685e23cecc8ff1fe5b87c4fe123",
+      "translation_sha256": "7641c3b28ec1e2811beb4c71b47d537f770829abbf9ce7e1b73363ecfe21bed2"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        9
+      ],
+      "source": "おおむね共通した部分が多くありますが、一方でどの流派の意見を採用するかで内容が割れる箇所や、異なる表記のバリエーションが存在し、また理論と現実とのギャップに対する向き合い方も著者によって書き口が異なります。",
+      "translation": "雖然大部分內容相通，但採用哪一派觀點，會讓某些地方出現分歧，也會有不同的記號寫法。面對理論與現實的落差，各作者的處理方式也不一樣。",
+      "source_sha256": "fed0239ae05ba17ffc488a4e7d65bc76e89548219aca8a984bc8c138bc81cebd",
+      "translation_sha256": "2a889495cf8b0cd1752aee3d71f4a4feb2b49cbf3ea7bf65a6250d1c5b931f4d"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜兩個流派與現況\n> 「古典派」「爵士」：兩個相互重疊的領域；上方另畫一個「最近的實際狀況」領域，同時與兩者重疊。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "84abdbef6d46d7dbca8b51291162a4cf3d3de17b473875feac495fd77e4e6ed2"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        12
+      ],
+      "source": "一応はモダンジャズ理論の一派である[バークリー音楽大学](SQPROTECTED012TOKEN)に由来する内容や表記を継承したものがマジョリティであるかとは思いますが、ただクラシック系音大出身の方による本の勢力も依然としてありますし、もしくは2つの内容をミックスさせた本もあるし、そういった取り合わせが無限に考えられます。この意味において、この世に“普通の音楽理論”というものは存在しません。多かれ少なかれそこには流派性や独自性が含まれています。",
+      "translation": "我想，多數教材承襲現代爵士理論中，[伯克利音樂學院](SQPROTECTED012TOKEN)這一支的內容與記號。不過，古典音樂院出身者寫的書依然不少，也有混合兩者的版本，組合方式幾乎無限。因此，世界上並不存在一套「普通的樂理」，每本書多少都包含流派立場或獨特觀點。",
+      "source_sha256": "43540d7e85edcae6c7680271c91f47f7f5f3ba489d20721a1d82e397f8ca5a0d",
+      "translation_sha256": "7c814ed2bf48dc3480ce201d53a0082389c4b2541a833741c31c8b02815d3b3b"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        13
+      ],
+      "source": "そしてもし流派に関する説明がなければ、結果として「2冊で内容が食い違った時にどっちを信じればいいのか分からない」とか、「見解の違う2冊で学んだふたりで口論が起きる」とかいった問題が起きたりするわけです。",
+      "translation": "如果教材不說明流派，就容易出現「兩本書說法不同，不知道該信誰」，或「兩個人讀了觀點不同的書，結果吵起來」等問題。",
+      "source_sha256": "e1eb7074a9b3553977ba66f63b2c4dec8661ae707cd994f4ab70d91d4261ae49",
+      "translation_sha256": "00c01897c2dba13b505ab7e77c2070744323781cd44065f2e6212b36da949d7e"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜哪一本才是標準\n> 左邊：「這本是音樂大學出身的人寫的，當然是對的啊。」右邊：「這本也是音樂大學出身的人寫的，而且還是美國的。好，反駁成功。」\n> 圖中虛構書名：左為《標準音樂理論》，右為《大標準和弦理論》。",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "deebde476b79ba3d74a0c72bb3e29c2446222a4a0d48e61f0e1c74e939485b9a"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        16
+      ],
+      "source": "みんな同じ“ポピュラー音楽理論”を学んでいるはずなのに、なんであちこちで論争が起きてしまうのか？ そこにはもちろん思想の違いもありますが、そもそも教わっている内容が実際に異なっているという事情もあるでしょう。",
+      "translation": "大家明明都以為自己在學同一套「流行音樂理論」，為什麼到處都有爭論？當然有思想差異，但也可能是因為實際學到的內容，本來就不同。",
+      "source_sha256": "968cd76da05ee117e85b5ebcc71c47a9929339f39f47bd136f0c97b5ba491f04",
+      "translation_sha256": "e7bd323622a9ebf2f0145bde6617252eb370462c4edeefbf2855da78a6a38c99"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        17
+      ],
+      "source": "### “ミックス種”の対応力",
+      "translation": "### 「混合版」的適應能力",
+      "source_sha256": "52d69f4ee81b06b04aec2a38aa74bf2bad9f3dbfb47b18472fc6c12134890bd6",
+      "translation_sha256": "490cdacc17e242c476845df8c4810467daeb8427c13d9665de1921511633b3df"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        18
+      ],
+      "source": "しかし何にせよ、クラシック理論とジャズ理論をうまくミックスして作った理論なら、ポピュラー音楽にもうまく適応できるのでは？ という気もしますよね。そこをもう少し掘り下げてみることにします。",
+      "translation": "不過，既然把古典與爵士巧妙融合，是否就能適用於流行音樂？聽起來也有道理，我們再深入看看。",
+      "source_sha256": "14fe1129a27a631f984ab02897f483515f6daeb11cd4a1e41f0dd75a88a4ef73",
+      "translation_sha256": "74058ed3c360eaf97324ba721114aa1e1ca8fa71c42a842292d189037410e8e1"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### 現代ポップスの型 × 現代ポップスの音",
+      "translation": "#### 現代流行音樂的模式 × 現代流行音樂的聲響",
+      "source_sha256": "c1d04120732138736aacb48468a7255115d72bdb770ef561cb4fb046d7f89ce2",
+      "translation_sha256": "3c1d2a492e02c9bc4492af059ccac514a64ea9ef45de7d914f47732dea43aa34"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        20
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        21
+      ],
+      "source": "こちらは何ということもないありふれた小曲。音楽的な中身としては現代のポピュラー音楽にとっては極めて普通の内容で、ほとんどの一般リスナーにとって、これが聴いていて特に不自然だとか気持ち悪いということはないはずです。しかし、この曲のコード進行(和音の繋げ方)は、実は伝統理論に照らし合わせるとかなり*“型破り”*な作りになっています。慣習的なジャズ理論、古典派理論に基づいて審査をしてもらうとどうなるかというと……",
+      "translation": "這是一首平凡無奇的小曲。以現代流行音樂來說，內容非常普通，多數一般聽眾應該不會覺得不自然或不舒服。但它的和弦進行，也就是和弦接續的方式，若拿傳統理論來看，其實相當*打破常規*。假如請慣常的爵士與古典樂派理論來評分……",
+      "source_sha256": "bfcb23fad66ac64954c0284351ee83034b270aaa511cc7f5dfacc0d3d38141d7",
+      "translation_sha256": "a75aadb8bc0c37ba26b517705144b7ab3f1a0294058be1085a1db6732b39c0a4"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22,
+        23
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜不同理論對和弦進行的評價\n> 圖示和弦進行：A♭ → Cm → E♭ → B♭ → Fm → A♭。下表依每一步接續的位置，翻譯原圖的評價；這是原圖對兩個流派的呈現。\n> | 接續 | 爵士理論的看法 | 古典派理論的看法 |\n> | --- | --- | --- |\n> | A♭ → Cm | 弱 | 不可 |\n> | Cm → E♭ | 弱 | 不可 |\n> | E♭ → B♭ | 不算強，但可用 | 典範 |\n> | B♭ → Fm | 逆行 | 不可 |\n> | Fm → A♭ | 弱 | 不可 |",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "36dd4abe2db8051f214c6a6d88c3c51697d5ec7e66d8d70e2021d93ef878eb0b"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        24
+      ],
+      "source": "こうです。まだA<sup class=\"symbol-accidental\">SQPROTECTED006TOKEN</sup>とかC<sub class=\"symbol-quality\">m</sub>とか言われてもナゾだと思いますが、とにかく*ダメ出しをされまくっていること*だけは伝わるかと思います。実はこの種のコード進行が幅広く一般化したのは20世紀後半以降のこと。そのため、それよりも昔の音楽に基づいて作られた理論で分析すると、この曲は異常なもの、標準から外れたものと評価されてしまうのです。",
+      "translation": "就會變成這樣。即使目前還不懂 A<sup>SQPROTECTED006TOKEN</sup>、C<sub>m</sub> 等符號，至少看得出來：*它被批評得很慘*。其實，這種和弦進行是 20 世紀後半才廣泛普及的。因此，用以更早期音樂為基礎建立的理論分析，自然會把它判成異常、不合標準。",
+      "source_sha256": "27fc0682d8d430bf383f88431481d3013be92053e3f21378539d5b2cbc28cf7d",
+      "translation_sha256": "4bb58a8e6c3333f86402b752559cb98fee9fc2a5a0b28bc5d7c6202f6bdd068a"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        25
+      ],
+      "source": "そして一般的な“ポピュラー理論”は概ねこういった伝統的な見解を継承しているわけなので、この理論と現実のギャップは解消されていません。当然のことですが、2つの流派をミックスしたところで、その**両方より新しい音楽には対応ができない**のです。",
+      "translation": "而一般「流行音樂理論」大致繼承這些傳統觀點，並沒有消除理論與現實的落差。這也很合理：就算混合兩個流派，仍然**無法自動對應比兩者都更新的音樂**。",
+      "source_sha256": "8755c543649fa3c63f6ba398303ac6425e45baaf31f099480fd3923cc4ef5646",
+      "translation_sha256": "c74376ed2b265b1da4663e40c089c54d82bfc2edc93489fb2ccc0a7c6adf2d12"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        26
+      ],
+      "source": "### クラシック系の場合",
+      "translation": "### 古典取向的情況",
+      "source_sha256": "349ee87d33a370594b14247c145eb5c1de51712b53c67935d89467e4c90145f7",
+      "translation_sha256": "9831518355ed5c32b0a7d425e4dfe52698aedc0ee3d4c34fce8be141d0908719"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        27
+      ],
+      "source": "ポピュラー音楽理論書の中にはクラシック時代に出来た型を基本型として解説するものもあるわけですが、ではその型に忠実に従うとどうなるでしょうか？ 試しに先ほどの曲を作り直してみます。",
+      "translation": "有些流行樂理書，會把古典時代形成的模式當成基本模式。那麼，忠實遵守之後會怎樣？我們試著把剛才的小曲重寫一次。",
+      "source_sha256": "b108f9df3694b7bad15f52f81be761fafa2329688e388ba23fac31f8d516c82f",
+      "translation_sha256": "16e2a06a63b57760c5b413e3d15ef12702469cbdaeaeda4304aa5e9cfc3bec87"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        28
+      ],
+      "source": "#### 古典の型 × 現代ポップスの音",
+      "translation": "#### 古典的模式 × 現代流行音樂的聲響",
+      "source_sha256": "f3460ab8ec8e0bf5096c3dc7a340b78b4c88e458b99bfa8027ce04fc8f395ca5",
+      "translation_sha256": "ff69fa623299ab09e2d309c446d5667ef169123565d31bb17294f7e4d1b455bf"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "…確かに分かりやすく聴きやすい感じにはなりましたが、あまりに古典的な調子で違和感があります。「アメイジング・グレイス」や「きよしこの夜」みたいな昔の歌を現代風アレンジでカバーした時の感じに似ていますね。もちろん優雅で美しくはあるんですけども、まあ一般的な現代ポップスの観点からすればこれは異質です。音楽と音楽理論の歴史を踏まえれば、これを“正しい型”だとするのはナンセンスなことだと分かります。理論書が唱える“基本”に忠実に沿った曲を作ったら、なんだか古っぽくダサい曲調になってしまう—。あまりに悲しい出来事ですが、でも200年以上前の型をそのまま採用したら、古く聴こえるのは必然的な結果です。",
+      "translation": "……確實變得更容易理解、比較順耳，但也太古典了，有點不協調。很像把〈奇異恩典〉、〈平安夜〉這類老歌，用現代編曲重新演繹。當然，它優雅、好聽，但從一般現代流行音樂的角度來看，卻相當異質。了解音樂與樂理史後，就知道把這當成唯一「正確的模式」並不合理。明明忠實遵循教材的「基本」，卻寫出有點老派、不夠時髦的曲子，實在令人難過；但直接沿用兩百多年前的模式，聽起來老，本來就是必然結果。",
+      "source_sha256": "ef5c2d05a64336005de5fd9a05ae69802c6be1ebe3edf10ffccffd6d04bcdab6",
+      "translation_sha256": "61203903953722be55314a8efbb541b95deab9c80982773d02c2648bfe92a459"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31
+      ],
+      "source": "もちろん現実には、いくらクラシック系列の理論書で勉強したからといってここまでのコテコテの“クラシック・ポップス”を作ってしまう人は稀でしょう。しかし、ではその人たちがどこからポップスの曲調を学んでいるかといえば、それは*実際の楽曲から*に他なりません。理論書が教えてくれる型が古いから、けっきょく自力の手探りで身につける。これでは二度手間、わざわざ理論を学んだ意味が薄いですよね。",
+      "translation": "現實中，讀古典取向教材的人，當然很少會真的寫出這麼濃厚的「古典流行曲」。但他們又是從哪裡學到流行歌曲的風格？答案正是*實際的歌曲*。因為教材教的模式太舊，最後還是得自己摸索。這樣等於多繞一圈，特地學理論的意義也打了折扣。",
+      "source_sha256": "1356b099bcaf29ab79f47c7a7a1e204f240d9777f4e458aa7dddf910989d6964",
+      "translation_sha256": "a779419b436c4c184a2b3ded4ed22e5ca80f046006b78e16ee32559d566b9535"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "#### 古典派の型 × クラシックの音",
+      "translation": "#### 古典樂派的模式 × 古典音樂的聲響",
+      "source_sha256": "d63de60055f3a0fa155d9ad12ca233c7b5c1171f8abb044f0ca53d7aaa950f60",
+      "translation_sha256": "320e5a71092f4fe11558e7caa8d7385484d7680fca1e04812dc28748290be70f"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "クラシック界の名誉のために補足させていただくと、古典派理論自体がダメなわけでは決してありません。ただ、古典派理論が100%のパワーを発揮できるのはやはり古典派クラシック調の音楽を作る時です。例えば上のクラシック調のコード進行を、本来のクラシック編成の楽曲で使ってあげると…",
+      "translation": "為了替古典音樂說句公道話：古典樂派理論本身絕不是不好。只是，它最能發揮百分之百力量的場合，終究是創作古典樂派風格的音樂。把剛才的和弦進行，放回原本的古典樂器編制……",
+      "source_sha256": "2859abc0c93847fa0d7835c594b41d63a9efb52e6c0763a849dcda76e1480ca0",
+      "translation_sha256": "7afc337abcedb0c279f7fcc0802ea607d3ccbc66f5e81b0132568b4418db9f75"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "このように、優雅な弦楽器のサウンドと合わさって、完全にしっくりきました。モーツァルトのような音楽を誰でも再現できるようにしてくれるのが古典派理論の魅力であって、ポップスのフィールドに引っ張り出されて低評価をもらうなんて、古典派サイドとしてもとんだ風評被害といったところでしょう。",
+      "translation": "搭配優雅的弦樂，立刻就合適了。讓人能重現莫札特式的音樂，正是古典樂派理論的魅力。硬把它拉到流行音樂場上，再給負評，對古典這一方來說，實在也很冤枉。",
+      "source_sha256": "62974cc7f3cd9133f29245818ac3c1424bb4279d4e4ff159d9e21ceeeaf74b15",
+      "translation_sha256": "28c1c18bfc1332bb8b51bd3436c4760d3248a6a4f3faaf57c8e3f4c90de67879"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36
+      ],
+      "source": "### ジャズ系の場合",
+      "translation": "### 爵士取向的情況",
+      "source_sha256": "08653076e15a876ec2c978b81ebfa5237e805558e8be3618c88a226f02080862",
+      "translation_sha256": "f313562ef35ead21823c932ad3653d5818a5aa548822d27d870baf6afd7fe1dc"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        37
+      ],
+      "source": "一方で、ジャズ系列の血が濃いポピュラー音楽理論の場合、たとえジャズより後発のジャンルとは型が食い違うにしても、古典派に比べたら100年以上後発であるぶん実践性は高そうです。ではそうした理論書で学んだ技法を、せっかくなのでバリバリに駆使してみるとどうなるでしょうか？",
+      "translation": "另一方面，爵士成分較重的流行樂理，即使與後來的類型有落差，畢竟比古典晚了一百多年，應該更實用吧？既然學了，不如盡情運用那些技巧，看看會怎樣。",
+      "source_sha256": "7a85e7615f87638dd72bfaa4cd3490e4d8b734be208b6e4a9bcb9deb802daa69",
+      "translation_sha256": "42ecb8e42497132f21d78cd4dc092e3863133591239354e6d50a4020242535b4"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "#### ジャズの型 × 現代ポップスの音",
+      "translation": "#### 爵士的模式 × 現代流行音樂的聲響",
+      "source_sha256": "c46bbef7b8282acfdcb31baf03b99cae5c82db18e13fb2f04385f5b89e0d743d",
+      "translation_sha256": "11013b2b2f3378d30863186bd6550c83d2f6ca318d52bd6c60614108c617a01e"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        40
+      ],
+      "source": "どぎつい濁りの和音が並びました。ジャズ系列のコード理論書が重点を置いているのはこういった応用的和音の用法ですから、それを活かそうとすれば必然こうなります。この奇妙さが面白い!!という人もいるかもしれないですが、このジャンル内の一般的な感覚で言えばこれは必要以上に音楽を複雑にしてしまっていて、あまり技法が曲を活かしてはいません。",
+      "translation": "出現了一連串很濃烈、很不協和的和弦。爵士取向的和弦理論書，重點就在這些進階和弦的用法，想好好運用，自然就會變成這樣。也許有人覺得這種奇妙感很有趣，但以這個音樂類型的一般感受來說，反而複雜過頭，技巧沒有讓歌曲更出色。",
+      "source_sha256": "87ddd52800ae8836ce586a1ef97434782b843f043d2b25fc0e76be2680a97481",
+      "translation_sha256": "9428f2a4c53a180f0f3a682e1c6f3c219b7d2eec185951ed510c0ae8ac0e70f4"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "無論これは学んだテクニックを使わず抑えめにしてジャンルに合わせていけばいいことですが、しかしせっかく修得した技術を封印するのだとしたら、やっぱり勉強に費やした時間がもったいないという話にはなります。",
+      "translation": "當然，可以少用一點，配合類型收斂。但好不容易學會的技巧，最後卻必須封存，也難免讓人覺得，花去的學習時間有點可惜。",
+      "source_sha256": "28451d3beb3b3507f13f761ed682944d8dfaedbdc2d5ddd251a906cf3c5eda4d",
+      "translation_sha256": "e5059602dda93a71bd96a06b3eab68abbf9f1b8667f178372a29397aa351b34c"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "#### ジャズの型 × ジャズの音",
+      "translation": "#### 爵士的模式 × 爵士的聲響",
+      "source_sha256": "d10b13e521a61a2ca5236c9431e105b848f131a23f0d5db8900e8a5ffee47f12",
+      "translation_sha256": "eb1c7d0ea9677314067b53b256a935cdfbdf9bb54941aaad6ef128d8144063e7"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43
+      ],
+      "source": "この複雑奇怪なコード進行も、フォーマットがジャズであれば抜群にハマります。",
+      "translation": "同樣複雜的和弦進行，放回爵士的形式，就非常合拍。",
+      "source_sha256": "4860eda77a8ae242ff14346d2f68ca613a63f402f9daa4a00bdc3d374ae36b50",
+      "translation_sha256": "f7bfa6e35e8039dd8424b645d3f8d0fa6826afba2403cf5e511f1155563baa99"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        44
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        45
+      ],
+      "source": "いかにも大人のジャズという感じで、非常に魅力的に仕上がりました。こういう音楽のために考案され、こういう音楽を作る時に真価を発揮するのがジャズ理論です。そして確かにポピュラー音楽の中でもこういったエレガントな和音使いを継承したジャンルもあって、J-Popも比較的その部類に入りますから、もちろんジャズ理論がポピュラー音楽の作曲に全然役立たないなんてことは全くありません。変わらず通用する部分もあるし、一方で不足やずれを感じる部分も出てきている。そんな状況です。",
+      "translation": "成熟、迷人的爵士味道，立刻出來了。爵士理論是為這類音樂建立的，也在創作這類音樂時最能發揮價值。流行音樂裡確實有些類型延續這種優雅和弦的用法，J-Pop 也相對偏向這一類。因此，絕不是說爵士理論對流行作曲毫無用處；它有仍然通用的部分，也有讓人感到不足、錯位的部分。",
+      "source_sha256": "a44aa26127c23bc8affe8761049ed09d66c74615ac792dd72438b27ceb68a034",
+      "translation_sha256": "fac07555ea06d338792b714f55aa7cbd125b23e658b9b865a71c805d444ee560"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        46
+      ],
+      "source": "こうして見るとやはり、クラシック理論・ジャズ理論が想定している音楽の姿、作りたい音楽の目標が現代一般のポピュラー音楽たちとはずいぶん離れているということが、音源を聴き比べることでよく分かるかと思います。まず*基本の型*からして違っていて、*応用の技*は活かす場面がないかもしれない。ですからこれらをベースに少々のアレンジや補足を加えて“ポピュラー音楽理論”を構築しても、やはりそこかしこにズレは残ります。",
+      "translation": "透過音源比較，應該可以清楚感受到：古典與爵士理論預設的音樂模樣、創作目標，與今天的一般流行音樂相距不小。光是*基本模式*就不同，*進階技巧*也可能找不到用武之地。因此，以它們為基礎，稍微調整、補充而成的「流行樂理」，仍會留下不少落差。",
+      "source_sha256": "72ecf0da086f741d0bc198a76fca7b3e11b993b0f1fc988347ca1e370d8724b8",
+      "translation_sha256": "acadbec959ffe6f79b70d95b20d54a5859abb5f66cb354db5129d773ab537a52"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        47
+      ],
+      "source": "- 理論に従って作曲しても、現代のポップスではかえってミスマッチに聴こえてしまうリスクがある。\n- 現代ポップスの型が解説されない、もしくは解説量に乏しいため、けっきょく自力で実際の曲から学ぶしかない。\n- 現代ポップスでは普通であるはずの音使いを、間違ったものであるかのように誤認してしまうリスクがある。",
+      "translation": "- 遵照理論寫曲子，反而可能與現代流行風格不搭。\n- 現代流行音樂的模式沒有被充分解說，最後仍得自己從歌曲學起。\n- 原本在現代流行音樂裡很正常的用音，可能被誤認為錯誤。",
+      "source_sha256": "bf6ce1f7aa5863d6b02713e853cad06ac00282662f1e1a47c3c69e1e4dccd65b",
+      "translation_sha256": "d46ef41bc665439458a5b648c8603ded80208ee6a15d482db7e77502e4314d80"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        48
+      ],
+      "source": "自力で補わないといけない部分が多いし、もし自分がイイと思ったものが理論書で否定されたせいで使うのをためらってしまったら、それは理論がセンスの邪魔をしているのに他なりません。そして、そういった実状との食い違いに注意して情報を取捨選択する負担は、読者側に課せられてしまっている現状があります。",
+      "translation": "需要自己補足的地方很多。如果因為教材否定了自己覺得好聽的聲音，就不敢使用，理論便真的妨礙了美感判斷。目前，留意這些落差、自己篩選資訊的負擔，往往仍落在讀者身上。",
+      "source_sha256": "6edd138c623dd5321b903f62ac1f6ba99580408c5c1247f9867de0a3eada9f9a",
+      "translation_sha256": "df845c4b027d3450846dcc5c432048bbc5c524c32aafa47a9c12e4475f83635d"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        49
+      ],
+      "source": "### ポピュラー音楽の“血統”",
+      "translation": "### 流行音樂的「血統」",
+      "source_sha256": "20a7d27668bc26f20c6df460d5ccbacef256601dc46a1bbf68b873234d7232ac",
+      "translation_sha256": "66d818dc52d2c033d7f72e22e6010cb0e526936425f940179476698746054312"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        50
+      ],
+      "source": "ジャズ系由来のポピュラー音楽理論は「*ジャズ・ポピュラー音楽理論*」と名乗ることも多く、そこには「ポピュラー音楽を名乗れるのはクラシックじゃなく私たちジャズです」というアピールがどことなく垣間見えます。しかし実際には、現代のポピュラー音楽は本当にたくさんのジャンルの血が混ざり合って成り立っていて、「ジャズ・ポピュラー」とまとめられるほど単純なものではありません。前回も南米音楽の影響について紹介したりしましたね。特に20世紀以降のポピュラー音楽について、その人気の変化を見ることが出来る面白い動画があります。",
+      "translation": "源自爵士的流行樂理，常自稱「*爵士／流行音樂理論*」，隱約帶著「有資格代表流行音樂的是爵士，不是古典」的意味。但現代流行音樂混合的血統非常多，絕不是「爵士／流行」就能概括。上個單元也介紹了南美音樂的影響。有一支影片，很有意思地呈現 20 世紀以後各類型人氣的變化。",
+      "source_sha256": "7f5c798014ef9971460b8b69032151dd46a6ced7d9b49a8b4cd243cb8fcf1619",
+      "translation_sha256": "68c0431794b79265d5f3521c62f997f77fe50b57a81de374e75d568cbad7ba48"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        51
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED013TOKEN)",
+      "source_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3",
+      "translation_sha256": "78cb9475db54a1b2574226b3918a0b33e75c96d84846aea59b50961d8c3c62a3"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        52
+      ],
+      "source": "こちらは世界のレコード/CDのリリース数を元に1910-2019年の各ジャンルの勢力変動を可視化したもの。むろんリリース数だけで音楽の人気を測れるものではないですが、ジャンルの活発さを示す指標として大いに参考にはなります。",
+      "translation": "影片以全球唱片、CD 的發行數，呈現 1910 至 2019 年各類型的勢力消長。當然，不能只靠發行數衡量人氣，但作為活動熱度的指標，很值得參考。",
+      "source_sha256": "78d2a818ec7ccfff022a3a8c8263f829f3403b55ecc79fa78509e88bda805ba6",
+      "translation_sha256": "12c9cbd313d1e66f31cddefa40084da2961893eb6abf86781dcd6cc8daca24ab"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        53
+      ],
+      "source": "最初はクラシック系音楽であるオペラや吹奏楽のマーチが最大勢力だったところをまずカントリーが抜き、その後にジャズが流行り、ジャズが複雑化して「ビバップ」がランクインする頃から他ジャンルへと人気が移っていくさまを見ることができますね。そこからのジャンルの広がりは目覚ましく、シェアが多様なジャンルへ分散されていくのが分かります。  \n改めて見ると、**ジャズがポピュラー音楽の中心にいたのはもう80年近く前の話**なんですね。それを思えば現行のポップスと“ポピュラー理論”で食い違う考え方があるのは当然のことですし、中身がほとんどジャズ理論のままで「ジャズ・ポピュラー理論」という看板を掲げるのにはそろそろ限界が来ています。",
+      "translation": "最初，歌劇、管樂進行曲等古典類型占優勢，後來先被鄉村樂超越，再輪到爵士流行。等爵士複雜化、咆勃進榜，人氣又轉向其他類型。此後的擴散非常明顯，市場分散到各種不同音樂。  \n重新看就會發現，**爵士位居流行音樂中心，已經是將近八十年前的事了**。因此，今天的流行歌曲與「流行樂理」有觀念落差，其實再正常不過。如果內容幾乎還是爵士理論，卻繼續掛「爵士／流行理論」的招牌，確實逐漸到了極限。",
+      "source_sha256": "080641c7bde216cfbf2d5fb13d293f9cafc341f77a4c5c144575929332c23b0c",
+      "translation_sha256": "a945a9083f8f0b6c661d9a628b1d7768da082f6b9cc54ff8afa408ca48a72ccf"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        54
+      ],
+      "source": "同じアート/エンタメの分野でも、絵画やシナリオのセオリーというのは一般に受け入れられている。それに比べて“音楽理論不要説”がよく持ち上がる背景には、流行の変化が目まぐるしく、理論が現実に対応していないという音楽ならではの事情も影響しているのではないでしょうか。",
+      "translation": "同樣是藝術、娛樂，繪畫與編劇的理論普遍被接受，音樂卻常出現「樂理無用論」。背後或許也反映了音樂的特殊處境：流行變化太快，理論跟不上現實。",
+      "source_sha256": "e762daad57074e43f56220732a44a2a43111c0f6854550d5425936e575abb6f8",
+      "translation_sha256": "41d93e0f823156ed39b61ed92f0d9c04211d6bd92a6df2a22ca95ca5d5464986"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        55
+      ],
+      "source": "#### 音楽理論に学ぶ価値はあるのか",
+      "translation": "#### 樂理還值得學嗎？",
+      "source_sha256": "a83997d0263bee95d43551449fc144b4c47d183db42c85b9be6d9edae1813c3e",
+      "translation_sha256": "cdceae9df714caea214e8aec4fdcab1436e2ca3aa486e0906c4d84366510663e"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        56
+      ],
+      "source": "さて、少しネガティブな話が続いてしまいました。でも、こうした課題は結局まとめ方や教え方の問題であって、*工夫しだいで全然解決できる課題*ではあるのです。実際に最新のアメリカのポピュラー理論書ではロックのための章がきちんと個別に用意されるなど、理論界にも変革の兆しは見られますし、もちろんこのサイトもそうした改革を試みるコンテンツのひとつです。だからまだ希望は捨てずに、今度は音楽理論を学ぶことによって得られるメリット・デメリットについて考えていきましょう。",
+      "translation": "前面談了不少負面問題，但歸根究柢，這些是整理與教學方式的問題，*只要用心設計，完全可以改善*。例如，原文所提及的新近美國流行樂理教材，已有獨立的搖滾章節，可見理論界也正在改變；本站同樣是嘗試改革的教材之一。先別失去希望，接下來就看看學樂理的好處與壞處。",
+      "source_sha256": "9cbc25d0bd69ffc52e5d8b4d41dd2fee53d303d397c149faaea3e2e23c6f1f97",
+      "translation_sha256": "8ba264716b70c575a98b1dc0358708246ceed3fbcac3cee3ef9c516e4ff8e53e"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:53:53.722231+00:00"
+}

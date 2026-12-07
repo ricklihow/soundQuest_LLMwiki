@@ -1,0 +1,738 @@
+{
+  "section": "prerequisite",
+  "unit": 3,
+  "review_notes": [
+    "十二色比喻、兩幅畫作、音階定義、四種音階與所有聽感例子、結構和文化的關係、大／小音階、鍵盤與記譜設計、完整註腳均逐段比對。",
+    "保留作者把印度、阿拉伯例子合稱為中東民族音樂的用語並加括註，避免無聲改寫來源。",
+    "2026-11-29：目視核對原圖，新增 2 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/03-body.md": "39c24adb3acb354ae48dca660578376d211d6167e28d800e4fd0fa1915acd095",
+    "_sources/prerequisite/03-translation-template.md": "6ef53bf2a9e867f451d65893abc3077c248ad3c6b2a51b9ba2bd37009f4caf09",
+    "_sources/prerequisite/03-zh-draft.md": "52a882419862ec4bd1c43438848d100a0e79b989f7835631eb93a263d28db3eb",
+    "02-準備篇/zh-TW/03-大音階與小音階.md": "6bea9b060dc34262d7e2e1ff7e2074f82fac066fbaee485f385368444dc7169c"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.403079+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/03-body.md",
+      "sha256": "39c24adb3acb354ae48dca660578376d211d6167e28d800e4fd0fa1915acd095"
+    },
+    "template": {
+      "path": "_sources/prerequisite/03-translation-template.md",
+      "sha256": "6ef53bf2a9e867f451d65893abc3077c248ad3c6b2a51b9ba2bd37009f4caf09"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/03-zh-draft.md",
+      "sha256": "52a882419862ec4bd1c43438848d100a0e79b989f7835631eb93a263d28db3eb"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/03-大音階與小音階.md",
+      "sha256": "6bea9b060dc34262d7e2e1ff7e2074f82fac066fbaee485f385368444dc7169c"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 音階とは",
+      "translation": "## 1. 什麼是音階？",
+      "source_sha256": "025decdde21f512b963ceba2e026276df2bf7560a518434e815bad23e974bd7f",
+      "translation_sha256": "fafc1b19c9f8fdae6209d577a170c1343179ebdecd5c0e4c68266efa606537aa"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "西洋の音楽理論は、ピアノの鍵盤に代表されるように、*12個の音*を基盤にして構築されます。",
+      "translation": "西方音樂理論的架構，是以鋼琴鍵盤所呈現的 *12 個音*為基礎建立起來的。",
+      "source_sha256": "1bcfdba838b2707463f935ae740a8d2f7f552fc776ce7813f343756b503219d7",
+      "translation_sha256": "79c6de9a76fe73563a07c50f1cfe28232535d69aef4128f87ba694bc19fdf4a6"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "[![12 個音](../../_assets/prerequisite/03/images/1b4a806418-key-12tones.svg)](https://soundquest.jp/files/svg/key-12tones.svg \"12 個音\")",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "173033aeee645a1bed1a14864ba06ea2d7c900b39a3b997ce1d22066186c0bbb"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "この12音は喩えれば色鉛筆のようなものであって、この12色を連ねて重ねて楽曲という絵を完成させます。そして曲を作る際にはこの12音全てを必ずしも使うわけではなく、曲によっては使わずに終わる音もあります。  \n特にループが主体の電子音楽では同じ音を繰り返し使ってモノトーンな世界を表現することも多々あるし……",
+      "translation": "這 12 個音就像彩色鉛筆：把這 12 種顏色串接、疊加，就能完成一幅名為「樂曲」的畫。不過，創作時不一定會把這 12 個音全部用上；有些音可能從頭到尾都不會出現。  \n尤其是以循環樂句為主的電子音樂，常常會反覆使用相同的音，營造出單一色調的世界……",
+      "source_sha256": "3d2a76e64f4037ef8758636e7744f46f6705a674cd36674141e261aefe5bd081",
+      "translation_sha256": "7311ee7e52c340a71eb80959ff3ca588cf4b3e3a8268408db9744bec718333c4"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED020TOKEN)",
+      "translation": "[Spotify（需連線）](https://open.spotify.com/embed/track/4JnJ13cWbcIM1jrjMhozEp?utm_source=generator)",
+      "source_sha256": "4483f7b24256a62a978caea1ef2a982bee43d66ddfc0b6d18fd01c6af9034f53",
+      "translation_sha256": "63ad1c969122e191b71f8d3e27753ad53f77f756c046490a850456f29e50eb8e"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "逆にジャンルによっては12音を次から次へ繰り出してゴージャスにカラフルに音楽を彩るような曲もあります。",
+      "translation": "反過來說，有些音樂類型會接連用上這 12 個音，讓樂曲呈現華麗、繽紛的色彩。",
+      "source_sha256": "397c9cc3b78012bf5d3046b9aa53069ef5d04e75640c7cde6a1a57327d8e1bd0",
+      "translation_sha256": "62e9b32a2721a4e9605dac1a909eb0a241ed16073650811e44778bdbc5bc9487"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED021TOKEN)",
+      "translation": "[Spotify（需連線）](https://open.spotify.com/embed/track/5jjPqIJ3ghJpgRcYrrOnls?utm_source=generator)",
+      "source_sha256": "90e175f2945902ce8241aeb5a50dd5a2e17589732b78e1449d22f6abceadc5c7",
+      "translation_sha256": "6f2562ae2cfecd00c2bc9f79027142fc43178e7b5bbfb8861e44c387a914f4b6"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "12音の中からいくつかだけを抜きとって音楽を構成すると、その音選び次第で*様々な曲想*が現れます。それはまさに絵画において、どんな色を使うかで全体的なトーンが決まってくるのと似ています。",
+      "translation": "從這 12 個音裡挑出幾個來構成音樂，選音的方式不同，就會產生*各式各樣的樂曲氛圍*。這就像畫畫時，使用哪些顏色，會決定整幅作品的基調。",
+      "source_sha256": "a4c41209d0ec891c769cb38285620a2fd4b94befcbdf67693a80c30798c81946",
+      "translation_sha256": "695bca4dfbf8ee3c50ba435518b6aacfc7732b5e7b90bb9b8991e41d7dca835a"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8,
+        9
+      ],
+      "source": "SQPROTECTED001TOKENホイッスラー『青と銀のノクターン』",
+      "translation": "[![](../../_assets/prerequisite/03/images/9dde37fbac-whitsler-nocturne2-1220x1000.jpg)](https://soundquest.jp/files/uploads/2010/09/whitsler-nocturne2.jpg)\n\n惠斯勒《藍與銀的夜曲》",
+      "source_sha256": "37bf10c50f0dc3b059878a3a37ace2c61ec60953a54cdfda6b043925f691c4b4",
+      "translation_sha256": "2d9d1c00fcac489573e891e202cc0b81ccbb3999b36feb91a83cda333f2d3695"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED002TOKENマティス『赤いアトリエ』",
+      "translation": "[![](../../_assets/prerequisite/03/images/ef667de17d-mattise-the-red-studio2-1220x1000.jpg)](https://soundquest.jp/files/uploads/2010/09/mattise-the-red-studio2.jpg)\n\n馬諦斯《紅色畫室》",
+      "source_sha256": "c603da12bb457bddb7d0e8f09e790dc565440fa8fa9617fa15187388554a82d7",
+      "translation_sha256": "66d812746c5cefbff4f716a4ca6ba3a005897e94bb804608d06a7c808104a7cd"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "考えてみれば、色の色調も英語でトーンと言うし、音の調子も英語でトーンと言う。絵と音楽はこの辺りちょっと似通ったものがあるようです。",
+      "translation": "仔細想想，英文的 tone 既可以指色調，也可以指聲音的調子。繪畫與音樂在這方面，似乎還真有些相像。",
+      "source_sha256": "51d0105707d594dcf797a778829542ec7d2645e69aaa4338517f9ecd9fb4ebf9",
+      "translation_sha256": "2f4d8802f770776622c0b29d84a69d8c8a483bdade3888b6a3e8717df96e29d1"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "さて、そのようにして選び抜いた音のメンバーたちの集まりを、**音階<sub class=\"eng\">scale/スケール</sub>**といいます。",
+      "translation": "像這樣挑選出來的一組音，就叫做**音階（scale；日文作「スケール」）**。",
+      "source_sha256": "6d47802e00374a91fa88abd4bee91a99c48133a3177733cbe03756e60d49f472",
+      "translation_sha256": "cffd515cf0de6ab716c9bfa252e7f8dfbfeb494c60fffb87d02b09850f2373c4"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15,
+        16
+      ],
+      "source": "SQPROTECTED003TOKEN「スケール」の一例",
+      "translation": "[![音階範例](../../_assets/prerequisite/03/images/757fff18fe-1-3_onkai_cmaj.svg)](https://soundquest.jp/files/svg/1-3_onkai_cmaj.svg \"音階範例\")\n\n「音階」的一個例子",
+      "source_sha256": "12dfaf6fbcc40cdd4cf92b69a98cf275592d1f60b6289093c2f5919e3b537d2d",
+      "translation_sha256": "d79326b0610f4c1a3b3ca1adcb6cfe3ca115755d4072f885b7a4e61ded731351"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        17
+      ],
+      "source": "こちらはピアノの白鍵の音だけを抜きとって並べたもの。あまり意識しないことですが、この「ドレミファソラシ」は12音から7音だけ抜き取ってこられた“選抜メンバー”なんですね。",
+      "translation": "這裡只挑出鋼琴白鍵上的音，依序排列。平常我們可能不太會意識到，但「Do、Re、Mi、Fa、Sol、La、Si」其實就是從 12 個音裡選出的 7 位「入選成員」。",
+      "source_sha256": "55853a9264e2537ff7fbb1e0d05a85efdcfb1d8c2313daad9315115f2f9b4c40",
+      "translation_sha256": "cd923bd61fd0cb00c0d94ca87fea30c95debf55af3580732a543b62b3d69ef76"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "音階 <sub>(Scale)</sub>",
+      "translation": "音階（Scale）",
+      "source_sha256": "2c47ff52b3eea08be90f6b48e03708b874877f03ec6f8ec674f9e8a5b43c731b",
+      "translation_sha256": "9fd4c6e8212eceea6160e4a03b1e2fb8a32c0e32b30e2e3484671bfdaccf8115"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "音の集まりを順に並べたもの。",
+      "translation": "將一組音依序排列而成。",
+      "source_sha256": "2b93c4fadfeb7a71362586e4c63c8a4550e1cb7aad7846a709846821ca267338",
+      "translation_sha256": "328856de9fa172b7ca306e59b79539cedaa02c025b5a42842719999bce9efa65"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "音楽理論においては、鍵盤なり楽譜なりで下から順番にメンバーを並べて紹介するのが一般的です。ドレミファソラシと進んでその上はまたドに戻ってループしますから、音階を示すにあたっては、1オクターブぶんだけを表示すれば十分です。",
+      "translation": "介紹音階時，無論使用鍵盤圖或五線譜，通常都會把這組音由低到高依序列出。從 Do、Re、Mi、Fa、Sol、La、Si 往上走，又會回到 Do，形成循環，所以只要呈現一個八度的範圍，就足以說明這個音階。",
+      "source_sha256": "8f02ea7b7f155ddd3a2279836a60506c3210f17e7e0ec1f2ce834c23009365ee",
+      "translation_sha256": "eb9cc3fe73250af9afdc866244056b6e4e618ae16df8606174f20e1faad44023"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "[![音階的循環](../../_assets/prerequisite/03/images/fad2b09322-1-3_onkai_loop.svg)](https://soundquest.jp/files/svg/1-3_onkai_loop.svg \"音階的循環\")\n\n> [!note] 圖內文字譯註｜音階的循環\n> 「これで１ループ」＝「這樣就是一個循環」。括號標示由一個 Do 到下一個 Do 之前的七個音。",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "3d74524cef8430eeb5f268c3c1da4e1da5c884ece289883cdceccb910f3a03d1"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "そしてポピュラー音楽においては、ひとつの場面では**全パートが共通してひとつの音階を使って演奏する**のが基本です。曲を展開させる時に違う音階にチェンジすることこそありますが、その際にも全員がその音階に切り替わるのが基本。2つ以上の音階を同時に演奏するのは、強烈な濁りを生む可能性が高く、かなり高度な表現法となります。",
+      "translation": "在流行音樂裡，基本的做法是：同一個段落中，**所有聲部共用同一個音階來演奏**。樂曲發展到其他段落時，雖然可能換用不同音階，但原則上也會讓所有聲部一起切換。同時演奏兩個以上的音階，很容易產生強烈的混濁感，屬於相當進階的表現手法。",
+      "source_sha256": "f8089e4025029361f3ca5fd526bdaabb95a91aa03938e42695aa6302e8b7c9f8",
+      "translation_sha256": "cd2295fc0e9417699d3cce6132cf2cab4c6e1043661bf3239529068cfcb1909b"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "さて、まず細かい話は抜きにして、音階によって曲のおおよそのトーンが決まってくるということを耳で感じてもらいたいと思います!",
+      "translation": "先不談細節，接下來希望大家用耳朵感受：音階如何決定一首曲子大致的氛圍！",
+      "source_sha256": "623b2ede83947be66c62fbd8c3da3247743e7295cab44541ae1d9c6daaa0fa5e",
+      "translation_sha256": "98bc397a9b6301d37651c19e4c0f4c8f192bd0d73a706c0e6a575ea9987e3c53"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "[![從 12 個音中挑選](../../_assets/prerequisite/03/images/fc8681364a-p-12pencils.svg)](https://soundquest.jp/files/svg/p-12pencils.svg \"從 12 個音中挑選\")",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "bb518c69aad8822ff4504d527c6637627d87d2210ffea9719511b8870a36f1cd"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "### 音階(1)",
+      "translation": "### 音階（1）",
+      "source_sha256": "29c867d46180c62de97c61a02319e99fadc6299bba778916db95db065d7cdeba",
+      "translation_sha256": "062c01dcb3a933904ea7ae81025e51d3f8ea51a9ad06758d1bb659c83e65baa3"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "SQPROTECTED006TOKEN  ",
+      "translation": "[![C、D、E、F、G、A、B](../../_assets/prerequisite/03/images/16f4e0557d-p-scale-comparison-major.svg)](https://soundquest.jp/files/svg/p-scale-comparison-major.svg \"大音階\")",
+      "source_sha256": "bc5307e34e2fe2d48de5155a2165d799d8c0bd27d87ec572641a153cd28cb123",
+      "translation_sha256": "e1219773ac4851d3936e47e51012c4ad8f3f0c0f37b27946c27fa11b4fb68d4d"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "![](../../_assets/prerequisite/03/audio/20f8077b7a-p-scale-comparison-major.mp3)",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "53801c936ad14ac710c96a9e225b776a2936ea80cee5c02135868ce1f1a3f3b9"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "まずはドレミファソラシの7音で作った小曲がこちら。楽器の音色による印象の影響が極力ないように、チップチューンのサウンドにしました。この音階は、明朗で快活な雰囲気を演出するのが得意です。",
+      "translation": "先來聽這首用 Do、Re、Mi、Fa、Sol、La、Si 七個音寫成的小曲。為了盡量減少樂器音色對聽感的影響，這裡採用了晶片音樂（chiptune）的聲響。這個音階很擅長營造明朗、活潑的氣氛。",
+      "source_sha256": "b44940f66b4259c1cec34c8be591bb37c85c1feb6e257b1053472533a8044865",
+      "translation_sha256": "55f791378ed49907f6dea8a64092e198d9dbac0164417ff485240fd88b5902de"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30
+      ],
+      "source": "### 音階(2)",
+      "translation": "### 音階（2）",
+      "source_sha256": "b10bb6671a441b16d6f76145cb2051adf3ac2efa60649f8badf85769ac291777",
+      "translation_sha256": "7cd0232728ddaf7831bf476db83d0766df07c5cb3b893fc6ea69b7d6d4b34011"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "SQPROTECTED008TOKEN  \nSQPROTECTED009TOKEN",
+      "translation": "[![A、B、C、D、E、F、G](../../_assets/prerequisite/03/images/b65c4e7dae-p-scale-comparison-minor.svg)](https://soundquest.jp/files/svg/p-scale-comparison-minor.svg \"小音階\")\n\n![](../../_assets/prerequisite/03/audio/08c2113a53-p-scale-comparison-minor.mp3)",
+      "source_sha256": "f5942fad88cf459a915a77ecbecef52a93d6f0618f35a9dac33548654facbc79",
+      "translation_sha256": "454a80347a1dbf7a76088b5259d32642848e01c56d675a5c1c7d8e8aa8be0a20"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "同じ白鍵７つでも、*中心の位置をずらすと響きも変わります*。こちらは中心をラに置いた場合の音階です。中心がずれただけでだいぶ雰囲気が変わりました。比べると、この音階は、悲しげだったりダークな雰囲気を演出するのが得意です。",
+      "translation": "即使同樣使用七個白鍵，*只要改變中心音，聽起來就會不同*。這裡是以 La 為中心的音階。光是換了中心，整體氣氛就有很大的變化。比較之下，這個音階擅長營造帶有悲傷或陰暗色彩的氛圍。",
+      "source_sha256": "b2b06b7cf505d195d0350baa669353c9a14a04f494315f919c18334e3bd87b2e",
+      "translation_sha256": "eff62db0558909fa19a920a1d6930c9f260472d7e3ee82b9173667604c211fed"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "### 音階(3)",
+      "translation": "### 音階（3）",
+      "source_sha256": "7ce8eccb2a752639888eab3f00e69fb0300cd9af912097eef7b103ccdeef38ba",
+      "translation_sha256": "6854b517a96834739f65fca5a7b55c2a69d53d52392ebd7fe04ed5a06324a1d6"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35,
+        36
+      ],
+      "source": "SQPROTECTED010TOKEN  \nSQPROTECTED011TOKEN",
+      "translation": "[![C、D♭、E、F、G、A♭、B](../../_assets/prerequisite/03/images/b1a6e4c74f-p-scale-comparison-arabic.svg)](https://soundquest.jp/files/svg/p-scale-comparison-arabic.svg \"阿拉伯音階\")\n\n![](../../_assets/prerequisite/03/audio/acfba23afe-p-scale-comparison-arabic.mp3)",
+      "source_sha256": "676eca82ba4c6f7ca012163d6b465bd3396f88414bd88ce73c1dbcf6ffba1719",
+      "translation_sha256": "5d6c6738f7b8efbe8cbb65027cb5bbbd85cd546fa7a5066252a943822d7e7c0f"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "今度は黒鍵を交えてみたパターン。目を瞑って音を聴くと、ピラミッドとかタージ・マハルとか何かエキゾチックな雰囲気が浮かんではこないでしょうか? 実はこの音階はインドやアラブなど*中東の民族音楽*で実際に使われる音階のひとつです。だからもしゲームのBGMとかテレビの特集なんかで中東の風景と中東の音楽をセットで聴いていたら、そういった記憶が思い起こされたはずなのです。",
+      "translation": "這次試試看加入黑鍵。閉上眼睛聽，腦中會不會浮現金字塔、泰姬瑪哈陵之類的景象，感受到某種異國風情？其實，這也是實際運用在印度、阿拉伯等地*民族音樂*中的音階之一〔原文將這些例子合稱為「中東民族音樂」〕。因此，如果你曾在遊戲配樂或電視專題中，同時接觸過中東的風景與音樂，這段聲音應該就會勾起那些記憶。",
+      "source_sha256": "54615aecbb4943da7c697743c731aff685a7ba255e22a396a3243c2021f40cfb",
+      "translation_sha256": "637ba0b8e7630e01455610fce462b45cd6e998278cca76d7349f8de827ea2766"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "これって地味に興味深い話で、別に音楽経験とか理論の知識とかがない人でも**耳で音階を記憶してはいる**ということなんですよね。おそらくですが、音階そのものを記憶しているというよりは、その音階から作られる典型的なフレーズが頭に残っていて、映像などの記憶と共に結びついているのではないでしょうか。",
+      "translation": "這件事其實頗有意思：即使沒有音樂經驗或樂理知識，人仍然**會用耳朵記住音階**。不過，我想我們記住的可能不是音階本身，而是這個音階所形成的典型樂句；這些樂句留在腦中，再與影像等記憶連結在一起。",
+      "source_sha256": "64d2c19af96b7175499434fcb2ae839767f687b30a9adfb66ad5c8a0940867f9",
+      "translation_sha256": "84f3e9729c09cb3f26038fb91e550ade3658839f2103914e2d68b92140c6d01c"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "### 音階(4)",
+      "translation": "### 音階（4）",
+      "source_sha256": "891b147bf8827a7d5874c9e9a5894cad3b7b7ce425143134c7161fabefe377dc",
+      "translation_sha256": "bc1748251323998c69c5d2e2651edff968a20a096c7ebb4610eb517b26562bef"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "ここまでは7音をピックアップしましたが、別に音は何個でもよくて、試しに6つをピックアップしてみます。",
+      "translation": "前面都是挑選七個音，但音的數量其實不受這個限制。這次就試著挑六個音。",
+      "source_sha256": "a73b563b56b5d790dd0e90a169b4d60f8e5d01501f9f7c59938bb9f296ef726d",
+      "translation_sha256": "f4b5ef7e609f7cea99bd131fa28729d66dc9499ce1da5589b7dbd6c809c70c83"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41,
+        42
+      ],
+      "source": "SQPROTECTED012TOKEN  \nSQPROTECTED013TOKEN",
+      "translation": "[![C、D、E、F♯、G♯、A♯](../../_assets/prerequisite/03/images/60f749f722-p-scale-comparison-wholetone.svg)](https://soundquest.jp/files/svg/p-scale-comparison-wholetone.svg \"全音音階\")\n\n![](../../_assets/prerequisite/03/audio/ae2b424a19-p-scale-comparison-wholetone.mp3)",
+      "source_sha256": "78738833ee46abd073ea0c1b011cde44d1d6dcedd898cd964f6a71d49a74eee2",
+      "translation_sha256": "446c6e742d16ce94ea3644f51327cf541dfc96be23bf0cd97fe4c1ab1115499b"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        43
+      ],
+      "source": "これはなんだか摩訶不思議な雰囲気で、迷路の中に迷いこんだような、少し奇妙で落ち着かない感じがするのではと思います。実際にこの音階は、そういうミステリーだったり非現実的だったりする場面のBGMなんかによく採用されている、実績ある音階です。",
+      "translation": "這個音階帶著一種不可思議的氣氛，彷彿誤闖迷宮，讓人感到有些奇異、不太安定。實際上，它也確實經常用於懸疑或超現實場景的背景音樂，這方面的運用早已有不少例子。",
+      "source_sha256": "f8edebc6c3c6318c6400a45d32636c97df6423cfc6519103fa425649cfa632db",
+      "translation_sha256": "6eec536309c2e1e10d4942d5d8c3d9d59b400c45ae68ec4227c99eeafee2ce6e"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        44
+      ],
+      "source": "こんなふうに、どの音を選抜して音階を作るかで、音楽の方向性が大きく変わってきます。例えば音階(1)を使って深い絶望を表現するのはなかなか難しいし、音階(4)を使ってほのぼのした日常のBGMを作ることもかなり困難でしょう。音階の種類を知っていることは、作曲家にとって重要なスキルになってくるわけです。",
+      "translation": "像這樣，選哪些音來組成音階，會大幅影響音樂的走向。例如，要用音階（1）表現深沉的絕望，就不太容易；要用音階（4）寫出溫馨、悠閒的日常配樂，也會相當困難。因此，認識不同種類的音階，是作曲者很重要的一項能力。",
+      "source_sha256": "b0834300d6b40fa8ab572e1532471b120b720b9612de9722ba69b7122caafd37",
+      "translation_sha256": "0c5175c8882304b7cb566570ad2ebf4f6560491d33cb86e541ebef00fdd0efa2"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        45
+      ],
+      "source": "#### 音楽理論は印象論？",
+      "translation": "#### 音樂理論只是在談主觀印象嗎？",
+      "source_sha256": "dca31e2f9809963441008cec3c5a7e0c29716e23e2523daefe70f1e80be31b8a",
+      "translation_sha256": "6179562f053927baad2730905a2aa5e89bccc65e2a8adb8b6818ff5429a1d1f5"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        46
+      ],
+      "source": "ところで、人によってはいきなり「悲しげ」とか「奇妙」とかいった印象論が始まって、“理論”というものに抱いてたイメージと違うと思ったかもしれません。しかしこれは印象論といっても**印象で物事を論じてるのではなく、印象を論じている**のであって、二者は似て非なるものです。音楽は人の感情に影響を及ぼす力がある。そうであれば、どんな音使いが人にどんな印象を与えうるかを論じることは、実践的な音楽理論にとっては必要なことです。",
+      "translation": "看到這裡，有些人或許會覺得：怎麼突然開始談「悲傷」「奇異」這類印象，和自己原先想像的「理論」不太一樣？不過，這裡**是在討論印象本身，而不是憑印象來下判斷**，兩者看似相近，其實不同。音樂具有影響人類情感的力量；既然如此，討論什麼樣的用音方式可能帶給人什麼印象，就是實用樂理不可少的一部分。",
+      "source_sha256": "56ab69c49ff8665281e64c6460ee4cb6fb0bb14983928c9f9febe770d0be1b76",
+      "translation_sha256": "be2bcb2c08f11114721cf0caaec7bda7a212f43fb4c7907aaf3cf00df1a28bea"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        47
+      ],
+      "source": "実際にはテンポ・楽器の音色・フレージングといった他の要素によって印象はまた左右されるし、またこうした音階と音印象の対応が100%の人類に通じるものかは保証されていません[^sq-1]。そのため本格的な書籍では、音の印象に関する説明を避けるものも見受けられます。ただこのテキストでは、あえてこういった部分まで言及します。それは実践での効果・用法まで踏み込んでこそ実践で役立つ音楽理論になると考えているからです。",
+      "translation": "實際上，速度、樂器音色、樂句處理等因素，也都會左右聽感；音階與聽覺印象之間的這些對應，更不保證適用於所有人[^sq-1]。因此，有些較嚴謹的專書會避免談論聲音帶來的印象。不過，這份教材會刻意觸及這些面向，因為我認為，唯有進一步討論實際效果與使用方式，樂理才能真正派上用場。",
+      "source_sha256": "a39b4a206681a693ac03c827b5f44f8562de31b881510dd63353a7a99159a9b0",
+      "translation_sha256": "4cd2691d7ffbd80f042c28720cc3e3901b368c85f7a219319d16c5ec9d1a8f1a"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "## 2. メジャーとマイナー",
+      "translation": "## 2. 大音階與小音階",
+      "source_sha256": "b8217cce674deaf9d17f88bc575dd65fc74c23fd6271ed7556bf51673c015ed6",
+      "translation_sha256": "909f77069b9f0ce0576261e11cf305490bfcedd199e98fb741d2827821997a72"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        49
+      ],
+      "source": "音階は本当にたくさんあるわけですが、ポピュラー音楽において圧倒的にメジャーな存在なのが、最初に紹介した「*ドレミファソラシド*」、あるいはその中心をずらした「*ラシドレミファソラ*」です。",
+      "translation": "音階的種類真的很多，但在流行音樂中，最普遍、也最占優勢的，就是一開始介紹的「*Do、Re、Mi、Fa、Sol、La、Si、Do*」，以及將中心音移動後的「*La、Si、Do、Re、Mi、Fa、Sol、La*」。",
+      "source_sha256": "857a29bb77ebe4fa3256481050508f863990dbd1e45357e00e91a76c3b48b90a",
+      "translation_sha256": "0947eaf0acab01b3e05a0c250e07e9a0940a93162a45136ca1163e5f52e82fc0"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        50,
+        51
+      ],
+      "source": "音階(1)SQPROTECTED014TOKEN",
+      "translation": "音階（1）\n\n[![鍵盤圖：標示 C、D、E、F、G、A、B](../../_assets/prerequisite/03/images/16f4e0557d-p-scale-comparison-major.svg)](https://soundquest.jp/files/svg/p-scale-comparison-major.svg \"音階 1\")",
+      "source_sha256": "64775e9f1b3d57f902d25820c729129d1f2815bdf04582467efd7ce1fe1c66a9",
+      "translation_sha256": "2329bb34a6c31d42132919e5cb9d9c0f8efc6b0b968193d6d74ac70506b5d4cf"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        52,
+        53
+      ],
+      "source": "音階(2)SQPROTECTED015TOKEN",
+      "translation": "音階（2）\n\n[![鍵盤圖：標示 A、B、C、D、E、F、G](../../_assets/prerequisite/03/images/b65c4e7dae-p-scale-comparison-minor.svg)](https://soundquest.jp/files/svg/p-scale-comparison-minor.svg \"音階 2\")",
+      "source_sha256": "c5010777be3114c99bd176e065a34fe7d9d1c68f18c8589b8dff1989d7ad2c43",
+      "translation_sha256": "ede509822dea4e10311cfd70729395a58d8cbb6e1543dcc2607c9157d553b77c"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        54
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        55
+      ],
+      "source": "疑問に思ったことはないでしょうか。白鍵7つと黒鍵5つに分かれたキーボードのレイアウト、これってなんやねんと。なぜ6vs6でもなく7vs5という変なチーム分けがされているのかと。平たく言ってしまえば、**これらの音階を弾きやすくするために鍵盤が設計された**のです。サラサラッとこの音階を弾きたいから、順番に弾いていけばその音階になるように、この7音を手前に配置しているのです。",
+      "translation": "你有沒有想過：鍵盤為什麼偏偏要分成七個白鍵、五個黑鍵？怎麼不是六比六，而是七比五這種分法？簡單來說，**鍵盤就是為了方便演奏這些音階而設計的**。為了讓人順著彈，就能流暢地奏出這些音階，這七個音才會被安排在前方的白鍵上。",
+      "source_sha256": "4f4612a8b54ce31e5425fa233545036042daba5e053a8c45b3234c2d2fa365c5",
+      "translation_sha256": "69726bd73c9974269847540e44cd8904614ded8982c5fb054086fa5e69f19eaa"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        56
+      ],
+      "source": "もっと言えば、「ドレミ」の音名も「ABC」の音名も白鍵の7つにしか名前をつけてなくて、黒鍵はシャープ・フラットというおまけ要素で対応してますよね。",
+      "translation": "再仔細看，無論是「Do、Re、Mi」還是「A、B、C」這套名稱，都只替七個白鍵各自取了名字；黑鍵則是加上升記號或降記號來稱呼。",
+      "source_sha256": "6ad45fd8415987cbb51e0bd8b6a56c0c7d76f5d6d64649f66efed5bb6117a4de",
+      "translation_sha256": "46640112f2eca2bde221623c8ef63a068aa21a1f9f3c0f656d25911bca6bd344"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        57,
+        58
+      ],
+      "source": "SQPROTECTED016TOKEN「黒鍵にはアルファベットあ〜げない」",
+      "translation": "[![鍵盤與音名：白鍵各有 A、B、C 等字母名稱，黑鍵則以這些名稱加上升降記號來稱呼](../../_assets/prerequisite/03/images/04f70304be-p-pitchnames-sharpflat.svg)](https://soundquest.jp/files/svg/p-pitchnames-sharpflat.svg \"鍵盤與音名\")\n\n「黑鍵喔？才不給你們專屬的字母名字咧～」",
+      "source_sha256": "0af03e6087ce356b563eecf790b9190dc8662ce9df4627e2abeb2e716111179c",
+      "translation_sha256": "3cc53f4c67ece5c895d81d44440c299b8b2f0f88a6ce0ddad26a91c8ebcc36b7"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        59
+      ],
+      "source": "黒鍵にもH,I,J,K,Lとアルファベットをあげてもよさそうなのに、そうはならなかった。同じく五線譜の楽譜だって、ドレミファソラシだけが簡単に書けるようになっていて、他の音は♯♭を書かないと表現できません。",
+      "translation": "明明也可以分給黑鍵 H、I、J、K、L 這些字母，結果卻沒有這麼做。五線譜也是一樣：Do、Re、Mi、Fa、Sol、La、Si 很容易就能寫出來，其他音卻得加上 ♯、♭ 才能表示。",
+      "source_sha256": "69683508034570aeb1f92ab57e83b9c1ed52e2e538875b7929554ac53847fee7",
+      "translation_sha256": "e8cde97b8b4f71fc0c58b78694e8d45fa8d8a41a3b972b2d9523f93d86f932db"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        60,
+        61,
+        62
+      ],
+      "source": "SQPROTECTED017TOKEN「黒鍵、おめえの席ねーから！」",
+      "translation": "[![五線譜：音分配在線與間上，沒有黑鍵專用的位置](../../_assets/prerequisite/03/images/798c710add-p-doremifasolatido.svg)](https://soundquest.jp/files/svg/p-doremifasolatido.svg \"五線譜上的情況\")\n\n> [!note] 圖內文字譯註｜五線譜上的唱名\n> 由左至右，圖中的「ド、レ、ミ、ファ、ソ、ラ、シ、ド」對應 Do、Re、Mi、Fa、Sol、La、Si、Do。\n\n「黑鍵，這裡沒你的位子啦！」",
+      "source_sha256": "546fafa902d43019012c440ce9de1a601eba80a5a0d74e59effa45dc11cba63c",
+      "translation_sha256": "930a6095d1cc2239718c6cead92a104acb63df783f377d23edaa1a30f8cf1117"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        63
+      ],
+      "source": "これは言い方を変えると、**鍵盤や楽譜のデザインが完成するよりも先にこの7音による音楽が既に市場を支配していた**ということです。それを簡単に演奏し、それを簡潔に書き記すために楽器も楽譜も設計されていった歴史がある。この音階は、それくらい西洋音楽の歴史における覇者なのです。  \nそして現代のポップスにおいてもやはり、この音階が中心に鎮座していることに変わりはありません。もちろんそれぞれの音階にそれぞれの魅力があるんですけども、そうはいってもまずこの白鍵だけを用いた音階が最重要の基盤となります。",
+      "translation": "換句話說，**早在鍵盤與記譜方式的設計定型之前，以這七個音為基礎的音樂就已經占據主流地位了**。為了方便演奏、簡潔記譜，樂器與樂譜才逐漸發展成這樣。這個音階在西方音樂史上的地位，就是如此強勢。  \n到了現代流行音樂，它依然穩居核心。當然，各種音階都有各自的魅力，但首先，這個只使用白鍵的音階，仍然是最重要的基礎。",
+      "source_sha256": "be7f6ecfe3976c7028f550ba27e8e755e444dab53787f60bab471c1ba1c391aa",
+      "translation_sha256": "336e5b620c0bb8932cb650c330b168c47551cc51fe3c36168cc8fd5481390386"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        64
+      ],
+      "source": "### 音階の名前",
+      "translation": "### 音階的名稱",
+      "source_sha256": "6a1e5a4c402bcec5c43a7a13b05780486b36e892fc6985d20b27236b384dfd70",
+      "translation_sha256": "0f0b159da6363900ad10a9edb5506afe045c7345e7675099c9cd26c0dc973931"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        65
+      ],
+      "source": "せっかくなので、この2つの主要な音階についてはその名称を紹介しておきます。「ドレミファソラシ」の方は**メジャースケール<sub class=\"eng\">Major Scale</sub>**、「ラシドレミファソ」の方は**マイナースケール<sub class=\"eng\">Minor Scale</sub>**と呼ばれる音階の一種です。",
+      "translation": "既然談到這裡，就來介紹這兩種主要音階的名稱。「Do、Re、Mi、Fa、Sol、La、Si」這一種稱為**大音階（Major Scale）**；「La、Si、Do、Re、Mi、Fa、Sol」這一種則稱為**小音階（Minor Scale）**。",
+      "source_sha256": "ea6323566e2a1e50385bdaca1bfbac461deec9993dcaf4364826f24a89ec5562",
+      "translation_sha256": "ddb15380bb8fe8bc4444a7d1c63296f11490075764e1885b4611be61685f6c10"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        66,
+        67
+      ],
+      "source": "「メジャースケール」SQPROTECTED018TOKEN",
+      "translation": "「大音階」\n\n[![再次顯示鍵盤圖：C、D、E、F、G、A、B](../../_assets/prerequisite/03/images/16f4e0557d-p-scale-comparison-major.svg)](https://soundquest.jp/files/svg/p-scale-comparison-major.svg \"大音階\")",
+      "source_sha256": "e557dbeaecc18f44b8943a55383c74929c1c56dea04f34e771d0a84aeeed1f43",
+      "translation_sha256": "663a925ebb2c56cab1d939e9371003091052fc086e557823f5a4d29d7a35ff8f"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        68,
+        69
+      ],
+      "source": "「マイナースケール」SQPROTECTED019TOKEN",
+      "translation": "「小音階」\n\n[![再次顯示鍵盤圖：A、B、C、D、E、F、G](../../_assets/prerequisite/03/images/b65c4e7dae-p-scale-comparison-minor.svg)](https://soundquest.jp/files/svg/p-scale-comparison-minor.svg \"小音階\")",
+      "source_sha256": "bf352b24c8a521133ee7486bc1a3405b5b868f98f6a42c67451ad97d3c8ed525",
+      "translation_sha256": "e0dca68c5056f11f9a17760cc466bc84c05da7af12b92f2aee015f730564021b"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        70
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        71
+      ],
+      "source": "なお日本語だとMajorは「*長*」、Minorは「*短*」と訳すしきたりになっていて、それぞれ「*長音階*」「*短音階*」と呼ばれます。  \nメジャーとマイナー。作曲の初歩段階においては、色々な音階を試すよりもまずこれらの音階を使った作曲をオススメしますし、音楽理論も基本的にココを出発点にして話を広げていきます。",
+      "translation": "補充一下，日文慣例將 Major 譯成「長」、Minor 譯成「短」，因此日文也分別稱為「長音階」「短音階」；台灣一般使用「大音階」「小音階」。  \n大音階與小音階：在剛開始學作曲的階段，我會建議先運用這兩種音階來創作，再去嘗試其他種類。樂理也大多會以這裡為起點，逐步延伸。",
+      "source_sha256": "be760c251cc4c6e2e1413fb31ab9a3f744336921b5330a161ef9c733a99b92b7",
+      "translation_sha256": "c5efc32cd8b2e020de26d071132505f1f9095fce971aaf735758e4e7fae92c2e"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 重點整理",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "35e99cbfe68d4dc9b329511e843a1e679ab9f27c47aa6be6fdd463c4bca0074e"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        73
+      ],
+      "source": "- 音楽でどの音を中心に使うのか、使用する音を選抜して羅列したものが、「音階」です。\n- 音階しだいで、演出される曲想の幅がある程度絞りこまれます。\n- 音階の曲想はその構造上の特徴から来るものもあれば、特定の民族音楽と結びついているといった文化的背景から来るものもあります。\n- 西洋音楽では「メジャースケール」と「マイナースケール」が中心的な存在であり、現代のポピュラー音楽でも依然として支配的です。",
+      "translation": "- 音樂裡要以哪些音為主？把選出的音依序列出來，就是「音階」。\n- 使用的音階，會在一定程度上影響樂曲能營造的氛圍範圍。\n- 音階帶來的氛圍，有些來自它本身的結構特徵，有些則來自文化背景，例如與特定民族音樂的連結。\n- 在西方音樂中，大音階與小音階居於核心地位；在現代流行音樂裡，它們仍然占據主流。",
+      "source_sha256": "2718ca5079c6ec6d19e943d21a435242340658741e4279a9e20f716a02292787",
+      "translation_sha256": "963745960d8b7f2fc2e6d6cffe6905d4fea687939655129d2f74a092af8df1bd"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        74
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        75
+      ],
+      "source": "[^sq-1]: ###### 音階の印象は普遍的ではないのか?\n    \n    音階に関する「明朗/悲しげ」といった印象が人間にとって先天的・普遍的であるのか、はたまた後天的・文化依存的であるかについては未だに議論がなされ、研究の進んでいる途中の領域です。音階(3)を聴いて中東を思い浮かべる人間はもちろん中東の光景とその音楽をセットで聴いた経験のある人間に限られますが、では仮に音階(4)の音楽しか聴かずに育った人間がいたら、その人にとっては音階(4)が日常的な音階となり、これが奇妙に聴こえることはないのではないか。あるいは音階(1)を一度も聴いたことのないまま大人になった人間がこれを初めて聴いたとき、それを明朗と感じるのだろうか? これは現実に実験して確かめることが困難な問いです。\n    \n    しかし近年では、その普遍性には概ね否定的な見解が優勢なのではないかと思います。気になった方は、例えば[こちらの論文](SQPROTECTED022TOKEN)などを足がかりに、参考文献を辿っていくとさらに知見を深めることができます。  \n    とはいえいずれにせよ、日本を含めた西洋音楽の圏内にある市場においてはこういった音印象に関する共通認識がおおむね成立していて、それに基づいて実際に作曲がなされているという実情があります。ゆえにこのテキストでは商業ベースの作曲における実践性を重視して、こうした印象を紹介することを選んでいます。",
+      "translation": "[^sq-1]: **音階帶來的印象，不是普世共通的嗎？**\n\n    音階所帶來的「明朗」「悲傷」等印象，究竟是人類先天、普世共通的感受，還是後天形成、取決於文化的結果？這個問題至今仍有爭論，相關研究也還在進行。聽到音階（3）便聯想到中東的人，當然得先有把中東景象與當地音樂連結在一起的經驗。但假設有人從小只聽音階（4）的音樂，那麼對他而言，音階（4）就是日常熟悉的音階，或許根本不會覺得奇怪。又或者，一個從未聽過音階（1）的人長大後第一次接觸它，真的會覺得明朗嗎？這些都是很難透過實際實驗確認的問題。\n\n    不過，依我看，近年較占優勢的觀點，大致上傾向否定這種印象的普世性。有興趣的人可以從[這篇論文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244964)之類的資料開始，再循著參考文獻深入了解。  \n    無論如何，在日本等受到西方音樂影響的市場裡，對這類聲音印象已經大致形成共識，實際創作也確實會運用這些共識。因此，這份教材著重商業作曲的實用性，選擇將這些印象一併介紹。",
+      "source_sha256": "cade1044baf8e537ffe57162dc4b0941f7cafeb308f7d15725a4e9b038e469db",
+      "translation_sha256": "67fc4e9ddcb307af9bfd2b839c51bd9dcd097b9c640a41acfbab881eeae23b0e"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

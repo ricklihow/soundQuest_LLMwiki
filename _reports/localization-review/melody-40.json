@@ -1,0 +1,905 @@
+{
+  "section": "melody",
+  "unit": 40,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 11 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/40-body.md": "66f69f860e8a627c4b9384839fb6936340e54814a5508c93a506f67aaa357fa9",
+    "_sources/melody/40-translation-template.md": "a74231b42608a50ff6d52c150759a3bf2ee6e2d04ed393a0748b55188849fa7f",
+    "_sources/melody/40-zh-draft.md": "aa7bc352e2cd4924b06937856a181afaa57596ca9b1dec24da5df9ffbbe191ea",
+    "03-旋律篇/04-Shell研究/zh-TW/40-同主音小調與變化Shell.md": "ed3affb4264f0a4a61421dde60b394b2a849c1a57787d54a3b1f3bbb735bb9e2"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.862719+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/40-body.md",
+      "sha256": "66f69f860e8a627c4b9384839fb6936340e54814a5508c93a506f67aaa357fa9"
+    },
+    "template": {
+      "path": "_sources/melody/40-translation-template.md",
+      "sha256": "a74231b42608a50ff6d52c150759a3bf2ee6e2d04ed393a0748b55188849fa7f"
+    },
+    "draft": {
+      "path": "_sources/melody/40-zh-draft.md",
+      "sha256": "aa7bc352e2cd4924b06937856a181afaa57596ca9b1dec24da5df9ffbbe191ea"
+    },
+    "published": {
+      "path": "03-旋律篇/04-Shell研究/zh-TW/40-同主音小調與變化Shell.md",
+      "sha256": "ed3affb4264f0a4a61421dde60b394b2a849c1a57787d54a3b1f3bbb735bb9e2"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「**パラレルマイナーコード**」たちと変位シェルの絡みを詳しく見ていきます。",
+      "translation": "這次深入看**同主音小調借用和弦**與變位 Shell 的關係。",
+      "source_sha256": "c412c7ea0b719ff78bb9a0b331ef6877fdc5e1c190112e651da598c7cde552c8",
+      "translation_sha256": "5b80d1a88defa2458cfde951fbce1d42002d1833a91ecdf6004b294956765621"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "コード編II章では、細かな音の乗せ方(ミ・ラ・シにフラットを付けるか否か)についてはおおむね各々のセンスに委ねて、さほど解説をしませんでした。ここへ来てようやく、そうした細部にメスを入れていきます。大半はセンスで既にまかなえている部分だと思いますが、まあ改めて言語化して、スッキリしましょうという感じです。",
+      "translation": "和弦篇第二章，對 Mi、La、Si 是否降低的細節，多半留給感覺。現在終於能細看。許多選擇可能早已憑直覺做到，重新說清楚，仍有助於思路更明確。",
+      "source_sha256": "20206e1b3ad855c8d323ec74a7f2198acd225cede1fa1471caf9afeed4da6b4f",
+      "translation_sha256": "1baa7fb00a036139e6e4e8bbfc207c9718d3908a5855f024cae2ce6697f6100c"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "## 1. ミ : 明るさの調整",
+      "translation": "## 1. Mi：調整明亮程度",
+      "source_sha256": "0d35e0e3f9e7ad6c2efc606dc1fb2651c8e21f685eb3d4a07e79bd66e23750ca",
+      "translation_sha256": "44507c956a583601da06c174c6d2f28b7b6b1235090dfac79335d98a04e7c9b6"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "まずIV<sub class=\"symbol-quality\">m</sub>や<sup class=\"symbol-accidental\">SQPROTECTED001TOKEN</sup>VIIといったコード上で、ミにフラットをつけるか否か。これについてはコード編でもすでに説明していて、ミをナチュラルにすることで得られるものが２つありました。",
+      "translation": "在 IVm、<sup>SQPROTECTED001TOKEN</sup>VII 等和弦上，Mi 是否降低，和弦篇已提過。保留自然 Mi 有兩個好處：",
+      "source_sha256": "93a810f705e3679293991539c1b9b58b536533b3c4a783c543f3b468ebae5a90",
+      "translation_sha256": "52223c9d57359de36b296943e1eb071ec027af998b6977d031106c8b07fb87cb"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "- ❶主調の明るさをキープすることができる(一時転調の度合いを弱める)\n- ❷「ミファソファミ」のような、主調で定番のメロディラインをそのまま使うことができる",
+      "translation": "- 保留原本主調的明亮，減弱暫時轉向小調的程度。\n- 保留 Mi、Fa、Sol、Fa、Mi 等熟悉線條。",
+      "source_sha256": "df052863194b1284e87f26f49114ba0dd07236931d93f9af5d5d03443551df0b",
+      "translation_sha256": "84b7dd8ce924473bd8d22baa63dbe5824cfedd03249ec2ed4d34b032c41b65fd"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "❷については、前回の内容そのまんまの話ですね。ミにフラットがつくと、ファとの半音関係が喪失してしまう。半音関係が惜しければ、ミをナチュラルに保つという選択肢が出てくるわけです。",
+      "translation": "第二點正是上一回的重點：Mi 降低，與 Fa 的半音就消失；若珍惜這個關係，就可以保留自然音。",
+      "source_sha256": "7189d031383fe3832fd0ad9993326fc6df8417fbb38253d3cb5eec648f9c5563",
+      "translation_sha256": "940f8aca18c3da06cebf6c4c88cd2a6330d2dbc5ecb83fe23cd7b37eba89f377"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> IV <sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub> III <sub class=\"symbol-quality\">m7</sub> VI <sub class=\"symbol-quality\">m7</sub>",
+      "translation": "IVΔ7 → IVmΔ7 → IIIm7 → VIm7",
+      "source_sha256": "d452c18dcc662626656523a97a47c6a11bf2632e585bb08cfdc408cd99c92901",
+      "translation_sha256": "65991fb89faae20f48208ea5c4c2791cfac5ed99b05b5f415ce73cc673e01c1b"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9,
+        10
+      ],
+      "source": "これは意味的には「変位のキャンセル」に通じるものがあり、**わざわざ同主短調から暗いコードを借りておきながら、「あんまり暗くしたくないから」とミ<sup class=\"symbol-accidental\">♮</sup>で暗さを打ち消しに行っている**のです。  \nだから、「パラレルマイナーをさりげなく使いたいのならナチュラル、主調とのコントラストをくっきり作りたいならミ<sup class=\"symbol-accidental\">♭</sup>」というのが基本的な判断基準です。",
+      "translation": "這和變位抵銷有相通意義：**雖然借來偏暗的和弦，卻又用自然 Mi 減少暗色**。\n\n所以，想含蓄借用，選自然 Mi；想清楚對比大小調，選 Mi♭，是基本判斷。",
+      "source_sha256": "ec918f4031a4aa174e320de62d52edfb2a9fd7726231bbc402f9388d20da353f",
+      "translation_sha256": "73b932c00b3e14b75f91dc8bc3482921320f6cf6d5d8598ea92c9d8f19419e66"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "## 2. シ : ハーモニックマイナー世界",
+      "translation": "## 2. Si：和聲小音階的世界",
+      "source_sha256": "523595d18d1496be663b8bec126fb222352d8f686e2a33a828cd3e9b3438854d",
+      "translation_sha256": "dfcf2c0d6bb85cd8fb078e28da272ef88cff4dde1eec6e3f78f37e24e3c90018"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "次に、IVmや<sup class=\"symbol-accidental\">♭</sup>VIにおけるシの選択ですが、ここではナチュラルをとった場合の「**ラ<sup class=\"symbol-accidental\">♭</sup>↔︎シ<sup class=\"symbol-accidental\">♮</sup>**」という関係性が鍵になります。",
+      "translation": "IVm、♭VI 上的 Si，則要留意 **La♭ 與 Si♮** 的關係。",
+      "source_sha256": "5e40b96555774c953c907483d247328f6467ac8d0fbf8aa7930d5900d62a600d",
+      "translation_sha256": "4aab8021a02db0edfb92d8d0097017e49ab87cc89c61f2a7405365d037164efe"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED003TOKEN\nSQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜不降低 Si 的結果\n> 「使用 La♭ 的和弦時，如果不把 Si 降低，就會產生增二度。」\n> <!-- sq-image-note: melody-40-003 -->\nSQPROTECTED004TOKEN",
+      "source_sha256": "bb50d51b1c5965f0539ff303331cdef306e7456072c560b05289ea026d48a6e7",
+      "translation_sha256": "89b4816cba887db106bd13d5e726a37805c67de9011cb0591a88d4f09c5d53aa"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "ご覧のとおり、前回話題にした「ファ-ソ<sup class=\"symbol-accidental\">♯</sup>」と同じくこれは「増2度」というインターバルです。自然シェル世界では発生しない、あまり聞き慣れない音程。よくよく考えてみればこれは、「*Cメジャーキーの中にCハーモニックマイナースケールを持ち込んだ*」状態なんですよね。",
+      "translation": "和先前 Fa、Sol♯ 一樣，這是增二度，並非一般自然音組裡常見的相鄰間距。其實等於*把 C 和聲小音階帶進 C 大調*。",
+      "source_sha256": "59570b49c7d30d40a5f1f8e854307310978e8b1f00af1b617d392ec303305340",
+      "translation_sha256": "54869d851c73ced7371677351550f257d480a70f6b8ef2c1d66e61f2ac5435c3"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜三個音階世界\n> 由上至下：「大調世界」「自然小調世界」「和聲小調世界」。下方「増二」＝增二度，標示 La♭ 到 Si 的間距。\n> <!-- sq-image-note: melody-40-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "72241249901838b435c51e3649afdca0f167e89f33f8c92628e5742c2b981c8d"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "パラレルマイナーは、短調からの借用。その“短調”というのが「ナチュラルマイナー」の短調なのか、「ハーモニックマイナー」の短調なのか、**その風合いを決定づけるのがこの「ラ<sup class=\"symbol-accidental\">♭</sup>↔︎シ<sup class=\"symbol-accidental\">♮</sup>」という段差**なのです。",
+      "translation": "借用的小調究竟偏自然小音階，還是和聲小音階，**La♭～Si♮ 的間距正是重要差別**。",
+      "source_sha256": "b36cd71e4f5efaf080463f44926bb5d644dc588b5a001309902406c5d8bae32f",
+      "translation_sha256": "aeccfe14d75d32107ce74a88a38d0010f5c182a2bd6fa10789b32e4ee9c9e14e"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "シ<sup class=\"symbol-accidental\">♮</sup>を選んだ場合は否応無しに「不気味さ」や「中東っぽさ」を感じさせるため、*それを避けたい場合にはシにもフラットをつける*ことになります。",
+      "translation": "自然 Si 容易帶出詭異或作者所形容的中東聯想；*不想要這種味道，就把 Si 也降低*。",
+      "source_sha256": "91528733fec0faf1b0e26bca84acf983af7d6944cb475f1b2498ef25d08a7001",
+      "translation_sha256": "e90c8d9524b350e84584eb42ff90d7a7936b28d15cc1b6abd502bc1da184e74d"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED006TOKEN  \nSQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜La♭ 與 Si♭ 的連動\n> 「使用 La♭ 的一方，傾向也把 Si 加上降記號。」圖中旋律為 La♭→Si♭→Do。\n> <!-- sq-image-note: melody-40-006 -->\nSQPROTECTED007TOKEN",
+      "source_sha256": "77801aa78edbcee0a9c706dc5eae0c92cca71c018744d3526e3b525e43072ad4",
+      "translation_sha256": "bf6b878ffb657284be50f706e9344cbc1a571b24e3be9f6d3793ed728123af10"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        22
+      ],
+      "source": "「増2度の溝」がなくなり、馴染みやすいラインになりました。全ては表現したいもの次第ですが、一般的なポップスではこちらがマッチする場合の方が多い。実際のフレーズで聴き比べてみますね。",
+      "translation": "增二度消失，線條更熟悉。取決於表達目標，但一般流行音樂往往更容易配合這個版本。再聽完整樂句。",
+      "source_sha256": "a91965603495edae8b8644e8de4fe2c11314896864619c92306b0cff718033f0",
+      "translation_sha256": "c4786dbe68c354375edf98fb838ef36e3af07fbe3bcee3000b0faf9e72da2101"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "SQPROTECTED008TOKEN  \nSQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED008TOKEN\nSQPROTECTED009TOKEN",
+      "source_sha256": "f5942fad88cf459a915a77ecbecef52a93d6f0618f35a9dac33548654facbc79",
+      "translation_sha256": "421551a01e928ee835c42bef093bd5531126cab1f5701b46c5c828a32b482a21"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "SQPROTECTED010TOKEN  \nSQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED010TOKEN\nSQPROTECTED011TOKEN",
+      "source_sha256": "676eca82ba4c6f7ca012163d6b465bd3396f88414bd88ce73c1dbcf6ffba1719",
+      "translation_sha256": "21f63a3cbd58f8a02f3a3eeb6dac417d3c514e9466ea7858af2b4b70dfaf1177"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "後者はやっぱりハーモニックマイナーの“中東感”が漂っています。*この独特な響きを活用したいのでない限りは、シに♭をつけてあげた方が自然なメロディが作りやすい*でしょう。",
+      "translation": "後者仍帶有和聲小音階的特殊氣質。*除非想利用它，否則降低 Si，通常比較容易形成自然旋律*。",
+      "source_sha256": "4dba0f6f9956bda3029f16283dbd12dfea52f55d762cbb9facd5d34db80e3881",
+      "translation_sha256": "b2b912df31c90cefbbf6876c916cb8f3bf7fcb93a791f00b309508acf54019d7"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "#### The Beatles – If I Fell (恋に落ちたら)",
+      "translation": "#### The Beatles – If I Fell（恋に落ちたら）",
+      "source_sha256": "f2c80020d69e979c3db07cf3f386996bdcf48796700ebdfc1f988a29777e0bf0",
+      "translation_sha256": "947127203f0e07dbb78a84bcdf129d45616f1c2d06a0a628e77695929a983e66"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED039TOKEN)",
+      "source_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e",
+      "translation_sha256": "0c484bf6172402351243b86c3b974d37c9c7ba083a8c498cfd91a95832cabb0e"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28,
+        29
+      ],
+      "source": "こちらはシ<sup class=\"symbol-accidental\">♭</sup>を用いたバージョンの実例。サビの終わりでIVmが使われていて、「ラ<sup class=\"symbol-accidental\">♭</sup>-シ<sup class=\"symbol-accidental\">♭</sup>-ド-レ」というラインを構成しています。最もわかりやすいのは、曲のラストのギターフレーズ(2:10~)ですね。ラストもやっぱり「ラ<sup class=\"symbol-accidental\">♭</sup>-シ<sup class=\"symbol-accidental\">♭</sup>-ド-レ-ミ」というフレーズ。サブドミナントマイナーの哀愁たっぷりですね。もしシをナチュラルにして弾いてみると、かなりアラビアンな雰囲気が出てしまって、「恋に落ちたら」という感じではなくなってしまいます。  \n**音楽に「禁則」はありませんが、その場その場で「そぐわないサウンド」というのは確実にある**。曲想を理解して、使い分けられるようにしていきましょう。",
+      "translation": "這是使用 Si♭ 的實例。副歌結尾的 IVm 上，旋律走 La♭、Si♭、Do、Re；約 2:10 最後吉他句也類似，再加 Mi。小下屬的哀愁很充分。若改自然 Si，就會出現很不同的地域聯想，不再符合原本情緒。\n\n**音樂沒有放諸四海的禁用音，但每個情境確實可能有不合適的聲響。**理解表情，再靈活選用。",
+      "source_sha256": "e0fc255faed522e967255b04b8f810b5c1806f96fca008d6cd7b70c0342d787b",
+      "translation_sha256": "9088909957c21b82fcb9de6478db9927f81aa92dd9f876ac400fdbd8b6fbd1ce"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "### 得るもの、失うもの",
+      "translation": "### 得到什麼，又失去什麼？",
+      "source_sha256": "e5c7d81d6eb0103b5163c91f0d01b7c10912786784b45d57ed6463b830358558",
+      "translation_sha256": "ebb48ddd9d5762acf14ead100cdde457ace475001d4b16d15b75a90222c3438d"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "ただこれはラ<sup class=\"symbol-accidental\">♭</sup>と絡みたいからこうなるのであって、ド-シ-ドのようなラインであれば、シ<sup class=\"symbol-accidental\">♭</sup>にする必要性は薄くなります。というか、**シ<sup class=\"symbol-accidental\">♭</sup>にすると「シ↔︎ド」間の美しい半音関係を失ってしまう**というデメリットが実はあるんですよね。  \nだから、ラ<sup class=\"symbol-accidental\">♭</sup>を絡めないフレーズであれば、「シ↔︎ド」を使うためにシをナチュラルにする選択肢も十分考えられます。",
+      "translation": "降低 Si 是為了配合 La♭；若旋律是 Do、Si、Do，就未必需要。因為 **Si 降低，也會失去它與 Do 的優美半音**。\n\n所以，不涉及 La♭ 的樂句，可以為了 Si、Do 的關係保留自然 Si。",
+      "source_sha256": "f4ccc92929bce1171e50c836744a5a27d2e59cc43a8fec1c67771917c4c73635",
+      "translation_sha256": "6106f925455be042983a948b30bbccad3d3a5eadb477f059cd7d30198a989ddc"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "SQPROTECTED012TOKEN\nSQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED012TOKEN\n\n> [!note] 圖內文字譯註｜Do、Si、Do 的半音動作\n> 「Do－Si－Do 是平滑的半音移動。」\n> <!-- sq-image-note: melody-40-012 -->\nSQPROTECTED013TOKEN",
+      "source_sha256": "e866aaf8ef120145e261a87d9a0d41b0a16ae922d46615956e5a60574e7c7458",
+      "translation_sha256": "cc0092487e54f3176870417d01155807c656c7583785824c860d5b59585605a8"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        35
+      ],
+      "source": "潜在的に増2度を抱えてはいるものの、ラインとしてプッシュされていないので、取り立てて「不気味さ」「中東感」はありません。",
+      "translation": "音組雖潛在含有增二度，旋律卻沒有凸顯，因此不一定有明顯詭異感。",
+      "source_sha256": "1130a3f3d2994854604e1c7d955f1955b995d0261e7791dffd71a3b5b45ee9e2",
+      "translation_sha256": "6bb78140e813ddb1ae80b2b5af41690d92e5fab0b5e2947d7487d4754e54487e"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        36
+      ],
+      "source": "当たり前のことですが、改めて観察すると面白い。「**音階によって得意なラインが異なる**」し、「**同じ音階でもどう使うかで印象が変わる**」ということです。",
+      "translation": "這顯示兩件事：**不同音階擅長的線條不同；同一音階，不同用法也會有不同印象。**",
+      "source_sha256": "32ffc96c2fd11314e97fe5d678216cb5ae1effe4f8d97f181f31733d10259c5d",
+      "translation_sha256": "aff70f645411dcb5ca953b6b7b1441ea37b58823a1e23dd061fd77e9e2a7a26c"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        37
+      ],
+      "source": "SQPROTECTED014TOKEN  \nSQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED014TOKEN\nSQPROTECTED015TOKEN",
+      "source_sha256": "d81e68c51e17ed8c88c5eec38337211336367f12bc933e8cfe96966f59268bd5",
+      "translation_sha256": "3044c79ff7ca7cddbd07814f4e37904b1c2bc209af4911d925f1ea571a069811"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        38,
+        39
+      ],
+      "source": "こちらはユニークな実践例で、IV<sub class=\"symbol-quality\">m7</sub>の出だしで「ソラシド」と上がる時はラ・シにフラット、しかしその後「ドシド」の時のシはナチュラル。ひとつのコード内で両方のパターンを使ってみました。  \n「ドシド」というフレーズは、本来のメジャーキーの世界を感じさせるので、その後のVという明るいコードへスムーズに進むことができています。",
+      "translation": "這個例子在 IVm7 上先唱 Sol、La♭、Si♭、Do，後面 Do、Si、Do 卻改用自然 Si，在同一和弦內切換兩種選擇。\n\n後者暗示原本大調，也幫助自然接向明亮的 V。",
+      "source_sha256": "a100c070609ced503b1693f7e490ae877cdbcde65cb4dbd3f8b099debca1f66c",
+      "translation_sha256": "f1cd47081f64f25a93b5e810a04440dbc9b3f8ef4870f59a52277261e9ab0e49"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        40
+      ],
+      "source": "こうやってひとつひとつの音について、自然シェルなのか変位シェルなのか考えてあげると、より自分の表現したいものが適切に出せるはずですよ。",
+      "translation": "逐音思考自然或變位 Shell，就能更精確地表達。",
+      "source_sha256": "d6fc6ab5c87822b2a52a50f6b18f7c5d5e9192a9564557a3e96d868058398d4a",
+      "translation_sha256": "3f7bd7412222587eda673df634f13cffa2248ae01066de6de0bd6a9f8865ecf3"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        41
+      ],
+      "source": "#### aiko – 気づかれないように",
+      "translation": "#### aiko – 気づかれないように",
+      "source_sha256": "4c216f792deb6772d4080a5ca3bbf15c8b0f849b4f8fd94554cdbf554330b966",
+      "translation_sha256": "4c216f792deb6772d4080a5ca3bbf15c8b0f849b4f8fd94554cdbf554330b966"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        42
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED040TOKEN)",
+      "source_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca",
+      "translation_sha256": "8022d105801d7eee8fdc4b17a9661ead4a1777200c66d33a51399c8628c1baca"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        43
+      ],
+      "source": "実際の例をひとつ(動画はカバーです)。サビではIII<sub class=\"symbol-quality\">m</sub>III<sub class=\"symbol-quality\">m</sub>IV<sub class=\"symbol-quality\">m</sub>という風に、4つ目のコードでパラレルマイナーに入りますが、そこで「シ→ド→ラ<sup class=\"symbol-accidental\">♭</sup>→ソ」という動きが見られます。",
+      "translation": "這是實際例子，影片為翻唱。副歌以 I→IIIm→IIIm→IVm 前進，在第四個和弦進入同主音小調材料，旋律出現 Si→Do→La♭→Sol。",
+      "source_sha256": "26bb6645c73c5511d02ceed949239577b454d7d2da6ed9cb1ac230f643ade5cc",
+      "translation_sha256": "8e85c31668235d6bb3825fcc11611d4ad51dd9e0f55d0c9f5b082dc3c88e72cf"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        44,
+        45
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN\n\n> [!note] 圖內文字譯註｜歌曲譜例的文字\n> 歌詞片段「になるけど」意為「雖然會變成……」。出處：AIKO〈気づかれないように〉（2006，可譯為〈為了不被察覺〉）；作詞、作曲：AIKO。原圖的音節位置保留。\n> <!-- sq-image-note: melody-40-016 -->",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "76e71bf4ac5791b8a29fae19095e10847f7bf493c76c2f7fed85fb5dcf425505"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        46
+      ],
+      "source": "こんな小さなフレーズにもセンスが詰まっていて、「シ→ド」「ラ<sup class=\"symbol-accidental\">♭</sup>→ソ」という*2つの半音進行を活かしていて*、かつ*シからラ<sup class=\"symbol-accidental\">♭</sup>への増2度の跳躍は避けている*。だから「中東っぽさ」なんて全然感じないし、自然シェルが多いのでメロディの揺れもさりげない。まさしくパーフェクトな“歌心”で、このハーモニックマイナー世界を使いこなしているのです。",
+      "translation": "短短一句，同時活用 Si→Do、La♭→Sol *兩個半音*，又*避開 Si 與 La♭ 的增二度跳進*。所以沒有突兀的地域感，自然 Shell 又多，變化也含蓄，很有歌唱性。",
+      "source_sha256": "d35b18c7e6048b443fce7cf0da774d91b8720c7b32e08ad593be4ebe9bd302a9",
+      "translation_sha256": "d78d8290327200c75c52d8198a530031c202f0b8140cf5fe0f181462a7e29a7c"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        47
+      ],
+      "source": "## 3.ラ : 明るさの調整",
+      "translation": "## 3. La：調整明亮程度",
+      "source_sha256": "fc9a6f53bc8bc01b719a0d17080d9f2711d256d87567dca76ae4c0bea9c6a5d0",
+      "translation_sha256": "fa84e9bbea6c4cd586c67a86453857bb07714d1f44c11dc2d6d4ab01d02ac5d2"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        48
+      ],
+      "source": "ラに関してはミと同じで「明るさの調整」が基本的な判断基準になります(むろん、ミ<sup class=\"symbol-accidental\">♭</sup>が生むカラーとラ<sup class=\"symbol-accidental\">♭</sup>が生むカラーは異なりますが)。ラの選択権があるコードは<sup class=\"symbol-accidental\">SQPROTECTED017TOKEN</sup>IIIV<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED018TOKEN</sup>VIIなどですが、これらはみな原則シにフラットが付くことは確定しているので、たとえラがフラットだろうがナチュラルだろうが、「増2度」が発生するリスクはありません。",
+      "translation": "La 和 Mi 一樣，主要也是調整亮度，雖然兩種降低音的色彩不同。能選 La 的和弦包括 <sup>SQPROTECTED017TOKEN</sup>III、Vm、<sup>SQPROTECTED018TOKEN</sup>VII 等；這些場合 Si 通常已降低，因此 La 自然或降低，都不會與它形成增二度。",
+      "source_sha256": "8dbfd22a65705f721442efd45ed46e36ebadab59cad72030d49f2c7f2d1a5db1",
+      "translation_sha256": "cdaa72eb40407907479fa11bf93107925eac80d2f9898dbfdfad57ebe8219343"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        49,
+        50
+      ],
+      "source": "SQPROTECTED019TOKEN  \nSQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED019TOKEN\n\n> [!note] 圖內文字譯註｜兩種自然的旋律動作\n> 左側「自然な動き」＝自然的動作；右側「これも自然な動き」＝這也是自然的動作。\n> <!-- sq-image-note: melody-40-019 -->\nSQPROTECTED020TOKEN",
+      "source_sha256": "69aca73e884c8afc9263e101c72e871f98b8917f331895692e89a51faa93e219",
+      "translation_sha256": "d5e80058285e1b6d7bed4dbdb054fd6277d03c77ab47658bbfa34b2d3305c820"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        51
+      ],
+      "source": "なので純粋に、サウンドの違いで選びます。*ラ<sup class=\"symbol-accidental\">♭</sup>を用いた場合はIV<sub class=\"symbol-quality\">m</sub>や<sup class=\"symbol-accidental\">SQPROTECTED021TOKEN</sup>VIに近いテイストを曲中に持ち込むことになるし、ラ♮ならば元々のキーが持つ明るい雰囲気を保つ形*になりますよね。",
+      "translation": "可以直接按聲響選：*La♭ 更接近 IVm、<sup>SQPROTECTED021TOKEN</sup>VI 的味道；La♮ 則保留原調的明亮*。",
+      "source_sha256": "9395dfef7f8b289a8a5d2540e55eb7a6beab1ad58f7ff5c51da76cb909a32da0",
+      "translation_sha256": "3886f0d9719f0dd2cbf60b8d480d8b97521eb1ef3d6e6b73af93c9022932aed9"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        52,
+        53
+      ],
+      "source": "実際のポップスにおいては、<sup class=\"symbol-accidental\">SQPROTECTED022TOKEN</sup>IIIV<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED023TOKEN</sup>VIIのいずれも「暗くする」というより「ちょっと雰囲気をおしゃれにする」目的で使われることが多いので、ラにはフラットをつけないことの方が多いんじゃないかと思います。  \n特に<sup class=\"symbol-accidental\">♭</sup>VIIの方は、ラ<sup class=\"symbol-accidental\">♭</sup>を取るとコードクオリティが「ドミナントセブンス」になって、なかなか不安定でアクの強いジャズ風サウンドになってしまうので、使う場面を選びますね。",
+      "translation": "流行歌曲用 <sup>SQPROTECTED022TOKEN</sup>III、Vm、<sup>SQPROTECTED023TOKEN</sup>VII，常是稍微添色，不一定要變暗，因此作者認為自然 La 可能更常見。\n\n尤其 ♭VII 加 La♭，會形成屬七和弦，變得不穩、帶較強爵士味，需要挑場合。",
+      "source_sha256": "94955d009b91c86a27215a4bf5a027ab75027cb5d41cc764cd771ac9c6b2a08b",
+      "translation_sha256": "6e887f91b6e1db5b401c61ee24a4dd8d6e2c7f88b08d21888452004ec6f09539"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        54
+      ],
+      "source": "## 4. スムーズな“乗換え”",
+      "translation": "## 4. 平順地轉換世界",
+      "source_sha256": "8f7382e90d6b781ed364226d7bdf5c3f68460d76e9a90072b4b39fd5db276245",
+      "translation_sha256": "a6e16e5cb35bdaa658414e3f15f99fe057849f047e7cd032316cfe39955ec878"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        55
+      ],
+      "source": "パラレルマイナーコードの使用は、同主短調という“パラレルワールド”を行き来すること。その際には、キーのスムーズな“乗換え”をメロディも手伝ってあげる必要があります。",
+      "translation": "借用和弦等於往返同主音小調的平行世界，旋律也需要幫忙轉場。",
+      "source_sha256": "204c29881f6f9aab111e36d0921b0d675e002bb3fbdaa843bb7c619020d9e50c",
+      "translation_sha256": "6036f4b146f5580a82e4bda9ee1be527344a9b938fd2de725f82875ebf65eaee"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        56
+      ],
+      "source": "IV <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> IV <sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub> III <sub class=\"symbol-quality\">m7</sub> <sup class=\"symbol-accidental\">SQPROTECTED024TOKEN</sup> III <sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub> II <sub class=\"symbol-quality\">m9</sub> II <sub class=\"symbol-quality\">SQPROTECTED025TOKEN7</sub> V",
+      "translation": "IVΔ7 → IVmΔ7 → IIIm7 → <sup>SQPROTECTED024TOKEN</sup>IIIΔ7 → IIm9 → II<sub>SQPROTECTED025TOKEN7</sub> → V",
+      "source_sha256": "0b7dd4180e235843cf1d78807f5382a475f52f68d32d1eff1a4ba6944dea05d2",
+      "translation_sha256": "3dc440fe5faea608351e2033fa283e7681e892f79f4ab30da5a06424db519b4e"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        57
+      ],
+      "source": "SQPROTECTED026TOKEN",
+      "translation": "SQPROTECTED026TOKEN",
+      "source_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab",
+      "translation_sha256": "a480ae2fc7d5c087d46408ecfb1d0c251b3eba63242c16b74a921f19ab116bab"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        58
+      ],
+      "source": "こちらはパラレルマイナーを2回に1回挿入したコード進行。かなり頻繁な行き来になりますから、メロディがしっかり世界観をガイドしてあげる必要があるのですが・・・",
+      "translation": "這組進行頻繁交替借用材料，旋律必須清楚引導。",
+      "source_sha256": "adb8f2810978012c452fde02d057355682f1c2b9edcc5239da88428900f5be83",
+      "translation_sha256": "575d46219c1646c4be604de6dff893ce8762ae194e8ecaccf0b013c22f0f867e"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        59
+      ],
+      "source": "大失敗のメロディ",
+      "translation": "失敗的旋律：",
+      "source_sha256": "243a44ce6e1f9c965992653011457ca1d63baaf3be05cb9bdba0d819727f26c4",
+      "translation_sha256": "dc4ead3d51377f4e9c1f69215d8c27e2673d570cb077c04feb2756207f7da0ef"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        60
+      ],
+      "source": "SQPROTECTED027TOKEN",
+      "translation": "SQPROTECTED027TOKEN",
+      "source_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8",
+      "translation_sha256": "e51fd8041b3398dcd0c5ab32a0ddca53f06d73db7a0614e052d524fc4dd75af8"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        61
+      ],
+      "source": "これは大失敗してしまった例です。たとえ10回聴いたとしても、このラインを覚えられる気がしません。何が起きているのか、楽譜を見てみます。",
+      "translation": "這是大失敗的反例，即使聽十次，也不覺得自己記得住這條旋律。看看譜。",
+      "source_sha256": "56756a01be99d2037df3155a8db350372470895240aad5e445e8cbdedc141b6d",
+      "translation_sha256": "37415eecfbf86df06cab31f588743da6d6a92d28c34b91a4a3965e69a7a8b3a5"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        62,
+        63
+      ],
+      "source": "SQPROTECTED028TOKEN",
+      "translation": "SQPROTECTED028TOKEN\n\n> [!note] 圖內文字譯註｜線條中的變化音程\n> 「減4」＝減四度；「増2」＝增二度；「増4」＝增四度；「増1」＝增一度。原圖紅色標記指出這些特殊音程的位置。\n> <!-- sq-image-note: melody-40-028 -->",
+      "source_sha256": "26e808e67debc5ca1b36d34c7c9fda682183f627c626df9a615abf8a9fab549e",
+      "translation_sha256": "9de0ba83cd02abe046f80dbf19619ad0cdab3c9e9f2d311b0f87a8e7482ee67c"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        64
+      ],
+      "source": "見てのとおり、*増音程・減音程*のオンパレード。しかもそんな過激な跳躍をしながら、**コードの変わり目でいきなり変位シェルを取っている**というのが、違和感の大きな要因。あまりの急展開に耳が付いていけないわけです。メロディがコードの変化に振り回されてしまったという感じで、前回強調した「メロディ単体としての論理」が全く見えてこないのがこのメロディです。",
+      "translation": "到處都是增、減音程，還在**換和弦時立刻跳到變位 Shell**，轉折太急，耳朵難以跟上。旋律被和弦牽著走，缺少自己的邏輯。",
+      "source_sha256": "340cf7ee5ec3fdcfc3571ccb293354a4ab01f77d231b27bde31c59851038ecdd",
+      "translation_sha256": "4268436408c1110f0c993b3815ff972370e09aaed8cb160ef373954cfd0cd71b"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        65
+      ],
+      "source": "増減音程を含むメロディラインが必ずしもダメという話ではないですが、ただ私たちはとにかく増減音程のメロディに不慣れです。「[詳細度数](SQPROTECTED041TOKEN) 」の回で述べたように、臨時記号のないナチュラル世界で増減音程に触れるのは「ファ-シ」のトライトーンだけ。「聴き慣れない印象」は必然的に伴うので、節度ある使用が推奨されます。",
+      "translation": "不是所有增減音程都不好，但我們較不熟悉這種旋律。[完整音程](SQPROTECTED041TOKEN)說過，自然音組主要的增減音程是 Fa、Si 的三全音；其他組合難免陌生，最好節制運用。",
+      "source_sha256": "a3df585a2bd039ae657ea8acd12806e873e7f849b7cd3e59e77b8a71dec466cc",
+      "translation_sha256": "f60e612fad7904114ad36404bcaac96e520e30d1a85e4d5566b34b2755263fd4"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        66
+      ],
+      "source": "### 平行世界を眺める",
+      "translation": "### 觀察平行世界",
+      "source_sha256": "60eebe087e3d7a3d680dd627abd4627549bd60002120f9298eef137fa4d9500b",
+      "translation_sha256": "ae250a4953cf6e1e8d5a09520fd4a97bb7716bbbf7fc84826594d127c128a7c2"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        67
+      ],
+      "source": "上の例の中でも、「ミ→ラ<sup class=\"symbol-accidental\">♭</sup>」の動きはかなり強烈ですね。もう少しこの跳躍を分析してみましょう。",
+      "translation": "其中 Mi→La♭ 尤其強烈，再細看。",
+      "source_sha256": "c43a8a6aa8a672d54d9ad98a93cb7dead8e8b8c25d541a78869946bf860db3de",
+      "translation_sha256": "5f33ac6814b5fd2d8379c6b3e47e5bf1c47e3037c056f261465109c2412f9544"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        68
+      ],
+      "source": "主調とパラレルマイナーキーというのは、「ド・レ・ファ・ソを共有し、ミ・ラ・シが異なる」という、*互いに交わりあった平行世界*です。",
+      "translation": "主調與同主音小調，共用 Do、Re、Fa、Sol，Mi、La、Si 則不同，是*部分交會的平行世界*。",
+      "source_sha256": "7ca7f9e68f4fe807527ee00d9bb49fe0f32e8f7ea095b5aae4cfc802ea1a32ed",
+      "translation_sha256": "16e94b074cb2b01a8cd45704553a1785bab758de07dbad231f23042b1a683c4c"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        69,
+        70
+      ],
+      "source": "SQPROTECTED029TOKEN",
+      "translation": "SQPROTECTED029TOKEN\n\n> [!note] 圖內文字譯註｜大小調兩條音列\n> Major Line＝大調線；Minor Line＝小調線。共同音為 Do、Re、Fa、Sol；大調線其餘為 Mi、La、Si，小調線則為 Mi♭、La♭、Si♭。圖中的假名「ド、レ、ミ、ファ、ソ、ラ、シ」依序為 Do、Re、Mi、Fa、Sol、La、Si；箭頭與圈選保留。\n> <!-- sq-image-note: melody-40-029 -->",
+      "source_sha256": "51155072e214159f06c3cef9aba9c3c02ed153657886c9c7c4457d8bc5993ee6",
+      "translation_sha256": "992e3c5700d0372d96de02fc55183d9f688c3ca06f1b49a1a294ff0b1d15b65f"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        71
+      ],
+      "source": "改めてこの関係性を眺めると、「ミ→ラ<sup class=\"symbol-accidental\">♭</sup>」が不自然な理由も分かります。*メジャー世界の明るさの象徴であるミから、いきなりダークなラ<sup class=\"symbol-accidental\">♭</sup>への跳躍というのが、急展開すぎる*ということです。",
+      "translation": "因此，從象徵大調明亮的 Mi，直接跳到暗色 La♭，可能顯得太急。",
+      "source_sha256": "0dc1f824591513196acafed9e8e863df338be6322b4fc15ebc825bfe9fbae484",
+      "translation_sha256": "d2f23ec1f952446410c052f24130fbdeb9cc4aa7fac8e1245b8930bf64c7edeb"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        72,
+        73
+      ],
+      "source": "SQPROTECTED030TOKEN",
+      "translation": "SQPROTECTED030TOKEN\n\n> [!note] 圖內文字譯註｜大小調兩條音列\n> Major Line＝大調線；Minor Line＝小調線。共同音為 Do、Re、Fa、Sol；大調線其餘為 Mi、La、Si，小調線則為 Mi♭、La♭、Si♭。圖中的假名「ド、レ、ミ、ファ、ソ、ラ、シ」依序為 Do、Re、Mi、Fa、Sol、La、Si；箭頭與圈選保留。\n> <!-- sq-image-note: melody-40-030 -->",
+      "source_sha256": "40863364360c2c47f248a33e1f77e05422280c84f6a7ff8d6aba1dbbd29264d0",
+      "translation_sha256": "576c0ed99b23167dc115dbda51f14a287a24fc9a7ab8c53776d0b98fd890eb71"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        74
+      ],
+      "source": "まるで、本当は「ミ→ラ」がよかったのに、コードが暗くなったから仕方なく「ミ→ラ<sup class=\"symbol-accidental\">♭</sup>」に行き先を変更したかのように見えてしまいます。",
+      "translation": "像是本來想唱 Mi→La，卻因和弦變暗，只好勉強更換目的地。",
+      "source_sha256": "d9227e666fc5ff92264dca980a40cc28765461d8ed7693692b64ec5dd148d998",
+      "translation_sha256": "9220ac43e1735b831af75f41b12f3b64d66364267a5fe95f7d12a878a93fd1bc"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        75
+      ],
+      "source": "このように、メロディラインがコード進行の影響で歪んだような形になってしまうと、**動きが機械的なものに感じられてしまって、有機的な旋律として響いてこない**。“この曲想で表現したいもの”というのが見えてこない、ひいては「歌心のないメロディ」になってしまうと言えそうですね。",
+      "translation": "旋律若看起來只是被和弦扭曲，**容易顯得機械，而不像有生命的歌唱線條**。聽不出想表達什麼，也就缺少歌唱性。",
+      "source_sha256": "d934fb5cdd9af4b583323db5b5e2629885e477ce5e595eaf7408b649c48ff54d",
+      "translation_sha256": "82c813d2ca18a56696bf840ebd1d30dacf13ab04cadadf16c592305239ee6a30"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        76
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED042TOKEN)",
+      "source_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8",
+      "translation_sha256": "03535cf56bf0e792f02d8dfe2c68b7acb286f1eeef7ecf573194744e4bedb1a8"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        77
+      ],
+      "source": "こちらはちゃんと歌心のある例。Bメロ「透明な**真珠の**ように」のところで、ミ-ファ-ソ-ラ<sup class=\"symbol-accidental\">♭</sup>と綺麗に順次上行してパラレルマイナーのIV<sub class=\"symbol-quality\">m<span class=\"ch-qlty-maj7\">Δ</span>7</sub>へと突入します。",
+      "translation": "這是有歌唱性的例子。B 段「透明な**真珠の**ように」（像透明的珍珠一般）標出的部分，以 Mi、Fa、Sol、La♭ 逐級上行，進入 IVmΔ7。",
+      "source_sha256": "25d59be6a499be8217ac407caa36fb7558052fd8b8361fd28819911a883e33f7",
+      "translation_sha256": "d80f8de6b3673f1a39d3619af49b46ac5e6736182fa6da9d246f33dbfbe8716e"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        78,
+        79
+      ],
+      "source": "SQPROTECTED031TOKEN",
+      "translation": "SQPROTECTED031TOKEN\n\n> [!note] 圖內文字譯註｜大小調兩條音列\n> Major Line＝大調線；Minor Line＝小調線。共同音為 Do、Re、Fa、Sol；大調線其餘為 Mi、La、Si，小調線則為 Mi♭、La♭、Si♭。圖中的假名「ド、レ、ミ、ファ、ソ、ラ、シ」依序為 Do、Re、Mi、Fa、Sol、La、Si；箭頭與圈選保留。\n> <!-- sq-image-note: melody-40-031 -->",
+      "source_sha256": "bdc627df340639b07f3d7d5165911640aa9ea0224be3def7dafd3f98bd0ee562",
+      "translation_sha256": "67aeaae906eebeb3f5a148943aa98db5da62c8bb61d79871ab63d572aacf5fc4"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        80
+      ],
+      "source": "見るとなるほど、**長音階/短音階に共通のファ・ソを通り道にして自然にパラレルマイナー世界へ入っている**ことが分かります。だから長調ラインから短調ラインへの“乗換え”がスムーズなのです。メジャー世界とマイナー世界を行き来するときには、こうして共通音を経由した順次進行を用いるのが最もなめらかですね。",
+      "translation": "**先經過大小調共通的 Fa、Sol，再到 La♭**，轉場就很平順。往返兩個世界時，共通音上的級進是最自然的橋梁。",
+      "source_sha256": "9e2a82e6e543e6be5e603480b0c8350b139761d161ca81c13860181652d26df7",
+      "translation_sha256": "c2c10cbb24f068bfd9c80a89a04f5a45470869dae972a703fa631665e1464d67"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        81
+      ],
+      "source": "この曲を作曲した菅野よう子さんは複雑なコード進行で有名ですが、真の凄みは*そんな複雑な進行にきちんとキャッチーなメロをあてていること*です。それを可能にする背景には、こういった音階と旋律への深い理解力があるのです。",
+      "translation": "菅野洋子以複雜和弦聞名，但真正出色的是，還能在上面寫出好記的旋律；這也仰賴對音階與線條的理解。",
+      "source_sha256": "fd72da72d24fa0a1088c5b0289346e28730b3c3d26eb67de71f1162c258e4ee2",
+      "translation_sha256": "74e1612e37f74edef290ee243142466d73130c548846b5860f26fb794406e773"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        82
+      ],
+      "source": "### ピッチ選択のまとめ",
+      "translation": "### 音高選擇總覽",
+      "source_sha256": "7b6149cdd31afce649d274d78f317d25ee2e9d50c015ea6e9c49c62d4a59ccd4",
+      "translation_sha256": "e88a5c3b2d37f5aa54c57b9354dc3027697e51285a5760b1dd4b758802e63045"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        83
+      ],
+      "source": "改めて、ミ・ラ・シを選択する表現上の基準をまとめておきます。",
+      "translation": "整理 Mi、La、Si 的選擇依據。",
+      "source_sha256": "fa5f6586f2eb0264364c69abea748ac1df75dc41fecca2feac0d738dc5da890d",
+      "translation_sha256": "ee874587a740988fed7d2cfc1a90a7c1cd3b78ed8760d0ebeef964e33f93904f"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        84
+      ],
+      "source": "| 音 | 選択権があるコード | 主な選択基準 |\n| --- | --- | --- |\n| ミ | II<sub class=\"symbol-quality\">SQPROTECTED032TOKEN7</sub>IV<sub class=\"symbol-quality\">m</sub>V<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED033TOKEN</sup>VII | 主調の明るさを保つか否か / ミ-ファの半音関係を維持するか |\n| ラ | I<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED034TOKEN</sup>IIIV<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED035TOKEN</sup>VII | 主調の明るさを保つか否か / ラ<sup class=\"symbol-accidental\">♭</sup>-ソの半音関係を使いたいか |\n| シ | I<sub class=\"symbol-quality\">m</sub>II<sub class=\"symbol-quality\">SQPROTECTED036TOKEN7</sub>IV<sub class=\"symbol-quality\">m</sub><sup class=\"symbol-accidental\">SQPROTECTED037TOKEN</sup>VI | 増2度の響きを利用するか / シ-ドの半音関係を維持するか |",
+      "translation": "| 音 | 可選擇的和弦 | 主要判斷 |\n| --- | --- | --- |\n| Mi | II<sub>SQPROTECTED032TOKEN7</sub>、IVm、Vm、<sup>SQPROTECTED033TOKEN</sup>VII | 是否保留原調明亮；是否保留 Mi、Fa 半音 |\n| La | Im、<sup>SQPROTECTED034TOKEN</sup>III、Vm、<sup>SQPROTECTED035TOKEN</sup>VII | 是否保留原調明亮；是否需要 La♭→Sol 半音 |\n| Si | Im、II<sub>SQPROTECTED036TOKEN7</sub>、IVm、<sup>SQPROTECTED037TOKEN</sup>VI | 是否利用增二度；是否保留 Si、Do 半音 |",
+      "source_sha256": "dbf268682126688999bcf5b19cd6cf3c50d5ef853661a3eed25acf828879e769",
+      "translation_sha256": "e9446eea68aad3ab506525f83408a762b16e05b8aa6ec6435689fc0679f95fb0"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        85
+      ],
+      "source": "ミ・ラ・シのどこにフラットがつくかで7パターンの“借り方”があるわけですが、音階の知識を重視する理論ではその7つの“借り先の音階”それぞれに異なる名前がつけられています。",
+      "translation": "Mi、La、Si 的降低組合，共有七種。重視音階分類的理論，會替每一組來源音階命名。",
+      "source_sha256": "6ec6f22442db201a4eb79acc6e23b4113475181401172588bcd76610411cdf83",
+      "translation_sha256": "580bf5a9d10f666b78e4dc02d3271d7a226d1f44f3d057b2ecc4c8c63878b524"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        86,
+        87
+      ],
+      "source": "SQPROTECTED038TOKEN",
+      "translation": "SQPROTECTED038TOKEN\n\n> [!note] 圖內文字譯註｜借用音階的選擇\n> 依原圖由上至下：\n> - 三個降記號：Natural Minor＝自然小音階。\n> - 兩個降記號：Harmonic Minor＝和聲小音階；Dorian＝多利安調式；Mixolydian ♭6＝混合利底安降六調式。\n> - 一個降記號：Melodic Minor＝旋律小音階；Harmonic Major＝和聲大音階；Mixolydian＝混合利底安調式。\n> <!-- sq-image-note: melody-40-038 -->",
+      "source_sha256": "3989df4d985ecf0e5cfc8eb40c95d48534b76a640263882efd0d331c98b61196",
+      "translation_sha256": "e8eaec9d7f32ff5732a734f61e6f8b086cf253966aeec5905eb3b981101d481a"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        88
+      ],
+      "source": "例えばミ・シだけにフラットをつけて演奏をしたならば、それは「ドリアンスケールからの借用」と解釈するわけです。ただこの段階でもまだ、これを暗記する必要はないと思います。ひっくるめて「パラレルマイナーコード」で十分です。まだまだ知るべきことは他にたくさんありますので、「コミュニケーション上の必要に迫られた時」か「自分の中で明確に言語化して整理したいと思った時」が覚え時かなと思います。コード編VI章では、こうしたスケール名をドンドン学んでいきます。",
+      "translation": "例如只降低 Mi、Si，可解讀為借自同主音多利安。但目前不用急著背，先統稱同主音小調借用和弦即可。需要溝通，或想在腦中精確分類時，再學名稱；和弦篇第六章會繼續介紹。",
+      "source_sha256": "4d4b3b8db6f715f7fa4b3550c95a51dc90f01a9b2e2e776435ce4f9576330258",
+      "translation_sha256": "2125a1e1361f4479636df3bfed133645dfcbf066293c86a610a72b703137fa4a"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        89
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        90
+      ],
+      "source": "今回説明した内容の多くは感覚で十分に分かっていることだったとは思いますが、一度こうして丁寧に見てあげることで、思考がよりクリアになったはずです。歌メロにおいては**ひとつひとつの変位シェルが重要なイベントです**。いかに無駄なバラマキをせず、意思を込めて強力な一発を撃てるか。これもまた、従来「センス」の3文字で済まされてきた部分のひとつです。まず頭で精密に認識し、それを身体に染み込ませることでセンスへと昇華させる。それがメロディ理論の意義です。",
+      "translation": "許多選擇原本已能憑感覺做到，仔細說明後，思考會更清楚。人聲旋律中，**每個變位 Shell 都是重要事件**。不要漫無目的灑變化音，而要讓它有意圖地發揮。先理解，再內化成感受，正是旋律理論的意義。",
+      "source_sha256": "4e6938a00c5abf4b15f7961a1c51ca9fb8d4cb3ac5ce3104297e9d6f408e23ee",
+      "translation_sha256": "7bb12f23ebeb2ba8327af159a4f7f9fe53d2063cf5ce6d814ce30187f349e2df"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        91
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        92
+      ],
+      "source": "- パラレルマイナーコード群では、ミ・ラ・シに選択の余地があり、それ次第でサウンドが変わるだけでなく、構成するラインも変わってきます。\n- 「ラ<sup class=\"symbol-accidental\">♭</sup>↔︎シ」という増2度の段差はキャラクターが強烈なので、使う際には注意が必要です。\n- パラレルマイナーに入る/出る際に増減音程で跳躍することは、展開が急すぎて不自然に響くリスクがあります。\n- コードのサウンドだけでなく、構成したいメロディラインもふまえてミ・ラ・シの変位を調整しましょう。",
+      "translation": "- 借用和弦上的 Mi、La、Si，有時仍可選自然或降低；它們同時改變聲響與可用線條。\n- La♭、Si 的增二度個性很強，需要有意識地使用。\n- 進出借用和弦時，增減音程跳進可能轉折太急。\n- 不只考慮和弦，也要依想寫的旋律線，決定哪些音變位。",
+      "source_sha256": "be54d51b49a06bf6825bc874ebcf03db9f732fd67536fd13ba2fa46ce75cdb93",
+      "translation_sha256": "c0f978c13c0e8947325043456da53394a48adb13b626455ffc6db5ccc4ec4cc1"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T04:01:30.883041+00:00"
+}

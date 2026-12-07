@@ -1,0 +1,577 @@
+{
+  "section": "melody",
+  "unit": 15,
+  "review_notes": [
+    "完整比對 ICD 定義、兩種傾向性、V 和弦上 Do→Si 與雙重解決的例子及註腳。",
+    "將 Perricone 引文由摘要補為完整中譯，保留首要／次要關係與出處。",
+    "2026-12-01：目視核對原圖，新增 7 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/15-body.md": "c3acffc5ce520d852750658ee247916ada218c2ba7022196c0e4ea91e59add5a",
+    "_sources/melody/15-translation-template.md": "d402d8ae27d9a98f15a4fe7c08edb490617c331aae66c39070627099bcd5cfa4",
+    "_sources/melody/15-zh-draft.md": "6ad2bc50722aa64de34113f2b7ca275349ab431df79e25806256453165575540",
+    "03-旋律篇/02-旋律與和弦/zh-TW/15-旋律的雙重位置資訊.md": "ebc18387a0425f3a79b66934cf6a4d4c3430fe358f5298103993dfc4e4c09be8"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.617415+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/15-body.md",
+      "sha256": "c3acffc5ce520d852750658ee247916ada218c2ba7022196c0e4ea91e59add5a"
+    },
+    "template": {
+      "path": "_sources/melody/15-translation-template.md",
+      "sha256": "d402d8ae27d9a98f15a4fe7c08edb490617c331aae66c39070627099bcd5cfa4"
+    },
+    "draft": {
+      "path": "_sources/melody/15-zh-draft.md",
+      "sha256": "6ad2bc50722aa64de34113f2b7ca275349ab431df79e25806256453165575540"
+    },
+    "published": {
+      "path": "03-旋律篇/02-旋律與和弦/zh-TW/15-旋律的雙重位置資訊.md",
+      "sha256": "ebc18387a0425f3a79b66934cf6a4d4c3430fe358f5298103993dfc4e4c09be8"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい言葉を知る*」回です。",
+      "translation": "這一回要*認識新的用語*。",
+      "source_sha256": "cb5fda474041e7ea291ec2ee8dfbf4efa44dc5f0597d32be6068d05573fdf0f4",
+      "translation_sha256": "53fa70cf43777e244b6a75502e60de654f07062859c8042d96e20d46ba6986e5"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "前回に引き続き、コードとメロディの関連性について論じます。作曲の根本を成すコンセプトですから、ジャンルを問わず最重要です。",
+      "translation": "延續上一回，繼續討論和弦與旋律的關係。這是作曲的根本概念，不論什麼曲風都非常重要。",
+      "source_sha256": "2eda51469f19270ce57dad34a153bfd1b4aec9ed8e71c7013cb3dc3c67b993a2",
+      "translation_sha256": "99b409e184fb635b2a2f8bb25da69e9e548317bab0161e4b2e5bb23beffb0560"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”100,100,100,100,100,100,100″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop、爵士、古典、影視配樂、電子、流行、搖滾均為 100。",
+      "source_sha256": "731b69e2db79cf1f959648e6dbed28c71b02cf9d4b0bba5bcbcd63632451d3c4",
+      "translation_sha256": "c3ea249e5d643f89ecfe026ab276b2bf7490fe82d765461dc04abf4dc816bfc0"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "前回の内容では、メロディの音がコード基準で見たときに奇数度なのか偶数度なのかが重要という話でした。",
+      "translation": "上一回提到，從和弦角度看旋律音時，它位在奇數度還是偶數度，是很重要的差別。",
+      "source_sha256": "f82da049ac455a8b9436497b6a80c2b0ac164f22dff0b0ab454d9f5a90db9c40",
+      "translation_sha256": "d15d3a1a9a811376e91706abcb235f8adfb43ac031087a77cdf7877c41fafc0a"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5,
+        6
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜相對和弦的位置與混濁感\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。圖中根音、三度、五度、七度下方「濁りなし」＝沒有混濁；二度、四度、六度下方「濁りあり」＝有混濁。此為原圖的概括分類。\n> <!-- sq-image-note: melody-15-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "0590209db9b7adad7e9975fc50df515b35fb28633b495d1259085a66f83fa331"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "2・4・6度は、本質的に濁りを生む度数です。7度も濁りを生みますが、この3つと比べると許容度の高い濁りで、ジャズ系理論では7度までを基本の音に含めます。だからコードに対して1・3・5・7度の位置にいる音はいくら伸ばしたって大丈夫なのですが、2・4・6度はその濁りがもつ効果を理解して使いこなすことが、“垂直的”な作曲では重要になります。",
+      "translation": "二、四、六度本質上都會產生混濁。七度也會，但相較之下更容易被接受，因此爵士理論會把七度也納入基本音。依這套分類，一、三、五、七度可以安心延長；至於二、四、六度，就需要理解它們的摩擦會帶來什麼效果，才能在垂直型創作中妥善運用。",
+      "source_sha256": "91a9c296217307047ba467313c88924acd6b672eb4f1fc8db0e20f2c1affed73",
+      "translation_sha256": "f8f0686c2154e136e3850dee97cd8defd031bed08a426c98b09cf4042311db2b"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "## 1. 傾性への影響",
+      "translation": "## 1. 對傾向性的影響",
+      "source_sha256": "ef405533aa336a24cbf6d291e42b2c8b718330153c4586c7184b3e85af70bb1c",
+      "translation_sha256": "b885043978e95b7064720223f30c45bac0703cc4f04add05ec0bb138f0550097"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "I章の間からずっと、「傾性は背景のコードによっても変化する」という話をしてきました。それをそろそろ明らかにしていくときです。メロディとコードが重なるとき、メロディがコードの基本的な構成音である１・３・5・7度の音になっていれば、それはもちろん綺麗にコードと馴染みます。逆にそうでない度数の場合は濁りが生まれ、不安定な状態となり、隣接する特定の音に解決することでより安定が得られる状況になります。すなわち、**傾性が高まる**ということですね。",
+      "translation": "從第一章開始，我們就一直說，傾向性也會隨背景和弦而改變。現在該把這件事說清楚了。旋律音若是和弦的一、三、五、七度，自然容易融入聲響；如果不是，就會產生摩擦與不穩定，移到某個相鄰音後才更安定。也就是說，**傾向性提高了**。",
+      "source_sha256": "bc7afd810656ad0665ed03065fb63ef149e3e277c22e62365847c421b7480653",
+      "translation_sha256": "391b786014a20b3194da3b44ff1cecd3a48872cf54c1ca1470d70ddd5d2499de"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜和弦位置對傾向性的影響\n> Root＝根音；3rd＝三度；5th＝五度；7th＝七度；2nd＝二度；4th＝四度；6th＝六度。這些是旋律相對於和弦根音的音程位置。左側「傾性を弱める」＝減弱傾向性；右側「傾性を強める」＝增強傾向性。七度另以中間色表示。\n> <!-- sq-image-note: melody-15-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "d6a55c1034242cf3e34f0d08498bba0295fe67530adcb08d667cd29d3fd46e55"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        12
+      ],
+      "source": "本来は傾性が強い音であっても、それがコードにとって奇数度になっていれば、その間は解決への欲求は低まる。逆に、本来は傾性の小さい音でも、それが偶数度になっていると傾性が高まります。その“高まり具合”は、また2・4・6度それぞれで違いますし、背景のコードがどのコードなのかによっても変わります。",
+      "translation": "原本傾向性很強的音，如果恰好是和弦的奇數度，在這段時間裡，解決的需求就會下降。反過來，原本傾向性弱的音，若變成偶數度，傾向性便可能提高。提高多少，也會因二、四、六度而異，並且受到背景和弦種類影響。",
+      "source_sha256": "0b9d003e4ea5ad5720406ab542d43211bd42da0b2a6b146632c4ef50f9e1966b",
+      "translation_sha256": "fc6d827b1b8b5806f52103614df69a250e8a5583f7caa31b257000151f35cddf"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        13
+      ],
+      "source": "#### 奇数と偶数",
+      "translation": "#### 奇數度與偶數度",
+      "source_sha256": "140088620e9315249962d111cbe200a66f2103012679bf67be946f9a8c7f249d",
+      "translation_sha256": "6411fd61389a63066555369e2a3d23df524ae368be686a08ca56f3e481637186"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        14
+      ],
+      "source": "ですからこうしてみると、コードの中での度数が**「奇数」か「偶数」かでクッキリとポジションが分かれる**ということになりますね。すごく簡単にいえば、「奇数」の方がメロディづくりの骨、基本になって、「偶数」の方はちょっと応用的ということになります。",
+      "translation": "因此，音在和弦中的位置，會因**奇數度或偶數度而明顯分成兩類**。簡單說，奇數度比較像旋律的骨架與基本材料；偶數度則偏向進一步的應用。",
+      "source_sha256": "2e5581915f288fd031afea54e1f1b03fc9ca550e77915b48cc7488369513cfd5",
+      "translation_sha256": "817d95ef11fc072d1d0d60ae3867ef730fae4407352ef1abe29bffbefba02b7b"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "#### ２つの傾性",
+      "translation": "#### 兩種傾向性",
+      "source_sha256": "11bd90b923e5db854683266150595a0c971b5dde3aefb91691f4ac817a407a11",
+      "translation_sha256": "fce79434cf8f463d4d6b9849848a088587f6bfacfc51987a260f29a3441e64a4"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16
+      ],
+      "source": "また見方を変えると、これは傾性の源となるものが2つ存在しているということでもあるわけです。英米系のクラシック理論では、実際に「*旋律的傾性(Melodic Tendency)*」と「*和声的傾性(Harmonic Tendency)*」という2種類の語でもって区別するものもあります[^sq-1]。",
+      "translation": "換個角度，這表示傾向性有兩個來源。有些英美古典理論，會區分為*旋律傾向性（Melodic Tendency）*與*和聲傾向性（Harmonic Tendency）*[^sq-1]。",
+      "source_sha256": "483222d2b97423d6d43ff28488f1fba01d34dd9cbf078f4517ed556222858916",
+      "translation_sha256": "cfab8f9bbbc0fc6cd91c5d99132942b89f37217a66134f9c64dd511e292504be"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        17
+      ],
+      "source": "ですからそのように、2つの基軸があると考えてもいいでしょう。自由派でも、そのような区別をした方が便利な場合は、この用語を使っていきたいと思います。",
+      "translation": "我們也可以把它們看成兩條不同的判斷軸。自由派在需要區別兩者時，也會採用這組名稱。",
+      "source_sha256": "a3ec9764fe1c08044cb32bb12a816a331ac692a31934e05eaa73c25a82d793ca",
+      "translation_sha256": "612d0902c9694ef2ca9d03513446ac2c026956781b27a6e40d2977ec405d92cb"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "### コード内ディグリー",
+      "translation": "### 和弦內音級",
+      "source_sha256": "fd7aef27bd42ccf84002ec696ce78c3a861cc5e87f0f943e8c85b97f91d5d357",
+      "translation_sha256": "847d3d74debf151022e03dfa03e080e54d01d0e6ac00a63675df50ab89dafc8b"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "そんなわけで、コードのルートに対してメロディが何度の場所にいるか？ というのは、メロディを分析したり構築したりにあたってとても重要なこと。  \nしかしながら、この「*メロディの、コードのルートに対する位置*」に相当する用語が、一般的な音楽理論には存在していません。",
+      "translation": "分析或創作旋律時，「旋律音相對於和弦根音是幾度？」非常重要。然而，一般音樂理論裡，沒有一個恰好對應*旋律相對於和弦根音的位置*的通用名稱。",
+      "source_sha256": "afd7dd81b3c45377180e4971593e5b8a2e850ad9a56e2b76426089cc85f9c77d",
+      "translation_sha256": "ed5ce235198e1820cfe2bc203c6f64ed2794aac0bb67786d70b930d8c3c1a3b1"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "調の中での相対的な位置であれば、第Ⅰ音、第Ⅱ音…という「*スケール・ディグリー*」がありました。そこで、それに倣う形で「コードのルートに対するメロディの位置」のことを自由派では「**コード内ディグリー<sub class=\"eng\">In-Chord Degree</sub>**」と呼ぶことにします。短くしたい時は、英語のイニシャルをとって「ICD」と呼びます。",
+      "translation": "調內的相對位置，已有第一音、第二音等「音階音級（Scale Degree）」的說法。仿照這個概念，自由派把旋律相對於和弦根音的位置，稱為**和弦內音級（In-Chord Degree）**，簡稱 **ICD**。",
+      "source_sha256": "e6cf6c0e40303cd2e6f94346b2a4f09ab23b4663ec2947e4a4f73b348614f2d1",
+      "translation_sha256": "888438efda11d9b5d7bbfbeeefe024fd7ae812f63ed60adecc0eea6d6c579aa6"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜和弦內音級\n> ICD＝和弦內音級（In-Chord Degree）。數字表示旋律相對當下和弦根音的位置；超過七度後，跨八度回到 1。\n> <!-- sq-image-note: melody-15-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "59059aad7167bd4b45a11614f420361fa6d775d8ced9dc5aa6f5bfb04529e2e8"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "こういうことです。オクターブの上下は考慮しませんので、ICDは最大で「7」まで。その上はまたICD1に戻ります。",
+      "translation": "如圖所示，ICD 不計八度高低，最多記到 7，再往上就回到 ICD 1。",
+      "source_sha256": "e8b55cde7cd002202cabfeb0e54f97b10d18924412d0b400465cca10995ed698",
+      "translation_sha256": "560298d295fd7010874867440f6d7c01813f713ddeab37b0cf4b0087790742ab"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "- *コード内ディグリー(ICD)*  \n  コードのルートに対するメロディの相対位置。度数で表す",
+      "translation": "- *和弦內音級（ICD）*：旋律相對於和弦根音的位置，以音程度數表示。",
+      "source_sha256": "f4ccedbcd5d1a3f13f761b2bd10e5fd8b9221c3bb709ac672521698a509e906a",
+      "translation_sha256": "b05d308354a61daced2766eabaa5853b8a1c9da520e23c2d2a231e053636c25a"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "スケール・ディグリーは水平的な作曲をするにあたって重要なファクターであり、コード内ディグリーは垂直的な作曲をするにあたって重要なファクターとなる。この２つをきっちりと分けて考えることで、メロディの構造はとても分かりやすくなるのです。",
+      "translation": "音階音級是水平型作曲的重要依據；和弦內音級則是垂直型作曲的重要依據。把兩者清楚分開，旋律的結構就容易理解多了。",
+      "source_sha256": "e8be4f2e03d7bf9c716eb4fcefccb5b8b8a67bdec5d50d44d27c4f4c7fd94be3",
+      "translation_sha256": "6eeca03733a4659f958eb0ec7a30126fb771de982fc86f0764b1b90925e283b0"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "## 2. 水平と垂直の二重構造",
+      "translation": "## 2. 水平與垂直的雙重結構",
+      "source_sha256": "b531955cf2354e617966b04e32d6da6b267e9339ee6ad01c78f14964dcea869f",
+      "translation_sha256": "3b850c4dd13cc60f46686f2ab4d9eced309eb1e0ef2b5296976ca8899ec2abee"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "ですからこの段階で、ちょっと大事なコンセプトを説明せねばなりません。メロディの位置情報には、調の中心音からの距離である「スケール・ディグリー」と、コードのルートからの距離である「コード内ディグリー」の２つがあって、**メロディがもつ最終的な「安定感」や「解決感」といった性質は、その2つのコンビネーションによって決まる**ということです。",
+      "translation": "這裡必須掌握一個重要概念：旋律有兩種位置資訊。一種是相對於調性中心的音階音級，另一種是相對於和弦根音的和弦內音級。**旋律最後呈現的穩定感、解決感等特性，是兩者共同作用的結果。**",
+      "source_sha256": "71113b171bbd6e42c205c79c3b04f81f2377b02ab19b853934f795f3d51c4db5",
+      "translation_sha256": "e64be652e20d1dda43ede3d918d8ed83d1e959faa20e1fff92231fd930dffb66"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "この考え方は、コードだけを論じる「コード理論書」にはおそらく載っていないでしょう。でも、メロディメイクまで包括的に扱う最新の理論書では、実際にそこまで言及がなされています。",
+      "translation": "只談和弦的理論書，未必會討論到這裡；但綜合處理旋律創作的理論書，確實會提到這種關係。",
+      "source_sha256": "d548c4030366c6ba3bdcc9b9eb45cd49f23044b6bb6545d0105720d5c88eaed7",
+      "translation_sha256": "37438d7c27e457eac6705581855cc989db69dc5a9c59ca7e5b20677298c75111"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "> You, as a songwriter, must be constantly cognizant of these two relationships: (1) melody’s primary relationship to the tonal center, and (2) melody’s secondary relationship to the chords. These two relationships cause many of the complexities and subtleties that we, as listeners, find delectable.\n>\n> あなたはソングライターとして、次に挙げる2つの関係性について常に意識しなければならない : (1)メロディのトーナルセンターに対する第一の関係、そして(2)メロディのコードに対する第二の関係。この2つの関係性が数々の複雑性や機微を生み出し、それこそがリスナーを楽しませるものなのだ。\n>\n> Perricone, Jack. [Great Songwriting Techniques](SQPROTECTED008TOKEN) (p.150). Oxford University Press. Kindle 版.",
+      "translation": "> 身為歌曲創作者，你必須時時留意這兩種關係：（1）旋律與調性中心之間的首要關係，以及（2）旋律與和弦之間的次要關係。這兩種關係產生了許多複雜性與細膩變化，而這正是我們身為聽眾所津津樂道的。\n>\n> Perricone, Jack，[Great Songwriting Techniques](SQPROTECTED008TOKEN)，第 150 頁，Oxford University Press，Kindle 版。（引文中譯）",
+      "source_sha256": "55800f58969a0730c0017b0327c689c58cd8718177a4b4c3bf4354afe6e6b1de",
+      "translation_sha256": "5d6400857b3ca6442fe64309a8185e0b83d9d9f7f48404a300658ff91f5649a3"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "実際に「2つの関係性」というのがどんな風に現れるのか、実際のコードとメロディで見てみましょう。",
+      "translation": "接著用實際和弦與旋律，看看兩種關係如何同時出現。",
+      "source_sha256": "12683734e637633ccbdbb2da4b639a2b70946e705703660f64b5cc050c5a46ec",
+      "translation_sha256": "f8a32225f5934c74ff94e818b0b1b9ec6c8131fcc655b9467ed8867a7fdad46d"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "### アプローチ・ノート",
+      "translation": "### 趨近音",
+      "source_sha256": "67cd86e942e355a68cbcd3b74ed5a334936356ef2ea1343f903b9d0b6a676e9d",
+      "translation_sha256": "0de043a9298bdd4fba757ac989b1bfb2bfa71c9ff4d1438210c6131858ed5414"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "そうすると、I章では「水平」の目線で「シはドへ、ファはミへ解決させるのが最も基本的な形」と説明したわけですが、**「垂直」目線で考えた場合には一概にそうとも言えないわ**けですね。例えばコードがVの時は、シの方がコードの一員であって、3<sup>rd</sup>というコードにとって極めて重要な役割を担う主要メンバーですから、コードがVである限りはシは全く解決を必要としません。むしろドの方が、コードの響きからすると邪魔者です。",
+      "translation": "第一章從水平角度說，Si→Do、Fa→Mi 是最基本的解決。但**從垂直角度看，卻不能一概而論**。例如和弦是 V 時，Si 是重要的和弦三音；只要和弦維持 V，Si 本身完全不需要解決。反而是 Do，會干擾這個和弦的清晰聲響。",
+      "source_sha256": "59dcc672dafc4281eecbb25b55df03e250276410e9a5cf351ff087891d2ad9a6",
+      "translation_sha256": "aa70dc0bce014671acf1f79d6f4950bf2bfb8eb20bf5090e0a9305f79229e0a1"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33,
+        34
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜水平與垂直的角色衝突\n> 左側：「要我解決？蛤？現在我可是主角耶。」右側：「就算說我是穩定音，這種身在客場的違和感也太強了……」\n> <!-- sq-image-note: melody-15-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "18494c3b8cae5d917084a0afcfb23151f79706872cf47f7b72726aa38698b523"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        35
+      ],
+      "source": "こんな風に、コードという舞台に立つメロディという役者…のようなイメージで、より精密に状況を分析します。このような場合、普段とは立場が逆転して、ド→シと進めば音響的にスッキリと「解決」することになります。",
+      "translation": "可以想像，和弦是舞台，旋律是站在上面的演員；換了舞台，角色的處境就不同。此時平常的立場反轉，Do→Si 反而能讓聲響清爽地「解決」。",
+      "source_sha256": "757f7f325cd923db027fb1304121b647247cffc740afb0b4748319b045cbc79a",
+      "translation_sha256": "cbc7c2d306e01cd6e4e544e81b5344510ee03d4dd1988b29b069e64e2a74bce4"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜垂直的解決\n> 「（垂直的な）解決」＝「垂直關係上的解決」，表示旋律相對當下和弦的關係獲得解決。\n> <!-- sq-image-note: melody-15-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "38053f52ccd2b7df70dc82e27693eaea3ad3534e578637a503a52bf7797406e4"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        38
+      ],
+      "source": "さほど長く伸ばさずに隣接するコードトーンへと解決させた場合には、その音を**アプローチ・ノート<sub class=\"eng\">Approach Note</sub>**と呼びます。",
+      "translation": "如果一個音沒有停留太久，便移到相鄰的和弦音解決，就可以稱為**趨近音（Approach Note）**。",
+      "source_sha256": "9345e5a5a6bb43d3b5a6ed99563f38d763c9f20066d1a0c038528585bb15068e",
+      "translation_sha256": "b7311d4bce10d4c7a7c9b814149d8e9a129ece009fbc6b71e009d830027f4af4"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        40
+      ],
+      "source": "Approachは「接近・接触・到達しようとする」という意味の英単語。コードトーンへと向かっていく音なので、アプローチ・ノートと名付けられました。垂直性を大事にして、あまりサウンドを濁らせたくない場面では、偶数度の音はアプローチ・ノートとして用いるのが安心だと言えます。",
+      "translation": "Approach 有接近、靠近、朝目標而去的意思；這些音朝著和弦音移動，因此得名。當你重視垂直協調、不希望聲響太混濁時，把偶數度當成趨近音使用，是比較穩妥的方式。",
+      "source_sha256": "1629d91d066302457b40192e4c8f6d858bf41749ad6412321f475bf7e0ce72ad",
+      "translation_sha256": "a9802ed6dc151b2ac124b7adf899ffc2e052acc957fc1d625f96815437fd9b91"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        41
+      ],
+      "source": "### 二重構造",
+      "translation": "### 雙重結構",
+      "source_sha256": "6de6566dbadf3b6c100c487a34179006e1da94f312eb6312ff697b7084c621df",
+      "translation_sha256": "b3e4d6cf433a6233f30f7abc59ab84bbec59a7fcddef8227805f3df46eb2f4b7"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        42
+      ],
+      "source": "そういうわけで、メロディというのは「水平」「垂直」両方の目線を合算して分析する必要がある。例えば「Cメジャーコード上でのファ→ミ」なら、*水平で見ても垂直で見ても強い「解決」をしています*。",
+      "translation": "因此，分析旋律時，要把水平與垂直兩種視角合起來。例如 C 大三和弦上的 Fa→Mi，*從兩個角度看，都有很強的解決感*。",
+      "source_sha256": "8b598038be76bdc357105bd9758aa6c69cf79be25d97fdb967933e2abe42fa33",
+      "translation_sha256": "a2f1285782fe62aa4a3f5d42c16b3bb8650bf4c85707bb3a5073adc25c7272a8"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        43,
+        44
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜水平與垂直分析的組合\n> Horizontal Analysis＝水平分析；Vertical Analysis＝垂直分析；Chord Function＝和弦功能。\n> - 水平：第四音（強傾向性）→第三音（低傾向性）。\n> - 垂直：四度（強烈混濁）→三度（清澈）。\n> - 和弦功能：Tonic＝主功能。\n> <!-- sq-image-note: melody-15-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "a8a6eee7fbe48fdb08427eac4d01859e492915f6f33fd472fa3c7dcadb2cfd30"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45
+      ],
+      "source": "だからこの動きは、「とびっきりの解決感」があるわけです。コードの機能自体もトニックですしね。逆に、水平的な解決と垂直的な解決が衝突するパターンだってあり得ます。例えば「Gメジャーコード上でのシ→ド」とか。",
+      "translation": "這就是它特別有解決感的原因，而且和弦本身也屬於主功能。反過來，水平與垂直的解決也可能互相衝突，例如 G 大三和弦上的 Si→Do。",
+      "source_sha256": "617e943a53aa723502fa680b407ea5876b626854a733c067fc8eeadc87c1e08e",
+      "translation_sha256": "c1960b9619653c68fa1d85c331eff5f2ea06f924b61055645707a36abe22740f"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46,
+        47
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜兩種解決方向不一致\n> Horizontal Analysis＝水平分析；Vertical Analysis＝垂直分析；Chord Function＝和弦功能。\n> - 水平：導音（強傾向性）→主音（無傾向性）。\n> - 垂直：三度（清澈）→四度（強烈混濁）。\n> - 和弦功能：Dominant＝屬功能。\n> <!-- sq-image-note: melody-15-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "8850dc646e43b6c42b3629288b4e09a68a237dcb2c7d07fb8dcc3004ec437255"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        48
+      ],
+      "source": "I章でやったような目線で言えば、導音から主音への流れは定番の動き。でも、垂直的な目線で見ると、「濁りの4度」に進むことになるので、「メロディラインは解決したが響きは濁っている」という状態になります。もちろんそれがダメということではないですよ。むしろ、*このコンビネーションを考えることで、さらに微細な解決感の調整が出来る*と思ってもらった方が、実践的ですね。",
+      "translation": "從第一章的角度，導音走向主音是典型解決；從垂直角度，卻是走向帶摩擦的四度，形成「旋律線解決了，整體聲響卻更混濁」的情況。這並不代表不好。更實用的理解是：*考慮兩者的組合，就能更細緻地調整解決感*。",
+      "source_sha256": "9de6cc472d6468c4fc699673c98b5ad7cc405afe113cf5a615a76e0dfaddca36",
+      "translation_sha256": "3317defefd03302918ad7cb7907ded313dbbcee830e806b89c4092c13baff0cc"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        49
+      ],
+      "source": "**スケール・ディグリーと、コード内ディグリーがもたらす、二重の位置情報。それによって生まれる総合的なサウンドの質感**。これは、メロディが生む曲想に関する、かなり核心的な部分です。この「二重の位置情報」が生む音響のパターンがどれくらい身体に染み付いているかというのが、メロディ作りのセンスへと直結していきます。「カーネル」だけで突き進んできたⅠ章と比べると、やはりこのⅡ章は格段に上級レベルです。",
+      "translation": "**音階音級與和弦內音級形成雙重位置資訊，兩者共同決定聲響的整體質地。**這是旋律表情的核心。對這些組合的聲響有多熟悉，會直接影響旋律創作的敏銳度。比起只依靠 Kernel 推進的第一章，第二章確實更進階。",
+      "source_sha256": "af77832f203e4d1544511d8b3099a5f51b77c1d59106896facb48cc1853fc09f",
+      "translation_sha256": "20aeec8d1837970829f53f619f9937b0eec6d36b6d093dea9f0797c088fd89ed"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        50
+      ],
+      "source": "II章ではI章とは対照的に、この「垂直」目線を中心にしてメロディを理論化していきます。",
+      "translation": "接下來，第二章會和第一章形成對照，以垂直視角為主，建立旋律的理論。",
+      "source_sha256": "c96b9303c5a77fde75c4be07d4011cb675119a47b1f4d2a16d76415ab4738746",
+      "translation_sha256": "03f5734c408cbd62d1a8da2555564d54ad96f385c34cb69f1c7ab9a37c61855e"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        51
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        52
+      ],
+      "source": "- 「コードのルートに対するメロディの位置」のことを、自由派では「コード内ディグリー(ICD)」と呼びます。\n- 傾性は、コード内ディグリーが何であるかによってさらに影響され、その重なりが最終的な傾性を決定します。\n- ICDが奇数なのか偶数なのかでまず大きく性質が分かれるということを覚えておくとよいです。",
+      "translation": "- 自由派把旋律相對於和弦根音的位置，稱為和弦內音級（ICD）。\n- 原本的傾向性會受到 ICD 影響，兩者疊加後，形成最後的傾向性。\n- 先記住 ICD 是奇數度還是偶數度，通常就能掌握一個重要的性質差別。",
+      "source_sha256": "9551e9d6f3d8962cbded75c33bb4e46045c0e4bf28ada2ee286aef88ed0f2e38",
+      "translation_sha256": "4a21135e6a50fef04dfd71c4d804f0be1568d4fac8b53bba71201037f52cb838"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        53
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        54
+      ],
+      "source": "[^sq-1]: F.H.Shepard “Harmony Simplified” (1896) / Kofi Agawu “Music as Discourse: Semiotic Adventures in Romantic Music” (2014) / Richard N. Kahn “Fundamentals of Music: A Modern Approach” (2012)  \n    など",
+      "translation": "[^sq-1]: 例如 F. H. Shepard《Harmony Simplified》（1896）、Kofi Agawu《Music as Discourse: Semiotic Adventures in Romantic Music》（2014）、Richard N. Kahn《Fundamentals of Music: A Modern Approach》（2012）等。",
+      "source_sha256": "71ecd3cbe8d00fa731d0e03b0925654352b6dc8c63e749f9c4b7dd065f0411dc",
+      "translation_sha256": "e6bf9d5b792c2b8d5d46bede639f6661768e99505e58b937a7e053890ea1633a"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:25:31.400138+00:00"
+}

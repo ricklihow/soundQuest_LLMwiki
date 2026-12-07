@@ -1,0 +1,798 @@
+{
+  "section": "melody",
+  "unit": 46,
+  "review_notes": [
+    "逐段讀取日文及台灣華語全文，核對定義、適用條件、音階音程、和弦、範例與全部註腳。",
+    "補回原文被概括的歌詞定位、定義分段、比較條件及比喻細節，保留作者觀點與不確定性；詳見 melody-review-batch12.json 或 melody-review-batch13.json。",
+    "2026-12-03：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/46-body.md": "3bbdcba35906568bc895caf5cc98149d07e7fddd21eded86e4637dfff4f85e59",
+    "_sources/melody/46-translation-template.md": "8373f95608f3dbf377be53c81075538c742ec02ce2a2893f0913f1cffeb4fd94",
+    "_sources/melody/46-zh-draft.md": "f44d7b73cfd065f346e26efdb2066c07e086fd0b54b7628b4f7a9729d0afc277",
+    "03-旋律篇/05-和聲配置解析/zh-TW/46-詳細度數與Shell傾向性.md": "f7ef7399ccb2dce5e6815f2cd466e2801289752d58773ee1f141b7bad3336f1d"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.937061+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/46-body.md",
+      "sha256": "3bbdcba35906568bc895caf5cc98149d07e7fddd21eded86e4637dfff4f85e59"
+    },
+    "template": {
+      "path": "_sources/melody/46-translation-template.md",
+      "sha256": "8373f95608f3dbf377be53c81075538c742ec02ce2a2893f0913f1cffeb4fd94"
+    },
+    "draft": {
+      "path": "_sources/melody/46-zh-draft.md",
+      "sha256": "f44d7b73cfd065f346e26efdb2066c07e086fd0b54b7628b4f7a9729d0afc277"
+    },
+    "published": {
+      "path": "03-旋律篇/05-和聲配置解析/zh-TW/46-詳細度數與Shell傾向性.md",
+      "sha256": "f7ef7399ccb2dce5e6815f2cd466e2801289752d58773ee1f141b7bad3336f1d"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "これはII章の段階で既に述べたことですが、ある音の伸ばしやすさは、カーネルとシェルの両面から影響を受けます。そして状況によっては、カーネル面の解決とシェル面の解決が「競合」することもある。",
+      "translation": "第二章已提過，音能否舒服延長，同時受到 Kernel 與 Shell 影響，有時兩者的解決甚至會衝突。",
+      "source_sha256": "d69ba0f84e2b09f66acedc798c98a3c098ffd9f1acbcd886495bbd6b07170eac",
+      "translation_sha256": "6f93b3486be20d1d6729e28bf0c5fc054adad204c37d58867634fb63c3c64b73"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1,
+        2
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜原質、表質與和弦功能\n> Kernel＝原質：Supertonic（上主音）→Tonic（主音）。Shell＝表質：五度→四度。TDS＝主／屬／下屬的功能分類；本例維持 Dominant（屬功能）。\n> <!-- sq-image-note: melody-46-000 -->",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "37a74651fd530a73bf662d025f1dab0a50a030e3602e9967fa7acf3ed295f099"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        3
+      ],
+      "source": "これまで「傾性」といえば基本的にカーネルのもつ傾性を指しましたが、今後はここをしっかり区別するために、それぞれ**カーネル傾性<sub class=\"eng\">Kernel Tendency</sub>**、**シェル傾性<sub class=\"eng\">Shell Tendency</sub>**と呼び分けることにします。",
+      "translation": "過去說傾向性，多指 Kernel。為了清楚區別，接下來稱為 **Kernel 傾向性（Kernel Tendency）**與 **Shell 傾向性（Shell Tendency）**。",
+      "source_sha256": "4d40e1d7229ca2fb41c155b41372c46385b911897760c43b5a6df35b13369638",
+      "translation_sha256": "c3be9ac06c04d902ba7c2c5d447e52a5d05482d2830e0f9865c4d1d0b6a2b6e5"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        4
+      ],
+      "source": "カーネル傾性についてはもうお馴染みですが、その一方で**シェル傾性についてはさほど言及してきませんでした**。「傾性音でも、それがコードトーンであれば伸ばしやすい」くらいの話しかしていませんね。ハーモナイズ論を進めていく前に、ここもまた整理しておく必要があります。",
+      "translation": "前者已熟悉，後者卻還沒充分整理，主要只說過「即使本來有傾向，只要是和弦音，就容易延長」。深入配和聲前，先把它說清楚。",
+      "source_sha256": "cd4591356bb3a56c5b4e42b354c8dba9f18457684ce07f1a9002b756d56334a3",
+      "translation_sha256": "f2941e11e2eb00496cf6392aeac731606652cc084e255b2ce642a2ee0fa32592"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        5
+      ],
+      "source": "#### 度数の表記について",
+      "translation": "#### 音程記號",
+      "source_sha256": "a6887cfdc1cd5a28a89f49187591f2ce2bfbe7392f62eccc0dfd3d0c435e03a9",
+      "translation_sha256": "3caff9595bcef7142ebf660d58b17a681a5980423c4fcc701f593c63d1316fdc"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        6
+      ],
+      "source": "この記事からは、詳細度数を用いたシェルの説明をたくさんするので、記号を用いたシンプルな表記を採用していきます。",
+      "translation": "本篇起常用完整音程，因此採簡潔記號。",
+      "source_sha256": "5e3e49b6247a8738f805224782812ed4c0fca9d9f3d6af2dd9e071a85396a657",
+      "translation_sha256": "9b3cf136cf30a4157a8355e7f4b1ae01ba0e4aa89882a0656f3d7d5b89a9498f"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        7
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        8
+      ],
+      "source": "「増」は「+」、「減」は「o」で表されるということを思い出しておいてください。",
+      "translation": "記得增用 +、減用 o。",
+      "source_sha256": "df7ff69ff42dbe628a4cf13f4189a89d6e96648799e8f4823adb8fecf9474be2",
+      "translation_sha256": "ffe7c9af2c3441277b2a511665b721974f024960d0a47c4001f5ec1740a95e52"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        9
+      ],
+      "source": "## 1. シェル傾性とは",
+      "translation": "## 1. 什麼是 Shell 傾向性？",
+      "source_sha256": "ca84fd35140e46425eb4771f7042c24d5f81a207bcff6eaebbcbec71e9ae65e6",
+      "translation_sha256": "5dfdaa3b2a49036a9552e363b8133a58b9759ac2cd907ee8b4763fc202cbc9c6"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        10
+      ],
+      "source": "シェルの本質は、「コード」というより「*ベース*」との位置関係です。それゆえ「シェル傾性」を考えるにあたっては、コードクオリティを抜きにしてベース音との**直接的関係性**がまず重要で、それがシェル傾性の多寡の第一基準となります。「コード目線」と「ベース目線」では何が違ってくるのか? 具体例を使って説明していこうと思います。",
+      "translation": "Shell 的起點，與其說是和弦，不如說是*相對低音的位置*。因此，先不看和弦品質，兩音的**直接關係**就是第一層判斷。",
+      "source_sha256": "1e02a97d8ef7d9347f1349625c84a9c40895371e082707a03062490c90649525",
+      "translation_sha256": "72aae0b7ef35861c6f65864e9727885ef7ac89f3ab942bc4dbf62af887d4754c"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        11
+      ],
+      "source": "たとえばV<sub class=\"symbol-quality\">7sus4</sub>においてはソ・ド・レ・ファの4音はみな「コードトーン」ですが、その立場は平等ではありません。ソ・レ・ファの3人はノーマルな奇数シェルで、対するドだけが「サスペンドした4度」という*特殊な役割*を持っています。そしてドがシへ進むことによって聴き手は「解決感」を得ることができる。",
+      "translation": "例如 V7sus4 的 Sol、Do、Re、Fa 都是和弦音，角色卻不同。Sol、Re、Fa 是一般奇數度，Do 則是懸起的四度；當它走 Si，就有解決感。",
+      "source_sha256": "56b6d64855470dd0b531ef6cec068f273b9e7a6d981ec8ff99879ad60851b092",
+      "translation_sha256": "f219ad497952e14a3832de6dc3b7a96934a93586aced3b0e6b6b19e86a532c6d"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13
+      ],
+      "source": "このような場合、ドの音は「sus4」というコードクオリティにとっては「核となるコードトーン」ですが、シェル論においてはそれよりも「ベースと緊張関係にある」という点に着目し、このドは、**ソというベース音に対して傾性を有する**と解釈するのです。",
+      "translation": "Do 對 sus4 而言雖是核心成員，Shell 理論仍注意它與低音的張力，認為它**對低音 Sol 有傾向性**。",
+      "source_sha256": "9c4c7dba41f55c2b85dd14553ee5f3ab2869fdd987b4dc7d1e9b2cd5be95c84e",
+      "translation_sha256": "790397f78cd579309388133ab43b244ae833c7c65709e3f15a34b55959c27a47"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        14
+      ],
+      "source": "## 2. シェル傾性の増加",
+      "translation": "## 2. Shell 傾向性的增加",
+      "source_sha256": "46f5ed4c78833946283b71df1bbc79b5f1d31b285f125f702d264a8aae65a862",
+      "translation_sha256": "47f773862a8da0519ec36eec8444620ce14cd4f62deada20f59936b88a25c122"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        15
+      ],
+      "source": "ただもちろん、V<sub class=\"symbol-quality\">sus4</sub>とV<sup>(11)</sup>とでは、ドの伸ばしやすさは違いますよね。これについては、「*追加でシが加わった段階でソとシが結束し、ドが邪魔者であると明確に認識されることによって傾性がさらに高まる*」と捉えます。",
+      "translation": "當然，Vsus4 與加入三音的 V(11)，Do 的易延長程度不同。作者的模型是：*Si 加入後，與 Sol 形成更明確的和弦，Do 因此更像外來干擾，解決需求增加*。",
+      "source_sha256": "652bd96c5b6b00cedfbc8719f81de015b1caf574a9c6d0de60da3674c78190e8",
+      "translation_sha256": "71ac5b06d10670ea44a7818c6317e67b0f017844264915c0bff0986937439b25"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜Do 被排擠的漫畫\n> 第一格：Do：「今天我們搭檔，請多指教。」Sol：「你好。」Sol 心想：「不太熟，好緊張啊……」旁白：P4 Shell 產生，已經有緊張感。\n> 第二格：Re：「嗨嗨，抱歉遲到了。」Do 心想：「總覺得情況不太妙……」旁白：Re 登場，Vsus4 完成。\n> 第三格：Si：「蛤？Do？低音明明是 V，你怎麼在這？一拍內給我解決啦！」Do 驚慌得支支吾吾。Re 心想：「還是聽強者的吧……」Sol 心想：「開始了……我跟 Si 比較好，Do 可以消失嗎……」旁白：Si 登場，不協和與緊張增加，也就是傾向性增加。\n> <!-- sq-image-note: melody-46-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "f8738b9f34daddded4e7a5cb8731435cc40bc6dc37e1f0e3d7320362b8114588"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        18
+      ],
+      "source": "こういうことですね。比喩のストーリーに仕立てましたが、実際に周波数比と協和、それに伴う緊張というメカニズムを考えれば、これに相当する音響現象は現実として起こっているわけです。IV章でやった、「パワーコードやsus4にして濁りを回避する」という方法論は、ここでいう③の傾性増加を起こさないための回避策だったといえます。",
+      "translation": "這雖用擬人說明，也對應兩組音程疊加的聲響差異。第四章改用強力和弦、sus4，正是避免這層額外摩擦。",
+      "source_sha256": "f0a9330b5255894dcaca83b91bb20df366edbcaba41273464a3b8fc67daa6a24",
+      "translation_sha256": "0d927b5c2286315ed414e834ec378f6a98cd15069deda114891ed8d4b4abcfec"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        19
+      ],
+      "source": "つまり、まず第一にベースとの度数関係から*シェル傾性のデフォルト値*が決まる。これは二者の直接的ハーモニーに基づく出来事なのでコードクオリティは関係ないし、さらにはルートの音度が何であるかも関係ありません。  \nそしてコードを肉付けしていく中で第二の*傾性変化のタイミング*が訪れ、そこで傾性が増加も減少もしうる。この2段階構造で考えます。カーネル傾性も含めると合計で3段階ですね。",
+      "translation": "因此，先由旋律與低音的音程，決定初步 Shell 傾向；它不取決於完整和弦品質，也不取決於根音在調內第幾級。接著補內聲部，傾向可能再增加或減少。加上最前面的 Kernel，共三階段。",
+      "source_sha256": "e810084ea6b1e6c90dfb4e45a66725feeada6c8ef56463100fcd652c95721428",
+      "translation_sha256": "a34b0d123d350108aa53ab7d16a77c2dfb0941fb7f94811b782e23eb61211bf7"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20,
+        21
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜傾向性形成的三階段\n> 依閱讀順序：①原質產生傾向性（旋律性傾向）；②Shell 產生傾向性（低音性傾向）；第三階段為 Shell 傾向性增減（和聲性傾向），原圖此處也標作②。Shelling＝配置 Shell；Harmonizing＝和聲配置。「強傾性」＝強傾向性；「傾性増加」＝傾向性增加。\n> <!-- sq-image-note: melody-46-004 -->",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "7532de6b91da1cc3f4b2895ee95a63319607483b744a432a1671c5ed2b41acd8"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        22
+      ],
+      "source": "ごく厳密には②の傾性と③の傾性は分けて論じるべきものなので、必要あらば「ベース傾性」「和声的傾性」と呼び分けることにしますが、基本的には「シェル傾性」という言葉にまとめてしまいます。",
+      "translation": "必要時，第二層稱*低音傾向性*，第三層稱*和聲傾向性*；一般則合稱 Shell 傾向性。",
+      "source_sha256": "d84fad6b7556c0b9e859799245064537c222cbd4e3db46a5f44275e6db3c84fd",
+      "translation_sha256": "77138485d9b8ac4a33eb977179e333b6d450e30b14a0c1306d823e746099c50f"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "この3段階に区分してハーモナイズ作業を考えることで、「ベースとの傾性が強いが、ここはこのメロとベースでしっかり伸ばしたいので、肉付けの段階でうまく傾性を軽減させよう」といった風に、どこで何をすればいいのかが明確になります。",
+      "translation": "這樣分開，就能明確思考：「這裡旋律與低音張力強，但我想保留兩者，所以在內聲部設法減輕。」",
+      "source_sha256": "70a56b37441209ec02a24a305591aa319c175cffbfcc27ba98ef9063350737b0",
+      "translation_sha256": "2b909a64242996025e22909600dbfbc1842666d89d8d67bacdc17e192360b09a"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "## 3. シェル傾性の軽減",
+      "translation": "## 3. 減輕 Shell 傾向性",
+      "source_sha256": "c20121ac2b4cb0c1afbfbbc9bbdd97cf38d8a14562f361ce9f581043a5dc8f1a",
+      "translation_sha256": "f9d51132a2cc24b5a12c0c597ea8043c6bfcd96141afb8c6041105f302863123"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "先ほどは3rdの登場によって4thが追いやられるという「傾性増加」パターンでしたが、逆に「傾性軽減」もできる。それは主だっては、*スラッシュコード化*によって達成されます。",
+      "translation": "前面是三音增加四音張力；反過來，也能透過*斜線和弦*減輕。",
+      "source_sha256": "6cedb0b3b7082638b8ec8db3e19e902d21a63d0901925389b96351cd4448b12d",
+      "translation_sha256": "18567e0df6860ed2f45e8c4b0ad76a42135dcf6adab27e6bfacf59854d49bce1"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26,
+        27
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜Do 逆轉局面的漫畫\n> 第一格：Do：「今天我們搭檔，請多指教。」Sol：「你好。」Sol 心想：「不太熟，好緊張啊……」旁白：P4 Shell 產生，已經有緊張感。\n> 第二格：Mi：「嗨嗨，抱歉遲到了。」Do：「好朋友來啦！！！」Sol 心想：「咦，Mi……？今天怎麼特別像 sus……」旁白：Mi 登場，開始遠離 V。\n> 第三格：Do：「怎麼看我都是和弦根音吧？有意見嗎？要表決嗎？」Mi：「五音先生你好，今天位置特別低呢。」Sol 驚慌得支支吾吾。旁白：使用的音確定為 I/V，Do 轉為穩定。\n> <!-- sq-image-note: melody-46-005 -->",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "ef17aaea2eddd0f4b28cac6bbd51fb26c4e33889069a86994b3da6e502c9aa05"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        28
+      ],
+      "source": "こうしてみると「転回形」というのは本当に興味深い認知現象で、下克上というか、ウワモノたちの固い結束によってベース音がコードルートの座から失脚してしまうわけですね。",
+      "translation": "轉位很有意思：上方聲部的結合，可能讓低音不再被認為是和弦根音。",
+      "source_sha256": "a2ae5f57c2e38f1109e2e5873481e79f1ef1421e39b9cd8e04d6cec2045b928c",
+      "translation_sha256": "714b34d7cb66c40f8f423a7f759c262422b65a77219a71a2be823acd5784f3ea"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        29
+      ],
+      "source": "この「スラッシュコード化」によってドのパリティは奇数となって伸ばしやすくなりますが、しかし**ベースとの傾性が消失したわけではありません**。これは二者の直接的関係であり、後から変わることはない。だからこそI<sub class=\"symbol-denomi\">/</sub><sub class=\"symbol-quality\">V</sub>は普通のIよりずいぶん安定感には欠けるし、それゆえ同じベース音から作られるより安定的な和音であるVへの解決が望まれるのです。",
+      "translation": "此時 Do 相對分子的 Parity 變奇數，較容易延長，但**與低音原有的張力並沒有消失**。所以 I/V 仍比一般 I 不安定，也容易期待走到同低音上的 V。",
+      "source_sha256": "5f690cc4a36162b400b84de0b19eacc5ac5f8b3998a44d545df13416ec93995a",
+      "translation_sha256": "b2b227b481632b9a95a56278e321c38613225457f97c7c5baf016f9e02ae7703"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        30,
+        31
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN\n\n> [!note] 圖內文字譯註｜緊張與傾向性\n> 「緊張の解消」＝解除緊張；「傾性減少」＝傾向性減少。\n> <!-- sq-image-note: melody-46-006 -->",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "36e6a2c5508b809de376f9b3faf3704748d580eb0c34fd6dc701113801c1dffb"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        32
+      ],
+      "source": "スラッシュコードにおいては、コード感に対する度数とベースとの直接的度数、この両方を考慮しなくてはいけないということですね[^sq-1]。",
+      "translation": "斜線和弦要同時考慮整體和弦與直接低音兩種關係[^sq-1]。",
+      "source_sha256": "88acca10313df93621e7f0faebefece12706275c38204dd693d11a8286b70486",
+      "translation_sha256": "1121c4b6f85c91701f9028d75ad3ba133b64315c81ce01188e0ddf79324ad509"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        33
+      ],
+      "source": "そしてVにおいてはドよりもシの方が低傾性で収まるということから、**カーネル傾性を上書きするだけの力がシェル傾性にはある**と言えそうです。いわばこれはカーネル傾性とシェル傾性の掛け算みたいなもので、奇数シェルはシェル傾性がゼロ。だからカーネル傾性がなんであろうと、ゼロをかければゼロになる。そんなイメージですね。",
+      "translation": "V 上 Si 比 Do 更容易停留，也顯示 **Shell 有時足以壓過 Kernel 的解決需求**。作者以乘法比喻：奇數 Shell 的傾向近零，能降低原本 Kernel 的傾向；這是理解用的模型，不是量化公式。",
+      "source_sha256": "8717744217d2dc30d40edd3f0b10baadebe37ae1ae9bc1688703d2998e8710b4",
+      "translation_sha256": "1aeca3dad78c0382bdb3da7aa5fe4636fcaf6a05f1dc63051b98345864a6abef"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        34
+      ],
+      "source": "### 上方避難・下方避難",
+      "translation": "### 向上、向下移開碰撞",
+      "source_sha256": "7e73356ac3024060c84dd1eab93f236209614378057fd5fed151119e5f386348",
+      "translation_sha256": "94a5d1ba9f6b9a50cce6054b244c0ed32afcd632f842ad1c87432dfa549ad378"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        35
+      ],
+      "source": "また、普通にやったら傾性が増加してしまうようなコード付けであっても、ヴォイシング(配置)の工夫次第でそれを回避することもできます。例えばさっきのVにおける「ドとシのケンカ」については、**シをドよりも上に配置する**だけで状況がずいぶん変わります。",
+      "translation": "即使和弦原本會增加摩擦，也能透過 voicing 改善。例如 V 上 Do、Si 相撞，**把 Si 放到 Do 上方**，情況就不同。",
+      "source_sha256": "e26675840e26236c71e3598e3d4745ecd0e9725f0c76594a5df030259d84187c",
+      "translation_sha256": "4b24cd9b6e0a389205c3910d995c258a747b97c274ad3ff9d3f9054dd5af06e4"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        36,
+        37
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN\n\n> [!note] 圖內文字譯註｜旋律上方的三音\n> 「伴奏隊」＝伴奏聲部；「メロディ」＝旋律；「ベース」＝低音。「メロより高い位置に置かれた3rd」＝配置在旋律上方的三音。\n> <!-- sq-image-note: melody-46-007 -->",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "d8cbab35e1eaa9a19627317e86ec7c53f4a32faa97f845457487aeda967d983c"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "これにより、「短2度」関係だったのが「長7度」に転換するため、聴覚上の印象として、嫌な濁り方ではなくなります。",
+      "translation": "小二度改成大七度，通常就沒那麼刺耳。",
+      "source_sha256": "cef8252ecff424bcd55835e78809cce219e2fa9f0afb26a9fe97238a20691f74",
+      "translation_sha256": "81a53c08070131c7804d589a7909b832fa349eb0523a08e9cf4a3e02c0679b17"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "こちらはその実践例。Bメロ2小節目「会って」のところで、メロディがド、ストリングスが高い位置でシという配置になっています。これにより、「和声的傾性」の増加を“ある程度緩和”していると言えますね。このテクニックは発展的なハーモナイズにおいてカギになってくるので、これを**避難<sub class=\"eng\">Escape</sub>**と命名しておきます。",
+      "translation": "這首 B 段第二小節「会って」（見面）處，人聲 Do，弦樂在更高處唱 Si，部分緩和了和聲傾向性的增加。這個方法會是進階和聲化的關鍵，自由派把它稱為**避讓（Escape）**。",
+      "source_sha256": "661cbd6e47a0a1e62d9ca4d69a01c5ec9d269f19adb3ac5d077bab828d3fa43b",
+      "translation_sha256": "ed6bcf859b4398e11fb81a239410a0b05b5ed1dfd76b6e2afb5cd88a06a795fb"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "避難 <sub>(Escape)</sub>",
+      "translation": "**避讓（Escape）**",
+      "source_sha256": "ef3a3bc51e446866b0a572f4f3ee6ce3d296805289f36e11dc2cd72db568b20d",
+      "translation_sha256": "5c91b942e7c08fdafc8b2777857b8ebb0c258a89a15dfdf834e172e5ab4a4d8c"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "2つの音が半音差でぶつかっている場合に、片方を適切にオクターブ上下させることで濁りを緩和させること。",
+      "translation": "兩音半音相撞時，將適當的一音上下移動八度，緩和摩擦。",
+      "source_sha256": "4bc78ba3d5418ef2bbfdf5bf129f03a17cd0973f33e44e893a84f23406191206",
+      "translation_sha256": "33d3d8196a8dc7c5c62004ef80d97cf80572fc49f59c40d363c57eafe8e7c43d"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "半音差の2音のうち、下の音をオクターブ上へ動かすのを「上方避難」、上の音をオクターブ下へ動かすのを「下方避難」と呼ぶ。",
+      "translation": "半音組合中，把較低音升一個八度，稱向上避讓；把較高音降一個八度，稱向下避讓。",
+      "source_sha256": "0cc951ce7c03df66eb3ec4473354b674966d243a4ada09aaa898ad9cfc059d65",
+      "translation_sha256": "315828232f8c1c1a75b9ec483ba8f2d15a58ac163eb9f6db3867b4c110dbb060"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44
+      ],
+      "source": "上の音をオクターブ上へ、あるいは下の音をオクターブ下へ動かしても「短2度」が「短9度」になるだけで濁りのキツさがほとんど変わらないため、これは「避難」とはならない。",
+      "translation": "反過來，較高音再升高、或較低音再降低，只會把小二度拉成小九度，尖銳關係仍在，不屬於這裡的避讓。",
+      "source_sha256": "42328d458326e9d6186048e44103ea413e43a48ca3ecde5bdc945ff23dd84ca5",
+      "translation_sha256": "f051a406d9455ef5936c511108d6833bc88720c448c117e93334a0fe7955280b"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45
+      ],
+      "source": "## 4. 異名同音とシェル傾性",
+      "translation": "## 4. 等音與 Shell 傾向性",
+      "source_sha256": "9a12c6df4a0b2b6219b8661f98c661b605cab987948d0156be398dcf334af24e",
+      "translation_sha256": "c0277f065f6c3ef6630066c89a5a65915ff12ea65e3b5d10f51437b55c433f80"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46
+      ],
+      "source": "もうひとつ具体例を使って、シェル傾性にもっと親しんでいきましょうか。",
+      "translation": "再看一個例子。",
+      "source_sha256": "24498a59f9f2c868fcd573431131ee249d4a1aaf927db3525476f0eac3a4691c",
+      "translation_sha256": "9fadf9810a5d1f3284070cb9072563355c9d82e6b2d628a2632250838323dddc"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        47
+      ],
+      "source": "例えばVIIø7におけるシとファの関係は、トライトーンですので、極めて傾性が高いかのように思われます。しかしこのファの音は、1・3・5度と順当に音を積み重ねることで生まれた奇数シェルの音でもあります。仮にこれをミに解決させると…",
+      "translation": "VIIø7 的 Si、Fa 是三全音，看似傾向應該很強；但 Fa 也是依一、三、五疊出來的奇數 Shell。若讓它走 Mi：",
+      "source_sha256": "2f2851d305bd3335e88f6d6d2e2e857d2a20e4a294ecc4ebfe1a46637c269f0f",
+      "translation_sha256": "333df1623694d230ac9edfd7e9e749f9dbe1ffe778432919bcaafc652d9db5ee"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        49
+      ],
+      "source": "カーネルとしては解決、でもこのミはシに対してサスペンドしていて、レへ降りた方が明らかに安定します。そうすると、*ミこそVIIにとって傾性を帯びたシェルである*ことに気づかされます。",
+      "translation": "Kernel 雖解決，Mi 對 Si 卻是懸起的四度，還得走 Re 才更穩。這表示在此和弦裡，反而是 Mi 比較需要解決。",
+      "source_sha256": "441e7b2bcc0643728563bd1ae9dbde5a2aa123267e1d4b9735fc1b3f6e9346a1",
+      "translation_sha256": "eb043033fba15a5cca62f17c99c7d2b84e416f1d1f7500eb89ac0b4a792e40e3"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        50
+      ],
+      "source": "確かにこのシ-ファのトライトーンは、強烈な濁りではあります。しかし、Vsus4がVに解決するように「次に進む前に解決しておかないと収まりが悪い感じがする」ような性質はなく、このシというベースのうえでファはしっかりと伸ばすことができる点が決定的に異なります。シェルの理論においてo5の傾性はP5とさほど変わらない、「**微弱傾性**」だと考えられます。",
+      "translation": "Si、Fa 摩擦很強，但不像 sus4 那樣，非得先解決才容易往下走；Fa 可以在這個低音上延長。因此，自由派把減五度的 Shell 傾向，暫時視為與完全五度相近、屬於**很弱的傾向**。",
+      "source_sha256": "3da8defb6fefdd07bef35fd671569ed8850c1e83d2be0865ef7d187829c06b8b",
+      "translation_sha256": "663886127cd7e81320653cb9cc6781d4f873d9f4ae25fea2efeba5b11586697e"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        51
+      ],
+      "source": "#### 減5度の傾性について",
+      "translation": "#### 減五度的傾向",
+      "source_sha256": "f247b940699e8ea71e9b8b4af0fe724b032081847e6b3a40ae9d0934e9252360",
+      "translation_sha256": "0d624854f24be5bc5e1200fe6dd85712b021ba7363b45a8711fb5c67bd9d1b62"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        52
+      ],
+      "source": "「強烈な濁りのトライトーンなのに傾性がない」というのはすごく直感に反しますが、それはコード*進行*の理論がジャマをしています。確かにVIIø7は“コード進行中の役割としては”やや不安定なポジションです。でもそうじゃなく、VIIø7というコード*内部*でのメロディの動きを観察するのがシェルの理論ですから、こういう食い違いも起こります。",
+      "translation": "「三全音摩擦很強，卻沒有傾向」乍聽很違反直覺，這是和弦進行理論干擾了判斷。VIIø7 作為進行中的成員，確實稍不安定；但 Shell 理論觀察的是 VIIø7 內部的旋律動作，兩種觀點就可能出現差異。",
+      "source_sha256": "7f38b6fe41ef1d846567a883eac5490936de2852834f3786bd031b7902b7609d",
+      "translation_sha256": "d09ba73d298edfc2e2fc21eae2d64ab0dc05b004a16d12c37640ef9bd46fec4b"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        53
+      ],
+      "source": "例えばsus4のようにメロがP4を位置取って吊っているときは緊張がもたらされますが、「完全4度」という音程自体はよく協和する音程ですよね。こういった点を見ても、このシェル傾性という概念は*単に周波数の協和度だけで判断されるものではない*のです[^sq-2]。",
+      "translation": "例如 sus4 把旋律懸在 P4，會帶來張力；但完全四度這個音程本身，其實相當協和。由此也可看出，**Shell 傾向不能只靠頻率協和程度判斷**[^sq-2]。",
+      "source_sha256": "52d8fe1b283fac8d0a7357837d469d5c21e40ac438a18e0d40c7f7c0dfcd7056",
+      "translation_sha256": "43d5afc78c55ebbc776a70c8ef33943aa3e1ddba0653c0784849842c8ecb2a19"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        54
+      ],
+      "source": "それゆえ、トライトーンといっても異名同音である**増4度の場合はまたシェル傾性が異なります**。",
+      "translation": "因此，等音的**增四度，傾向又不同**。",
+      "source_sha256": "61fa156d26becf6994559f5a082101cebf8765625e3de1db22e7397f72b16d47",
+      "translation_sha256": "f8275dbf9d3294100713ccf594a3dbdfc871e9e6b5f552b957f538fd63693d23"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        55
+      ],
+      "source": "### 減5と増4で傾性が違う？",
+      "translation": "### 減五度與增四度，為什麼不同？",
+      "source_sha256": "19b5e3401d00d613704ee2c58ae1751e7789db7f59dc8452247e1d55f76ec970",
+      "translation_sha256": "55f7f2c038c10d363aadaed77393f497ce51d023e2483577e4d2a4b323a8f899"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        56,
+        57
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜緊張與傾向性\n> 「緊張の解消」＝解除緊張；「傾性の減少」＝傾向性減少。\n> <!-- sq-image-note: melody-46-009 -->",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "5421025e5877dea504a8e0f1e73f028b210c9a97fec4e41ff3e555695c26f79c"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        58
+      ],
+      "source": "こちら、ひっくり返してファがベース、シがメロという状態。この時のシは「ファ-ソ-ラ-シ」数えてと四番目の音、増4度になります。ご覧のとおり、たったの半音上がれば極めて安定した完全5度関係が作れるわけなので、ここは解決の欲求が生じています。",
+      "translation": "改成 Fa 在低音、Si 在旋律，便是增四度。只要上行半音，就得到穩定完全五度，因此有明顯解決方向。",
+      "source_sha256": "bf026fbe73dd64453d513d0c29fa3156213cfc518f89833317dda48b7bc8750b",
+      "translation_sha256": "031a2a7d7f40ea995e012affdcd478ef5ed159985013ee223f1b41ccb4926d0a"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        59
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        60
+      ],
+      "source": "こうやってカーネルの異なる増4度たちを集めてみると、納得できるかと思います。「半音上行して完全5度へ達した方が安定を得られる」という観点から、増4度は比較的強い傾性を持ったシェルであると言えます。",
+      "translation": "換幾組不同 Kernel 的例子，也能聽出半音上行到完全五度更穩，因此增四度通常傾向較強。",
+      "source_sha256": "f5558aa43e2383c445e8c30178913597ed1cec376613b3cc0745ec558ce4b768",
+      "translation_sha256": "b415d1adf8112dd7d7246c2da2eaa4651b3c50d90a8f2d57c7d6f4a83439ddf1"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        61
+      ],
+      "source": "- *減5度*  \n  隣接する音度が4度・6度という偶数パリティの音になるため、隣接音へ進んでも解決感は得られず、解決の欲求は生まれない。したがって、「傾性が無い」とみなされる。\n- *増4度*  \n  隣接する音度が3度・5度という奇数パリティの音になるため、隣接音へ進んだ方が音響が安定する。したがって、「傾性がある」とみなされる。",
+      "translation": "- *減五度*：相鄰是四、六這些偶數位置，移過去未必更穩，所以沒有同樣明確的級進解決需求。\n- *增四度*：相鄰是三、五這些奇數位置，移動後容易更穩，因此有傾向。",
+      "source_sha256": "c699312ae93669ce3bf226740ccb2aacea68ac5aadb9c0aca6bb631a04f33ee6",
+      "translation_sha256": "e1337b60c377a870029d730147055bc412c407f776cfdf5a1f68538aded8326c"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        62
+      ],
+      "source": "ですので、たとえ増減音程だったとしても、*パリティが奇数か偶数かというのがひとつの大きな傾性測定基準になる*のです。",
+      "translation": "所以，即使是增減音程，*奇偶性仍是重要的初步判斷*。",
+      "source_sha256": "119a49bf4ba59eed282b520763e6f46499006f605973dda8ca82356fbe384174",
+      "translation_sha256": "4a0efd1675d9cc6351024a026ff69f3d1d4624932aeae001945e098a154450b4"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        63
+      ],
+      "source": "## 5. シェル傾性のまとめ",
+      "translation": "## 5. 整理 Shell 傾向性",
+      "source_sha256": "d528e258032e78f58b01dec2bd68f081083591563e55e81aef7116a2faa1783d",
+      "translation_sha256": "28606e873047db8a6bdabfff96ecbbdff6f9bbe45d29c63304f2b4aa0698da9e"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        64
+      ],
+      "source": "だいたい話が見えてきたところで、主な度数たちのシェル傾性を比べて一列に並べてみます。",
+      "translation": "主要音程的傾向，可概略排成下圖。",
+      "source_sha256": "c698ac889027336acee719e9d4e24cc22225ced609fb2f40f9d7f812cce2bb91",
+      "translation_sha256": "ee038a75f3c87c85d052de61a9bb1d91c4056b7170ec7f0766da38574a3ec774"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        65,
+        66
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN\n\n> [!note] 圖內文字譯註｜音程的傾向性\n> 傾向性依圖中由弱至強分為「無、弱、中、強」。R＝根音；M／m＝大／小；P＝完全；+＝增；o＝減，後接音程度數。\n> <!-- sq-image-note: melody-46-011 -->",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "4a2a453e465c975a3b55bb79776d39cc83fbae4f660741bf2d8a636a47bfe9b1"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        67
+      ],
+      "source": "奇数シェルは全員「無傾性」でまとめていいレベルですが、強いていうなら7度は「ルートに進むと安定する」という点で非常に微弱な傾性を持っているとも言えそうです。",
+      "translation": "奇數 Shell 多半可視為近乎沒有傾向；若要細分，七音往根音更穩，也許仍有極弱傾向。",
+      "source_sha256": "5d3ada828f4da275cdc20bae09989efe0bd85e02f27c65743fbb7dcf6c03eabe",
+      "translation_sha256": "aa43629e9eb90220c4f186d9c1841b9f07a8624db14e0891ea2e2c0f5a27020c"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        68
+      ],
+      "source": "偶数の方は、「カーネル傾性」の影響もあるし比較は困難です。今回は従来のテンション/アヴォイド論との実践上の互換を優先してこんな序列にしましたが、ここはハッキリ言って個人の感覚差も出てくるところかと思います。傾性の具体的な数値化というのは完全に脳科学の域ですので、気軽に提言出来ないことです。傾性論の完全な構築にはまだ科学の進歩を待つ必要があるので、それまではまだ、ある程度あいまいさを残しておくほかない。悔しいですがそういう状況です😭",
+      "translation": "偶數還受 Kernel 影響，難以精確排序。這裡優先保持與既有張力音、避免音實作相容；個人感受也可能不同。具體量化涉及更深入的聽覺、腦科學研究，模型仍保留模糊處。",
+      "source_sha256": "79b27a269677c2054b212718302f027a4c49b1066dc895f30b680e8807ac7546",
+      "translation_sha256": "72b8bc0288b1c861ffc77d76ed50de4973b28b7f0955e7be69415d69ccf056f8"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        69
+      ],
+      "source": "この傾性の前段階に「カーネル傾性」があって、後段階にベース以外の音との関係から生まれる「和声的傾性」があり、その掛け合わせで最終的な傾性が定まるという図式です。",
+      "translation": "前面有 Kernel，後面還有其他和弦音造成的和聲傾向，彼此作用後才是整體感受。",
+      "source_sha256": "41833f42b47e7c24873db8935ae9776825d278d7f82fa375e6f555586b57676c",
+      "translation_sha256": "3c945312689ebd4a68024c8bd86073dcdb06e6e3a44fecb777caf0ca4f74aa63"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        70
+      ],
+      "source": "シェル傾性の強弱は、当然ながら*ハーモナイズの際の重要な基準*になってきます。確実に無傾性で抑えたいという場面もあるし、M2までなら許せるという時もあれば、逆にあえてm6やm2のような強傾性シェルで揺さぶりをかけたいという時もあるでしょう。シェル傾性をしっかり把握するだけでも、ずいぶんハーモナイズ作業が楽になります。",
+      "translation": "這是配和聲的重要依據：有時要完全穩定，有時 M2 可接受，有時反而要 m6、m2 的強張力。熟悉它們，就比較容易選擇。",
+      "source_sha256": "a805c410e7c19dec1936a0aede185838340d6f2de2a8e0462cd61de65c07850d",
+      "translation_sha256": "e80cbd0a42a1b9e846686140110b813a48db97fd3daa19eceec82d812af6b297"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        71
+      ],
+      "source": "そんなわけでここから先は、詳細度数とにらめっこしながらのハーモナイズ作業へと進んでいきます。詳細度数にまだ不慣れで話がスッと飲み込めない場合には、もう一度IV章を復習したり、あるいはいったん実践での修行に切り替えるとよいでしょう。",
+      "translation": "接下來會邊看完整音程，邊做和聲化；若尚不熟悉，可回顧第四章，或先多實作。",
+      "source_sha256": "0c1d7638327836279a35e9154681cce8ef2165c7df577e84cc497c849d072257",
+      "translation_sha256": "796d17968b3d0b2a5e6b6d7e48e630ceb02f9178d0fbbcecc8bf110e0d2cae9d"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        72
+      ],
+      "source": "#### まとめ",
+      "translation": "#### 小結",
+      "source_sha256": "9efdc41e110438d3c67fceaa979284e618ff23b39073350170c0bc79294476c9",
+      "translation_sha256": "a74518d672e4619c6c4d8c9f5e8e6fb81ffb75f619ccddb94ee107c5777145bf"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        73
+      ],
+      "source": "- ベース音とメロディという二者の度数関係から傾性が発生しえます。この傾性を、「ベース傾性」と呼びます。\n- さらにベース以外の音を付け加えた際に新たに傾性が増加することがあり、これを「和声的傾性」と呼びます。\n- スラッシュコードの場合には「コードルート」と「ベース」が異なるために、シェル関係は複雑化します。「ベース傾性」と「和声的傾性」を複合して得られる最終的な傾性のことを、「シェル傾性」と呼びます。\n- シェルのパリティが奇数であることが傾性に与える影響は大きく、たとえカーネル傾性が高い音であっても、それを打ち消すことができます。\n- 偶数パリティにおける傾性シェルについては、M2が比較的微弱、m2が強力といった序列がありますが、カーネル傾性の影響も受けて様々に変動します。",
+      "translation": "- 旋律與低音的直接音程，產生低音傾向性。\n- 補其他和弦音，可能再改變和聲傾向性。\n- 兩者綜合，構成 Shell 傾向性；斜線和弦尤其要同時看根音與低音。\n- 奇數 Shell 能明顯降低解決需求，有時足以壓過強 Kernel。\n- 偶數中，M2 通常較弱、m2 較強，但會隨 Kernel 與配置改變。",
+      "source_sha256": "5b9b29fa91f5f24340a1fcb5d579c7cfb7c003b85556253e306ea6524e3b13bc",
+      "translation_sha256": "97ab7aa041c1fbc1be5c02a533f3aeff114954e8095176da064f9c49495a0896"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        74
+      ],
+      "source": "[^sq-1]: Perricone, Jack. Melody in Songwriting (Berklee Guide) (p.134)",
+      "translation": "[^sq-1]: Jack Perricone《Melody in Songwriting（Berklee Guide）》，第 134 頁。",
+      "source_sha256": "9a26ca652213eca16f9f8791232ae6d933cac6b7ca687d4b171ce7f004855dc6",
+      "translation_sha256": "bf4eb8309a53c71f98a4c3fade9b2dbb53534b5596161a7dfabc24ecd7cbf2b7"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        75
+      ],
+      "source": "[^sq-2]: そうはいえ、P5とo5で傾性に何ら違いはないか？と言われると、簡単にそうは断じられないというのが正直なところです。o5においては、(Vsus4とVのようには)単純な比較実験が行えないところに難しさがあります。\n    \n    例えばVIIø7をVIImにして、メロがファ♯をとった場合、同じVIIルート上でP5シェルを構築することができます。そのとき音響的には、「コードの音響はトライトーンがなくなったという点では安定」「トーナリティとしてはノンダイアトニックが発生して揺れる」「カーネル論としてはノンダイアトニックなので不安定」など、様々な変化が同時に起こっていて、この場面における「安定感」というものを論じるのが困難です。\n    \n    そこで結局、シェル傾性を推定するうえでの単純で強力な指標となるのは「隣接度に移動することが“解決”とみなされるか」だということになり、o5ではそれがない、この点をもって「P5とo5の傾性にはさほど違いがない」というのを現状の結論として選びました。つまり、「差がないことが明白」というより「差があるとする明白な根拠がない」という、消極的な推論となっています。",
+      "translation": "[^sq-2]: 不能直接斷言完全五度、減五度完全相同。若把 VIIø7 改成 VIIm，旋律 Fa 改 Fa♯，雖能比較同低音上的兩種五度，卻同時改變和弦協和度、調外音與 Kernel，難以隔離變因。因此，本教材以是否存在明確相鄰音解決為指標，暫取兩者傾向相近的結論；這是尚無明確相反依據的推論，不是已證明完全沒有差別。",
+      "source_sha256": "0b63648a893bd5b107b569d1062630a3f146792e78ad719ebace7f980e58603e",
+      "translation_sha256": "db7ff74b027c1725640de1329eaf320c434c96156b79d4248e33264f32d93a78"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-03T09:03:09.183823+00:00"
+}

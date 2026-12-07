@@ -1,0 +1,588 @@
+{
+  "section": "prerequisite",
+  "unit": 1,
+  "review_notes": [
+    "先備知識與回頭複習的學習建議、讀譜／鋼琴捲軸／八度、和弦定義、低音及上層聲部音源比較、四層架構與無和弦歌曲例子均逐段確認。",
+    "2026-11-29：目視核對原圖，新增 8 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "reviewed_file_hashes": {
+    "_sources/prerequisite/01-body.md": "88c769c5281855624c52d7b5519b32dc603b8f8f8aa5ebc47fed7855d9af3aff",
+    "_sources/prerequisite/01-translation-template.md": "56a60c499fafb79a4477380c975de860f4f35e037cd7cf71c1a970fe15d5f2d0",
+    "_sources/prerequisite/01-zh-draft.md": "37876df26f703b61109ddd0f58217a1895682c029625ad60e6159aa56d44245a",
+    "02-準備篇/zh-TW/01-開始準備.md": "bd3d2423ec0c9e9622399f78aeedf3aeaa83080527255898def4134b2d16cd0d"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.392069+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/prerequisite/01-body.md",
+      "sha256": "88c769c5281855624c52d7b5519b32dc603b8f8f8aa5ebc47fed7855d9af3aff"
+    },
+    "template": {
+      "path": "_sources/prerequisite/01-translation-template.md",
+      "sha256": "56a60c499fafb79a4477380c975de860f4f35e037cd7cf71c1a970fe15d5f2d0"
+    },
+    "draft": {
+      "path": "_sources/prerequisite/01-zh-draft.md",
+      "sha256": "37876df26f703b61109ddd0f58217a1895682c029625ad60e6159aa56d44245a"
+    },
+    "published": {
+      "path": "02-準備篇/zh-TW/01-開始準備.md",
+      "sha256": "bd3d2423ec0c9e9622399f78aeedf3aeaa83080527255898def4134b2d16cd0d"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "## 1. 準備編の内容",
+      "translation": "## 1. 準備篇的內容",
+      "source_sha256": "8b7fe0a7482546df160b27ead102252d1f7afc1be8c8239d27be9d4c5fe2b284",
+      "translation_sha256": "cedf3816af766ccd704329a2045b8beca09ae4b4b901e6ef9fdcb51f333ef324"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "準備編では、メロディ・コード理論の話に進んでいくのに必要な前提知識を学びます(リズム編を読むのには、この準備編は必須ではありません)。具体的に言うと、「*音階*」や「*調*」といった、音楽の授業で聴いたことがあるような言葉の中身を確認していきます。",
+      "translation": "準備篇會介紹進入旋律與和弦理論前，需要具備的基礎知識；閱讀節奏篇則不一定需要先讀本篇。具體來說，就是認識*音階*、*調*等，可能在音樂課聽過的概念。",
+      "source_sha256": "99efaa1c9e851c35904bb171b57f0cb9a2babe6bba92bb0eecbd1922953b45e4",
+      "translation_sha256": "51a6e45fd1e2ecbdb6b4df873e5889580d1065ee7be370875879c330969c3220"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "この先の本編には色々と専門用語が出てきますが、「暗記しないと先に進めない」ということはそんなにありません。なるべく前提知識へのリンクを用意しますし、[凡例](SQPROTECTED011TOKEN)にもあったとおりこのサイトには*ヘルプ機能*があります。ひとまず一回読んで「理解した」という段階まで持ち上げられれば、実際に暗記して頭に入れるのは少し後になってからでもよいでしょう。",
+      "translation": "接下來會有不少專有名詞，但不必每一個都背熟才能繼續。本站會盡量附上先備知識的連結，也有[閱讀指南](SQPROTECTED011TOKEN)介紹的*術語說明功能*。先讀過一次、理解意思即可，真正熟記可以留到稍後。",
+      "source_sha256": "dd82abd950e7b461d833325e997a92972d4e20bf625d9cd07556576d5a173dab",
+      "translation_sha256": "516f8fa7a8fa8e637fead055519edfdd461a8d8883e413077b3a45ba8c016557"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "#### 入り口が一番むずかしい",
+      "translation": "#### 最難的往往是入門",
+      "source_sha256": "d44f4435c54a5be267e3d6d7ed414e65ab886bd930f6cd5e87ca0df64cd648da",
+      "translation_sha256": "e38b24644604250fda94f81ec222304b3c391ff9a164e2ef08b59a6e5f45aaa4"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "実は、入り口であるこの「準備編」こそが、おそらく最もつまずきやすい難関です。というのも、今後必要になる知識の土台をあらかじめ準備するわけですから、そうした内容が実感を伴って生きてくるのは、メロディ編やコード編に突入した後のこと。現段階では*なんだか漠然としていて、あまり頭に入ってきづらい*ものなのです。",
+      "translation": "其實，作為入口的準備篇，很可能是最容易卡住的地方。因為這裡是先建立之後要用的基礎，得等進入旋律篇或和弦篇，這些知識才會與實際感受連結。現階段很容易覺得*有點抽象，不太記得住*。",
+      "source_sha256": "5e3db4d8d1191493d2d11b653d7ffb490c7e526b5530596899b9837956efdc0f",
+      "translation_sha256": "27a0d7594835227804bf2bea0c98976dada0181ccc9aa803d40fe11e172567ed"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "ですからこの準備編に関してだけは、どのみち後から戻ってくるようなつもりで、少し把握しきれないことがあっても先に進むことを推奨します。コード理論やメロディ理論を学んでから改めて読み返すと、より深く飲み込むことができるはずです。",
+      "translation": "所以，唯獨準備篇，我建議抱著「之後還會回來讀」的心態，稍微有不完全理解的地方，也先繼續。學過和弦、旋律理論後再回頭看，應該就能理解得更深入。",
+      "source_sha256": "b4be3ffbe40f7095fa83e9a126f5de1ad3554ce9df3fbb82cdd8ab20495fac25",
+      "translation_sha256": "42831f623747ac02a754c78721be56d90dc3eb6b66fe136e30df771b102d3b91"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "## 2. 基礎用語の確認",
+      "translation": "## 2. 確認基本術語",
+      "source_sha256": "33c634c5c67d92b1d590f95cf2b62e588ef6d4f335bbfe1edaf6f163139fe1cf",
+      "translation_sha256": "a38552358655b6ba93eae525954aedb52a4fa2590f03201e83a4ee2c6c497045"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "本格的な音楽理論に入っていく前に、いくつか基礎的な音楽用語を確認しておきます。",
+      "translation": "進入正式樂理之前，先確認幾個基礎音樂用語。",
+      "source_sha256": "0f7eb6daf2367b1c35d6743d9f427d13d86ade9634d56248d38af8e436efd7d3",
+      "translation_sha256": "66809f883d60db4e7dd01c6c3fc6387b4746e07f71b9264c7f1f1757cc5b746c"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "### 楽譜の読み方",
+      "translation": "### 怎麼看樂譜",
+      "source_sha256": "40c3fe81ba9f079d537a68453159381b6fa0460faa44ca75f7119a245ec9643d",
+      "translation_sha256": "ad7354197b6241d871630dbdb6d3d13a14603db6521fdd9da92fae04cbbbb07f"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "基本的に、楽譜の読み方についてはこのサイト外で習得していただきたいと思いますが、最小限の内容だけはここでもおさらいしておきます。",
+      "translation": "讀譜原則上請搭配其他教材學習，不過這裡仍會複習最基本的內容。",
+      "source_sha256": "53aac6b438b2578e531829f1718d09f23a22454792d16cbe451dc1fa087cb7ae",
+      "translation_sha256": "f950a2d401d20a2cc4577af987b2169781b3c8266d5e21797a5716a1f00ebcb1"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10,
+        11
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN\n\n> [!note] 圖內文字譯註｜高音譜表的唱名\n> 由左至右，圖中的「ド、レ、ミ、ファ、ソ、ラ、シ、ド」對應 Do、Re、Mi、Fa、Sol、La、Si、Do。",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "1a452fc57c3b62bebc78ee3ba7fedad2c56aee34f739c3064b379e9d8370c9aa"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        12
+      ],
+      "source": "左端にある、ぐるぐる巻きのマークは**ト音記号<sub class=\"eng\">G clef, Treble clef</sub>**。この記号がある場合、各音符が表す音は上譜のようになります。一番下のラインに音符を乗せた場合がミの音で、ドとレは箱からはみ出る形になります。",
+      "translation": "最左邊捲曲的符號是**高音譜號（G clef／Treble clef）**。使用這個譜號時，各音符代表的音高如上圖所示。最下面那條線上的音是 Mi，Do 與 Re 則在五線譜下方。",
+      "source_sha256": "bcf976119befe1ca356ae0aab269d4b20d2eb595065bf232563e6972cdf777fe",
+      "translation_sha256": "fd2c2d55c1462f019634cbd6c0d13cf09eebaa63f1ebaaa3cfdbd9e575c8ed3f"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        13,
+        14
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜低音譜表的唱名\n> 由左至右，圖中的「ド、レ、ミ、ファ、ソ、ラ、シ、ド」對應 Do、Re、Mi、Fa、Sol、La、Si、Do。",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "1c8e74f335d3554c319ab19aca72bf4cd2e3f846770a0c4d18e9a8ae5610ba94"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        15
+      ],
+      "source": "一方こちら、巻貝のような形をした記号は**ヘ音記号<sub class=\"eng\">F Clef, Bass Clef</sub>**です。こちらの方が、もっと低い音を表します。この右端の「高いド」が、ト音記号での「低いド」と同じ高さになります。",
+      "translation": "另一個像螺旋貝殼的符號，是**低音譜號（F clef／Bass clef）**，用來表示較低的音。圖中最右邊的「高 Do」，與高音譜號圖中的「低 Do」是同一個音高。",
+      "source_sha256": "3dad1a54c28b2a5553f24766bbe16aad7f761f9dd2c0adb40bd9cda2ff75826b",
+      "translation_sha256": "c7b5d8b77935f6aa23b35b959b83e900fa16c1c62496c56d070a73d7851a4aeb"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        16,
+        17
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜兩種譜表的中央 C\n> 「同じ高さ」＝「相同音高」。上下譜表中標出的兩個音，都是同一個中央 C。",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "4f4ae317526859b1232d8dda18b7ccd7aff3e4dfa1b5e1dbc96fd38f83e9aa19"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        18
+      ],
+      "source": "いずれにせよこのサイトのコンテンツは、どちらかというと音源が主体ですので、「音の高さ」さえきちんと読めれば、困ることはそんなにないと思います。",
+      "translation": "本站比較以音源為主，因此只要能準確讀出音高，通常就不太會有困難。",
+      "source_sha256": "c393bba407badd658d36c3cd9368aae5f6d06134ddc5c81793d9f91e010fb4e7",
+      "translation_sha256": "aca64dc565c10a973d3992c28c6569c3cc5b68e38369f079f111d161e757cd2d"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        19
+      ],
+      "source": "#### ピアノロール",
+      "translation": "#### 鋼琴捲軸",
+      "source_sha256": "7958501b7cf21217ad30c389fe66c517593d46540217bcc8eb76d2ff7b514582",
+      "translation_sha256": "03469fbdd25223dc7e2cf0a7aa4fde9d622df46fb511b04c5c47733288e298c1"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        20
+      ],
+      "source": "一方メロディ編では、メロディラインの形をより視覚的に把握するために、「ピアノロール」を用いることがあります。DTMで作曲をする人にはおなじみの表示形式です。",
+      "translation": "旋律篇有時會使用「鋼琴捲軸」（piano roll），讓旋律線的形狀更容易看懂。使用電腦音樂軟體作曲的人，應該很熟悉這種畫面。",
+      "source_sha256": "c1254273ef4ed98fefcfef6f221d44a214e54ba7c09ab5cada93c12cd48a5ced",
+      "translation_sha256": "828477585af9e22709911651f072c277dfec4fca2ae5d00c15606462414737d0"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜樂句出處\n> Coldplay〈In My Place〉（2002）；「作曲」：Guy Berryman、Jonny Buckland、Will Champion、Chris Martin。",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "c2402224e54348c11ee4b6ec13716abf33c4b5b4aa8086fc1324dd5196315b9a"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        23
+      ],
+      "source": "ピアノロールは、縦軸が音の高さ、横軸が時間の流れを表しています。",
+      "translation": "鋼琴捲軸的縱軸代表音高，橫軸代表時間。",
+      "source_sha256": "d6d5108642c14b055748e3f353a4ef52fea2d2e4bfa15977868c32510140fd63",
+      "translation_sha256": "a69376458abefcbc236a149889fa5c8107706f5d2611034e46a1205b10e64162"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        24
+      ],
+      "source": "人によっては「楽譜なしで全部ピアノロールならいいのに」と思うかもしれませんが、楽譜には楽譜のメリットというのが実はあります。あるラインを超えると、ピアノロールでは論じられない部分というのも登場します。ですので、ぜひ慣れていってもらえればと思います。",
+      "translation": "有人可能覺得「全部用鋼琴捲軸，不要樂譜就好了」，但樂譜確實有它的優點。學到一定程度，也會碰到難以用鋼琴捲軸討論的內容，所以還是希望大家慢慢熟悉樂譜。",
+      "source_sha256": "c502b6af44399e719999432ca2f037a9d0009ce1495f2a5506a97e415eed47d8",
+      "translation_sha256": "efe7cc5248e901f7cd3abde5fd000ed59d65fcc7e6d0c97b6739ec4d3368a13b"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        25
+      ],
+      "source": "#### オクターブ",
+      "translation": "#### 八度",
+      "source_sha256": "3fb02ed132fb763bff9aec4a2ac0fce7f64398738fc5d2482b30deb9545ca7a2",
+      "translation_sha256": "0d5a0ca17a46ec3f57faa60d85a716324ad12baa9d2485bce5a8c83975842f8b"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        26
+      ],
+      "source": "音の並びというのは、ドレミファソラシがずっとループします。「あるドとその上のド」のように、ちょうど1ループぶん離れた2音の距離は、**オクターブ<sub class=\"eng\">Octave</sub>**と呼ばれます。",
+      "translation": "音的排列會不斷循環：Do、Re、Mi、Fa、Sol、La、Si，再回到 Do。像某個 Do 到上方的 Do，剛好相隔一整輪，這兩個音的距離就叫**八度（Octave）**。",
+      "source_sha256": "bd7a626631f60e310d62e7a3bcdf2804de6616d4e0473d9f5f7da80a517dd844",
+      "translation_sha256": "34a66137509a4f8344760cc943b24d1c338d986c3927f80ce6cef08e31afde12"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        27,
+        28
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN\n\n> [!note] 圖內文字譯註｜八度\n> 「這兩個音之間的距離，稱為『八度』。」",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "910fafaf85f3e31bf892e893b13a77759d8507f554695af1798eb310941657c4"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        29
+      ],
+      "source": "### 和音と単音",
+      "translation": "### 和弦與單音",
+      "source_sha256": "257aefafc7519a0fdd66ca5682f3f2ace7b4802503cb4a803ce1c5d903670209",
+      "translation_sha256": "7abcb1899d804fa8b5ea058ce495cf2bbdf46859d8966e7c75acc54fd1297e39"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        30
+      ],
+      "source": "複数の音をいっぺんに鳴らしたものを「*和音*」といい、対して一音だけ鳴らしたものを「*単音*」と言います。",
+      "translation": "同時奏響多個音，稱為*和弦*；只奏響一個音，則稱為*單音*。",
+      "source_sha256": "98886cb2bc1e335bd94bc8a4544e5b44528c2822f3c073aef068fd58ce4e7467",
+      "translation_sha256": "8ed2c10538713f911021f052e9c06defb8b3016f8821cd9c64f14e7c1713a846"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        31,
+        32
+      ],
+      "source": "SQPROTECTED005TOKEN",
+      "translation": "SQPROTECTED005TOKEN\n\n> [!note] 圖內文字譯註｜和音與單音\n> 左側「和音」＝「和弦／和音」；右側「単音」＝「單音」。",
+      "source_sha256": "8ba48143ba1efbcec60b7eb78ee4f056232ca5cdb4cf89417a64a33f52d346c9",
+      "translation_sha256": "4c2d81bdff1cef603f26eaca6efb9fa2f4dafe0cba8a1858c3120fe751b42121"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        33
+      ],
+      "source": "そしてこの「和音」を英語で言ったものが、**コード<sub class=\"eng\">Chord</sub>**です。だから「コード理論」というのは、和音に関する理論ということになります。",
+      "translation": "日文「和音」所對應的英文就是 **Chord**，片假名寫作「コード」，台灣一般稱為「和弦」。因此，和弦理論就是關於這類音的組合之理論。",
+      "source_sha256": "c10ac3269ff3b17b66620ac1fdb66f2a36ab0adfe00c947907e7bb095af7b311",
+      "translation_sha256": "d3bb474ea29791b57332ae9f5d6430c5e0b3f8d1af779c6db17bca7755d15472"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        34
+      ],
+      "source": "和音は、ピアノやギターなどひとつの楽器で作り出すこともあれば、管楽器のアンサンブルのように、複数の楽器を使って構成するものもあります。和音を綺麗に組み立てて行くにはちょっぴり知識が要りますから、楽器経験の無い人は、単音だけを使って曲を作るのもアリですよ。",
+      "translation": "和弦可以由鋼琴、吉他等一件樂器奏出，也可以像管樂合奏那樣，由多件樂器共同組成。要把和弦組織得好聽，需要一點知識；沒有樂器經驗的人，先只用單音寫曲子，也完全可以。",
+      "source_sha256": "2adeeccca028e03e8ffc1142a93e7487bcf50457a1d918a1049d561b8f1d59a2",
+      "translation_sha256": "3c8783f98f1901678f72550b317d1480a80fe49e7b9cf1b485609e013f4359f2"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        35
+      ],
+      "source": "### ベースとウワモノ",
+      "translation": "### 低音與上層聲部",
+      "source_sha256": "4fab609a6378ae1f38c7d804d81bb04d250e4132212c24783edd82ecd4615d4c",
+      "translation_sha256": "23f0d9958cd7ca5bd6b17f4806de48c849febaf9b382b771bc00a71f0d5f8935"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        36
+      ],
+      "source": "ポピュラー音楽では、低い音を担当するパートを**低音部<sub class=\"eng\">Bass/ベース</sub>**と呼び、その他を担当するパートを**ウワモノ**と呼び分けます。",
+      "translation": "流行音樂中，負責低音的聲部稱為**低音部（Bass）**；其他聲部，日文常稱為 **ウワモノ**，這裡譯作「上層聲部」。",
+      "source_sha256": "56706d6b4eac25adb69276d89cf2b15b109006e473ee05493647ec5af9e04d92",
+      "translation_sha256": "fb5350839756db7918bb7a78350b6ebfaa91a8b4304f721347be86a8559c8dcb"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        37
+      ],
+      "source": "「ベース」役になる楽器は、ロックバンドならもちろんエレキベースですし、電子音楽でも低音担当のシンセサイザーパートが存在します。ピアノ弾き語りであれば、伴奏の*左手*がベース役と言えますね。  \n低音パートは聞き取りづらいので一般人には軽視されがちですが、音楽を構築する上ではとても大切なもの。一応この点を音源でも確認しておきます。",
+      "translation": "搖滾樂團裡，低音通常由電貝斯負責；電子音樂也會有低音合成器聲部。鋼琴自彈自唱時，伴奏的*左手*就可以視為負責低音。  \n因為低音不容易聽清楚，一般聽眾常會忽略，但它對音樂的結構很重要。我們用音源確認一下。",
+      "source_sha256": "011697f6aa90874bf55879bebc73138384a60f4f5907721ffc8aec8bcf1d3914",
+      "translation_sha256": "be9a39566ba09dc6a5d3ea80457f6e9bb171914b71ba8809410fc5591347c801"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        38
+      ],
+      "source": "元の音源",
+      "translation": "原始音源",
+      "source_sha256": "8aa4cd3dd7b7633c434f77836769c044e0d4afdd5fe9954ae71c35b74722a5d2",
+      "translation_sha256": "ff098c2df7d7d0ae20f9d2b959c235cf1ea04611b03b64d2e1e883d79fce5b98"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        39
+      ],
+      "source": "SQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED006TOKEN",
+      "source_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358",
+      "translation_sha256": "809b7dd716773bbffae0f02ca5bba7e8ee36270da2bce0a7ebab654ffa8a4358"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        40
+      ],
+      "source": "こんな感じの音源があったとします。ここから、「低音部」と「ウワモノ」を抜き出してみますね。",
+      "translation": "假設有這樣一段音樂，接著把低音與上層聲部分別抽出來。",
+      "source_sha256": "c62b3b4ca5ec0855665bbe3d07dd3d8adac324ecf424b23282d124caf8ea1793",
+      "translation_sha256": "f2fbe4d58eb04da0e0ff82fdefb88672804aa85402e345db6fd13259b184cf48"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        41
+      ],
+      "source": "低音部のみ",
+      "translation": "只有低音部",
+      "source_sha256": "fea65c06ba273a3be9c81dccb8a8a16e33eae16706218b3c142ff322f235a74f",
+      "translation_sha256": "591a2949b1952c24140ed2c5e9279b8b1b673d257f90abd8eff7fb4918fcaca7"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        42
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        43
+      ],
+      "source": "ズンズン低い音が鳴っています。これは、パソコンやスマホのスピーカーではちょっと聞き取りにくいかも知れません。逆に、このベースを抜いてウワモノだけを鳴らしてみます。",
+      "translation": "可以聽到低沉的聲音持續推進。用電腦或手機的內建喇叭，可能不太容易聽清楚。反過來，拿掉低音，只留下上層聲部。",
+      "source_sha256": "67279fbccf2e3c40d1a9d05875d6c67122062c8828886939397e561ddd720729",
+      "translation_sha256": "909c6bfb6d26c6b9052d411fa2829fcd7bad925edaceea9b21b6ac6db30e9371"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        44
+      ],
+      "source": "ウワモノのみ",
+      "translation": "只有上層聲部",
+      "source_sha256": "66cb4b5652a21dea8fd266245c7f2d4c3abb0a08fd951cb4ab5a71e12380683c",
+      "translation_sha256": "13713b381ed509942598095c6f3b7c8ec8b1ca14123adb584178c0fa63129c22"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        45
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        46
+      ],
+      "source": "ベース以外は全部「ウワモノ」となります。ベースがないと、音に重みがありません。",
+      "translation": "除了低音，其他部分都歸在上層聲部。少了低音，聲音就少了重量。",
+      "source_sha256": "8449766d83d6c3e0890a743f6ca5a38ea39aea21ba1cd48fa774a956f365ba64",
+      "translation_sha256": "3d012c42ee2c17fbda4062ea21959e23b20fc05a569a3416b9f6c34674518e51"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        47
+      ],
+      "source": "簡単に言うと、曲の構造というのは*「ドラム」「ベース」「ウワモノ」「メロディ」の四層*で成り立っているということです。",
+      "translation": "簡單說，可以把歌曲理解成*鼓、低音、上層伴奏、主旋律四層*。",
+      "source_sha256": "237cb46064c8f0f45e63fa3dc5b4f755687ca8914451866470d7c8f96214f241",
+      "translation_sha256": "3252d052d114186c3a6e31cdf8dbf550ca66b8a6445c681f68e94e0e9d981eff"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        48,
+        49
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN\n\n> [!note] 圖內文字譯註｜編曲的四個層次\n> 由下往上：「ドラム」＝鼓組；「低音部」＝低音聲部；「ウワモノ」＝低音與鼓組以外的伴奏聲部；「メロディ」＝主旋律。",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "7f31846912ad38b86a08b456dc791379725c17aea4cac1fe0d0d418ddb7fb245"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        50
+      ],
+      "source": "細かな編成はジャンルによって異なりますけども、ポピュラー音楽の基本はこの四層です。「ウワモノ」は、特にジャンルによっては、合いの手程度に単音の伴奏をちょっと入れるだけでも十分成り立ちます。",
+      "translation": "實際編制隨類型而不同，但這四層是流行音樂的基本架構。有些類型的上層伴奏，只要穿插一點回應式的單音樂句，就能成立。",
+      "source_sha256": "963ce86bb176165d1ed0e0ae489f5453a0ce74fe47b9c90c2de2fc4b4dc3ec9c",
+      "translation_sha256": "8dd3621549af2e2cb6edd0252c34946176d5f326999a754852ce9e06bcf50694"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        51
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED012TOKEN)",
+      "source_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2",
+      "translation_sha256": "3b1fd74a72a7256e57055577e4fa52972e68f44addb9c54fd20e087fec788ee2"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        52
+      ],
+      "source": "上の場合、核となる歌、ドラム、シンセベース以外にはコーラスの合いの手がちょっとある程度で、コード楽器のないまま曲がドンドン進んでいきます。途中でピアノがちょっとだけ和音めいたものを奏でますが、その程度です。それでも曲としてなかなか魅力がありますね。なので極端な話、コードを弾くことは作曲に必須ではありません。",
+      "translation": "上面的歌曲，除了核心的人聲、鼓、合成器低音，只搭配少許和聲人聲的回應，沒有和弦樂器，仍能持續推進。中間鋼琴偶爾奏出一點類似和弦的聲音，也就這樣而已，但歌曲依然很迷人。因此，極端一點說，彈和弦並不是作曲的必要條件。",
+      "source_sha256": "3efe8e60655079dd1dfbae5b118965fd037a8063fbb875eea77f8d99d6ba5511",
+      "translation_sha256": "b0ae17e32a4aa1d7732763ec291bcbd499ea704cbcf6bb14edaaa3486160fb8c"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        53
+      ],
+      "source": "そのため「準備編」のあいだは、コードの話はまだ登場しません。もしコードをいち早く実戦投入したいという場合には、序論でチラッと掲載した「コード作りの基本」を参考にするとよいかもしれないです。",
+      "translation": "所以準備篇暫時不談和弦。如果想趕快把和弦用進創作，可以先參考序論曾放過的「編寫和弦的基礎」。",
+      "source_sha256": "87aba63ef2d17378f5707adcef5be610aed40f2314278d5f55d9076d598e0ffb",
+      "translation_sha256": "a98e0a3d91663f6a950fbaef8da62a776710f05e77d29f3c97375989738a7716"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        54,
+        55
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN\n\n> [!note] 圖內文字譯註｜和弦創作的基本方法（完整圖文）\n> 以下依圖中的 ①～⑥ 翻譯；Do、Re、Mi、Fa、Sol、La、Si 對應圖中的 ド、レ、ミ、ファ、ソ、ラ、シ。\n> ①音階：剛開始寫歌，把使用的音限縮在 Do、Re、Mi、Fa、Sol、La、Si 這七個音會比較容易！旁白：「光靠這七個音，就能寫出夠好聽的歌喔。」寫完後若不適合演唱音域，使用音樂軟體輸入時，可以把全部音一起升降，調整整首歌的音高。\n> ②和弦的組成：像 Do–Mi–Sol 這樣，每隔一個音取一個音，疊成三層或四層的「丸子串」，就能做出和弦！圖示依序是 Do、Re、Mi、Fa、Sol、La 和弦。三層聽起來清爽俐落，四層比較成熟；只有 Si 和弦比較難用，所以先從基本項目中省略。旁白：「再加更多音也很有趣，但也可能變得混濁而奇怪喔。」\n> ③和弦的個性：這六個和弦在歌曲裡接續時，會呈現各自的氣氛與發展感。\n> | 個性 | 穩重踏實 | 輕飄浮動 | 強烈鮮明 |\n> | --- | --- | --- | --- |\n> | 明亮型 | Do 和弦 | Fa 和弦 | Sol 和弦 |\n> | 陰暗型 | La 和弦 | Re 和弦 | Mi 和弦 |\n> 旁白：「只要讓四個和弦循環，也能成為一首歌喔。」明亮型與陰暗型的比例，可以營造歌曲的氣氛；搭配穩重、輕飄、強烈三種個性，可以安排情緒逐漸升高的流向。\n> ④和弦的排列方式：可以把丸子串中的音移到上方的音域，讓和弦排列得更開闊。鍵盤圖標示「這裡是一個音域區段」「高一個區段的音域」及「底部」；示例把 Mi、Si 移高，底部保留 Do、Sol。不過，把底部的音移高，聲響印象可能變得像另一個和弦，要留意。貝斯手基本上以底部的音為中心演奏；旁白：「基本上，貝斯負責傳達正在演奏哪個和弦。」\n> 以下為應用篇。\n> ⑤改變個性：把丸子串正中央的音移到緊鄰的琴鍵，明亮型和陰暗型就會翻轉，能拓展歌曲的表情。中央音的位置決定和弦的個性：Mi 和弦把 Sol 升成 Sol♯，就會明亮化；Fa 和弦把 La 降成 La♭，就會陰暗化。陰暗型往右移會明亮化，明亮型往左移會陰暗化。\n> ⑥改造丸子串：加音或減音，就能產生新聲響；可以想像成混入其他和弦的性質。旁白：「組合無限多！」但若加的是緊鄰原本和弦音的音，會產生強烈混濁感，必須確認是否帶來好的效果。最下方的鍵盤圖區分「隔兩個琴鍵的相鄰音」與「真正緊鄰的音」。",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "7a7e47615e7647c5e14e020ea28ef5a060b86329b511db39ce38e1257469df73"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        56
+      ],
+      "source": "さて基本を確認したところで、いよいよ音楽理論の世界に入っていきましょう!",
+      "translation": "確認基本概念後，就正式進入樂理的世界吧！",
+      "source_sha256": "de0a505042e52a7d9658ceb2bad7498504938b103d375de6ccbe46699f12001b",
+      "translation_sha256": "5d6df783286a4567d4758be176b848c7c567bb3ea130044b8497f73b28b2d56e"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1
+  ],
+  "image_annotation_reviewed_utc": "2026-11-29T03:58:44.893644+00:00"
+}

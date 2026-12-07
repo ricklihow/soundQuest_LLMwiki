@@ -1,0 +1,1257 @@
+{
+  "section": "melody",
+  "unit": 28,
+  "review_notes": [
+    "逐段確認特性音、三個中心、四類和弦與註腳；回查原始 HTML 確認連寫進行為 VIm I IV II7，並拆回合併段落。",
+    "2026-12-01：目視核對原圖，新增 4 則圖下台灣華語譯註；既有正文與原圖不變。本輪僅核定增補內容，非重新審校其他段落。"
+  ],
+  "target_blocks_per_source": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reviewed_file_hashes": {
+    "_sources/melody/28-body.md": "c17ae6866e1723cc7a32db2fd65acb96afedfd34006d4e165ef283317ce76d26",
+    "_sources/melody/28-translation-template.md": "9276837371342fedd768c8dc05fc577cccb5514566b710d1f60a9c8f4c504677",
+    "_sources/melody/28-zh-draft.md": "dba44f12b26c83310e7727bff8b8124ec4e7042b883635d3b47d8811cfaebc0b",
+    "03-旋律篇/03-音階探索/zh-TW/28-多利安調式.md": "4a345f78920496dc5593641e7f52f788c645685ae25309b9dc2871e39b6bcde7"
+  },
+  "status": "agent_full_text_reviewed",
+  "independent_human_reviewed": false,
+  "reviewed_utc": "2026-11-20T01:30:41.721316+00:00",
+  "files": {
+    "source": {
+      "path": "_sources/melody/28-body.md",
+      "sha256": "c17ae6866e1723cc7a32db2fd65acb96afedfd34006d4e165ef283317ce76d26"
+    },
+    "template": {
+      "path": "_sources/melody/28-translation-template.md",
+      "sha256": "9276837371342fedd768c8dc05fc577cccb5514566b710d1f60a9c8f4c504677"
+    },
+    "draft": {
+      "path": "_sources/melody/28-zh-draft.md",
+      "sha256": "dba44f12b26c83310e7727bff8b8124ec4e7042b883635d3b47d8811cfaebc0b"
+    },
+    "published": {
+      "path": "03-旋律篇/03-音階探索/zh-TW/28-多利安調式.md",
+      "sha256": "4a345f78920496dc5593641e7f52f788c645685ae25309b9dc2871e39b6bcde7"
+    }
+  },
+  "alignment": [
+    {
+      "source_block": 0,
+      "target_blocks": [
+        0
+      ],
+      "source": "今回は「*新しい音階を知る*」回です。",
+      "translation": "這一回要*認識新的音階*。",
+      "source_sha256": "2a08319b1c684c42d321497ce6eb9999de7c74e6e2a0b7c47b259b904c9ea551",
+      "translation_sha256": "08e8aef43e13342a9d20c435790241176ad5e7875ee538dd2ae4f86b46c274fb"
+    },
+    {
+      "source_block": 1,
+      "target_blocks": [
+        1
+      ],
+      "source": "「教会旋法」の概念を前回は知りましたが、その具体的な導入をします。まず最初に解説する「ドリア旋法」は、特にゲーム音楽や映画音楽で異国風の雰囲気を出すのによく使われる音階です。",
+      "translation": "上一回理解了教會調式的概念，現在開始實際運用。首先是多利安調式，常用於遊戲、電影配樂，營造異國風情。",
+      "source_sha256": "2cd64f343d57850985d9e7784f3039aa51497fb956613cd69bd0b35c018fd8be",
+      "translation_sha256": "1223984d5d03d90c80e0c664cf080a85d154e89fc562d05c686b77c39ac8671b"
+    },
+    {
+      "source_block": 2,
+      "target_blocks": [
+        2
+      ],
+      "source": "[gt\\_radar\\_chart id=”gt-radar-genrechart” width=”” height=”240″ labels=”J-Pop,Jazz,Classic,Cinematic,Electronic,Pop,Rock” animation\\_type=”radarar”][gt\\_chart\\_data fill\\_color=”#2060db” stroke\\_color=”#2060db” data=”10,100,0,100,10,20,30″][/gt\\_radar\\_chart]",
+      "translation": "原頁的曲風適用程度圖：J-Pop 10、爵士 100、古典 0、影視配樂 100、電子 10、流行 20、搖滾 30。",
+      "source_sha256": "3e93288d4fb7eba68b56effed6ab1ed6f002b60e2444c35701983b4bd334bea7",
+      "translation_sha256": "4bfc4ab7ae1ed2446732b89f8c7dc5d46016b0abf9adcfa0f81da5054f3d71b5"
+    },
+    {
+      "source_block": 3,
+      "target_blocks": [
+        3
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 4,
+      "target_blocks": [
+        4
+      ],
+      "source": "教会旋法は、全部で7つ。そのうち実質的にメジャー/マイナースケールであるアイオニアンとエオリアンを除けば、解説する必要があるのは5つです。今回は比較的用途の幅広い「ドリア旋法」について解説していきます。",
+      "translation": "七種調式扣掉實質等同大、小音階的伊奧尼安與艾奧利安，還有五種需要介紹。先從用途較廣的多利安開始。",
+      "source_sha256": "198098f752ce2922fe885e08bf1a3f0a5a23c5433c6a5169dc359d6a911d15ee",
+      "translation_sha256": "34ba811c073c6fb2ab253a7b3318248a862c2fb159fc1887ab26a6b689ff51e5"
+    },
+    {
+      "source_block": 5,
+      "target_blocks": [
+        5
+      ],
+      "source": "#### 用語を整理",
+      "translation": "#### 先整理用語",
+      "source_sha256": "c2e759a88c9681ada71366ca5c5b3525e340941483dd366afc139b28cb1f0dab",
+      "translation_sha256": "5d55881517db391d92ece17ad40880698ba2c8efaea1bfbdbfa9586927c9705f"
+    },
+    {
+      "source_block": 6,
+      "target_blocks": [
+        6
+      ],
+      "source": "前回確認したとおり、旋法には旋法単体に目指す“中心”の音があり、一方でコード進行もコード進行で“中心”を形成する。二者が目指す中心を一致させることで、リスナーに狙いどおりのサウンドを聴かせられます。",
+      "translation": "調式旋律有自己指向的中心，和弦進行也會建立中心。兩者一致，聽眾才容易聽見預期效果。",
+      "source_sha256": "be696d69d91f15a8f5038395e1a57deb329c3d9e2d9c8c9c7bc79cbe5f3742ca",
+      "translation_sha256": "6c04fa7fbf443b1bafdbda53cb21ebac7d7e43aa6f7798c65619dd3c435020d7"
+    },
+    {
+      "source_block": 7,
+      "target_blocks": [
+        7
+      ],
+      "source": "そうすると、「旋法の中心」、「コード進行の中心」、そして「最終的にリスナーが感じる中心」という*3つの中心*についてここでは論じなければいけません。用語の混乱を避けるため、ここで一時的に、この章の中での用語の使い分けを明確にしたいと思います。",
+      "translation": "因此，這裡必須討論三個中心：「調式的中心」、「和弦進行的中心」，以及「聽眾最終感受到的中心」。為了避免用語混淆，本章暫時明確區分如下：",
+      "source_sha256": "33324ade8309f1cb8419a7b7210848410cc337497e53178159ef119579dff03c",
+      "translation_sha256": "21d856b7b6c41cceec5a12d9abddb91d6419d574ee66ff0181ad66dd48b1378f"
+    },
+    {
+      "source_block": 8,
+      "target_blocks": [
+        8
+      ],
+      "source": "- *モーダル・トニック*  \n  旋法(メロディライン)が構築する中心。\n- *キー・トニック*  \n  コード進行が作り出す中心。\n- *トーナル・センター*  \n  最終的に感じられる音楽全体の中心。",
+      "translation": "- *調式主音（Modal Tonic）*：由調式、旋律線建立的中心。\n- *和聲調性主音（Key Tonic）*：由和弦進行建立的中心。\n- *調性中心（Tonal Center）*：聽眾最終感受到的整體音樂中心。",
+      "source_sha256": "1dea540acd2255db635488e2decf341159123a6810b5115bf01f80f4311d1ffb",
+      "translation_sha256": "2bfc73e22a684ed30ddebe881db58888171ba22a31b4a5db5fea14599eb4db3f"
+    },
+    {
+      "source_block": 9,
+      "target_blocks": [
+        9
+      ],
+      "source": "ですから、「モーダル・トニックとキー・トニックがケンカしてしまうと、トーナル・センターは不明瞭でよく分からない音楽になってしまう。モーダル・トニックとキー・トニックを一致させてあげることで、リスナーに狙いどおりのトーナル・センターを感じてもらえる」というような説明になります。",
+      "translation": "換句話說，調式主音與和聲調性主音若互相拉扯，整體中心就可能模糊；讓兩者一致，才能讓聽眾感受到預期中心。",
+      "source_sha256": "15a950f6554d87bf3144db4a2804a4c33574b9a4c108eb8d6c8cf0694a48bfaa",
+      "translation_sha256": "19c825b1a14ae6eef6e6f1f501f93a3d9b453e580d796a9e4aea91419a69e334"
+    },
+    {
+      "source_block": 10,
+      "target_blocks": [
+        10
+      ],
+      "source": "## 1. ドリア旋法の構造",
+      "translation": "## 1. 多利安調式的結構",
+      "source_sha256": "52a89daa00ff6c313fdd2026fd5adb331fe4890a6ae42aaec7c9b1365c4ea85a",
+      "translation_sha256": "951664890ab0615e990a69b16834903beab62afa13a85abae261bbffa24fa435"
+    },
+    {
+      "source_block": 11,
+      "target_blocks": [
+        11
+      ],
+      "source": "改めて確認しますと、ドリア旋法は、メジャースケールのメンバーをそのままに、「レ」をリーダーとして並び直した音階です。",
+      "translation": "多利安可以先理解成：保留大音階的成員，重新以 Re 作為領導者。",
+      "source_sha256": "d1ea877b54ab7c98e44cd06f2debb4eac18229c8c524d02985d051e227e1e10e",
+      "translation_sha256": "84209f19d79fa10e3284f2c15c74f163b9d4e6121e46e94f7eb491b311d06c8c"
+    },
+    {
+      "source_block": 12,
+      "target_blocks": [
+        12
+      ],
+      "source": "SQPROTECTED000TOKEN",
+      "translation": "SQPROTECTED000TOKEN",
+      "source_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe",
+      "translation_sha256": "f52e5a91fbc0e935811d1f9270d7274e7f6e8682fc0b480b678137ed93453abe"
+    },
+    {
+      "source_block": 13,
+      "target_blocks": [
+        13
+      ],
+      "source": "これは「Dドリア旋法」ということになります。まず最初にチェックしなきゃいけないことは、これが普通の音階と*どのように違っているか*ですね。そのためには、「D音から始まる普通のスケール」を思い出さねばなりません。それは・・・",
+      "translation": "這是 D 多利安。首先要確認，它和一般音階有什麼不同，因此拿同樣從 D 出發的音階來比較。",
+      "source_sha256": "384508f9a01a96773dca789bb6f570d129f16d48ef7d0208eeba9dedd992820d",
+      "translation_sha256": "bad461fcc46a3f53cfd56c96848044c5096ed0d313479e3093d7a3ce161a5ccf"
+    },
+    {
+      "source_block": 14,
+      "target_blocks": [
+        14,
+        15
+      ],
+      "source": "SQPROTECTED001TOKEN",
+      "translation": "SQPROTECTED001TOKEN\n\n> [!note] 圖內文字譯註｜多利安、大小音階的比較\n> 由上至下：D dorian＝D 多利安調式；D major scale＝D 大音階；D minor scale＝D 小音階。\n> <!-- sq-image-note: melody-28-001 -->",
+      "source_sha256": "46859dafcbfde809a62cfb565f32b09627ebb3007be1b775c7e60395455d93fb",
+      "translation_sha256": "8aba0c397d61efd69dda2d2302fc00fc944e85cbed941a8c2b417f66ea921f0e"
+    },
+    {
+      "source_block": 15,
+      "target_blocks": [
+        16
+      ],
+      "source": "もちろんDメジャースケールとDマイナースケールですよね。",
+      "translation": "也就是 D 大音階與 D 小音階。",
+      "source_sha256": "9d69ba866b8990cca25736a3bee16bd6e580c0e1fb4e65446e06d8fe56b4a548",
+      "translation_sha256": "c8f21054698615ff127c692066ad5390021bf075c208e7d87337458e9016e6b6"
+    },
+    {
+      "source_block": 16,
+      "target_blocks": [
+        17
+      ],
+      "source": "こうして見比べますと、まずDドリア旋法は、どちらかというと**Dマイナースケールの方に似ています**。というのも、中心であるD音から「お団子がさね」でコードを作ったとき、出来あがるのがDマイナーコードだからです。",
+      "translation": "比較後可見，**D 多利安更接近 D 小音階**。因為從中心 D 開始隔音堆疊，會得到 D 小三和弦。",
+      "source_sha256": "34b2de974262c88eafd44946b6605076556e2836cc1e4b78060b678ee03cb6d8",
+      "translation_sha256": "d295a78e53a6e7e8881eebdf80be938b6f83a3945badff235ff714d1d63d57bd"
+    },
+    {
+      "source_block": 17,
+      "target_blocks": [
+        18,
+        19
+      ],
+      "source": "SQPROTECTED002TOKEN",
+      "translation": "SQPROTECTED002TOKEN\n\n> [!note] 圖內文字譯註｜以小和弦呈現多利安\n> D dorian＝D 多利安調式；Dm＝D 小和弦。\n> <!-- sq-image-note: melody-28-002 -->",
+      "source_sha256": "122620ca55a34c650c0e67fdda0196e70d0d5b321475bb26f6c3a2626a03b59e",
+      "translation_sha256": "f579cd44985de9aba2279959f59a7d120e83b201e93f4544b02032c6c6936189"
+    },
+    {
+      "source_block": 18,
+      "target_blocks": [
+        20
+      ],
+      "source": "では、マイナースケールとドリア旋法で何が違っているのかを見ると、それは**第vi音に♭が付いているか否か**ですね。",
+      "translation": "和自然小音階相比，差異就在**第六音是否有降記號**。",
+      "source_sha256": "046e0956b8693feb192ccc010708600540b939f686cd96c33ff2b78683164179",
+      "translation_sha256": "6b7b4f620b3c101964c3bb01a5e0095ba788c1633ea36c5172978478db36533b"
+    },
+    {
+      "source_block": 19,
+      "target_blocks": [
+        21,
+        22
+      ],
+      "source": "SQPROTECTED003TOKEN",
+      "translation": "SQPROTECTED003TOKEN\n\n> [!note] 圖內文字譯註｜多利安與小音階\n> 上方 D dorian＝D 多利安調式；下方 D minor scale＝D 小音階。橘色箭頭連結兩者不同的第六音。\n> <!-- sq-image-note: melody-28-003 -->",
+      "source_sha256": "069fb3a5288ed0453b3c1064551a8756bda3d9a55b257a873bd7fdf656f5e48e",
+      "translation_sha256": "7234c3f100cc83286a69e641fdec63a2ec3f7baf110fc1c42c5edadd36792f82"
+    },
+    {
+      "source_block": 20,
+      "target_blocks": [
+        23
+      ],
+      "source": "こうして並べてみると、「ドリア旋法」と「短音階」は、*一音しか違わない*ことがわかります。つまりドリア旋法とは、「**マイナースケールの6番目の音を半音上げたもの**」なのです。鍵盤で表現するなら、こういうこと。",
+      "translation": "兩者只差一個音。也就是說，多利安可理解為**把自然小音階第六音升高半音**。鍵盤示意如下。",
+      "source_sha256": "9b50e7a8487fbe96da36a6bc029b2b30e26b2124bf4ef5c5cffde449ed38e60c",
+      "translation_sha256": "1edf2ed72f0fe36dcedfc0ef238808112c494cac18ab892365b60941d4b644a1"
+    },
+    {
+      "source_block": 21,
+      "target_blocks": [
+        24
+      ],
+      "source": "SQPROTECTED004TOKEN",
+      "translation": "SQPROTECTED004TOKEN",
+      "source_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f",
+      "translation_sha256": "54c96f77cddc16e16202c7f59a678ebee0dd1cd26cd86469f8b642b98038af0f"
+    },
+    {
+      "source_block": 22,
+      "target_blocks": [
+        25
+      ],
+      "source": "ですから、ただのマイナースケールよりも浮き上がったような雰囲気をかもし出します。この、ドリア旋法と短音階の違いを決定づける音のことを**特性音<sub class=\"eng\">Characteristic Note / Character Note</sub>**といいます。このほんの半音の違いが、異国情緒を生むのです。",
+      "translation": "因此，它比一般小音階多了一些上浮感。這個決定多利安與小音階差異的音，稱為**特性音（Characteristic Note／Character Note）**。半音之差，就能產生不同風味。",
+      "source_sha256": "e5b2a761c91c17f16d82a8545e5b85c2c7d162d5025b1c61e0c76775ac256fbf",
+      "translation_sha256": "bd9c2c2f1db0a05769efb01eba9150ed4b5200aab36b4709f5e870e6a0c1cbee"
+    },
+    {
+      "source_block": 23,
+      "target_blocks": [
+        26
+      ],
+      "source": "## 2. ドリア旋法のサウンド",
+      "translation": "## 2. 多利安的聲響",
+      "source_sha256": "14fe7b7cd6d731f7ad42507f97eacb554bf049beb6ea3f14bd39e943c51860fc",
+      "translation_sha256": "f1efe5b2187427edaf1412db8bb5794ee223277f87f0ff286d36b81347638dc3"
+    },
+    {
+      "source_block": 24,
+      "target_blocks": [
+        27
+      ],
+      "source": "では、改めてドリア旋法がもたらす異国のサウンドを再確認してみましょう。",
+      "translation": "再確認它帶來的異國色彩。",
+      "source_sha256": "bf7ba1c330a64417a97270174d8d1911f5d262cf9e07d24190d76aa0c8c0ce65",
+      "translation_sha256": "c7fdf0e7adbdaf45faa5c48f251597e4e0ceded20acf07f57a02675590776b47"
+    },
+    {
+      "source_block": 25,
+      "target_blocks": [
+        28
+      ],
+      "source": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "translation": "SQPROTECTED005TOKEN\nSQPROTECTED006TOKEN",
+      "source_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b",
+      "translation_sha256": "996f9390b41d71bbe6a36909562071ea4232c6556814e175fa10205dd2d13e6b"
+    },
+    {
+      "source_block": 26,
+      "target_blocks": [
+        29
+      ],
+      "source": "上がこれまで慣れ親しんだDナチュラルマイナースケール、下はDドリア旋法です。差は第vi音に♭が付くか付かないか。やはり浮き上がった感じがあります。",
+      "translation": "上面是熟悉的 D 自然小音階，下面是 D 多利安，只差第六音的降記號。仍能感到後者較上浮。",
+      "source_sha256": "b16441d5a4fef09dbeb0dbcfe7f2aaf757e5ef7e5addf6331899e75afebe896f",
+      "translation_sha256": "4bf9060239216958f3d3c07f4802df3a2aaa1940c6e6490d9480a8dd69e6855a"
+    },
+    {
+      "source_block": 27,
+      "target_blocks": [
+        30
+      ],
+      "source": "実際の曲も聴いてみましょうドリア旋法(ないしそれと同等の音階)は、中世ヨーロッパでは教会音楽に限らず世俗音楽や、また**ケルトや北欧の音楽**で見られます。この旋法にどこか民族的な異国情緒を感じる理由は主にそうした実際の文化的側面からの影響があるでしょう。",
+      "translation": "多利安或相近的音階，不只見於中古歐洲教會，也出現在世俗音樂、**塞爾特與北歐音樂**中。作者認為，我們對它的民族、異國聯想，很大程度也來自這些文化背景。",
+      "source_sha256": "cb86b9e3a5b54d8ce0be6362c442a602e8af59fd7c3bc0bbaf550001245c71c2",
+      "translation_sha256": "2aade50a6d9bfe7146c5d5a66076bff7ef81543255fa34eda007e0e17b9a2fe5"
+    },
+    {
+      "source_block": 28,
+      "target_blocks": [
+        31
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED022TOKEN)",
+      "source_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd",
+      "translation_sha256": "916f1546a8c37d6c39e8acf508ae56bf4d22037caf5ff21e84f69a7f6036d0bd"
+    },
+    {
+      "source_block": 29,
+      "target_blocks": [
+        32
+      ],
+      "source": "楽器のユニークさに注目が行ってしまいますが、実は音階自体が普通のものとは違うのです。この曲の異民族らしさの陰には、クラシックの基本と違う音階が使われているという、非常に理論的な理由があるのですね。",
+      "translation": "聆聽時可能先注意到特殊樂器，但音階本身也不同於一般大小調。異國感背後，除了音色，也有這個結構因素。",
+      "source_sha256": "5326f6eb0bde502df5d5a4fab91880afd68f4c22c99cb4332facb56e663b9c1b",
+      "translation_sha256": "d203eacf5cb836436f5fe1b095ea414afb1c5e6e732a025d72eca66f414c7a19"
+    },
+    {
+      "source_block": 30,
+      "target_blocks": [
+        33
+      ],
+      "source": "またそういった民族的な雰囲気を演出できる能力が買われて、ゲーム音楽でも頻繁に使われます。",
+      "translation": "因為擅長營造這種氛圍，遊戲音樂也經常使用。",
+      "source_sha256": "5a0efa706b450cdcfc0ed7d4c552f66d0f53f9a7f19ca669b9d16138eb4125ec",
+      "translation_sha256": "b20f69d913441c298957f5dc2940b4ad7b0860f470aa0453098916e4269d0952"
+    },
+    {
+      "source_block": 31,
+      "target_blocks": [
+        34
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED023TOKEN)\n[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED023TOKEN)\n[外部媒體（需連線）](SQPROTECTED024TOKEN)",
+      "source_sha256": "151f687420b53a3d9619d6323687f419d6d18633582959ec75a623cd958e7926",
+      "translation_sha256": "151f687420b53a3d9619d6323687f419d6d18633582959ec75a623cd958e7926"
+    },
+    {
+      "source_block": 32,
+      "target_blocks": [
+        35
+      ],
+      "source": "ファンタジックで、なんとも言えない魅力がありますね。",
+      "translation": "是不是有一種難以言喻的奇幻魅力？",
+      "source_sha256": "d8f6c9cdf7327f4ed4e28ab5084a8fb185cb818c57bf150efd5d7f81f6ff70be",
+      "translation_sha256": "c95fb12ca57477f2179c540993958616884837dbde4ab8c4709c67e89045b780"
+    },
+    {
+      "source_block": 33,
+      "target_blocks": [
+        36
+      ],
+      "source": "#### ポピュラー音楽とドリア旋法",
+      "translation": "#### 流行音樂與多利安",
+      "source_sha256": "fe01878ce9c076667d53559e745f2913cc9365f9937a02cc5f38716aba29df9d",
+      "translation_sha256": "6bd43e29c888baf71488269ad4180f6efee07f8f63bcc1fd87add81d91cf5cc4"
+    },
+    {
+      "source_block": 34,
+      "target_blocks": [
+        37
+      ],
+      "source": "ポピュラー音楽では、決して一般的に使われるものではありませんが、この独特な雰囲気を活かすために使われることはあります。",
+      "translation": "流行歌曲中不是最常見的材料，但有時也會為了它的獨特氣氛而採用。",
+      "source_sha256": "dbb029a34d5bcc8966472f03965f4522b4bfd24233d88d6c3476ceb0acfade42",
+      "translation_sha256": "f2e352b662d4ad7a2468718c72fb2c6af22fffa5837e810df749a4827662364b"
+    },
+    {
+      "source_block": 35,
+      "target_blocks": [
+        38
+      ],
+      "source": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "translation": "[外部媒體（需連線）](SQPROTECTED025TOKEN)",
+      "source_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f",
+      "translation_sha256": "1a3a84cc6b15a3e24007916a4b9cf1f45d8353bd590196c3e20ea1cea846b59f"
+    },
+    {
+      "source_block": 36,
+      "target_blocks": [
+        39
+      ],
+      "source": "こちらはサビがドリア旋法。地球規模の神秘的なメッセージを伝えるために、あえて民族調を取り入れたという感じですね。",
+      "translation": "這首副歌使用多利安，像是為了傳達具有地球尺度的神祕訊息，而加入民族風味。",
+      "source_sha256": "d449cf63847cc340bd89591d7f78e1f96a81390de9006d0dc313d59cc3ad9831",
+      "translation_sha256": "0f05f3d6718fc0bf636101575ab592fe7b7ac4113ec206268d43565916c400f5"
+    },
+    {
+      "source_block": 37,
+      "target_blocks": [
+        40
+      ],
+      "source": "#### 比較して聴いてみる",
+      "translation": "#### 放進完整編曲比較",
+      "source_sha256": "1983e4c9f2839b1d629babd125068314a00f55329a1d9897899d94b1d4218745",
+      "translation_sha256": "a07c7d2c8de04ea08b3361676d99107a8bc0580c594dbbe2882575a4e56695f5"
+    },
+    {
+      "source_block": 38,
+      "target_blocks": [
+        41
+      ],
+      "source": "改めて、それなりの曲にした状態で聴き比べてみましょう。",
+      "translation": "接著用較完整的曲子，比較兩者。",
+      "source_sha256": "9fc4a2e44c6d5b84f7e5d9bdc1f6fd9de7e23063c27cc45efbde3464852e5426",
+      "translation_sha256": "f3675d9f525cd70593c572312e22e6a674ca993b9a875673780c99cd07c63f0f"
+    },
+    {
+      "source_block": 39,
+      "target_blocks": [
+        42
+      ],
+      "source": "SQPROTECTED007TOKEN",
+      "translation": "SQPROTECTED007TOKEN",
+      "source_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9",
+      "translation_sha256": "5c77b572262f430528e33654306349a380620b91d6443669267c87dd107ca6e9"
+    },
+    {
+      "source_block": 40,
+      "target_blocks": [
+        43
+      ],
+      "source": "SQPROTECTED008TOKEN",
+      "translation": "SQPROTECTED008TOKEN",
+      "source_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0",
+      "translation_sha256": "69ec62f686913ff50a1c34a2e6c0632d1e5aa9c037741f1f07ce52b132d933d0"
+    },
+    {
+      "source_block": 41,
+      "target_blocks": [
+        44
+      ],
+      "source": "上が通常の短音階、下がドリア旋法です。たった半音の違いといえど各所のメロディラインが変わり、またコードもクオリティ・チェンジを多発させている状態に等しいので、大きな違いがあります。やはり音がシャープしているぶん、浮き上がった感じの雰囲気があるかと思います。",
+      "translation": "上面是一般自然小音階，下面是多利安。雖然只差半音，許多旋律位置都會改變，和弦也等於多次改變性質，因此整體差異很大。升高的音，確實讓音樂多了些浮升感。",
+      "source_sha256": "bc3ed3e461c1bdd7a5f443eddb8ca4854e159432e027a48005d00b2331fe59da",
+      "translation_sha256": "872a22ae67aca9723f1ad44c481bc24e723c01b0b688d3d17eac0f96340c1ca2"
+    },
+    {
+      "source_block": 42,
+      "target_blocks": [
+        45
+      ],
+      "source": "## 3. ドリア旋法の用法",
+      "translation": "## 3. 多利安的用法",
+      "source_sha256": "cef4ac6466dade48dfaa442778cc9b70027b2537a41d16cf9a1956d15dbc3897",
+      "translation_sha256": "89c14d4b9ea04dc4d2c15c6ca76237c4b205cd70b5c5fdeffbe1c48d6233c111"
+    },
+    {
+      "source_block": 43,
+      "target_blocks": [
+        46
+      ],
+      "source": "さて、ここまでは「Dドリア旋法」で話を進めていましたが、例えば最も馴染み深い「Aマイナースケール」を加工して、ドリア旋法に変身させてみましょうか。",
+      "translation": "前面用 D 多利安，現在改從熟悉的 A 自然小音階出發。",
+      "source_sha256": "1022736806cfc2934730a9ba61952ec98764a02a2b3ff2a5e4d6445eaaf1b510",
+      "translation_sha256": "7a67c701e946b199382c0a0dc1883e89213e9d3b7b1b5b6db932c050341cd90f"
+    },
+    {
+      "source_block": 44,
+      "target_blocks": [
+        47
+      ],
+      "source": "SQPROTECTED009TOKEN",
+      "translation": "SQPROTECTED009TOKEN",
+      "source_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6",
+      "translation_sha256": "563951673d88877766b31e9c303dd8c26c7f1cdeea6c5fa98da811886e14bea6"
+    },
+    {
+      "source_block": 45,
+      "target_blocks": [
+        48
+      ],
+      "source": "6番目の音を半音上げるわけですから、Aマイナースケールにとって強傾性音であるFにシャープが付くことになります。ここからは、この「Aドリア旋法」で話を進めていこうと思います。",
+      "translation": "把第六音升高，就是將 F 改成 F♯。接下來以 A 多利安為例。",
+      "source_sha256": "786c4af165bb4e3248a7c9c6d6a2e1bcfa10adfe8cd2e28adbb0a13e90dab3e7",
+      "translation_sha256": "3d206358b247f8c3702b5a1c57a7314b757951172a7ecc2d6a80d4b5985538ae"
+    },
+    {
+      "source_block": 46,
+      "target_blocks": [
+        49
+      ],
+      "source": "### ライバルのキーを確認",
+      "translation": "### 先確認競爭的調性",
+      "source_sha256": "c6d73330df970f4a6f09267d1bd1d158533a115355d5ba70f32ce62be358e5d2",
+      "translation_sha256": "47396bb0bcdcce627dddd2372a6216550cf8717149111090c9716dba25df679f"
+    },
+    {
+      "source_block": 47,
+      "target_blocks": [
+        50
+      ],
+      "source": "思い出しますと、たとえばDドリア旋法は、白鍵だけを使った音階。だから、作り方が悪いとCメジャーキーの曲だと間違えられる可能性もあります。",
+      "translation": "D 多利安只用白鍵，安排不好，可能被聽成 C 大調。",
+      "source_sha256": "98350c34831f8fe12571a476b87a5e0c3fb9bc8f33fe4590ad12118f851b8903",
+      "translation_sha256": "1081d229960b1db979ecbc0ee6a89f809c03b9702d549c46715a36d933b31654"
+    },
+    {
+      "source_block": 48,
+      "target_blocks": [
+        51
+      ],
+      "source": "Aドリア旋法の場合はどうでしょうか？ シャープがひとつ増えたので・・・",
+      "translation": "那 A 多利安呢？多了一個升記號後：",
+      "source_sha256": "07bfcd984d9a2363653788a6bfafec4d36ab8cf9dcfa15e35076e0341e4368a7",
+      "translation_sha256": "d025383b6235cd0abdc53e167a5884136119e7dd0792cddd9aab018e24b57537"
+    },
+    {
+      "source_block": 49,
+      "target_blocks": [
+        52
+      ],
+      "source": "SQPROTECTED010TOKEN",
+      "translation": "SQPROTECTED010TOKEN",
+      "source_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99",
+      "translation_sha256": "30062b3a3ea3e797d9fd77ff6aa1112b06468cb10d67b107ba2857f27f5f7d99"
+    },
+    {
+      "source_block": 50,
+      "target_blocks": [
+        53
+      ],
+      "source": "*Gメジャーキーと同じ*ですね！ こんな風に、ドリア旋法には必ず「ライバルのキー」が存在しますから、要注意です。言ってみればこの7つの音は、「*放っておけば勝手にG音をトーナル・センターに仕立て上げる7人*」です。作り手がきちんとそこをコントロールしてあげないと、「ウッカリしてたらいつのまにかGメジャーキーみたいになってた」という事態も起こりうるのだ。",
+      "translation": "它和 *G 大調*使用相同音組。每個多利安都有這樣的競爭調性，需要留意。比喻來說，這七個成員很容易自己把 G 推上中心位置；若缺少控制，可能不知不覺就像 G 大調。",
+      "source_sha256": "630a0e730a45afa31aee17471cfffb404b9611e9dabb10f90ca1d6abe1fdb71b",
+      "translation_sha256": "71c4e1dab91723b0ee3df3de646f0d34f7ecf441a4268a20040499a0c15b8606"
+    },
+    {
+      "source_block": 51,
+      "target_blocks": [
+        54
+      ],
+      "source": "SQPROTECTED011TOKEN",
+      "translation": "SQPROTECTED011TOKEN",
+      "source_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5",
+      "translation_sha256": "c415aba741f83125fc7bbb1046a060d8dcca32b8da4cc32c2b3267f70fc071f5"
+    },
+    {
+      "source_block": 52,
+      "target_blocks": [
+        55,
+        56
+      ],
+      "source": "こちらは、さっきと同じメロディ。でもウッカリいつものノリでコードをA<sub class=\"symbol-quality\">m</sub>DE<sub class=\"symbol-quality\">m</sub>なんて進行してしまった例。そうなれば、これはもう「Gメジャーキーの2-5-6の進行」になっちゃいます。案の定、Emに来たときに、ドミナントがトニックに落ち着く解決感が芽生えてしまっていますよね。  \n意図していた「モーダル・トニック」はA、でも「キー・トニック」はGにしか聴こえない。こんな風に“衝突”が起こってしまうと、勝つのはキー・トニックの方です。メロディの下地にあるコードの影響というのは、計り知れないですからね。",
+      "translation": "這裡沿用剛才的旋律，和弦卻順手寫成 Am→D→Em，便成為 G 大調的 2–5–6。到 Em 時，已經能感到屬功能走向主功能的安定。\n\n預定的調式主音是 A，和弦卻指向 G 的調性框架，產生衝突。在這個例子裡，和弦的影響力更強。",
+      "source_sha256": "053e55dd26e9e446b82a80df724d3eadf8a8c9b964aa7cb4d4f706d2e71e4f33",
+      "translation_sha256": "9fc5498b2190c889cecd8f6a56d631971d04ea64c4547e9f1f8d6b287bf3cb89"
+    },
+    {
+      "source_block": 53,
+      "target_blocks": [
+        57
+      ],
+      "source": "メロディが狙っている位置の中心音の確立を、コード進行もきちんとサポートしてあげる。**「モーダル・トニック」と、「キー・トニック」を一致させてあげる**。それによって初めて、ちゃんとした「Aドリア旋法の曲」になります。  \nとはいえ、そういう“引力”の確保というのは、そんなに難しい話ではありません。*とにかくモーダル・トニックのコードを弾きまくればよい*のです。",
+      "translation": "所以，和弦也必須支持旋律要建立的中心，**讓調式主音與和聲調性主音一致**，才能穩固地呈現 A 多利安。最簡單的方法，就是*大量使用以調式主音為根音的和弦*。",
+      "source_sha256": "861beb93d70e37e41109b1ffdebc7ebf04cda4b4a97dfc763bdb3ac378497dcb",
+      "translation_sha256": "ac82cc4cca63badfec5ea0fe356ce97452a81c2afebe81909a8512dfba90df49"
+    },
+    {
+      "source_block": 54,
+      "target_blocks": [
+        58
+      ],
+      "source": "SQPROTECTED012TOKEN",
+      "translation": "SQPROTECTED012TOKEN",
+      "source_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb",
+      "translation_sha256": "ef0390d466104c365bbc38b26aa4aa19840fad1ad7d25e8de3562ba4d0ffc0fb"
+    },
+    {
+      "source_block": 55,
+      "target_blocks": [
+        59
+      ],
+      "source": "コードはVIm一発で、とにかくベースがずっと中心音を弾き続ける編曲。こんな風にやってあげれば、リスナーが感じる「モーダル・トニック」と「キー・トニック」の位置を合致させることができます。",
+      "translation": "只用 VIm，低音一直演奏中心音，就能讓兩個中心對齊。",
+      "source_sha256": "8e688d24ddce3e4f6ff69c00707bc7c706c22aa33bf721526bb3666bf1aac88a",
+      "translation_sha256": "8664abb17ed244e15745db02023d2f4943f4d6f73627b5cba5e2c24e639fe717"
+    },
+    {
+      "source_block": 56,
+      "target_blocks": [
+        60
+      ],
+      "source": "通常の曲では、IVから始めてメロウな雰囲気を・・・なんてのが当たり前にありますけど、教会旋法を使うときにはそういう軟弱なのはやめて、潔く主和音から始めて主和音で終わるとよい。そうした方が、旋法の魅力も活きやすいです。",
+      "translation": "一般歌曲可能從 IV 開始，追求柔和色彩；但寫調式時，不妨先乾脆從主和弦開始、也以主和弦結束，比較容易讓調式特色發揮。",
+      "source_sha256": "b201ba6951e978bfac55e9224b150bd0032f428dc1a5dc275594da6cb0539d38",
+      "translation_sha256": "de90f0c0d569e6a37921e30036fbad8150ec854a244bf3cfbc4a467f7c09a764"
+    },
+    {
+      "source_block": 57,
+      "target_blocks": [
+        61
+      ],
+      "source": "まあ先ほどの2-5-6のような「いかにも」のコード進行を使わない限りは、普通に作っていればちゃんと「ドリア旋法の曲」になりますので、さほど心配することはありません。",
+      "translation": "只要避開前面 2–5–6 那種太像既有大小調的進行，通常不必過度擔心。",
+      "source_sha256": "91065a216bb18bf03171da20f274e4f0e499e4b4f2bf673027b243272978dfff",
+      "translation_sha256": "b86d539aeec25800ef40a3a4ac5976c0fcd2bc6882185996c11e62b6cf2cf9ca"
+    },
+    {
+      "source_block": 58,
+      "target_blocks": [
+        62
+      ],
+      "source": "## 4. ドリア旋法の理論",
+      "translation": "## 4. 多利安的理論",
+      "source_sha256": "4221a86623aad7167a2a0035dc68f7c74546fe74e21486a9261cf27faa512150",
+      "translation_sha256": "4ba50de74c54f1a10a1b742ff2ec8fe0e49edcbf063e43382a723a947a9965b1"
+    },
+    {
+      "source_block": 59,
+      "target_blocks": [
+        63
+      ],
+      "source": "とはいえ、何でもかんでも説明してまとめるのが音楽理論です。ここからは、ちゃんと全てを理論的に把握したい人のために、細かく解説をしていきます。 もうフィーリングでいけそうという人は、読み飛ばしてOKですよ。",
+      "translation": "接下來替想完整掌握的人，細分和弦的角色；若已能靠聽覺實作，也可以先略過。",
+      "source_sha256": "ce34c7d01d1dd3d9ed0d2d24095bfc358241abac60df4d39401761870714f97e",
+      "translation_sha256": "271aeaa40e8d852634134a216c9352871f43ccd46a275c75d2cc772ff019d6b1"
+    },
+    {
+      "source_block": 60,
+      "target_blocks": [
+        64
+      ],
+      "source": "Aドリア旋法は、Fにシャープが付くわけですから、基本に使うコードも変わってきます。ふだんのコードたちがどう変化するかを確認しますね。",
+      "translation": "A 多利安的 F 變成 F♯，基本和弦自然也會改變。先看有哪些差異。",
+      "source_sha256": "113293b4eb7f8e2913d1088b332dfd6bc90af1bdbbfb32a45895deb91cf93fdb",
+      "translation_sha256": "a27dd5db9ba01c12a56574d6a91d9bce1ec1ce23af404ed2b76985ea4f2b7b81"
+    },
+    {
+      "source_block": 61,
+      "target_blocks": [
+        65
+      ],
+      "source": "SQPROTECTED013TOKEN",
+      "translation": "SQPROTECTED013TOKEN",
+      "source_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4",
+      "translation_sha256": "0552f123bf9b8fec0f4211dde6cf884fbf3f03c4c4bab8894ae664c867dd99b4"
+    },
+    {
+      "source_block": 62,
+      "target_blocks": [
+        66
+      ],
+      "source": "(この章では教会旋法においても、マイナー系の音階の場合「リーダーのコードはVIm、リーダーの音はラ」の制度を引き続き使用します[^sq-1]。)",
+      "translation": "本章對偏小調的調式，繼續沿用「中心和弦稱 VIm、中心音唱 La」的教材系統[^sq-1]。",
+      "source_sha256": "c9cdfef18a443f2177f361267923f18c379e76369f94b4eee8ce58dee5873da3",
+      "translation_sha256": "49c4f7947dbf4c45caa2fb2f5e947677aaaa81d02e08188d2045ee48f985a4d9"
+    },
+    {
+      "source_block": 63,
+      "target_blocks": [
+        67
+      ],
+      "source": "ハイ。変化が起きていないものもあれば、変化しているものもある。それによって当然使いやすさなどが変わってくるので、それぞれが持つ役割を分類していきますね。",
+      "translation": "有些和弦不變，有些改變，用法也因此不同。下面分類說明。",
+      "source_sha256": "bcf359d205971c5c41fc63fb9db2109aa3467010ddd8d00f1d55071b15106357",
+      "translation_sha256": "6a2037aa4003412e5ec455fdb15c11668957225ab9b1448d0f018ddf535fb764"
+    },
+    {
+      "source_block": 64,
+      "target_blocks": [
+        68
+      ],
+      "source": "### 共通コード",
+      "translation": "### 共通和弦",
+      "source_sha256": "a815e3994e163f4fb55039ea376fc912227d096d866a46ec79b86a7133c5b1df",
+      "translation_sha256": "e7b497629ff9020b76ce003109d9da642655d2b13a9480572a58bf028a810689"
+    },
+    {
+      "source_block": 65,
+      "target_blocks": [
+        69
+      ],
+      "source": "まず、Aマイナーキーの時から何ら変化がないのは、以下4つのコード。",
+      "translation": "首先，和 A 小調相比沒有變化的，是這四個和弦。",
+      "source_sha256": "5ba28c29e447579ebf865386a6d46bfc71e08f34be82bd3de57c46468a1a0fc5",
+      "translation_sha256": "79c324a3429851090e26531a7009f2a1df4d5b388dfaf9a4fbcdb73fa57daad0"
+    },
+    {
+      "source_block": 66,
+      "target_blocks": [
+        70
+      ],
+      "source": "SQPROTECTED014TOKEN",
+      "translation": "SQPROTECTED014TOKEN",
+      "source_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e",
+      "translation_sha256": "d2270ae02b4c632e4ab4d08428b4498fe89335a04ef7477968ee311fb412808e"
+    },
+    {
+      "source_block": 67,
+      "target_blocks": [
+        71
+      ],
+      "source": "Aマイナーキーと共通しているコードということで、ここでは**共通コード<sub class=\"eng\">Neutral Chord</sub>**と呼ぶことにします。共通コードは*キー・トニックの位置を狙いどおりに安定させてくれる強力な仲間*たちです。",
+      "translation": "這裡稱為**共通和弦（Neutral Chord）**，它們是*幫助維持預定和聲中心的重要夥伴*。",
+      "source_sha256": "6df92a677ac9604c3163fee2773998eb4d9f3e35c5d5fabb9e0719da53a34c2c",
+      "translation_sha256": "09a21f692f22f09268d9799ac9a80fef16f97180eb5ecb12cfc2a43db9ac1dab"
+    },
+    {
+      "source_block": 68,
+      "target_blocks": [
+        72
+      ],
+      "source": "共通コードの中でも、*主和音*はもちろん飛び抜けて重要です。ドリア旋法の場合は、VImですね。それに次いで使うのがIとV。IIImは、本来のAマイナーキーを強く彷彿させるせいか、そんなに使われません。",
+      "translation": "其中，主和弦 VIm 最重要，其次是 I、V。IIIm 較容易讓人想起原本的 A 小調，因此作者認為較少使用。",
+      "source_sha256": "fa37549176b944c77cac241dab7823953fddbd65c616e2248fba3e34faa8f33a",
+      "translation_sha256": "21db3e48a7448d0f07e1ccc271994c27fc08b41b55804404086c25a4224d8a30"
+    },
+    {
+      "source_block": 69,
+      "target_blocks": [
+        73
+      ],
+      "source": "ただしVの和音については、セブンスまで乗せるとシャープが登場してしまい、共通ではなくなりますから、ちょっと特殊な存在といえます。",
+      "translation": "不過，V 若再加七音，就會出現升高音，不再屬於共通和弦。",
+      "source_sha256": "18e4d46b9f61d71a7ab2de703e74c93233e496ec3a4a8eadaf480a711e29aa2e",
+      "translation_sha256": "179487a510fe4df7f59528b989162f237e84ea803dc5d51d46e5ed8065281cfe"
+    },
+    {
+      "source_block": 70,
+      "target_blocks": [
+        74,
+        75
+      ],
+      "source": "SQPROTECTED015TOKEN",
+      "translation": "SQPROTECTED015TOKEN\n\n> [!note] 圖內文字譯註｜不屬於原小調的和弦\n> 橘字：「A 小調裡沒有這樣的和弦。」箭頭指向圖中加入升記號的 V△7。\n> <!-- sq-image-note: melody-28-015 -->",
+      "source_sha256": "218618bc2c1f067af95477a5dc61c8b830d71cae69e3ba22c847879d30873c12",
+      "translation_sha256": "14bc1d7a43bd619b3077987a97a3d5af5aca9ca9516b1bba269e6bd0abce6c11"
+    },
+    {
+      "source_block": 71,
+      "target_blocks": [
+        76
+      ],
+      "source": "ですから、Vのコードを使うときには、セブンスにしない方がおすすめです。G<sub class=\"symbol-quality\"><span class=\"ch-qlty-maj7\">Δ</span>7</sub>が鳴れば、それはやっぱりGメジャーキーを想起させてしまいますから。もしセブンスにして使う場合には、キー・トニックが揺らがない範囲でさりげなく使うのがよいです。",
+      "translation": "因此，V 建議先用三和弦。GΔ7 容易讓人想到 G 大調；若要用，最好含蓄加入，別讓中心動搖。",
+      "source_sha256": "a93e26cc8189ca2156d3ab6c086ff884a4f70894be61dc7b853d21bdf9e2d87c",
+      "translation_sha256": "d2ce2134b2ac451e219938c39d3472822539c2a3ef1217a4ac434bc0f0f17b9e"
+    },
+    {
+      "source_block": 72,
+      "target_blocks": [
+        77
+      ],
+      "source": "### 特性コード",
+      "translation": "### 特性和弦",
+      "source_sha256": "67dc01f7e3c8688fed49f6ae5fa4fbc64e4c178481e08419499a43206ccf185a",
+      "translation_sha256": "db21b86f0b6eb0efd10480e39661ed6a38bc90bde335ef6ff6341446acc1bb70"
+    },
+    {
+      "source_block": 73,
+      "target_blocks": [
+        78
+      ],
+      "source": "しかし、共通コードばっかり使っていたら、せっかくのドリア旋法らしさが湧いてきません。肝心の特性音を使っていて、かつトーナル・センターを脅かす心配もないコードを、ここでは**特性コード<sub class=\"eng\">Character Chord</sub>**と呼びます。",
+      "translation": "只用共通和弦，卻不容易充分呈現多利安。含有特性音、又不至於明顯威脅中心的和弦，這裡稱為**特性和弦（Character Chord）**。",
+      "source_sha256": "a0e2713d97d68952bf5f7eb549f2eabc8afd4b783d82212c1ca84b5d5ff4234a",
+      "translation_sha256": "6b049de78bedb07f3c18a0c045bda716b3a1a60950532b972f8b4f845fd660a6"
+    },
+    {
+      "source_block": 74,
+      "target_blocks": [
+        79
+      ],
+      "source": "SQPROTECTED016TOKEN",
+      "translation": "SQPROTECTED016TOKEN",
+      "source_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97",
+      "translation_sha256": "041f18ade34c4040e8047f8ad3b13ed73fbd85bbf8c28ef92abb9be5c8a50e97"
+    },
+    {
+      "source_block": 75,
+      "target_blocks": [
+        80
+      ],
+      "source": "特性コードを用いることで、曲が普通の短調の曲とは違うのだということを強く印象付けることができますから、これは極めて重要な存在です。",
+      "translation": "它們能讓聽眾清楚感覺，這不是一般小調，因此非常重要。",
+      "source_sha256": "de7e0256a9f2bc2b3f6804194c6746f1598bf8fd5ffbcce8392a8d63740d4fbc",
+      "translation_sha256": "63951e778af7486941b85f8a813c56a264e7b6f24341c4785ccd278d6be5f343"
+    },
+    {
+      "source_block": 76,
+      "target_blocks": [
+        81
+      ],
+      "source": "ドリア旋法にとって最重要なのは、IIのコードです。このコードは通常のマイナーキーでもクオリティ・チェンジで頻繁に見かける和音であるので、「鳴った瞬間に調性が乱れる」ほどの存在ではありません。",
+      "translation": "多利安最重要的特性和弦是 II。它在一般小調中，也常透過和弦性質改變出現，所以不至於一響就破壞調性。",
+      "source_sha256": "24f4fe034ecc74dfd8241473e2c7de067871a7995c0bc7cb1b36fe436ae6434f",
+      "translation_sha256": "d8ef5385bed26934ef1926e6e8b4d1ec5ec46040b68c568216e39a51aa749dd7"
+    },
+    {
+      "source_block": 77,
+      "target_blocks": [
+        82
+      ],
+      "source": "SQPROTECTED017TOKEN",
+      "translation": "SQPROTECTED017TOKEN",
+      "source_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819",
+      "translation_sha256": "22f8c0ef2aceb4f70c44b1b341d4e187d499bb581b20e38e13e181b891351819"
+    },
+    {
+      "source_block": 78,
+      "target_blocks": [
+        83
+      ],
+      "source": "こちらは「二次ドミナント」の回で紹介したVI<sub class=\"symbol-quality\">m</sub>IIVII<sub class=\"symbol-quality\">7</sub>という進行。こんな感じでカジュアルに登場するコードですから、使ってもさしたる心配はないわけです。ドリア旋法の曲を構成するには、「共通コード」とIIのコードがあれば十分です。VImを中心に据えながら、その他のコードで彩りを作っていきます。",
+      "translation": "這是次屬和弦單元介紹過的 VIm→I→IV→II7 進行。II 可以如此自然出現，因此不用太擔心。只靠共通和弦加 II，已足夠寫多利安作品；以 VIm 為中心，其餘和弦負責添色。",
+      "source_sha256": "96a1ddff3c41ac0695a44d38203d886d5221c3ae5d9cfaf01f32fa9af500ebf7",
+      "translation_sha256": "6efc6b5c8dd6f50d765626c45a314994f7d48935680ae4a1bf7bbdccd02c3f24"
+    },
+    {
+      "source_block": 79,
+      "target_blocks": [
+        84
+      ],
+      "source": "一方でVII<sub class=\"symbol-quality\">m</sub>については使えないこともないのですが、やはりVIIというルートが通常のマイナーキーでなかなかお目にかかることのないコードであるため、*キー・トニックが乱れがち*です。使うなら例えばベースが2-1-7-6と順次で下がる流れの中で使ったり、メロディでしっかり解決の形を作ってあげたりなどの配慮が必要になるでしょう。多くの場面でおそらくIIが代替の選択肢としてあると思うので、このコードを使うことはあまり多くないと思います。",
+      "translation": "VIIm 也不是不能用，但 VII 根音在一般小調較少見，*比較容易讓中心動搖*。可以放在低音 2–1–7–6 逐級下降的流動中，或讓旋律明確解決。許多時候 II 就能替代，因此未必需要常用 VIIm。",
+      "source_sha256": "0e041db9ee43ee23dea40a995d94248ad73eb624272fd1120f0d1078da493b14",
+      "translation_sha256": "d8e2aa8110ce196d674261363f4e992864902d823da19b288e583084174715c4"
+    },
+    {
+      "source_block": 80,
+      "target_blocks": [
+        85
+      ],
+      "source": "SQPROTECTED018TOKEN",
+      "translation": "SQPROTECTED018TOKEN",
+      "source_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40",
+      "translation_sha256": "2499bb9be7b1b963c78baa5563d79379c6d65de126ad1495f6e6c90dcc60ef40"
+    },
+    {
+      "source_block": 81,
+      "target_blocks": [
+        86
+      ],
+      "source": "こちらは、先ほどのVIm一発だった音源を、共通コード・特性コードでリハーモナイズして彩りを添えてみた例です。展開は豊かになりましたが、キー・トニックは乱れずキープ出来ています。",
+      "translation": "這是把原本只有 VIm 的範例，改用共通、特性和弦重新配置。發展更豐富，中心仍維持不變。",
+      "source_sha256": "600bba2560fc0d52024f0f3f4de193a3ad4742fa5bbfb43ab424ba25f11baa90",
+      "translation_sha256": "241f9ede85b0507bc51fa8677c64158e46396a7d15a4f2d0875c4c906ab3d74f"
+    },
+    {
+      "source_block": 82,
+      "target_blocks": [
+        87
+      ],
+      "source": "VI<sub class=\"symbol-quality\">m</sub>→Iという進行は、一般音楽理論で禁則とされるものですが、旋法の曲ではこういった進行が普通によく行われます。その背景には、まずケルト音楽のようにドリア旋法と絡みのある音楽でこの進行が日常的に使われているといった背景があり、またクラシック理論から外れたコードの方がむしろ旋法音楽らしさが際立つという部分もあります。",
+      "translation": "原文提到，VIm→I 在某些傳統和聲規則裡受到限制，但調式音樂常會使用。它既見於塞爾特等相關音樂，也能因不同於典型古典進行，而凸顯調式風格。",
+      "source_sha256": "5a7b375dc5b0a6a3fb1102f3f933dcd16b4691828c9e1ce42c86d78db55ad003",
+      "translation_sha256": "0b49dda3c4441c492f001c9dc16cad54c80cba3bb7b067f056269089a2e4d54e"
+    },
+    {
+      "source_block": 83,
+      "target_blocks": [
+        88
+      ],
+      "source": "### 変性コード",
+      "translation": "### 變性和弦",
+      "source_sha256": "5dc0cad851ba03b17526780a2d34c2f9ea981132336a660feb73d39b122c3405",
+      "translation_sha256": "0f1ea8874e42f65402b149c6dbcb294966d325d028f04660315bd061e8da8ec4"
+    },
+    {
+      "source_block": 84,
+      "target_blocks": [
+        89
+      ],
+      "source": "特性音としてファに♯がついたことにより、全く聞き馴染みのないコードに変化してしまったものもあります。",
+      "translation": "Fa 升高後，有些和弦變得非常陌生。",
+      "source_sha256": "0e64f71a7878dae2edf9d3100728af7c9b428604d185bc06c227848ad106412e",
+      "translation_sha256": "85c5ac94462982dd0d07a825b0c235d57d6edc2ca2dc94f340c05f44bbef772e"
+    },
+    {
+      "source_block": 85,
+      "target_blocks": [
+        90
+      ],
+      "source": "SQPROTECTED019TOKEN",
+      "translation": "SQPROTECTED019TOKEN",
+      "source_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59",
+      "translation_sha256": "99575d782b68a96cbdc5d3c6f0bbe3417ec608f9ed2e16f42717698a1e987f59"
+    },
+    {
+      "source_block": 86,
+      "target_blocks": [
+        91
+      ],
+      "source": "<sup class=\"symbol-accidental\">♯</sup>IVm<sup>(-5)</sup>はなかなか強烈な不協和音であり、これを使ってしまうとドリア旋法の古風な味わいが削がれてしまいます。使うとしても和音から和音への繋ぎの中で経過的に短い間だけ差し込むぐらいがせいぜいではないでしょうか。",
+      "translation": "♯IVm(♭5) 的不協和感很強，容易削弱多利安的古樸味道。若使用，可能較適合短暫放在和弦之間作為經過。",
+      "source_sha256": "a56357ea1b87b81fe32db07f1ae734c4350d4f6a63cacc367d79c96a55a632a5",
+      "translation_sha256": "1221d3e633ea60cf086b375c7f24f6e4c5b6a547b03e3b045cb020630a3f7b97"
+    },
+    {
+      "source_block": 87,
+      "target_blocks": [
+        92
+      ],
+      "source": "このように、特性音の変位により使い勝手が悪くなってしまったコード群を、**変性コード<sub class=\"eng\">Foreign Chord</sub>**と呼ぶことにします。",
+      "translation": "這些因特性音變化而較難運用的和弦，稱為**變性和弦（Foreign Chord）**。",
+      "source_sha256": "5a4f0e2b2509002f98c33086a673a74863be60d66df0ae12df3a0c2f9d571578",
+      "translation_sha256": "b0879155c24655a71db1c688fe6ea661e5fb847d967486450d06801c9e38bd5a"
+    },
+    {
+      "source_block": 88,
+      "target_blocks": [
+        93
+      ],
+      "source": "### 補助コード",
+      "translation": "### 輔助和弦",
+      "source_sha256": "9fa545160f8b6ab6d2eed3e8c1144a135b0f6252c83970f0145df9e879bcbbc2",
+      "translation_sha256": "caa967d437e1d28c85dbcaf166d9543fe89d8b9abac2eb854cd4d3f148dc0a78"
+    },
+    {
+      "source_block": 89,
+      "target_blocks": [
+        94
+      ],
+      "source": "臨時記号を用いて一時的にドリア旋法本来の音階から離れてしまうことも、キー・トニックの確立や音楽性のバリエーション作りに効果的です。",
+      "translation": "有時暫時用臨時記號，離開純粹多利安，也有助於確立中心或增加變化。",
+      "source_sha256": "edd6c65ab57add4e94e07a8e931bb250e1a4f0a3fe810de845287826429d8f72",
+      "translation_sha256": "2cca1856ec93f86a836d9971df47dcf5d95e1d5d75dfda977584ca56ea15b003"
+    },
+    {
+      "source_block": 90,
+      "target_blocks": [
+        95
+      ],
+      "source": "SQPROTECTED020TOKEN",
+      "translation": "SQPROTECTED020TOKEN",
+      "source_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f",
+      "translation_sha256": "170d490b2e04e5ccaae4591a77e2c7df81dc7ded8c740cefe2b87dfe9d312a8f"
+    },
+    {
+      "source_block": 91,
+      "target_blocks": [
+        96
+      ],
+      "source": "IIIは「[三つの短音階](SQPROTECTED026TOKEN)」であったように、ラへと半音で向かうソ<sup class=\"symbol-accidental\">♯</sup>を用いることで、ラが中心であるという印象を植え付けられます。",
+      "translation": "如[〈三種小音階〉](SQPROTECTED026TOKEN)所說，III 帶入 Sol♯，能半音走向 La，強化它的中心地位。",
+      "source_sha256": "e96c358cb83c1ad5f4ac14cc7622ac59688147d39697ad1e8d2488319dc29ff8",
+      "translation_sha256": "287d41b1de81cedf822bca068073a49bf62663e091fe9796a4cde6168c67ffef"
+    },
+    {
+      "source_block": 92,
+      "target_blocks": [
+        97
+      ],
+      "source": "IVはシンプルにドリアの特性を捨てて西洋音楽に一旦戻ることを意味します。これでIVVVI<sub class=\"symbol-quality\">m</sub>のようなおなじみの進行を作れば、トーナル・センターをしっかりと認識させられるでしょう。",
+      "translation": "IV 則暫時放下多利安特色，回到熟悉的大小調材料。若組成 IV→V→VIm，就能清楚確認中心。",
+      "source_sha256": "f3099257bbf6238bcfef39f904ed8b7586db9df9ebbdb671360d1420b86fc679",
+      "translation_sha256": "1d2b3a2320190b7a7ed877b49ab7a7a1cac5160bb9373f4be1237df304f7bc68"
+    },
+    {
+      "source_block": 93,
+      "target_blocks": [
+        98
+      ],
+      "source": "VIは使い方しだいですけども、V→VIのモーションをした時に、「クオリティ・チェンジ」の回で紹介した“希望が差したような情感”のパターンに持ち込めて、そこが中心であることを印象づけることができるでしょう。",
+      "translation": "VI 要看用法。V→VI 可以形成和弦性質改變單元介紹過、像是希望透入的情緒，同時突顯那裡的中心位置。",
+      "source_sha256": "de400df977d9a38b13e1f7782a748e65edf54b2ca97b65d34229e7c86c6c2505",
+      "translation_sha256": "ce807a3de88dd151678867d031bb52442c13149f73295ef9113b557876ede931"
+    },
+    {
+      "source_block": 94,
+      "target_blocks": [
+        99
+      ],
+      "source": "これらはみな、キー・トニックを安定させると共に、少し近代的な印象を混ぜ込ませることになります。こうしたおまけのコードたちを、**補助コード<sub class=\"eng\">Auxiliary Chord</sub>**と呼ぶことにします。これについてはシステマティックな分類ではなく、あくまでも実践で活用されやすいものを個人的にピックアップしてきたものです。もし100%純粋なドリア旋法のムードを出したいのであれば、補助コードは使わない方がよいでしょう。またIVのコードを使うときも、メロディで露骨にファ♮を使うことは避けた方がいいかもしれません。",
+      "translation": "它們能穩定中心，也會混入較近代的大小調感，這裡稱為**輔助和弦（Auxiliary Chord）**。這不是機械式分類，而是作者挑選的實用選項。若想保留純粹多利安氛圍，可以不使用；即使用 IV，旋律也未必需要明顯唱出 Fa♮。",
+      "source_sha256": "ddf24fbf035b41c18ec382f7ce82cd1590f845c219b78e6988e7eb90c8ee2550",
+      "translation_sha256": "58ab8159ef287a8168618e13d81e61bda35d7b5154724d178c9e947437b3a877"
+    },
+    {
+      "source_block": 95,
+      "target_blocks": [
+        100
+      ],
+      "source": "話をまとめると、以下のようになります。",
+      "translation": "整理如下：",
+      "source_sha256": "2d789e4c1f9c6eff9aae80ca5a3083211fb9f47645e27e6b85049a72ce6af025",
+      "translation_sha256": "f46e4bb785d281186a1570f0414ca6b273c2ce0ef934afe9d847008ce5474065"
+    },
+    {
+      "source_block": 96,
+      "target_blocks": [
+        101
+      ],
+      "source": "- *共通コード*  \n  メジャー/マイナーキーの時と同じように使用でき、調性を安定させられる和音。\n- *特性コード*  \n  特性音が含まれていて、旋法のサウンドを出す際の軸となる和音。\n- *変性コード*  \n  特性音によってクオリティが特殊になった、他調を想起させる和音になってしまったなど、扱いづらくなってしまった和音。\n- *補助コード*  \n  臨時記号を使って旋法本来のサウンドから一旦外れる和音。通常の西洋音楽に近づけたり、キー・トニックの確立に利用したりする。",
+      "translation": "- *共通和弦*：和一般大小調相同，可協助穩定中心。\n- *特性和弦*：包含特性音，是呈現調式聲響的主軸。\n- *變性和弦*：因特性音而變得特殊，或容易讓人聯想到其他調，較難處理。\n- *輔助和弦*：暫時以臨時記號離開調式，拉近一般大小調色彩，或幫助確立中心。",
+      "source_sha256": "a35c84a141c3cf65fb263ce1bf21944eb9b6961f09eb058765215cb54b500e4d",
+      "translation_sha256": "c93487cf49a4b659556538b72c76800fe57909fa4c265d754376217e51977e9b"
+    },
+    {
+      "source_block": 97,
+      "target_blocks": [
+        102
+      ],
+      "source": "「共通コード」と「特性コード」だけを使って無理のないコード進行を作り、そこに魅力的な旋律を乗せていくのが基本の形となります。",
+      "translation": "基本做法，是先用共通與特性和弦寫出自然進行，再放上有吸引力的旋律。",
+      "source_sha256": "e5fb7e4226f0cbff7c2079fc5273803228763e45c61502fbc99eca70b527d789",
+      "translation_sha256": "ea8c91f950d47ac4aed3cd5aecb50aad218a2200ccd435238a74e6421538d84d"
+    },
+    {
+      "source_block": 98,
+      "target_blocks": [
+        103
+      ],
+      "source": "#### 用語について",
+      "translation": "#### 關於這套名稱",
+      "source_sha256": "8d0b6d8f4e76f86580bd6f213985f448a5401f680cc3f69c909f63deb56633e5",
+      "translation_sha256": "1cd1276fc3a7ad9b483032a1f9a51d75a9b99d1e1d2a0db1eeeeca299dffa8f8"
+    },
+    {
+      "source_block": 99,
+      "target_blocks": [
+        104
+      ],
+      "source": "この「共通・特性・変性・補助」という分類は、自由派独自のものです。またその分類については明確な基準を持った仕分けというより、経験論的なゆるい区分にすぎません。旋法はまず第一に旋律に関する問題であり、また中心音の認知には人間の生理的・心理的な反応が関わってくるわけなので、理路整然とした分類や理論化が一筋縄ではいかないところがあります。",
+      "translation": "共通、特性、變性、輔助，是自由派自訂的分類，屬於根據經驗整理的寬鬆區分，並非有嚴格界線的系統。調式首先涉及旋律，中心認知又受到生理、心理影響，不容易全靠整齊分類說明。",
+      "source_sha256": "d0a3f1fc4c4517676e840781da20a0a266f54aaa2d266bf2cef71d70791ba7c8",
+      "translation_sha256": "c7c8cdf5338de76ae698be0d37e80cb71795947845b0b87c80e58b66d67cd157"
+    },
+    {
+      "source_block": 100,
+      "target_blocks": [
+        105
+      ],
+      "source": "より機械的な区分を求める場合には、バークリー系のジャズ理論にて「**モーダル・ハーモニー<sub class=\"eng\">Modal Harmony</sub>**」という名称で旋法の解説がされ、そこでコードの分類も行われるので、そちらを参照してもらえればと思います。  \nただしそれはあくまでも“ジャズの中に”教会旋法を取り入れるために作られた分類であって、今回のようなドリア旋法本来の古風なサウンドを生み出すための理論とはやや方向性が異なっている点には注意してください。",
+      "translation": "如果希望看較機械式的分類，可參考伯克利爵士理論中的**調式和聲（Modal Harmony）**。不過，那是把調式引入爵士的框架，和這裡追求多利安古樸聲響的方向，並不完全相同。",
+      "source_sha256": "3fa0de4787074cd1580a8f4ed53f6d38a2d76bce884919aed148f5f11177af92",
+      "translation_sha256": "246286ccc78ee288d8b6f14e7d296d3ca3a45eee7d04c27e0ae3eb7a6dd86e72"
+    },
+    {
+      "source_block": 101,
+      "target_blocks": [
+        106
+      ],
+      "source": "### メロディでの工夫",
+      "translation": "### 旋律上的安排",
+      "source_sha256": "6202a5e3ea87135cb2e9a717035add73fcda84881f386beb09435317102cd88c",
+      "translation_sha256": "cabb47568d82288792f71f650c8124f6f298aa9ca81811d6a027bfe957fb4e32"
+    },
+    {
+      "source_block": 102,
+      "target_blocks": [
+        107
+      ],
+      "source": "またメロディについても、ちょっとした配慮で「モーダル・トニック」の権力を向上させることができます。*Gメジャーキーでの傾性に従わないような動き*をすればするほど「あれ、今はG音が中心ではないのかな? 引力の向きが違うもんな」という雰囲気になり、Amの支配力を安定させることができるのです。",
+      "translation": "旋律也能幫助鞏固中心。*不要總是遵循 G 大調的傾向方向*，就更能暗示「現在不是以 G 為中心」，讓 Am 的地位穩定。",
+      "source_sha256": "9412100db957b20a71ec07bc96e49a1d4adae45bf8fb7587b5a8432b8e37f411",
+      "translation_sha256": "2228616f87d49168dcd6d038f478ead8d22394035f0112c02c3e8dbf3e3a2110"
+    },
+    {
+      "source_block": 103,
+      "target_blocks": [
+        108
+      ],
+      "source": "SQPROTECTED021TOKEN",
+      "translation": "SQPROTECTED021TOKEN",
+      "source_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4",
+      "translation_sha256": "5312de94b6fe812d589e2e5aadd2c00c94ab669734ed2363e336a29a303d32a4"
+    },
+    {
+      "source_block": 104,
+      "target_blocks": [
+        109,
+        110
+      ],
+      "source": "B→CやF♯→Eのような動きを、特にCやEが着地点として機能していそうなフレーズで用いることで、これらが安定音なのだという印象をリスナーに植え付けることができ、そうなればGキーではなくAmキーであるという文脈をより確固たるものにすることができます。まあ実際の作曲においては、そこまで考えなくてもセンスできちんと作れるはずだとは思いますが……。ただどうしても作曲の際にはコード進行に気をとられがちなので、こうした微細なメロディによるトーナリティのコントロールが旋法を使った音楽においては重要になるという認識は持っておくとよいでしょう。",
+      "translation": "例如 B→C、F♯→E，尤其讓 C、E 成為明確落點，就能使它們聽起來穩定，支持以 A 為中心的脈絡，而不是 G 大調。\n\n實作時未必需要每一步都這樣計算，但寫歌常容易只顧和弦，因此值得記得：這些細微旋律動作，也能控制調式音樂的中心。",
+      "source_sha256": "8237cd34b672c19804b6049b15a66a6a7d078977b5a600dfa45f2be76d070d54",
+      "translation_sha256": "35cff0c3502a93b0c438d31c9e0c56077c5521a72d64db2f238f82b324e40f4a"
+    },
+    {
+      "source_block": 105,
+      "target_blocks": [
+        111
+      ],
+      "source": "異国情緒をもたらすということで、ジャンルによっては大変有意義な知識でした。",
+      "translation": "多利安能帶來異國色彩，對某些曲風尤其有幫助。",
+      "source_sha256": "aad4f0c1f0a92727fd8c5999d42f92342f9d7bc27cc888c73296bfafa216fe9a",
+      "translation_sha256": "185bce0582b7366d44cc6a072adf822a8a745c37412d98d84badb0eff5daaf12"
+    },
+    {
+      "source_block": 106,
+      "target_blocks": [
+        112
+      ],
+      "source": "## 今回のまとめ",
+      "translation": "## 本回小結",
+      "source_sha256": "1de573b48627e1a5fd6f38e624e391b10d1570be75a5b7906d57cf8812c0e9e1",
+      "translation_sha256": "48a57ff95451b065d951ffb41d74541e2b5eac213eb798c41c7604b0b9ef13bf"
+    },
+    {
+      "source_block": 107,
+      "target_blocks": [
+        113
+      ],
+      "source": "- ドリア旋法は、マイナースケールの第Ⅵ音を半音あげたもので、ケルト音楽などでも使用されることのある音階です。\n- そのような文化的背景からか、ドリア旋法は「民族風」「異国風」のサウンドを感じさせます。\n- 私たちがあまりにも「メジャーキー/マイナーキー世界」に馴染んでいるため、旋法的音楽を作る際には「モーダル・トニックとキー・トニックの衝突」が起こりえます。それを避けるために、コード使いに工夫が必要です。\n- コードを「共通・特性・変性・補助」の4つに分類すると、どのようにコードを使い分けるかが明確になります。",
+      "translation": "- 多利安等同自然小音階升高第六音，也見於塞爾特等音樂。\n- 相關文化背景，讓它容易帶來民族、異國聯想。\n- 熟悉大小調的耳朵，可能讓旋律與和弦指向不同中心，因此需要配合安排和弦。\n- 共通、特性、變性、輔助四類，能協助判斷和弦的用途。",
+      "source_sha256": "f51199a69d936e49e1af576b0f22a8a33585b8f5a610b308ac4b3d78424348af",
+      "translation_sha256": "beacff092b8ac03c02a014c10373561cd61dcef07dd2bd514e59a22cabd701bc"
+    },
+    {
+      "source_block": 108,
+      "target_blocks": [
+        114
+      ],
+      "source": "---",
+      "translation": "---",
+      "source_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b",
+      "translation_sha256": "cb3f91d54eee30e53e35b2b99905f70f169ed549fd78909d3dac2defc9ed8d3b"
+    },
+    {
+      "source_block": 109,
+      "target_blocks": [
+        115
+      ],
+      "source": "[^sq-1]: 伝統的な階名システムでは、ドリア旋法は「ドレミファソラシドのレから音階を作ったもの」という認識なので、主音をレと呼びます。しかしその方法では他のスケールとの比較やコードと合わせた理論の説明が大変に展開しにくいので、ここでは主音をラと呼ぶ方式を採ります。",
+      "translation": "[^sq-1]: 傳統階名系統把多利安理解為從 Do、Re、Mi 等音的 Re 開始，因此主音唱 Re。但那樣不容易與其他音階及和弦比較，所以本教材改採主音唱 La 的方式。",
+      "source_sha256": "0cbe92f299010c792fba7fc7e0b54aa58b296f8bcd19372d406034e55f32c608",
+      "translation_sha256": "d9d7daf58d5ae0b97e87e9e7768662a69cd39cf19da1e0a3ec1c8b99088921e2"
+    }
+  ],
+  "limits": "Agent semantic comparison, not independent human approval. Image lettering unchanged.",
+  "image_annotation_reviewed_utc": "2026-12-01T07:45:15.519988+00:00"
+}
